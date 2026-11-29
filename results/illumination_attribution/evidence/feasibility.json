@@ -1,0 +1,28 @@
+{
+  "status": "planning estimates; no calibration fit, no new trained model",
+  "fit_objects_per_category": 24,
+  "normal_holdout_objects_per_category": 6,
+  "new_independent_test_classes_available": 0,
+  "max_centered_covariance_rank_per_condition": 23,
+  "independent_sample_unit": "physical object; patches and views are not independent draws",
+  "scenarios": {
+    "view_light_layer": {
+      "cells_per_category": 360,
+      "location_plus_scale_values": 720,
+      "fp32_bytes": 2880
+    },
+    "view_light_layer_patch": {
+      "cells_per_category": 92160,
+      "location_plus_scale_values": 184320,
+      "fp32_bytes": 737280
+    },
+    "view_light_layer_patch_channel": {
+      "cells_per_category": 70778880,
+      "location_plus_scale_values": 141557760,
+      "fp32_bytes": 566231040
+    }
+  },
+  "incremental_dense_scalar_scoring": "one lookup, subtraction and scale operation per score cell per evaluated image; no new backbone pass",
+  "timing": "estimates only; existing baseline runtime records kept unchanged",
+  "decision": "defer TASK-006B until a separate confirmation source and a drift-safe normal-only proxy are registered"
+}

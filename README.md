@@ -13,6 +13,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 - **TASK-004 已有限例外验收（ACCEPTED_WITH_DOCUMENTED_HISTORICAL_EXCEPTION）。** 保留历史下载记录及事前审批未能核实的结论。[执行报告](reports/TASK-004-REPORT.md) · [历史审计](reports/TASK-004-DOWNLOAD-AUDIT.md)
 - **TASK-005 的官方基线与 seed 42 消融已完成。** 十二组新增基线、十类 100 条消融及 80 条配对置信区间齐备。十二组完整性复核通过，独占 GPU 时延受本机共享负载阻塞，已提交最终独立验收。新增实验资源下载 0 字节。[任务协议](instructions/TASK-005.md) · [执行报告](reports/TASK-005-REPORT.md)
 
+- **TASK-006A 光照条件正常性归因已提交独立验收。** 十类仅用于已见数据的探索性分析。四类正常留出支持按光照建立参考，待独立数据验证异常分离收益。[报告](reports/TASK-006A-REPORT.md) · [结果索引](results/illumination_attribution/README.md)
+
 ## 项目文档
 
 - [协作规则](AGENTS.md)
