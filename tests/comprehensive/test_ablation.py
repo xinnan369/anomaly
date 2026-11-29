@@ -8,7 +8,7 @@ from PIL import Image
 from unittest.mock import patch
 import torch
 
-from tools.comprehensive.ablation import ABLATION_SOURCES, PROTOCOL, ablation_fields, canonical_scores, evaluation_metadata
+from tools.comprehensive.ablation import ABLATION_SOURCES, PROTOCOL, ablation_fields, canonical_scores, evaluation_metadata, configured_settings
 from vicad_syn.data.manifest import Group
 from vicad_syn.evaluation.synergy import official_inputs
 from tools.comprehensive.historical_intervals import frozen_labels
@@ -72,3 +72,11 @@ class AblationTests(unittest.TestCase):
             source.assert_called_once_with(root / "defect.png")
             for key, value in checked.items():
                 self.assertTrue(np.array_equal(value, original[key]), key)
+
+    def test_repeat_uses_registered_setting_definitions(self):
+        plan = read_json(PROTOCOL)
+        self.assertEqual(configured_settings(plan, False), plan["ablation"])
+        settings = configured_settings(plan, True)
+        self.assertEqual(list(settings), plan["repeated_settings"])
+        self.assertEqual(settings["B2"], ["C_normal", "equal"])
+        self.assertEqual(settings["B6"], ["D_combined", "patch_stability"])

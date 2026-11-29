@@ -92,10 +92,45 @@ def costs(source, output):
     save(fig, output, "bird-runtime")
 
 
+def component_intervals(source, output):
+    data = rows(source)
+    roles = (("B2", "B1"), ("B4", "B2"), ("B6", "B4"), ("B7", "B4"))
+    categories = list(dict.fromkeys(row["category"] for row in data))
+    fig, axes = plt.subplots(2, len(roles), figsize=(9.15, min(7.5, 2.9 + .42 * len(categories))),
+                             layout="constrained", sharex=True, sharey=True, squeeze=False)
+    for r, metric in enumerate(METRICS[:2]):
+        for col, (left, right) in enumerate(roles):
+            axis = axes[r, col]
+            selected = {row["category"]: row for row in data if row["metric"] == metric
+                        and (row["left"], row["right"]) == (left, right)}
+            for index, category in enumerate(categories):
+                row = selected[category]
+                axis.hlines(index, float(row["simultaneous_lower_pp"]), float(row["simultaneous_upper_pp"]),
+                            linewidth=.8, color="#aeb9c2")
+                axis.hlines(index, float(row["lower_95_pp"]), float(row["upper_95_pp"]), linewidth=1.8, color="#306f62")
+                axis.scatter(float(row["delta_pp"]), index, color="#204e48", s=15, zorder=3)
+            axis.axvline(0, linestyle="--", linewidth=.75, color="#526575")
+            axis.set_yticks(range(len(categories)), categories)
+            axis.set_ylim(len(categories) - .45, -.55)
+            if r == 0:
+                axis.set_title(f"{left} − {right}")
+            if col == 0:
+                axis.set_ylabel(metric)
+            if r == 1:
+                axis.set_xlabel("Difference (pp)")
+    handles = [Line2D([], [], color="#306f62", linewidth=1.8, label="Marginal 95%"),
+               Line2D([], [], color="#aeb9c2", linewidth=.8, label="Bonferroni simultaneous")]
+    fig.legend(handles=handles, fontsize=7, loc="outside lower center", ncol=2)
+    scope = categories[0] if len(categories) == 1 else f"{len(categories)} categories"
+    fig.suptitle(f"Registered component contrasts · seed 42 · {scope}", x=.035, ha="left")
+    save(fig, output, "component-paired-bootstrap")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ablation", type=Path, required=True)
     parser.add_argument("--intervals", type=Path)
+    parser.add_argument("--component-intervals", type=Path)
     parser.add_argument("--runtime", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
@@ -105,6 +140,8 @@ def main():
     stability(args.ablation, args.output)
     if args.intervals and args.intervals.is_file():
         intervals(args.intervals, args.output)
+    if args.component_intervals and args.component_intervals.is_file():
+        component_intervals(args.component_intervals, args.output)
     if args.runtime and args.runtime.is_file():
         costs(args.runtime, args.output)
 

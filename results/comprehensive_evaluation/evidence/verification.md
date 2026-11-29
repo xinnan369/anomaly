@@ -5,7 +5,7 @@
 | 检查 | 实测结果 |
 |---|---|
 | 既有 65 项单测 | 26 项 refinement（含 16 项下载 mock）、11 项 v1、19 项基线、9 项审计均通过 |
-| TASK-005 新增测试 | 9 项通过：Dice/Holder 数量约束、冻结设置、同名身份、掩膜标签、分层抽样、簇内相关及配对区间 |
+| TASK-005 测试 | 14 项通过，合计 79 项。覆盖冻结设置、同名身份、Dice/Holder 数量、掩膜身份、分层配对、原型独立运行及 GPU 资源探针 |
 | 数据 | 十类磁盘文件列表精确匹配发布清单，跨官方划分物件身份无交叉，检查 22 个冻结检查点实际字节哈希 |
 | Bird 预检 | 两模型 CUDA 实例化通过，各 3,600 训练图、8,400 测试图 |
 | 官方融合回归 | 固定上游 CUDA ADEval 合成测试通过；同名、无序、部分可见、分数篡改、掩膜与标签不一致均覆盖 |
@@ -13,4 +13,8 @@
 | 原结果保护 | TASK-002 和 TASK-003 指标及 TASK-004 原始配置、冻结回执、44 条记录与已验收 Git 内容一致 |
 | 新增资源下载 | 0 字节，实验 Git 操作不用于导入外部资源 |
 
-原始日志及中间工件位于 `E:/date/task-005`。训练日志持续写入 `official/logs`。正式指标只在最终检查点、SHA-256 和官方评价一致时发布。[资产审计 JSON](resource-audit.json) · [Bird Dinomaly](bird-dinomaly-preflight.json) · [Bird INP-Former](bird-inpformer-preflight.json)
+本轮正式队列的原始日志和产物位于 `E:/date/task-005/official-attempts/restart-20261125-071848`。汇总脚本已重新计算并绑定十二组最终检查点的 SHA-256，然后从对应 Synergy 回执导出指标。[资产审计 JSON](resource-audit.json) · [Bird Dinomaly](bird-dinomaly-preflight.json) · [Bird INP-Former](bird-inpformer-preflight.json)
+
+本地追加字节级复核仍在运行，截至 2026-11-29 17:18 +0800 已通过 3/12 组。通过组为 Bird/dinomaly、Bird/inpformer、Motor/dinomaly。完整核验回执待进程退出后生成。
+
+本次推送前检查了 26 份 Markdown 的 427 个相对链接，均可解析，且 `git diff --cached --check` 通过。扫描 43 个变更路径，未发现权重、数据、预测数组或密钥模式。最大新增证据为 779,489 字节的 Bird 案例 PDF。已验收的 TASK-001 至 TASK-004 报告和历史结果，以及 TASK-005 固定协议 JSON，在本次变更中保持一致。

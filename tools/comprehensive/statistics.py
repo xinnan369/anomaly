@@ -66,17 +66,23 @@ def paired_intervals(left, right, replicates, seed, family_size, confidence):
     return result
 
 
-def generate(root, output):
+def generate(root, output, mask_audit):
     plan = read_json(PROTOCOL)
     boot = plan["bootstrap"]
     family_size = len(plan["ablation_order"]) * len(boot["comparisons"]) * len(boot["primary_metrics"])
+    verified = read_json(mask_audit)
+    check(verified and verified["protocol_sha256"] == digest(PROTOCOL), "mask audit is missing or stale")
     results = []
     for i, category in enumerate(plan["ablation_order"]):
         path = root / category / f'seed-{plan["primary_seed"]}'
         receipt = read_json(path / "ablation.json")
-        if not receipt:
+        record = verified["verified"].get(f"{category}/{plan['primary_seed']}")
+        if not record:
             continue
-        check(receipt["protocol_sha256"] == digest(PROTOCOL), "ablation protocol changed")
+        check(receipt and receipt["protocol_sha256"] == digest(PROTOCOL)
+              and record["ablation_sha256"] == digest(path / "ablation.json")
+              and record["canonical_masks_sha256"] == receipt["canonical_view_masks_sha256"],
+              "bootstrap mask audit is not bound to the current ablation receipt")
         for left, right in boot["comparisons"]:
             inputs = []
             for key in (left, right):
@@ -102,8 +108,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ablation", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--mask-audit", type=Path, required=True)
     args = parser.parse_args()
-    print(f"paired CI rows: {generate(args.ablation, args.output)}")
+    print(f"paired CI rows: {generate(args.ablation, args.output, args.mask_audit)}")
 
 
 if __name__ == "__main__":

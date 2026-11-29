@@ -2,9 +2,11 @@
 import argparse
 from collections import defaultdict
 from datetime import datetime, timezone
+import fcntl
 from hashlib import sha256
+import os
 from pathlib import Path
-from time import perf_counter
+from time import perf_counter, sleep
 
 import numpy as np
 from PIL import Image
@@ -107,11 +109,16 @@ def assert_auc(scores, reported):
         check(abs(computed - reported[metric]) <= 1e-6, f"{metric} identity-aligned score differs from official")
 
 
-def model_from_frozen(folder, receipt, category, base, device):
+def frozen_payload(folder, receipt, category, base, device):
     path = folder / "checkpoint.pt"
     check(digest(path) == receipt["checkpoint_sha256"], "checkpoint digest differs")
     saved = torch.load(path, map_location=device, weights_only=True)
     check(saved["epoch"] == base["epochs"] and saved["binding"] == receipt["binding"], f"{category}: changed checkpoint")
+    return saved
+
+
+def model_from_frozen(folder, receipt, category, base, device):
+    saved = frozen_payload(folder, receipt, category, base, device)
     model = build_predictor(base, True, device).eval().requires_grad_(False)
     model.load_state_dict(saved["predictor"])
     return model, saved["prototypes"]
@@ -170,11 +177,56 @@ def one_seed(root, directory, category, seed, settings, groups, features, views,
     })
 
 
+def wait_for_primary(pid, output):
+    """Keep a descriptor to the original process directory across PID reuse."""
+    descriptor = os.open(f"/proc/{pid}", os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        def read_process_file(name):
+            with os.fdopen(os.open(name, os.O_RDONLY, dir_fd=descriptor), encoding="utf-8") as stream:
+                return stream.read()
+
+        arguments = read_process_file("cmdline").split("\0")
+        check("--output" in arguments, "primary process has no output argument")
+        output_index = arguments.index("--output") + 1
+        check("tools.comprehensive.ablation" in arguments and "--repeat" not in arguments
+              and Path(arguments[output_index]).resolve() == output, "PID does not own this primary ablation")
+        print(f"Waiting for existing primary ablation PID {pid}", flush=True)
+        while True:
+            try:
+                state = read_process_file("stat").rsplit(")", 1)[1].split()[0]
+            except (FileNotFoundError, ProcessLookupError):
+                return
+            if state in ("Z", "X"):
+                return
+            sleep(15)
+    finally:
+        os.close(descriptor)
+
+
+def completed_bundle(path, settings):
+    prior = read_json(path / "ablation.json")
+    if prior:
+        check(prior["status"] == "PASS" and prior["protocol_sha256"] == digest(PROTOCOL)
+              and set(prior["settings"]) == set(settings), f"unexpected ablation evidence: {path}")
+    return bool(prior)
+
+
+def configured_settings(protocol, repeat):
+    registered = protocol["ablation"]
+    if repeat:
+        return {name: registered[name] for name in protocol["repeated_settings"]}
+    return registered
+
+
 def execute(args):
     protocol = read_json(PROTOCOL)
     check(protocol["task004_freeze"] == digest(args.frozen / "freeze.json"), "frozen protocol mismatch")
     base = read_json(args.frozen / "freeze.json")["binding"]["inherited_v1"]["config"]
     registry = read_json(REPO / "vicad_syn/refinement/protocol.json")
+    if args.repeat:
+        for category in protocol["ablation_order"]:
+            folder = args.output / category / f"seed-{protocol['primary_seed']}"
+            check(completed_bundle(folder, protocol["ablation"]), f"primary ablation incomplete: {category}")
     check(protocol["ablation"]["B6"] == ["D_combined", "patch_stability"], "registered B6 has drifted")
     check(torch.cuda.is_available() and torch.cuda.device_count() == 1, "one local GPU required for official ADEval")
     torch.set_num_threads(4)
@@ -182,6 +234,18 @@ def execute(args):
     audit = read_json(args.audit)
     with pinned_upstream(args.initial / "inputs/upstream", UPSTREAM):
         for category in ([args.category] if args.category else protocol["ablation_order"]):
+            if args.repeat and category not in protocol["repeated_categories"]:
+                continue
+            seeds = protocol["repeat_seeds"] if args.repeat else [protocol["primary_seed"]]
+            settings = configured_settings(protocol, args.repeat)
+            pending = []
+            for seed in seeds:
+                folder = args.output / category / f"seed-{seed}"
+                if not completed_bundle(folder, settings):
+                    check(not folder.exists(), f"preserve unfinished attempt: {folder}")
+                    pending.append(seed)
+            if not pending:
+                continue
             if audit["categories"][category]["status"] != "PASS":
                 print(f"blocked: {category} local assets", flush=True)
                 continue
@@ -205,13 +269,9 @@ def execute(args):
             features = np.load(feature_file, allow_pickle=False).reshape(-1, 10, 3, 256, 768)
             print(f"{category}: cached feature array ready, {len(features)} groups", flush=True)
             views = view_indices(groups, gpu)
-            if args.repeat and category in protocol["repeated_categories"]:
-                for seed in protocol["repeat_seeds"]:
-                    one_seed(root, directory, category, seed, protocol["repeated_settings"], groups, features, views,
-                             base, registry, cache_link["sha256"], args)
-            elif not args.repeat:
-                one_seed(root, directory, category, protocol["primary_seed"], protocol["ablation"], groups, features,
-                         views, base, registry, cache_link["sha256"], args)
+            for seed in pending:
+                one_seed(root, directory, category, seed, settings, groups, features, views,
+                         base, registry, cache_link["sha256"], args)
             del features
 
 
@@ -221,10 +281,18 @@ def main():
         parser.add_argument("--" + key, type=lambda p: Path(p).resolve(), required=True)
     parser.add_argument("--category", choices=read_json(PROTOCOL)["ablation_order"])
     parser.add_argument("--repeat", action="store_true")
+    parser.add_argument("--after-primary-pid", type=int)
     args = parser.parse_args()
+    if args.after_primary_pid and not args.repeat:
+        parser.error("--after-primary-pid requires --repeat")
     check(not args.output.is_relative_to(REPO), "external output required")
     enable_offline()
-    execute(args)
+    args.output.mkdir(parents=True, exist_ok=True)
+    with (args.output / "ablation.lock").open("a") as handle:
+        fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if args.after_primary_pid:
+            wait_for_primary(args.after_primary_pid, args.output)
+        execute(args)
 
 
 if __name__ == "__main__":

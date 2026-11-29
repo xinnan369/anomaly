@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-11-25T07:18:49.0011455+08:00",
+  "previous_status": "INTERRUPTED_HOST_WSL",
+  "last_logged_iteration": 20400,
+  "last_confirmed_saved_epoch": 67,
+  "last_confirmed_saved_iteration": 20100,
+  "last_log_line_time_local": "2026-11-25T00:26:03+08:00",
+  "last_old_wsl_journal_time_local": "2026-11-25T00:27:33+08:00",
+  "previous_exit_code": null,
+  "last_checkpoint_bytes": 432396352,
+  "checkpoint_zip_complete": false,
+  "upstream_contains_rng_or_loader_resume_state": false,
+  "details": "Prior WSL boot ended uncleanly per following boot journal. Trigger undetermined. Old experiment remains byte untouched. Restart from seed 42 at iteration 0 under separate output root.",
+  "restart_root": "E:/date/task-005/official-attempts/restart-20261125-071848",
+  "original_primary_ablation_results": 100,
+  "original_repeat_new_results": 0,
+  "download_bytes": 0,
+  "preserved_file_sha256": [
+    {
+      "Path": "E:\\date\\task-005\\official\\train\\dinomaly\\Bird\\checkpoints\\DinomalyTrainer_configs_benchmark_dinomaly_dinomaly_100e_exp1\\['Bird']_ckpt.pth",
+      "Hash": "4E04BB0B819B0893629537280A7F6B8AA1B4DD19393F06A0C49ACFCFB0E720C6"
+    },
+    {
+      "Path": "E:\\date\\task-005\\official\\train\\dinomaly\\Bird\\status.json",
+      "Hash": "0D5C348319B92B0BD08DBE651B004A5E468009B7C03BC64AF2D1F14985C6B880"
+    },
+    {
+      "Path": "E:\\date\\task-005\\official\\train\\dinomaly\\Bird\\epochs.json",
+      "Hash": "9C226E65526669571D8B141A515568CFDA29489A2262CC8A2B3873692FDFF669"
+    },
+    {
+      "Path": "E:\\date\\task-005\\official\\logs\\Bird-dinomaly-train.log",
+      "Hash": "BDC656B90038E26F73ACC66F80076A746F9385F70F1AEEA6274B6DA8E648EECB"
+    },
+    {
+      "Path": "E:\\date\\task-005\\ablation-repeat-wait.log",
+      "Hash": "CD5375212E8B46DFA5845309F660B1BF4B8131C7D2DBA158249FC5C919DFD673"
+    }
+  ]
+}

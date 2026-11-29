@@ -27,8 +27,7 @@ def store(path, rows):
             out.writerows(rows)
 
 
-def official_rows(work, config, audit):
-    official = work / "official"
+def official_rows(official, config, audit):
     progress = read_json(official / "official-progress.json") or {}
     table = []
     costs = []
@@ -58,7 +57,7 @@ def official_rows(work, config, audit):
                 phase = "TRAIN_FAILED"
             identity = "OFFICIAL_CLEAN" if phase == "PASS" else "OFFICIAL_FAILED" if phase == "TRAIN_FAILED" else "OFFICIAL_PENDING"
             table.append({"category": category, "method": method, "source": "TASK-005 local",
-                          "identity": identity, "status": phase, "seed": 42,
+                          "identity": identity, "status": phase, "seed": 42, "attempt": official.name,
                           "release": RELEASE, "epochs": train.get("epochs_completed", ""),
                           "iterations": train.get("optimization_steps", ""),
                           "last_observed_iteration": train.get("last_observed_iteration", ""),
@@ -79,13 +78,20 @@ def official_rows(work, config, audit):
     return table, costs
 
 
-def ablation_rows(work, config):
+def ablation_rows(work, config, mask_audit=None):
     present = {}
     receipts = []
     for category in config["ablation_order"]:
         for seed in (config["primary_seed"], *config["repeat_seeds"]):
             run = work / "ablation" / category / f"seed-{seed}"
             if receipt := read_json(run / "ablation.json"):
+                if mask_audit is not None:
+                    audit = mask_audit["verified"].get(f"{category}/{seed}")
+                    if audit is None:
+                        continue
+                    check(audit["ablation_sha256"] == digest(run / "ablation.json") and
+                          audit["canonical_masks_sha256"] == receipt["canonical_view_masks_sha256"],
+                          "publication mask audit is not bound to current ablation results")
                 check(receipt["protocol_sha256"] == digest(PROTOCOL) and receipt["freeze_sha256"] == FREEZE,
                       "ablation receipt has changed frozen inputs")
                 receipts.append(receipt)
@@ -191,7 +197,7 @@ def paired_seed_summary(ablations, config):
     keys = {(row["category"], row["seed"], row["setting"]): row for row in ablations if row["status"] == "PASS"}
     pairs = []
     for category in config["ablation_order"]:
-        planned = config["bootstrap"]["comparisons"] + [["B6", "B0"]]
+        planned = config["bootstrap"]["comparisons"] + [["B6", "B0"], ["B6", "B2"]]
         for left, right in planned:
             for metric in METRICS:
                 deltas = [(seed, keys[category, seed, left][metric] - keys[category, seed, right][metric])
@@ -209,12 +215,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--work", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--official-root", type=Path, help="read the selected independent official attempt")
+    parser.add_argument("--mask-audit", type=Path, help="only publish new results verified by this audit")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
     config = read_json(PROTOCOL)
     audit = read_json(args.work / "evidence/resource-audit.json")
-    official, costs = official_rows(args.work, config, audit)
-    ablations, receipts = ablation_rows(args.work, config)
+    official, costs = official_rows(args.official_root or args.work / "official", config, audit)
+    mask_audit = None
+    if args.mask_audit:
+        mask_audit = read_json(args.mask_audit)
+        check(mask_audit and mask_audit["protocol_sha256"] == digest(PROTOCOL), "invalid publication mask audit")
+    ablations, receipts = ablation_rows(args.work, config, mask_audit)
     all_results = main_table(audit, official, ablations)
     store(args.output / "official-progress.csv", official)
     store(args.output / "official-costs.csv", costs)

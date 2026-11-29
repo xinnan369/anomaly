@@ -1,0 +1,187 @@
+{
+  "protocol_sha256": "66d864ae2e06b6ee0429253ebdb7ea06acc9918ec3827dc0a24a513e3522ff1e",
+  "freeze_sha256": "41fb52634e61a5023cd8172c83d9982f075eedfc65a6cf807bdca8286b4e503f",
+  "checked_all_arrays": true,
+  "verified": {
+    "Bird/42": {
+      "checkpoint_sha256": "b1c07fd075a855d629ed2777d5048fedf2ded33c93590ffa02f5de2579533614",
+      "ablation_sha256": "f2d6f29dbd30dd14b636adbad996863e30569ed077c80fa7b3a8656fffea6fc8",
+      "canonical_masks_sha256": "c71450888140266bbd20b5eceefa9f7c851ec4a57eee49e000e51139b2fb8b8d",
+      "views": 840,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    "Motor/42": {
+      "checkpoint_sha256": "6ce53fbc0f79076a9fe332e9c1cc99662864d5da3d0ec774aed2e46f562c552d",
+      "ablation_sha256": "ae4dfcc33885c540a8a79ef3fed7a2e20394dacafa84061c6e1402db84e01774",
+      "canonical_masks_sha256": "bbc2a3cd31b916b8a6845d50d5c9b0dfca11dd3aebe091540a411a9b7df74e27",
+      "views": 840,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    "Teapot/42": {
+      "checkpoint_sha256": "88ea1327f09ce5118b27844c5f7ca3b8f52d544257323b5332e641c584390849",
+      "ablation_sha256": "95f242ebfea808718f202f0c903d3d1d0779f92c941e8f02a2f97f77a7ebc53d",
+      "canonical_masks_sha256": "4e18e45202a8aecb68333d4f385acf49228f1181d54735de8d6e05b4623c1212",
+      "views": 840,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    "Tube/42": {
+      "checkpoint_sha256": "3a53fbbcd4abd6618bd5252eb71ebd014d959b0559588c96a4dece1a75538bcf",
+      "ablation_sha256": "e7df0f1eaebaee187ece9b2470acce3708907736f76783ae23455bca691d52b7",
+      "canonical_masks_sha256": "2fcd18920784eb5911d5afa38dc4bc270ba5ddffd94d593906ccbcb1ebd1a42c",
+      "views": 840,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    "Dice/42": {
+      "checkpoint_sha256": "8b04f7725f84f77ff4627bae584e37cb1f52159f0afddbaff4d3841f8292be1f",
+      "ablation_sha256": "8628a4b9ac25ab00e30a21a1711ddd14e61d287668ef7bbddd6f4a8e83d41c71",
+      "canonical_masks_sha256": "94327ef790e42c584ffadeba9e010f16ca9ffc55f85f65994d2792b6bb8523b7",
+      "views": 840,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    "Holder/42": {
+      "checkpoint_sha256": "5b66c42336276eef209238bf64e05c9e938897ed6a050efad0838318b9f305ad",
+      "ablation_sha256": "6f99fc08abd9199b424ae6f513cc6eee92c4b5957df3ef83e50e10901ae3fa3c",
+      "canonical_masks_sha256": "814e92bf39b9fd16d3dbbe57f625198e906190bd27b804d69dbfd2b88074bbfe",
+      "views": 828,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    "Car/42": {
+      "checkpoint_sha256": "c17ae8331d1c1ddb2fde217d4be65360a4de5495634b68fdfb64b5ab6904ee2a",
+      "ablation_sha256": "f7622ce7960f8281166b29ff063dce2067430da3f915100cf18cc38f5fa7a70a",
+      "canonical_masks_sha256": "bd630edb22160af103f6f2b51a2ebc91288fc17012de989db81f209970765579",
+      "views": 840,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    "Cube/42": {
+      "checkpoint_sha256": "3b41ad31f7a6b834a6926f9a16481138e31983d0bbe611eeb67f43cfb5973eee",
+      "ablation_sha256": "ffdac7ab5b4b43a95ff86611c0ab93cee8c2212b25c7bbcf33b8589e236e8069",
+      "canonical_masks_sha256": "ad9a697fcb694c4753239adac692616e0e21d3c18de3d3e5b1d657cc59919bfd",
+      "views": 840,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    "Doll/42": {
+      "checkpoint_sha256": "07280943d8ac3b9a1dd255ec028225081e8aebf7c6cf2333b83d8c51732c3979",
+      "ablation_sha256": "0055dfa646aaec1c8133e153c286b02dc7f26852c329178747a3630759742f9f",
+      "canonical_masks_sha256": "d6eefc68867f9e992c2f3a80c5c682e8dc958f4ad923e972904882745c61806f",
+      "views": 840,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    "Ring/42": {
+      "checkpoint_sha256": "eb3e13c930f48a3cbb1f430ec62388ead7912e551be054f1e1e372995939a9bc",
+      "ablation_sha256": "9433ad199b392d9e5937620a99961f6cfe23ff465d34681ad79a7b311726fc99",
+      "canonical_masks_sha256": "917628b3f94f21a38bf30c3263a53276ba29d65f99823b2cfabd1c59ce926011",
+      "views": 840,
+      "settings": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    }
+  }
+}
