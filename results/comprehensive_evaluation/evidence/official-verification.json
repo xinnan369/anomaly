@@ -1,0 +1,2420 @@
+{
+  "status": "PASS",
+  "verified_groups": 12,
+  "array_files_verified": 228,
+  "checked_at_utc": "2026-11-29T09:38:19.258716+00:00",
+  "release_revision": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+  "upstream_revision": "a606aa0e1614f23dad70da26430dd66095192141",
+  "byte_audit_sha256": "b0cd17e29d21d7f95e979ea7c84179646f51c9ff6edeb7989ca278f239256043",
+  "metric_csv_sha256": "53e8907105b45eac198e84ce7f0483182953e6d4b8e78943b74563574abf0de1",
+  "groups": {
+    "Bird/dinomaly": {
+      "status": "PASS",
+      "model": "dinomaly",
+      "category": "Bird",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "3c8f60b7abe5321c44d9a3b5a0c259647000d25b135596a21dc9dc5820b667da",
+      "configuration_sha256": "e3abca8d7727e6a07df1a75fb737a9903028b5cccd3c9118d59e59baf58efff9",
+      "prediction_sha256": "3f3986fc62791cc9ea6a3db9786483a1f17f6293070a62949f8ff1cd5aa603e5",
+      "metrics": {
+        "O-AUROC": 77.7,
+        "I-AUROC": 75.50707130033172,
+        "AUPRO": 91.08232324626796
+      },
+      "log_sha256": {
+        "train": "d83de65f6f9de27bf840c62f6ea5a8683ffab5e12bb5145bd87366bd084900f7",
+        "evaluation": "3abae16d3788ab45f20e540846258433e8863629c9213ea362656cec3d2e928e"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U29",
+            "bytes": 974528,
+            "sha256": "2771521a359c547ff7e98472d5b99ec6e856335905b1da04f3fa46826416287e"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U4",
+            "bytes": 134528,
+            "sha256": "798f53670985dd0bf38f4a2566a00d140c85881f148bc437447124a95b09fa58"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "a32f821dcafdd70da0cd685119bb3b5f30b376620e69bf3753fd287439583a28"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "e6ef2e54cbc51dbbb5cdab93a3a6b51cf4db8fc0e32db844ff9848788b82c61f"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "3f5f5847cdd3718cc44272219e0fc15827ace1c4270dec282bd4b7688b2c5e7a"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "5a67b59d49695bf8c264ee3e7528489fa8e2f5409906a69cdb16fa583eeb828b"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "13ee5eb22d7ef20a434658973c8e7598c0e1ee0bf63167ac9c6dcd0a97ff3a7c"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "b7c3e760b39a46a41c1bcd2949ccf03d0f80dd0b0101d2e2e63bd009da897501"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "3542d1ac1c0aeffd29a65371295006065b250686296a7ff259bc5744af7ca286"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "58e674515b78a3b4f84eb84ab6bafd35c25c1c8396820ef4e2ecfdccee8caf26"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U33",
+            "bytes": 111008,
+            "sha256": "504207e79f335134b6ca05b45ffbbee1be9e12e845f614672d46ffa13f3a9341"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U4",
+            "bytes": 13568,
+            "sha256": "2ea257351dfb0be49d7e1d469765e27ef74cbe035705aea9316f08688e768ff2"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U29",
+            "bytes": 8248,
+            "sha256": "f052fcff6cc07b27b0fa62e9e91cb751cee36b43dda5271fd827c55e89419e6a"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "c255b1e7569f404bb55bdd77b6d5f1a8c54c649969f09d565cfabdead11553f4"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "f5f3b600528242b3643551bb293658d6c4f6a97ca15a80fa612b17d57ef4bf9f"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U4",
+            "bytes": 1248,
+            "sha256": "f17b8787966d90e5b763397590b8590ce92d92d2dacb33f206c0b5c57e036117"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "864f8f5ae786371b50b075900b249985b5d2733f3109822b752b194573c3dc63",
+        "evaluation": "bbd1a19723aa9d0a4b7fb501f0422da439901e936f43e2944438c56ef0bfd41b"
+      },
+      "evaluation_checkpoint_sha256": "3c8f60b7abe5321c44d9a3b5a0c259647000d25b135596a21dc9dc5820b667da"
+    },
+    "Bird/inpformer": {
+      "status": "PASS",
+      "model": "inpformer",
+      "category": "Bird",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "fd8f0f69c06dd153d95a3be9a84f601c9667d3fc38cd36bb7ee6add2a7e7c013",
+      "configuration_sha256": "f4b9cabb6db05763b9cd64b81a4e57e6612f00152d521acc12715c710f45c241",
+      "prediction_sha256": "6f53ab79b218921d0b9fab74e5279ac4126b3bd66c571942538b9dba19175f4d",
+      "metrics": {
+        "O-AUROC": 81.6,
+        "I-AUROC": 73.3012527447591,
+        "AUPRO": 90.74075264099942
+      },
+      "log_sha256": {
+        "train": "4b511100ef38688e1757fc1df0bc313aff798db9c58a2895a39ea474edaa682b",
+        "evaluation": "049d6eeac6b9b52035a878e60d92067c50570ca638314e83fbbe164ab86ee43e"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U29",
+            "bytes": 974528,
+            "sha256": "2771521a359c547ff7e98472d5b99ec6e856335905b1da04f3fa46826416287e"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U4",
+            "bytes": 134528,
+            "sha256": "798f53670985dd0bf38f4a2566a00d140c85881f148bc437447124a95b09fa58"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "a32f821dcafdd70da0cd685119bb3b5f30b376620e69bf3753fd287439583a28"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "e6ef2e54cbc51dbbb5cdab93a3a6b51cf4db8fc0e32db844ff9848788b82c61f"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "dc11768333ba0c49810dcdbf0d8bdeebc0dd1a722da953635b1901955b0c54b8"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "7391990d5f925b869d92a5d22c80c5789efaf92d0903bc26b68551f3735e9737"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "0e186279ec8e878a4d6150ad97eaf5ffdeffc8e868d2c56c7fd1a25b90d02e26"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "614c05f717764dd8df41263efe8e1b985d65110fa138ffddcd29462d6ca3006d"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "7a31a2c2d0408860839421697550fa9e48177fe7239a1540cb80b32e0dca58c1"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "a3ae3a61133d42f8ca09fe3e653c3cb72ad490c015a705793292673b1c67b9fb"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U33",
+            "bytes": 111008,
+            "sha256": "889b7b0b37e51fdbd9f75a2552518d226f62c65af5982f2ef5429f0b4fcb66a7"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U4",
+            "bytes": 13568,
+            "sha256": "2ea257351dfb0be49d7e1d469765e27ef74cbe035705aea9316f08688e768ff2"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U29",
+            "bytes": 8248,
+            "sha256": "530b8e109620169c0c6a831e6719c7a4c55f72a47726dc45943382b3e3adb9af"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "79afd98f337adab21c0f40911a7d5756eb04c925ad56039fca3469fbd2fedc94"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "625fd7cc3a79395480c2a508c64c6412868084eee3f8110d394ff022d2448768"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U4",
+            "bytes": 1248,
+            "sha256": "f17b8787966d90e5b763397590b8590ce92d92d2dacb33f206c0b5c57e036117"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "81d828e400ad321f80d9639f91890c9e81859d4cce593b7fd5f99621f13f1365",
+        "evaluation": "de3aa9dd96e9a95f711ada4e96b83df71ff0cdfd09b228c6339d78138e1715f2"
+      },
+      "evaluation_checkpoint_sha256": "fd8f0f69c06dd153d95a3be9a84f601c9667d3fc38cd36bb7ee6add2a7e7c013"
+    },
+    "Motor/dinomaly": {
+      "status": "PASS",
+      "model": "dinomaly",
+      "category": "Motor",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "5649b6fb8526dda9630cfd06eb086149a0f17dc9740bc47cdcbbcebae0643a45",
+      "configuration_sha256": "e3abca8d7727e6a07df1a75fb737a9903028b5cccd3c9118d59e59baf58efff9",
+      "prediction_sha256": "24c284801997c093c9f25bed2f58a12f40ac3aa787bf675cd56ed4020775e9be",
+      "metrics": {
+        "O-AUROC": 98.9,
+        "I-AUROC": 92.66073264180919,
+        "AUPRO": 95.22882725332562
+      },
+      "log_sha256": {
+        "train": "2471705765d05838225f7f37240cd94d17003030a0d7329468677b675eace0e5",
+        "evaluation": "ec0a0d9e28008ee6fb74df81a011aa9fcffd7127c006c4532d1deb07d147bdf5"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U22",
+            "bytes": 739328,
+            "sha256": "05a74fd392d4640f3d42dbc137b05583bdbce9b481d978e7657dee50fa49aeae"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U5",
+            "bytes": 168128,
+            "sha256": "1ab8256fdd9924bfc0bc268f3f7f2b79269195f433be55ac97be4c98360463b5"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "20fd6bd201d0381b5ef1cddc3b0a2cbfa8eb6321e62924b6562bf0eee8b6a84c"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "33a746f60f4222fc36726d7b757ded9ca8341db358beccfe6796362da7d1bd13"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "7383b23540bbc046afd94565c209218800e4aa7c5dcd42d1cf7b8bde16fc820a"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "9a9a14cb42e90d79c02a05f40e9c90064aafe1365439beb8f5cafcd3449d1992"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "8dc3f07eb6be5b6faafdb0460f4794ba0c1968f6def34ae5cb7654f8e4e88397"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "d7fee04e4d3a90367f3a99aaaf97d32c815ae92bdec2abcd0c813a3140c810fa"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "51e73a4987a416424f7cf1177759fee54dffc777bcfb74373f6ddefcff7bb222"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U26",
+            "bytes": 87488,
+            "sha256": "8e39c2ce3987bd178def7d1e80c7693991ec36a9844c4175e0acfe577d7cf227"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U5",
+            "bytes": 16928,
+            "sha256": "0a2a90ddf0c9e863005a6f149a35eebf063136d377de27e0c41b1dc6656b75dc"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U22",
+            "bytes": 6288,
+            "sha256": "aaa3fd902551b8c7651412936649844ceab08536f54120012344eb0c85cb02cb"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "74511b7c2f1f51bee869a18b11556be216df5501058ae3b25cdf9ad6d062a390"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "41b82e8724a1ff6bfe512e7dfb124e3e70fe079aa304539dd9d21994b0f656a5"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U5",
+            "bytes": 1528,
+            "sha256": "18a4a09e0f021819457d68a60613346a860e99f5592c3462fbf70d4a842d1b3d"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "231c19be6e5d473fbfe162094782c346a7d93c04600fc867169466b9b13234f9",
+        "evaluation": "27c94435c653161484401c7c2d8db1f38a40997c755f70eef7f8dcaa0506648b"
+      },
+      "evaluation_checkpoint_sha256": "5649b6fb8526dda9630cfd06eb086149a0f17dc9740bc47cdcbbcebae0643a45"
+    },
+    "Motor/inpformer": {
+      "status": "PASS",
+      "model": "inpformer",
+      "category": "Motor",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "4073555cd6ce730cd74d8b591f987c59f46e69ba4d81a89f519982466f973b4c",
+      "configuration_sha256": "f4b9cabb6db05763b9cd64b81a4e57e6612f00152d521acc12715c710f45c241",
+      "prediction_sha256": "09d9dd8f774e0c2cca3488ea830a7493617440071be4dec24b96d6de57633c05",
+      "metrics": {
+        "O-AUROC": 89.2,
+        "I-AUROC": 67.58538921596113,
+        "AUPRO": 92.44275499916775
+      },
+      "log_sha256": {
+        "train": "a3afe2651790b5117d17a36a4018c0f2c9932098106038889de1aa39997492e3",
+        "evaluation": "e25d237a6d85076c0a71a0bbe0ef77d255446044c103b4cea742b4dd5394df3b"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U22",
+            "bytes": 739328,
+            "sha256": "05a74fd392d4640f3d42dbc137b05583bdbce9b481d978e7657dee50fa49aeae"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U5",
+            "bytes": 168128,
+            "sha256": "1ab8256fdd9924bfc0bc268f3f7f2b79269195f433be55ac97be4c98360463b5"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "20fd6bd201d0381b5ef1cddc3b0a2cbfa8eb6321e62924b6562bf0eee8b6a84c"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "a61e7a894351d6fc562a0872471a9eaa916ec678785fca3b77ac2c6a4cae847e"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "d5ec0acaa98318a5a013f297a2c24c7fafbfaaf1cb888f757236c5deb171ba63"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "aa00e197083e98cfe878bee7d4e9e0dbd528c84d1ccf70b8d51e63b6f6b538db"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "6258d9dd52a39685fe8947eef96de896182373bf9e8a09be25bf2d1af830fb7d"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "db433995a34ad5f7b3c07f21d1d5fe4a3dfab81cfc01c0e67efe6bbba4269e5d"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "57d391fd295525f31f4663d937d8ffb4f8540c8dff4258169825264c3d7349bc"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U26",
+            "bytes": 87488,
+            "sha256": "ea036e2d18dd3eccee513ba315d822b42761fe167a1047369c02164b11b27dfc"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U5",
+            "bytes": 16928,
+            "sha256": "0a2a90ddf0c9e863005a6f149a35eebf063136d377de27e0c41b1dc6656b75dc"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U22",
+            "bytes": 6288,
+            "sha256": "5a685ca5304b9aa8c4c8644142860815ad13adca85650898dc9850c4dae07468"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "d7b9bc43ea079dbef3b4f2bdad847cd50f8799f7e58cae04a1f5879cc9083d94"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "7aad55a4c964a8bd5f80aec0515ea7d9d493d2ccb24a9ae87c97861345e92f14"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U5",
+            "bytes": 1528,
+            "sha256": "18a4a09e0f021819457d68a60613346a860e99f5592c3462fbf70d4a842d1b3d"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "1e7dea0e1a221ed03bdc54fb6675f77034a8b1f89974f03c7cb7bb8244750e3d",
+        "evaluation": "7fb087599da7f3ab2f4855e230a40cb476fd27fe0eb47e904922a9e0964d61aa"
+      },
+      "evaluation_checkpoint_sha256": "4073555cd6ce730cd74d8b591f987c59f46e69ba4d81a89f519982466f973b4c"
+    },
+    "Teapot/dinomaly": {
+      "status": "PASS",
+      "model": "dinomaly",
+      "category": "Teapot",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "57470e808e8757c7c5ea476dddfaeff0a7c8358c03ec3cfb8ca7fa64964355b1",
+      "configuration_sha256": "e3abca8d7727e6a07df1a75fb737a9903028b5cccd3c9118d59e59baf58efff9",
+      "prediction_sha256": "1bb06065b0890a7d6119086b9d50a7274dbf511427fca07052a7041cbec4b22c",
+      "metrics": {
+        "O-AUROC": 100.0,
+        "I-AUROC": 94.88190625087243,
+        "AUPRO": 97.60355507517126
+      },
+      "log_sha256": {
+        "train": "a41bfde866a4ce45f149e3f7da267ce2123da9537ce1e38a79c6e9e4a8db22e3",
+        "evaluation": "66a228446d0f09e9f59eb7359024756e2da2267d307406cd4699d7c77f384c29"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U19",
+            "bytes": 638528,
+            "sha256": "06b2779f1afb5e31151fedddaa4c42b0a918f6bc111ce154762f14a7f00154f6"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U6",
+            "bytes": 201728,
+            "sha256": "8ed6502369f7e8061502e5e94008e9aba64d1fffce093db32fbf747166a066fb"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "c08f00f25d9a12fda321a3a36897f4a4d7feba667446a5e1f493d928850fb008"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "938c099b5825219214017ef2991766a299775ff2c69d50f7f69785e3392d8639"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "eb6e59bfb18c4eceea4c63fc0b2f57f6c87e9379468264f32febd942c1243959"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "7e0693bc814d670d581e3dfe47af0984285e86018aea21f1054c18424b5b1658"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "11ac5c55dfd3d19eee38076d5ea1911276f3ecd466ebef0121f8999933091820"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "921b16110818fc66fef93303fa63eb96d9e6da1565fd1a392b55af16c335b213"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "4769e3d1f6a247ce594c3eee9d0e6d17b9e9ac3958da8bc877ac5a82335fddf6"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "0740ce17e02b1906d16f88d9a496166072dcff27da468cee4cc2366690c244b3"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U23",
+            "bytes": 77408,
+            "sha256": "359c52e90c3c7f24457001309df12caaecec4238793e9bf0afd079b55f897c22"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U6",
+            "bytes": 20288,
+            "sha256": "9699c17bcd87629116360e315e63f2e07b130a109af1112c53a282807e2081b7"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U19",
+            "bytes": 5448,
+            "sha256": "a3d85584904e7d217b4b6f3b00250e0dd3a32d5fa75abf027e0386fd94accd6d"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "0680479074722ec28f8888332c733fd14e707b2bb1868671ac5ed13a01e271aa"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "7b84c768c6f6763b509b195e4dc342fdabfb04c5975dee843e248e0fbd5f6935"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U6",
+            "bytes": 1808,
+            "sha256": "279ff94b484bd5f1c07cfbb47ba5092cebaa4f4a9b1d19f869cf7ada1207cf36"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "aaa340fef35184406ca8d0ffce11c71caf85117ff1861527f0de6c25898082e4",
+        "evaluation": "69dc3e8c16d53b100a150b77606ebc59ff1893a9bb8681653540a94724c64e4e"
+      },
+      "evaluation_checkpoint_sha256": "57470e808e8757c7c5ea476dddfaeff0a7c8358c03ec3cfb8ca7fa64964355b1"
+    },
+    "Teapot/inpformer": {
+      "status": "PASS",
+      "model": "inpformer",
+      "category": "Teapot",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "01f96fc7af57d4732d61d49bf097b941f4574dfc0400791006559eff1117f54b",
+      "configuration_sha256": "f4b9cabb6db05763b9cd64b81a4e57e6612f00152d521acc12715c710f45c241",
+      "prediction_sha256": "f1b81fceeebae774a843405aeb1501135c5da5edb22a00a6677a21845a0ffac8",
+      "metrics": {
+        "O-AUROC": 93.19999999999999,
+        "I-AUROC": 86.96362265836568,
+        "AUPRO": 97.70296662730738
+      },
+      "log_sha256": {
+        "train": "f7d7b60294edb2d543d3423dc198a4578243e7817217debd6f64ff966341bd35",
+        "evaluation": "67c972d715685d02018528959ee3fabbc0d14d2743e820c6791c9e57cc6687fd"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U19",
+            "bytes": 638528,
+            "sha256": "06b2779f1afb5e31151fedddaa4c42b0a918f6bc111ce154762f14a7f00154f6"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U6",
+            "bytes": 201728,
+            "sha256": "8ed6502369f7e8061502e5e94008e9aba64d1fffce093db32fbf747166a066fb"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "c08f00f25d9a12fda321a3a36897f4a4d7feba667446a5e1f493d928850fb008"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "938c099b5825219214017ef2991766a299775ff2c69d50f7f69785e3392d8639"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "c0cb276f8f84f2cfaecf9e588332a89ff008fd25baa442967d7f2848e43ebb86"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "926c0128e4499b669ee55f281c4296c2130a12b97801b34d04c6e0b3ac3d6f0b"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "b1066a61f71dca97f1fb98d8f7f4e15aedceba078d0d59d74b2feaa7787ce8a8"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "531452d9742fcfb101641e345103fbdfa57d1f9670f6a2d4497aca10dd7b936a"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "fd8f666bff7a3eb3fbda0840c635eaa3998e58f8e07903b89183e6e98de098a9"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "12a3e8607b84368aeacfd9e168f2c347f22bdf20b4efff7983b65ebb45c94be7"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U23",
+            "bytes": 77408,
+            "sha256": "74a9fdf744a21b178f753f82c9ed41a1404e96ffeec6fc8c9d3085f5fdeab614"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U6",
+            "bytes": 20288,
+            "sha256": "9699c17bcd87629116360e315e63f2e07b130a109af1112c53a282807e2081b7"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U19",
+            "bytes": 5448,
+            "sha256": "52a438e34b87e1e5a4645c487c570c5a82884dc7ed48987216e703781c0d614b"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "1f3691b6c7beee2364ca5f1c4689283708411acc64befe791be89a361db3fe17"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "d19523fa32cd4db2894acb131aad73f3255873a068d4a5b0b9c1b2ac134c1e51"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U6",
+            "bytes": 1808,
+            "sha256": "279ff94b484bd5f1c07cfbb47ba5092cebaa4f4a9b1d19f869cf7ada1207cf36"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "53724977e20e531e195168365400097185cda5f42fbd01ea286f9ba283fb56aa",
+        "evaluation": "c568a22ae696a601ca1f7b0c733f11b8fdd723902ed7aff6f9815bd65b2fecf2"
+      },
+      "evaluation_checkpoint_sha256": "01f96fc7af57d4732d61d49bf097b941f4574dfc0400791006559eff1117f54b"
+    },
+    "Tube/dinomaly": {
+      "status": "PASS",
+      "model": "dinomaly",
+      "category": "Tube",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "9e9d471d629ea15041ccebd484a7a7606441b96d7c3ee85869584aaab73d2144",
+      "configuration_sha256": "e3abca8d7727e6a07df1a75fb737a9903028b5cccd3c9118d59e59baf58efff9",
+      "prediction_sha256": "8963224377c67dfe66c3adc54878eb8f5ac9ad5dccafde5a90fc602f7749e085",
+      "metrics": {
+        "O-AUROC": 98.3,
+        "I-AUROC": 84.65387255430312,
+        "AUPRO": 72.45498789828832
+      },
+      "log_sha256": {
+        "train": "a4f517b2351f7c1e9ff851843416c4b953a9b93d833cfaf52dea80a7cb2ae027",
+        "evaluation": "e3006a243a77fd90fd95c126ca4cf473195b4975ed1aa90d6cfb7a563eedc73a"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U29",
+            "bytes": 974528,
+            "sha256": "213a5767f1dacdae5c3e1e53a1fb14237d73ee7b545469d54d5fb18b597d2a29"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U4",
+            "bytes": 134528,
+            "sha256": "e5c8ac1c5a7d0bf6f7034bd534b18755530c1587db80ef5c9df08de2f0ca3910"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "2df0c17cbb91bf56073a301ddc0bd76393cbf218f0c244ce6f378998b5efc2e0"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "cc55b6d8b663eb4e9a057e8fea244459ca0c34f03195cf272a80f0ad7fab05f1"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "16e0af307fd3f058b67cfb15cfc07de68b14ea62f5a556b3fd99bb3881853753"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "cb9801be542bfb0790e52283d1c200f3ffe5c3f5347127bf5623123e3c4e8376"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "070168d6f67e85b455c317b0bb4e997760a9c8284f25a9efaba54c96536a0335"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "dc66eb6ea0f2f39332f76f85695174d86cf08ae495c28e65b9780f0405f837f7"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "0db29ad585fdc28094753a29696d46a424106e668e212dc62033eee08676e53d"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "812bb194e37951d5ae002381b339f6a0812a1feaa5757c9dc9dc5681465e41d0"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U33",
+            "bytes": 111008,
+            "sha256": "e241a8db8a175246f05b86d29152b70a0f13d46bf50ca519eb475ae9664cd953"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U4",
+            "bytes": 13568,
+            "sha256": "8ca9086e9a68641b8b1f3ab7a7319a82e64b5db2deacc1e0d820d77bf7015727"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U29",
+            "bytes": 8248,
+            "sha256": "cb79ff97a6b7e220962cffc014a2d5dca461edc585d7b7f92c91615cac7495f3"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "b6e055f7d41ad091b3d3d14fc3b33cd4640dd852eeaff1288ab2d06553647324"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "229d5588f3010c502ab0145747a5c2932c38dd49c4f410343c17ebee2f416f1d"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U4",
+            "bytes": 1248,
+            "sha256": "c87b844613c18f6ab81d8d5ad265ba8b0ad6784b3a2a9340f97173fbebcd4dc9"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "bca0cef61bce0459b0699a8241e0f08d8120b091794a408ca99e87ad6ce07a5c",
+        "evaluation": "1ba34f4511a38c25f5f9f45aa4f6c795adc4f382ad67a6059860fc4fbf08dd5a"
+      },
+      "evaluation_checkpoint_sha256": "9e9d471d629ea15041ccebd484a7a7606441b96d7c3ee85869584aaab73d2144"
+    },
+    "Tube/inpformer": {
+      "status": "PASS",
+      "model": "inpformer",
+      "category": "Tube",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "b35edc8232f39f33e2ee3a253e7a594f473f6cf2926b51c2bb591cad53b9a9e6",
+      "configuration_sha256": "f4b9cabb6db05763b9cd64b81a4e57e6612f00152d521acc12715c710f45c241",
+      "prediction_sha256": "e076fff985c17d73db12ca342db7c22b3d36b2f1ea70acf205dd8f82a9542e02",
+      "metrics": {
+        "O-AUROC": 81.4,
+        "I-AUROC": 72.2008860953375,
+        "AUPRO": 89.56005336513073
+      },
+      "log_sha256": {
+        "train": "a71045c494835ca6bd0ca5d4ab59b675db28fc752181e1d2db0d08f9aa28a360",
+        "evaluation": "24a6535fdaaf61f04082a276cae09ab38cb2a288905f4cfe5fde2dc36d281ecf"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U29",
+            "bytes": 974528,
+            "sha256": "213a5767f1dacdae5c3e1e53a1fb14237d73ee7b545469d54d5fb18b597d2a29"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U4",
+            "bytes": 134528,
+            "sha256": "e5c8ac1c5a7d0bf6f7034bd534b18755530c1587db80ef5c9df08de2f0ca3910"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "2df0c17cbb91bf56073a301ddc0bd76393cbf218f0c244ce6f378998b5efc2e0"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "cc55b6d8b663eb4e9a057e8fea244459ca0c34f03195cf272a80f0ad7fab05f1"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "5239461a21a9e0ad449ec6271a37738cbb829a74e06c5f93c76707187239bd64"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "ae6f0dcff194058000e2a360ff2b3622b70b9c85d1e703d78ad6759fac1dd4a0"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "a063b5180b49a4ddb3a642428a8d6ee93ac381bbd2fb0120df2f1110e2a65971"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "885f2d07a5bc42e12f162347a304aa8f87a5c0cba411321d605f5fb9eb625e26"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "87edd2d7da5dc265a3d14694f0b6cc1712c38a771b25a32eaa10b35c2038fa57"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "58e0b66f59b4ad4fd2b24e16b0755d914227238a47a46a4212923fa81ce714da"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U33",
+            "bytes": 111008,
+            "sha256": "c2de3886a321dc995fb719fb7f632685232d742124f53299fbfb149082af2dcb"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U4",
+            "bytes": 13568,
+            "sha256": "8ca9086e9a68641b8b1f3ab7a7319a82e64b5db2deacc1e0d820d77bf7015727"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U29",
+            "bytes": 8248,
+            "sha256": "adeda5dfaa87e036fb0e1924058b08be04d8e0bda54ef778141c35da15c1c1ac"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "4ff6a6d81064fb2295acd9ee025c3739779e01c9bea6d24320f9028d13993702"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "30e0ab5fbef74c0da1e39da956f981965e001df58a9021a41a0c489293e5ecb0"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U4",
+            "bytes": 1248,
+            "sha256": "c87b844613c18f6ab81d8d5ad265ba8b0ad6784b3a2a9340f97173fbebcd4dc9"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "dbf79888b2cdb570761b3bb1c3591e3ece82decb6fd03f153f5bf7be455e8f1e",
+        "evaluation": "2da11283871d7f7c60e466f701ba27a98db24f910aa9589c43cba1c100b7970f"
+      },
+      "evaluation_checkpoint_sha256": "b35edc8232f39f33e2ee3a253e7a594f473f6cf2926b51c2bb591cad53b9a9e6"
+    },
+    "Dice/dinomaly": {
+      "status": "PASS",
+      "model": "dinomaly",
+      "category": "Dice",
+      "seed": 42,
+      "updates": 29000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "fd9f57c778e97207669f7c5ecdf9d98f8a54c972d913c84a310ed161ae7c00d2",
+      "configuration_sha256": "e3abca8d7727e6a07df1a75fb737a9903028b5cccd3c9118d59e59baf58efff9",
+      "prediction_sha256": "94ca1e05cc746b71396c954bc9dd1bc4bc88a4f8112374e44cdd7d8c618bb751",
+      "metrics": {
+        "O-AUROC": 96.39999999999999,
+        "I-AUROC": 94.57689581856839,
+        "AUPRO": 90.85055297320507
+      },
+      "log_sha256": {
+        "train": "bc2c7b2180236068043f9b59d4405d6bd8e595547a15602377cc40c96d16fc3b",
+        "evaluation": "bfd6c8bf312d2319cb2e1228c5d6014bd24325770425ac541cfcc4777239c1b9"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U29",
+            "bytes": 974528,
+            "sha256": "e3dbc34713b5aa49ec649993f3c55d6ccc66e5fba8683ea284720e86a63aca41"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U4",
+            "bytes": 134528,
+            "sha256": "84f4c8ae9381bd2bf33875c6067a93d2e2fefe4c5639250391a3fa7f67aebc06"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "b98986e54ed62c9687c2c994a84bb241958251ca3909c1c50718337280a9f48e"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "4338cea908aeebd5608586d3b389c2306c4c3b9303b4eccb7722cf7b4a227ca7"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "13511b9ad914d1ef4f451687f29a70ba00a2820818081c0c33d63991fcc51ca4"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "b1ff8b3682d6e7c7281b703f2cb4c7d25a903a1d16167587b07113abc0aebdcd"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "0f914654b1fbc59f45ab521e790f173f69dd0d1678819a2726047c6cdeafca4e"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "7755b759b64c5450b92b3690936022c5253613e41c036d7636494849433dcff2"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "a5ad4bcb9d88839183abe8bc540af372ff055a731e88d2ec743ef0cac762ece3"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "ca47717237ab5929c00b4f32a336b9d3d743952e1aad3249f15f91090053efec"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U33",
+            "bytes": 111008,
+            "sha256": "71413cb776d4d57c9d884ba550373b18c5eb644e7312b4bee2d352a49e9f1ddb"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U4",
+            "bytes": 13568,
+            "sha256": "39874f8967fba5cb5df308327e9ef73133974873b1ffa6029f5156f159ff8e17"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U29",
+            "bytes": 8248,
+            "sha256": "ac863a783db9e4871c0e5e93a17cb9238c6504669f7c4b72b521041522cdceda"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "7f2994e01e379431dc663d0b99d8ab2f55039a515cbcafb48b27a53f9edf89ee"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "8344fce6ac1a2225b9ea62712b44cc3b651dc96842ed8869c8e41f223ec807c6"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U4",
+            "bytes": 1248,
+            "sha256": "da20c4face8ef47f21a69e6862216762e7e5373b05a08da6610f61b32457a6de"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "d836469149a75589925ce6e8c82c89fad9cb6e88c8560f579ae943b48f1b270a",
+        "evaluation": "fac6f6227a05c8355b0692ce5b56378593c589c51c7901241725e8cf57ee49f4"
+      },
+      "evaluation_checkpoint_sha256": "fd9f57c778e97207669f7c5ecdf9d98f8a54c972d913c84a310ed161ae7c00d2"
+    },
+    "Dice/inpformer": {
+      "status": "PASS",
+      "model": "inpformer",
+      "category": "Dice",
+      "seed": 42,
+      "updates": 29000,
+      "objects": 70,
+      "fused_views": 840,
+      "checkpoint_sha256": "67bcf4e93d6ebf0138a126f5eab545fd848ca30de429a3f624d506d6f23a9081",
+      "configuration_sha256": "f4b9cabb6db05763b9cd64b81a4e57e6612f00152d521acc12715c710f45c241",
+      "prediction_sha256": "8129e92eaa146f55fb3ae4119d264cffe36da8a80019735f1d8428344793c340",
+      "metrics": {
+        "O-AUROC": 92.80000000000001,
+        "I-AUROC": 87.76583982990788,
+        "AUPRO": 91.77026243380439
+      },
+      "log_sha256": {
+        "train": "74d9a4d545e3c17aa41bfa59c4dea8165ee8b5f84acf9a3fb7c8ae48e73e786e",
+        "evaluation": "afed7743997e4bebd48d92657b3ad88f008ab1d9d0db28376211ed2835027b26"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U29",
+            "bytes": 974528,
+            "sha256": "e3dbc34713b5aa49ec649993f3c55d6ccc66e5fba8683ea284720e86a63aca41"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U4",
+            "bytes": 134528,
+            "sha256": "84f4c8ae9381bd2bf33875c6067a93d2e2fefe4c5639250391a3fa7f67aebc06"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U2",
+            "bytes": 67328,
+            "sha256": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510"
+          },
+          "view_list.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "<U3",
+            "bytes": 100928,
+            "sha256": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8400,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 421478528,
+            "sha256": "b98986e54ed62c9687c2c994a84bb241958251ca3909c1c50718337280a9f48e"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "4338cea908aeebd5608586d3b389c2306c4c3b9303b4eccb7722cf7b4a227ca7"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "int64",
+            "bytes": 67328,
+            "sha256": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8400
+            ],
+            "dtype": "float64",
+            "bytes": 67328,
+            "sha256": "fd02cfdd91cc87c814093492a5704b1dab67261678195e8ec73b876becee710f"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8400,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3371827328,
+            "sha256": "172aef0321bc9f837c9aff193e1f1e20027ddd1b81355d1408031df0c440c940"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 337182848,
+            "sha256": "5f253f7b6bb1304c0564dc0fb2e756558f88723c86c9b44bb6e508d7ac0ef59d"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "int64",
+            "bytes": 6848,
+            "sha256": "e6d0451bfafc88ae2edb7a64240164bd1787df7761645127ba2d13bbc618881f"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              840,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 337182848,
+            "sha256": "5582a99bcb2032799d5f84b21fb466d6107641a24303ea2588e58fbaee602afa"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "float64",
+            "bytes": 6848,
+            "sha256": "78b02ee30b6401782227320b307bbf87fc49503b565323edd595aff25db66ca7"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U33",
+            "bytes": 111008,
+            "sha256": "02934dffe18eb8512efc94e0c81a0bb03fcbcb2854217245fc5dadabdaf1d24a"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              840
+            ],
+            "dtype": "<U4",
+            "bytes": 13568,
+            "sha256": "39874f8967fba5cb5df308327e9ef73133974873b1ffa6029f5156f159ff8e17"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U29",
+            "bytes": 8248,
+            "sha256": "777f1213fb22487f05be3f1d5354149600237fdabb0115acd0a2af7c71f44648"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "int64",
+            "bytes": 688,
+            "sha256": "c943c286f451d36314ad1b13e5fed0a6178654e3bbd1da2ea2a6355bb2f10cec"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "float64",
+            "bytes": 688,
+            "sha256": "3cdcf95ba95097bd9f5f087cf36b49e3356d0e22d8e57b10c57c4ebe18d4de75"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              70
+            ],
+            "dtype": "<U4",
+            "bytes": 1248,
+            "sha256": "da20c4face8ef47f21a69e6862216762e7e5373b05a08da6610f61b32457a6de"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "af47186ed547acda8a1121a5f0f07075e36bda361944fdddbd4f896a52c3fb88",
+        "evaluation": "1f75ff449160f9563f36577f83d4327dd4f2793847c79d0101b1e8ef7a109b9b"
+      },
+      "evaluation_checkpoint_sha256": "67bcf4e93d6ebf0138a126f5eab545fd848ca30de429a3f624d506d6f23a9081"
+    },
+    "Holder/dinomaly": {
+      "status": "PASS",
+      "model": "dinomaly",
+      "category": "Holder",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 69,
+      "fused_views": 828,
+      "checkpoint_sha256": "04106fbb741b87499d96753da64146b67530be23244f86e1044ded9b50b3c1e0",
+      "configuration_sha256": "e3abca8d7727e6a07df1a75fb737a9903028b5cccd3c9118d59e59baf58efff9",
+      "prediction_sha256": "b398220506c0b9dc043038bab120ff1a8d3f75469dd31752a8ab00ba676df773",
+      "metrics": {
+        "O-AUROC": 100.0,
+        "I-AUROC": 87.72666013232052,
+        "AUPRO": 97.78356996582949
+      },
+      "log_sha256": {
+        "train": "c0f6c7ccb4f6528cb39f3813168723cfa19187c117fb16f53c9487a937187a29",
+        "evaluation": "829ef561d5c456c947dcec7fb0ca335333eebdcada5f7dc07cd322fcfb71d386"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "<U22",
+            "bytes": 728768,
+            "sha256": "a7413df8096a0472c62da3d96fd68ec065a08560313d2a142510c41503d07e13"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "<U6",
+            "bytes": 198848,
+            "sha256": "fb2df6326eebc822906912bccb3514a3f2aee8856e3cd049e93ffdbb0f8d4770"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "<U2",
+            "bytes": 66368,
+            "sha256": "9c518452f206e7bf179748331b8dbab6e3a5f450c817ee68b63e0bf276a50aa9"
+          },
+          "view_list.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "<U3",
+            "bytes": 99488,
+            "sha256": "e549fed823c69997d9d7c029c41b34d75352bc02a687e66c0339f1bc6403c29f"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8280,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 415457408,
+            "sha256": "46e2ad96f990d5a4c610870d68bd2e563cf7c20be649d2adcfb1e4757e8d2648"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "int64",
+            "bytes": 66368,
+            "sha256": "9e34521dcac96a0ab1380882c90f9898d8bec189ebc964e3237316e179c8c072"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "int64",
+            "bytes": 66368,
+            "sha256": "2590f1a38cd7f0779760536227b126ae008270ced2425f109b1aaba0a26d60a6"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "float64",
+            "bytes": 66368,
+            "sha256": "0c2423786b29330b0580bc419ed495c4a6ca845ef36f66978cf15bad2e9fae17"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8280,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3323658368,
+            "sha256": "0dff80116642847b62d61871b80ba7ae264c65a33fa8fb4f974715151841d2aa"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              828,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 332365952,
+            "sha256": "88d6652159440219462efe7dd73c73abe7279cabff8d41e1c27eae7223ead0bb"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              828
+            ],
+            "dtype": "int64",
+            "bytes": 6752,
+            "sha256": "74128d1b1e172167b72218692c31d6b646c0af794cf6f0ea5f0c34109beb6901"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              828,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 332365952,
+            "sha256": "4d2d53909479b82ada24588181e29579d71b7c934a6dff8deb4f11a8f38a1cc5"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              828
+            ],
+            "dtype": "float64",
+            "bytes": 6752,
+            "sha256": "24c3c7badeaff5dffe6eb9fba3aec4885a2801262b78b709f6c9d3e5f67c5d83"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              828
+            ],
+            "dtype": "<U26",
+            "bytes": 86240,
+            "sha256": "769cc51205a13c761017b9615a352e6d0439cacb0c507f0c0eba0c511f633ffa"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              828
+            ],
+            "dtype": "<U6",
+            "bytes": 20000,
+            "sha256": "8b477869e1dc31c095893ee3d18521ffe25c43e7c6991eb21cbc2fc379c66406"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              69
+            ],
+            "dtype": "<U22",
+            "bytes": 6200,
+            "sha256": "1e0a695b5e7b862f1d922801783786ed8af3e331a32da686da88ae04fd19feb5"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              69
+            ],
+            "dtype": "int64",
+            "bytes": 680,
+            "sha256": "6943810a021202a123af9f3c06ba513656d592e15142fda52af563b4aa846e43"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              69
+            ],
+            "dtype": "float64",
+            "bytes": 680,
+            "sha256": "004d106c2ae8430dbdb73364a4f3448837bcedc6ac1e2f2f30983873c8471a4a"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              69
+            ],
+            "dtype": "<U6",
+            "bytes": 1784,
+            "sha256": "05c131e5e6e29b2bf8c235d62590fba6923b92f280a9442c39d59fd3ffa70a9f"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "cad56b04b4fe346a7907edb69db053a91b76ff3a2c063c26a3789295d7c16843",
+        "evaluation": "2d81b0d88cf7c973127c78bb9f29af31276f2bcc4817cd0009d421890bdccfad"
+      },
+      "evaluation_checkpoint_sha256": "04106fbb741b87499d96753da64146b67530be23244f86e1044ded9b50b3c1e0"
+    },
+    "Holder/inpformer": {
+      "status": "PASS",
+      "model": "inpformer",
+      "category": "Holder",
+      "seed": 42,
+      "updates": 30000,
+      "objects": 69,
+      "fused_views": 828,
+      "checkpoint_sha256": "e74e0ab4648a7c5e4148ea8d83254a911fe0bb5e8669dbb1a6d32a916db31bf2",
+      "configuration_sha256": "f4b9cabb6db05763b9cd64b81a4e57e6612f00152d521acc12715c710f45c241",
+      "prediction_sha256": "3cfacb42fd1ece5f2cd2111dcff1650921b80f80c9653330c88b6e3ccc22e06c",
+      "metrics": {
+        "O-AUROC": 100.0,
+        "I-AUROC": 87.17915339377602,
+        "AUPRO": 98.04152979312938
+      },
+      "log_sha256": {
+        "train": "fa61d20bc5a7e806157b4dfb73ac6aa448aea6742f53a628e69dbb95ec454458",
+        "evaluation": "65ee7dc8413a0427ceaaa47e20cd7746eedfb992004f795776569450a78c9d9f"
+      },
+      "arrays": {
+        "raw": {
+          "obj_names.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "<U22",
+            "bytes": 728768,
+            "sha256": "a7413df8096a0472c62da3d96fd68ec065a08560313d2a142510c41503d07e13"
+          },
+          "cls_names.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "<U6",
+            "bytes": 198848,
+            "sha256": "fb2df6326eebc822906912bccb3514a3f2aee8856e3cd049e93ffdbb0f8d4770"
+          },
+          "illumination_list.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "<U2",
+            "bytes": 66368,
+            "sha256": "9c518452f206e7bf179748331b8dbab6e3a5f450c817ee68b63e0bf276a50aa9"
+          },
+          "view_list.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "<U3",
+            "bytes": 99488,
+            "sha256": "e549fed823c69997d9d7c029c41b34d75352bc02a687e66c0339f1bc6403c29f"
+          },
+          "imgs_masks.npy": {
+            "shape": [
+              8280,
+              1,
+              224,
+              224
+            ],
+            "dtype": "uint8",
+            "bytes": 415457408,
+            "sha256": "46e2ad96f990d5a4c610870d68bd2e563cf7c20be649d2adcfb1e4757e8d2648"
+          },
+          "image_anomalys.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "int64",
+            "bytes": 66368,
+            "sha256": "9e34521dcac96a0ab1380882c90f9898d8bec189ebc964e3237316e179c8c072"
+          },
+          "object_anomalys.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "int64",
+            "bytes": 66368,
+            "sha256": "2590f1a38cd7f0779760536227b126ae008270ced2425f109b1aaba0a26d60a6"
+          },
+          "anomaly_scores.npy": {
+            "shape": [
+              8280
+            ],
+            "dtype": "float64",
+            "bytes": 66368,
+            "sha256": "b9444835b1a47874b0f2de6646c22ac510e60f085792ad9cc5867bf74cdf7394"
+          },
+          "anomaly_maps.npy": {
+            "shape": [
+              8280,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 3323658368,
+            "sha256": "ddc56fbde4edcae1c982f2535b45d24d5555f8ee0024ca42a12817ae35d91641"
+          }
+        },
+        "fused": {
+          "view_instance_masks.npy": {
+            "shape": [
+              828,
+              224,
+              224
+            ],
+            "dtype": "int64",
+            "bytes": 332365952,
+            "sha256": "2ffa392a07f87f1a806d24e1e03ad0c03861d134405a850737247dce01a26cc3"
+          },
+          "view_instance_anomalys.npy": {
+            "shape": [
+              828
+            ],
+            "dtype": "int64",
+            "bytes": 6752,
+            "sha256": "8c4563bbf03a7cc1799ae90192facb480653e06088f7600a7bc9517f1ea3cca8"
+          },
+          "view_instance_anomaly_maps.npy": {
+            "shape": [
+              828,
+              224,
+              224
+            ],
+            "dtype": "float64",
+            "bytes": 332365952,
+            "sha256": "b3c83dfa6c3c9a1a68986805146abbcbfb6b28302b5d0ba026d1d356decebc5a"
+          },
+          "view_instance_anomaly_scores.npy": {
+            "shape": [
+              828
+            ],
+            "dtype": "float64",
+            "bytes": 6752,
+            "sha256": "725d57cbb9a36ae5d1938b558e69ec0d90204eed9af6a2a62e8b6d7a63dac4c7"
+          },
+          "view_instance_names.npy": {
+            "shape": [
+              828
+            ],
+            "dtype": "<U26",
+            "bytes": 86240,
+            "sha256": "57056ab64dabee9c65a6ed85c89399d9685f6c4734351ce01bad952673026d8c"
+          },
+          "view_instance_cls_names.npy": {
+            "shape": [
+              828
+            ],
+            "dtype": "<U6",
+            "bytes": 20000,
+            "sha256": "8b477869e1dc31c095893ee3d18521ffe25c43e7c6991eb21cbc2fc379c66406"
+          },
+          "object_instance_names.npy": {
+            "shape": [
+              69
+            ],
+            "dtype": "<U22",
+            "bytes": 6200,
+            "sha256": "6908a109a33b4f935c3826c9a9268267bac6e3be747369dc937dfc36eb7c9c36"
+          },
+          "object_instance_anomalys.npy": {
+            "shape": [
+              69
+            ],
+            "dtype": "int64",
+            "bytes": 680,
+            "sha256": "290792ab9f626512156e0c5d4f0c5ecf3c7705e4506e3d67325ca1178e64070c"
+          },
+          "object_instance_anomaly_scores.npy": {
+            "shape": [
+              69
+            ],
+            "dtype": "float64",
+            "bytes": 680,
+            "sha256": "13d013b046f94599129ebd2d11c95899a926cd65e032c0e52b813bbcd03c9b7b"
+          },
+          "object_instance_cls_names.npy": {
+            "shape": [
+              69
+            ],
+            "dtype": "<U6",
+            "bytes": 1784,
+            "sha256": "05c131e5e6e29b2bf8c235d62590fba6923b92f280a9442c39d59fd3ffa70a9f"
+          }
+        }
+      },
+      "effective_config_sha256": {
+        "train": "e1fbdf413de6ec0927f6cb9bc5d4ff352127563503cfbd7baf846a5f3de03195",
+        "evaluation": "b90c9377a3bf43b70ce4b0886edd15d2b017c40c88e156cc3356e85cde5c7f0c"
+      },
+      "evaluation_checkpoint_sha256": "e74e0ab4648a7c5e4148ea8d83254a911fe0bb5e8669dbb1a6d32a916db31bf2"
+    }
+  },
+  "cross_model_identity": {
+    "Bird": {
+      "status": "PASS",
+      "raw_columns_identical": [
+        "cls_names",
+        "illumination_list",
+        "image_anomalys",
+        "imgs_masks",
+        "obj_names",
+        "object_anomalys",
+        "view_list"
+      ],
+      "raw_rows": 8400,
+      "matched_fused_views": 840,
+      "matched_fused_objects": 70
+    },
+    "Motor": {
+      "status": "PASS",
+      "raw_columns_identical": [
+        "cls_names",
+        "illumination_list",
+        "image_anomalys",
+        "imgs_masks",
+        "obj_names",
+        "object_anomalys",
+        "view_list"
+      ],
+      "raw_rows": 8400,
+      "matched_fused_views": 840,
+      "matched_fused_objects": 70
+    },
+    "Teapot": {
+      "status": "PASS",
+      "raw_columns_identical": [
+        "cls_names",
+        "illumination_list",
+        "image_anomalys",
+        "imgs_masks",
+        "obj_names",
+        "object_anomalys",
+        "view_list"
+      ],
+      "raw_rows": 8400,
+      "matched_fused_views": 840,
+      "matched_fused_objects": 70
+    },
+    "Tube": {
+      "status": "PASS",
+      "raw_columns_identical": [
+        "cls_names",
+        "illumination_list",
+        "image_anomalys",
+        "imgs_masks",
+        "obj_names",
+        "object_anomalys",
+        "view_list"
+      ],
+      "raw_rows": 8400,
+      "matched_fused_views": 840,
+      "matched_fused_objects": 70
+    },
+    "Dice": {
+      "status": "PASS",
+      "raw_columns_identical": [
+        "cls_names",
+        "illumination_list",
+        "image_anomalys",
+        "imgs_masks",
+        "obj_names",
+        "object_anomalys",
+        "view_list"
+      ],
+      "raw_rows": 8400,
+      "matched_fused_views": 840,
+      "matched_fused_objects": 70
+    },
+    "Holder": {
+      "status": "PASS",
+      "raw_columns_identical": [
+        "cls_names",
+        "illumination_list",
+        "image_anomalys",
+        "imgs_masks",
+        "obj_names",
+        "object_anomalys",
+        "view_list"
+      ],
+      "raw_rows": 8280,
+      "matched_fused_views": 828,
+      "matched_fused_objects": 69
+    }
+  }
+}

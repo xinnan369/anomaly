@@ -67,8 +67,9 @@ def official_rows(official, config, audit):
                 infer = evaluation["inference_through_concatenation_seconds"]
                 weight = next(iter(train.get("weights", [])), {})
                 costs.append({"category": category, "method": method, "seed": 42,
-                              "frozen_parameters": train["parameters"] - train["trainable_parameters"],
-                              "trainable_parameters": train["trainable_parameters"],
+                              "no_grad_flags_at_trainer_construction": train["parameters"] - train["trainable_parameters"],
+                              "requires_grad_at_trainer_construction": train["trainable_parameters"],
+                              "optimizer_registered_parameters": train["optimizer_parameters"],
                               "weight_file_bytes": weight.get("bytes", ""),
                               "train_seconds": train["train_seconds"], "raw_image_inference_seconds": infer,
                               "inference_peak_allocated_bytes": evaluation["peak_allocated_bytes"],

@@ -1,6 +1,6 @@
 # TASK-005 · 完整基线对照与 seed 42 消融
 
-十二组新增官方基线均已完成训练和冻结评价。最后一组 Holder/INP-Former 于北京时间 2026-11-28 23:40:59 完成。十类 seed 42 正式消融及物件级区间齐备。受控时延测试待独占 GPU 条件，原 PR 保持草稿，整体验收待定。[结果索引](../results/comprehensive_evaluation/README.md) · [任务协议](../instructions/TASK-005.md) · [PR #6](https://github.com/xinnan369/anomaly/pull/6)
+十二组新增官方基线均已完成训练和冻结评价。最后一组 Holder/INP-Former 于北京时间 2026-11-28 23:40:59 完成。十类 seed 42 正式消融及物件级区间齐备。十二组最终检查点、配置、所有原始与融合数组均通过完整性复核。已提交最终独立验收。独占时延存在已记录的工作站 GPU 占用阻塞。[结果索引](../results/comprehensive_evaluation/README.md) · [任务协议](../instructions/TASK-005.md) · [PR #6](https://github.com/xinnan369/anomaly/pull/6)
 
 ## 训练与中断记录
 
@@ -36,11 +36,24 @@
 
 ## 计算成本与剩余范围
 
-RTX 3090 24 GiB、WSL2 Ubuntu 22.04、锁定 Python 3.11.11、PyTorch CUDA 和 ADEval。十二组实际训练约 6.59–7.46 小时，每组冻结评价全程约 10.1–15.3 分钟。训练和评价显存峰值、原始图像推理耗时、参数量和权重大小均列入逐组表。单物件与单视角折算值来自整组吞吐。Bird 的 B2／B6 缓存与原图探针包含 10 和 120 张图像；三层正常原型占 270 MiB。探针在共享负载下采集。整理时本机有其他 GPU 使用，尚未采集可直接作速度排名的同口径独占测量。[十二组成本](../results/comprehensive_evaluation/tables/official-costs.csv) · [缓存探针](../results/comprehensive_evaluation/evidence/bird-runtime.json)
+RTX 3090 24 GiB、WSL2 Ubuntu 22.04、锁定 Python 3.11.11、PyTorch CUDA 和 ADEval。十二组实际训练约 6.59–7.46 小时，每组冻结评价全程约 10.1–15.3 分钟。训练和评价显存峰值、原始图像推理耗时、参数量和权重大小均列入逐组表。单物件与单视角折算值来自整组吞吐。Bird 的 B2／B6 缓存与原图探针包含 10 和 120 张图像；三层正常原型占 270 MiB。探针在共享负载下采集。北京时间 11 月 29 日 17:32:14–17:32:29 的设备采样记录 11–19% 利用率和 1,764 MiB 显存占用，Windows 计数器同时确认其他进程的 3D 引擎活动。B2、B6 及官方基线的独占计时均未执行。已有端到端吞吐与探针的计时边界也不同，保留其原口径，不据此排列速度。[占用原始采样](../results/comprehensive_evaluation/evidence/gpu-exclusivity.json)[十二组成本](../results/comprehensive_evaluation/tables/official-costs.csv) · [缓存探针](../results/comprehensive_evaluation/evidence/bird-runtime.json)
+
+### 参数和存储口径
+
+从 Bird 冻结检查点、优化器动量及实际文件字节复核，十二组官方记录均使用相同的骨干。冻结骨干为 **86,583,552 参数**，本地预训练权重文件为 **346,393,545 字节**，下表的额外任务存储不重复计算骨干。官方权重列是磁盘上的模型权重文件。B6 的预测器列为张量字节，实际发布的 B2/B6 共用冻结文件含原型及预测器，共 285,044,898 字节。B2 实际评分无需构建或优化预测器。
+
+| 方法 | 构建期 requires_grad | 优化器注册参数 | 最终有动量的参数 | 额外任务权重／原型字节 | 含优化器的训练文件字节 |
+|---|---:|---:|---:|---:|---:|
+| B2 | 0 | 0 | 0 | 0／283,115,520 | 无 |
+| B6 | 478,656 | 478,656 | 478,656 | 1,914,624／283,115,520 | 5,774,482 |
+| Dinomaly | 148,008,960 | 148,008,960 | 61,425,408 | 245,734,482／0 | 737,226,954 |
+| INP-Former | 68,517,984 | 155,101,536 | 68,517,984 | 274,134,691／0 | 822,400,506 |
+
+官方 Dinomaly 的嵌套编码器在构建时保留梯度标志，训练路径切断编码器梯度。INP-Former 显式冻结编码器，但优化器注册表仍包含其参数。两个模型的导出都排除骨干，最终优化器动量只覆盖非骨干参数。INP-Former 学习型原型有 18,432 字节，已经计在任务权重内。[逐组参数和存储核验](../results/comprehensive_evaluation/evidence/parameter-audit.json)
 
 ## 证据与复现
 
-新增实验资源下载为 **0 字节**。所有数据、模型权重和完整数组留在仓库外。固定协议、TASK-001 至 TASK-004 既有结果均保留。已运行既有 74 项及新增 5 项单元测试，下载回归仅使用模拟。仓库只存状态、指标、图表及哈希等小型证据。以下只读入口重新核验所选的独立运行，使用 Windows 原生 Python 3.11 或同一锁定 WSL 环境。
+新增实验资源下载为 **0 字节**。所有数据、模型权重和完整数组留在仓库外。固定协议、TASK-001 至 TASK-004 既有结果均保留。在锁定 WSL2 环境运行全部 82 项单元测试，下载回归仅使用模拟。仓库只存状态、指标、图表及哈希等小型证据。以下只读入口重新核验所选的独立运行，本轮使用 Windows 原生 Python 3.13.2 验证数组，使用锁定的 WSL2 Python 3.11 环境读取 PyTorch 元数据并运行测试。
 
 ```powershell
 $work = 'E:/date/task-005'
@@ -50,4 +63,18 @@ python -B -m tools.comprehensive.verify_official --root $attempt --upstream 'D:/
 python -B -m tools.comprehensive.collect --work $work --official-root $attempt --mask-audit $maskAudit --output "$work/export-next"
 ```
 
-十二组检查点实际字节的 SHA-256 已由汇总脚本重新核对并绑定 Synergy 回执。独立逐字节复核仍在执行。[自检和复核进度](../results/comprehensive_evaluation/evidence/verification.md)
+十二组独立逐字节复核 **12/12 通过**，覆盖 108 个原始数组、120 个融合数组、十二个最终检查点、任务权重、日志和固定官方配置。训练和评价配置仅模式字段不同。报告的三项指标逐一核对 CSV，并绑定同一个最终检查点。两种官方模型每类的原始身份、光照、视角、标签及掩膜哈希一致。融合结果按名称、类别、标签及掩膜指纹做保留重数的无序匹配，六类合计匹配 50,280 张原始图像、5,028 个融合视角及 419 个物件。[机器可读核验回执](../results/comprehensive_evaluation/evidence/official-verification.json) · [自检](../results/comprehensive_evaluation/evidence/verification.md)
+
+```powershell
+python -B -m tools.comprehensive.final_receipt --root $attempt --verified "$work/final-20261129/official-verification.json" --metrics 'results/comprehensive_evaluation/tables/official-progress.csv' --output "$work/final-audit-next.json"
+```
+
+参数读取和测试使用现有锁定环境，不加载模型用于训练。
+
+```bash
+python -B -m tools.comprehensive.parameter_audit \
+  --official-root /mnt/e/date/task-005/official-attempts/restart-20261125-071848 \
+  --frozen /mnt/d/vicad-syn/task-004/run-v2 \
+  --weight /mnt/d/vicad-syn/task-002-stage2/inputs/weights/dinov2_vitb14_reg4_pretrain.pth \
+  --output /mnt/e/date/task-005/final-20261129/parameter-audit-next.json
+```

@@ -15,6 +15,11 @@
 
 本轮正式队列的原始日志和产物位于 `E:/date/task-005/official-attempts/restart-20261125-071848`。汇总脚本已重新计算并绑定十二组最终检查点的 SHA-256，然后从对应 Synergy 回执导出指标。[资产审计 JSON](resource-audit.json) · [Bird Dinomaly](bird-dinomaly-preflight.json) · [Bird INP-Former](bird-inpformer-preflight.json)
 
-本地追加字节级复核仍在运行，截至 2026-11-29 17:18 +0800 已通过 3/12 组。通过组为 Bird/dinomaly、Bird/inpformer、Motor/dinomaly。完整核验回执待进程退出后生成。
+## 最终验收自检
 
-本次推送前检查了 26 份 Markdown 的 427 个相对链接，均可解析，且 `git diff --cached --check` 通过。扫描 43 个变更路径，未发现权重、数据、预测数组或密钥模式。最大新增证据为 779,489 字节的 Bird 案例 PDF。已验收的 TASK-001 至 TASK-004 报告和历史结果，以及 TASK-005 固定协议 JSON，在本次变更中保持一致。
+- 十二组全部通过实际文件的 SHA-256 复核。版本化的 12/12 回执另检查原始和融合数组清单、训练与评价配置、冻结检查点、官方 CSV 指标及跨方法身份、标签和掩膜。[最终核验](official-verification.json)
+- 在锁定的 Python 3.11 / WSL2 环境运行 82 项单元测试。新增测试覆盖优化器注册与实际动量状态分离、拒绝未注册状态，以及无序重复名称和融合掩膜变更检测。[单测日志](final-unittests.log)
+- 只读核查实际优化器动量与模型存储。样本计时受工作站 GPU 被占用阻塞。新增实验资源下载和正式训练均为零。[参数与存储](parameter-audit.json) · [独占时延占用采样](gpu-exclusivity.json)
+- 既有实验、种子 43/44 扩展索引、冻结协议与历史记录保持原样。Git 差异、相对链接、敏感信息及大文件范围在推送前检查。
+
+本次收尾检查 26 份 Markdown 的 438 个相对链接，均可解析。`git diff --cached --check` 通过。19 个收尾变更路径未检出敏感模式或大文件，最大新增文件为 77,447 字节的机器可读核验回执。
