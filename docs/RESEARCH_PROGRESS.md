@@ -9,5 +9,6 @@
 | TASK-003 VICAD-Syn 第一版 | ACCEPTED。四类原型及 Car 核心消融可核查，性能结论为真实负结果。 | [报告](../reports/TASK-003-REPORT.md) · [实验结果](../results/vicad_syn/README.md) |
 | TASK-004 方法改进与严格验证 | ACCEPTED_WITH_DOCUMENTED_HISTORICAL_EXCEPTION。历史审计保留，已有成果继续使用。 | [执行报告](../reports/TASK-004-REPORT.md) · [预登记](../instructions/TASK-004.md) |
 | TASK-005 完整基线和正式消融 | 十二组新增官方基线、100 条 seed 42 消融及 80 条新配对区间已完成。12/12 字节及身份核验通过。独占时延有本机占用证据，待最终独立验收。 | [执行报告](../reports/TASK-005-REPORT.md) · [结果索引](../results/comprehensive_evaluation/README.md) |
+| TASK-006A 光照条件正常性归因 | 十类已见数据与四类正常物件隔离诊断完成，实际光照可见性受共享掩膜限制，等待独立验收。 | [执行报告](../reports/TASK-006A-REPORT.md) · [结果索引](../results/illumination_attribution/README.md) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。

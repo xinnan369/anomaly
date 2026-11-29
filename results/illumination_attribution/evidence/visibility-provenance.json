@@ -1,0 +1,146 @@
+{
+  "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+  "protocol_sha256": "2cb1e5e2f6ae214c24cd5212e91c82f953e15018304166af0e7b9b463628805d",
+  "categories": {
+    "Car": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 355,
+        "10/1": 485
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 631,
+        "10": 209
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 276,
+        "fractional_only_at_224": 276
+      }
+    },
+    "Cube": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 287,
+        "10/1": 553
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 515,
+        "10": 325
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 228,
+        "fractional_only_at_224": 228
+      }
+    },
+    "Doll": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 339,
+        "10/1": 501
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 449,
+        "10": 391
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 110,
+        "fractional_only_at_224": 110
+      }
+    },
+    "Ring": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 292,
+        "10/1": 548
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 528,
+        "10": 312
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 236,
+        "fractional_only_at_224": 236
+      }
+    },
+    "Bird": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 385,
+        "10/1": 455
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 583,
+        "10": 257
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 198,
+        "fractional_only_at_224": 198
+      }
+    },
+    "Motor": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 240,
+        "10/1": 600
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 348,
+        "10": 492
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 108,
+        "fractional_only_at_224": 108
+      }
+    },
+    "Teapot": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 333,
+        "10/1": 507
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 602,
+        "10": 238
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 269,
+        "fractional_only_at_224": 269
+      }
+    },
+    "Tube": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 335,
+        "10/1": 505
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 431,
+        "10": 409
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 96,
+        "fractional_only_at_224": 96
+      }
+    },
+    "Dice": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 391,
+        "10/1": 449
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 425,
+        "10": 415
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 34,
+        "fractional_only_at_224": 34
+      }
+    },
+    "Holder": {
+      "nonempty_mask_paths_and_distinct_count": {
+        "0/0": 351,
+        "10/1": 477
+      },
+      "pixel_nonempty_light_counts": {
+        "0": 616,
+        "10": 212
+      },
+      "native_png_when_official_mask_empty": {
+        "nonempty": 265,
+        "fractional_only_at_224": 265
+      }
+    }
+  }
+}
