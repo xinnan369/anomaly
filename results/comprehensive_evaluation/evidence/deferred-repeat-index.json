@@ -1,0 +1,91 @@
+{
+  "status": "PRESERVED_ANALYSIS_DEFERRED",
+  "external_root": "E:/date/task-005",
+  "existing_record_count": 72,
+  "cells": [
+    {
+      "seed": 43,
+      "category": "Bird",
+      "settings_count": 6,
+      "receipt_path": "ablation/Bird/seed-43/ablation.json",
+      "receipt_sha256": "5925c49da5de2fa3fe0748a168b2c6b5b48446610e3fde7863e1aad195e102cd"
+    },
+    {
+      "seed": 43,
+      "category": "Motor",
+      "settings_count": 6,
+      "receipt_path": "ablation/Motor/seed-43/ablation.json",
+      "receipt_sha256": "956bcb9b4b7bfab997a8c67f859138935e06a85b2071b7845ad4f8a6c6d64e77"
+    },
+    {
+      "seed": 43,
+      "category": "Teapot",
+      "settings_count": 6,
+      "receipt_path": "ablation/Teapot/seed-43/ablation.json",
+      "receipt_sha256": "fa23bee97406fde847264b5c443922d6ec4c2a0397de9bc9cde765c1d7dc7130"
+    },
+    {
+      "seed": 43,
+      "category": "Tube",
+      "settings_count": 6,
+      "receipt_path": "ablation/Tube/seed-43/ablation.json",
+      "receipt_sha256": "dc58aae03273d8d0888b568a0baf68396cb62a92d21ebafe3cd0e5918a86363f"
+    },
+    {
+      "seed": 43,
+      "category": "Dice",
+      "settings_count": 6,
+      "receipt_path": "ablation/Dice/seed-43/ablation.json",
+      "receipt_sha256": "6edf5c3819bb7e084d7e721fa39910b622141c02c14b3951eac78e0a9537e3fe"
+    },
+    {
+      "seed": 43,
+      "category": "Holder",
+      "settings_count": 6,
+      "receipt_path": "ablation/Holder/seed-43/ablation.json",
+      "receipt_sha256": "c84f63d078757a91dfc488fb5f1f59e8066d85560a630231cea00c5450c83130"
+    },
+    {
+      "seed": 44,
+      "category": "Bird",
+      "settings_count": 6,
+      "receipt_path": "ablation/Bird/seed-44/ablation.json",
+      "receipt_sha256": "6db21983fead319fc3ae518701ab1f53941bea1fa4ce5e087d0e53102a36b50a"
+    },
+    {
+      "seed": 44,
+      "category": "Motor",
+      "settings_count": 6,
+      "receipt_path": "ablation/Motor/seed-44/ablation.json",
+      "receipt_sha256": "f81230d4bb192f41272c2db3bad2634c6d1e1b4b4348652ecb21388228668b73"
+    },
+    {
+      "seed": 44,
+      "category": "Teapot",
+      "settings_count": 6,
+      "receipt_path": "ablation/Teapot/seed-44/ablation.json",
+      "receipt_sha256": "6545de9616a17f2369244ac01edb191110e082b8bcd6dba945295d8d68ff553b"
+    },
+    {
+      "seed": 44,
+      "category": "Tube",
+      "settings_count": 6,
+      "receipt_path": "ablation/Tube/seed-44/ablation.json",
+      "receipt_sha256": "7c7d4b4adff8ed997489f40d74e5e57cd1f4c1369983a77c394cb0367f167117"
+    },
+    {
+      "seed": 44,
+      "category": "Dice",
+      "settings_count": 6,
+      "receipt_path": "ablation/Dice/seed-44/ablation.json",
+      "receipt_sha256": "c0d6519b5ae835f70026b9e9bc1234372343084252412598ef82a668e9233508"
+    },
+    {
+      "seed": 44,
+      "category": "Holder",
+      "settings_count": 6,
+      "receipt_path": "ablation/Holder/seed-44/ablation.json",
+      "receipt_sha256": "7e647249ce06a14ae84635934fd5b39e78302dd64145b30ef3e00a7043c53438"
+    }
+  ]
+}

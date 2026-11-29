@@ -6,4 +6,6 @@ TASK-002 已有限例外验收通过（**ACCEPTED_WITH_EXCEPTION**）。七组 O
 
 TASK-003 已验收（**ACCEPTED**）。四类冻结结果及消融证明了原型可复现，并记录了真实负结果。[报告](../reports/TASK-003-REPORT.md) · [已合并 PR #4](https://github.com/xinnan369/anomaly/pull/4)
 
-**当前任务为 TASK-004（整改完成，待独立复验）。** 已冻结的研究不变。44 条正式指标离线复评一致，本轮不授权新增下载。历史六类事前审批未能核实，等待项目负责人决定。[任务协议](TASK-004.md) · [执行报告](../reports/TASK-004-REPORT.md) · [原 PR #5](https://github.com/xinnan369/anomaly/pull/5)
+TASK-004 已正式验收（**ACCEPTED_WITH_DOCUMENTED_HISTORICAL_EXCEPTION**）。负责人接受历史下载的事后处置。保留六类未核实事前审批的记载以及已有数据和成果。[验收日志](../docs/ACCEPTANCE_LOG.md) · [合并 PR #5](https://github.com/xinnan369/anomaly/pull/5)
+
+**当前任务仍为 TASK-005。** 十二组官方基线通过冻结评价，十类 seed 42 的 100 条消融及 80 条配对区间已完成。12/12 官方产物通过完整性核验。独占时延因 GPU 被其他进程占用而阻塞。原 PR #6 提交最终独立验收，等待审查结果。新增实验资源下载 0 字节。[任务协议](TASK-005.md) · [执行报告](../reports/TASK-005-REPORT.md)
