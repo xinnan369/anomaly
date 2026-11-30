@@ -10,6 +10,7 @@
 | [TASK-004](../instructions/TASK-004.md) | [执行报告](TASK-004-REPORT.md) · [下载事实审计](TASK-004-DOWNLOAD-AUDIT.md) · [结果索引](../results/vicad_refinement/README.md) | ACCEPTED_WITH_DOCUMENTED_HISTORICAL_EXCEPTION |
 | [TASK-005](../instructions/TASK-005.md) | [执行报告](TASK-005-REPORT.md) · [结果索引](../results/comprehensive_evaluation/README.md) | 12/12 完整性核验通过，独占时延有阻塞证据，待最终独立验收 |
 | [TASK-006A](../instructions/TASK-006A.md) | [执行报告](TASK-006A-REPORT.md) · [结果索引](../results/illumination_attribution/README.md) | 待独立验收，真实逐灯可见性及独立确认仍是证据缺口。 |
+| [TASK-006B](../instructions/TASK-006B.md) | [执行报告](TASK-006B-REPORT.md) | 正常开发阶段待验收，四类联合门槛未通过。 |
 
 ## 初始化执行记录
 
