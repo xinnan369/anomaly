@@ -24,5 +24,6 @@
 | 2026-11-29 | TASK-005 结果补充 | 十二组官方基线及十类 seed 42 消融、物件级区间齐备。受控时延待测。历史中断与文件保留。[执行报告](../reports/TASK-005-REPORT.md) · [PR #6](https://github.com/xinnan369/anomaly/pull/6) | 实验齐备，整体验收待定 |
 | 2026-11-29 | TASK-005 最终验收申请 | 十二组官方原始及融合数组、检查点与配置核验通过，逐类别复核两模型的身份、标签与掩膜。已审计实际有效参数、优化器与存储成本。独占计时受共享 GPU 阻塞。[核验回执](../results/comprehensive_evaluation/evidence/official-verification.json) · [阻塞记录](../results/comprehensive_evaluation/evidence/gpu-exclusivity.json) · [PR #6](https://github.com/xinnan369/anomaly/pull/6) | 待最终独立验收，含已记录的独占时延阻塞。 |
 | 2026-11-29 | TASK-006A 执行交付 | 十类只读归因、四类正常开发隔离、负对照及独立数据限制已记录。零下载、零训练。[报告](../reports/TASK-006A-REPORT.md) · [证据索引](../results/illumination_attribution/README.md) | 待独立验收。 |
+| 2026-11-30 | TASK-006B 正常开发交付 | 四类正常留出物件校准结果已提交，Doll 未达到门槛，独立异常验证暂停。[报告](../reports/TASK-006B-REPORT.md) | 待审查。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

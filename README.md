@@ -15,6 +15,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 - **TASK-006A 光照条件正常性归因已提交独立验收。** 十类仅用于已见数据的探索性分析。四类正常留出支持按光照建立参考，待独立数据验证异常分离收益。[报告](reports/TASK-006A-REPORT.md) · [结果索引](results/illumination_attribution/README.md)
 
+- **TASK-006B 正常开发阶段已交付。** 四类联合门槛未通过，独立异常评价暂停。[执行报告](reports/TASK-006B-REPORT.md)
+
 ## 项目文档
 
 - [协作规则](AGENTS.md)

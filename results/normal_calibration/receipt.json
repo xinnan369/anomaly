@@ -1,0 +1,9 @@
+{
+  "normal_development_gate": false,
+  "protocol_sha256": "c2cf636fe4bb2a0aab7a87fc58d7cb9abb8b0d226acb048d832a3dcc9e4cc902",
+  "splits_sha256": "ee0788c644a2d3c281ac90fd6285b2c51f0d762c410ddff95bf3498023993ddc",
+  "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+  "new_training_runs": 0,
+  "experimental_resource_download_bytes": 0,
+  "official_anomaly_evaluation_runs": 0
+}
