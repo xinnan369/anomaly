@@ -1,0 +1,18 @@
+{
+  "sparse_lost": {
+    "objects": 80,
+    "categories": 10,
+    "effect": 0.0875,
+    "ci_low": 0.0375,
+    "ci_high": 0.15,
+    "replicates": 10000
+  },
+  "brightness_rho": {
+    "objects": 78,
+    "categories": 10,
+    "effect": 0.019606887266064847,
+    "ci_low": -0.058886267954332897,
+    "ci_high": 0.09791476311323064,
+    "replicates": 10000
+  }
+}

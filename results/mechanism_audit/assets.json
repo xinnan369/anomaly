@@ -1,0 +1,222 @@
+[
+  {
+    "category": "Car",
+    "train_objects": 30,
+    "test_objects": 70,
+    "train_images": 3600,
+    "test_images": 8400,
+    "sha256": "48072c788b46dd5ad3a84f9695ca0a3b8bdcdb7b96844875e8ca1f2abc0cd1e3",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 26.809325099980924
+  },
+  {
+    "category": "Cube",
+    "train_objects": 30,
+    "test_objects": 70,
+    "train_images": 3600,
+    "test_images": 8400,
+    "sha256": "f9622a752b73d90ae0a4a46a5f211e07349dcbcf887c3b271391b61e0d4a0c07",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 36.41834309999831
+  },
+  {
+    "category": "Doll",
+    "train_objects": 30,
+    "test_objects": 70,
+    "train_images": 3600,
+    "test_images": 8400,
+    "sha256": "94ff7f251a3f128394e78b3f0260401b2bf97f7fc1f1e28d28ad791516063ea2",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 37.56062170001678
+  },
+  {
+    "category": "Ring",
+    "train_objects": 30,
+    "test_objects": 70,
+    "train_images": 3600,
+    "test_images": 8400,
+    "sha256": "f5d57e7dd7f99f087845f6f1665dd48c65f97eee0da732e2be12ff40dcd6b420",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 39.52119800000219
+  },
+  {
+    "category": "Bird",
+    "train_objects": 30,
+    "test_objects": 70,
+    "train_images": 3600,
+    "test_images": 8400,
+    "sha256": "6e1030fcc1807363ee4d1d0ec77a4b7e36cc6aacb10040506a5dbaa1a9d631f6",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 51.39980700000888
+  },
+  {
+    "category": "Motor",
+    "train_objects": 30,
+    "test_objects": 70,
+    "train_images": 3600,
+    "test_images": 8400,
+    "sha256": "1df82581fd79418f2e9cf070983aac1b3735ea0712c592bcc63df48a1dc82664",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 39.41924030001974
+  },
+  {
+    "category": "Teapot",
+    "train_objects": 30,
+    "test_objects": 70,
+    "train_images": 3600,
+    "test_images": 8400,
+    "sha256": "68c08cc892880a3dd24e7002fbac6491b449be568b72f6360009134b00b8b155",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 37.65347329998622
+  },
+  {
+    "category": "Tube",
+    "train_objects": 30,
+    "test_objects": 70,
+    "train_images": 3600,
+    "test_images": 8400,
+    "sha256": "601b4d252a5bda57ee2da4ca021f4eaece077fe5a39200921f956a2fd1219bad",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 36.717751700023655
+  },
+  {
+    "category": "Dice",
+    "train_objects": 29,
+    "test_objects": 70,
+    "train_images": 3480,
+    "test_images": 8400,
+    "sha256": "d881dbf6fcf08b836622a6a6eed895ebc2c46bcdb14239352d97e996e356f1e2",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 30.54935689998092
+  },
+  {
+    "category": "Holder",
+    "train_objects": 30,
+    "test_objects": 69,
+    "train_images": 3600,
+    "test_images": 8280,
+    "sha256": "5a166ab2ab281fb3e9f6c1a493d0c35fc6c14b2eaf6f23ec7ce4ac3e322d0fd6",
+    "train_test_overlap": 0,
+    "metadata_fields": [
+      "cls_name",
+      "detectable",
+      "illumination",
+      "image_anomaly",
+      "img_path",
+      "mask_path",
+      "object_anomaly",
+      "object_name",
+      "seg_path",
+      "view"
+    ],
+    "seconds": 31.212075899995398
+  }
+]
