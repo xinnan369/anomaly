@@ -99,3 +99,8 @@
 ## 2026-12-08 · TASK-005 收尾
 
 有限例外验收接受未执行独占 GPU 时延测试。共享负载时延仅保留为资源探针，速度比较缺少独占条件证据。后续机制研究在 Issue #8 预登记，等待本 PR 正式审批、合并及任务状态同步。[有限例外验收](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6102320741) · [Issue #8](https://github.com/xinnan369/anomaly/issues/8)
+
+## 2026-12-08 · TASK-006A 证据边界
+
+- 物件级划分、原图对比度、条件错配和历史基线复核按冻结方案。固定 E3 物件样本，光度差作为可观测性代理。
+- 子类来源缺失时暂停迁移与 zero-shot 推断。按原版 Dinomaly 的实际覆盖比较，Doll 原版故障保持可追溯。后续方法阶段等待负责人据本轮证据决策。[报告](../reports/TASK-006A-REPORT.md)

@@ -107,7 +107,7 @@ def normal_controls(outputs, permutation):
 def audit_normal(args, manifest):
     config = read_json(CONFIG)
     check(config["protocol_sha256"] == digest(PROTOCOL), "frozen protocol differs")
-    interactions, controls, assets = [], [], []
+    interactions, controls, paired_controls, assets = [], [], [], []
     for category, fold in config["folds"].items():
         started = perf_counter()
         train = groups(manifest["train"][category], category)
@@ -130,11 +130,22 @@ def audit_normal(args, manifest):
             interactions.append({"category": category, "layer": layer, "objects": len(first),
                                  "additive_mse": first.mean(), "interaction_mse": second.mean(),
                                  "difference": point, "ci_low": lower, "ci_high": upper})
+        unmatched = {}
         for method, unit, q, threshold, n, above in normal_controls(data, config["light_permutation_zero_based"]):
+            unmatched[method, unit, q] = above
             point, lower, upper = ci(above)
             controls.append({"category": category, "method": method, "unit": unit, "q": q, "threshold": threshold,
                              "calibration_objects": len(fold["calibration"]), "calibration_scores": n,
                              "development_objects": len(above), "fpr": point, "ci_low": lower, "ci_high": upper})
+        for comparison in ("unconditional", "mismatched", "times_two"):
+            for unit in ("object", "image", "pixel_patch_tiling"):
+                for q in (.95, .99):
+                    baseline = "original" if comparison == "times_two" else "matched"
+                    delta = unmatched[comparison, unit, q] - unmatched[baseline, unit, q]
+                    point, lower, upper = ci(delta)
+                    paired_controls.append({"category": category, "comparison": comparison, "reference": baseline,
+                                            "unit": unit, "q": q, "objects": len(delta),
+                                            "difference": point, "ci_low": lower, "ci_high": upper})
         assets.append({"category": category, "train_objects": len(normal), "test_objects": len(testing),
                        "train_images": len(train)*10, "test_images": len(test)*10, "sha256": receipt["sha256"],
                        "train_test_overlap": 0, "metadata_fields": sorted(train[0].records[0]),
@@ -142,6 +153,7 @@ def audit_normal(args, manifest):
         print(category, "normal audit complete", flush=True)
     csv_write(args.output / "interaction.csv", interactions)
     csv_write(args.output / "normal-controls.csv", controls)
+    csv_write(args.output / "paired-controls.csv", paired_controls)
     write_json(args.output / "assets.json", assets)
 
 

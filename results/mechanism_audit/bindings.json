@@ -1,0 +1,618 @@
+{
+  "Car": {
+    "audit": {
+      "status": "PASS",
+      "category": "Car",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 8.036250100005418,
+      "train_objects": 30,
+      "test_objects": 70,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 2760,
+      "vicad": {
+        "B1": {
+          "object_auroc": 68.5,
+          "view_auroc": 59.29147172787176,
+          "identity_sha256": "aea658b1cfaab693e900f50002159cb549c6827c0effec5a498b4a6d70b1c348",
+          "patch_sha256": "0d9eaa4568d9b387cf63a08497c8131c018240985b9991c7e03e84a7b84625a1"
+        },
+        "B2": {
+          "object_auroc": 69.1,
+          "view_auroc": 62.203231750316576,
+          "identity_sha256": "31580c43b5c538c12afc2a12218ebde2ede285a2cfd6f813a3861063e2b26a1f",
+          "patch_sha256": "89e7e8d1bcaf75242c0da3ea866197f04f5746b2e7a087a7eb8abf3f9cc1994b"
+        },
+        "B3": {
+          "object_auroc": 58.1,
+          "view_auroc": 51.35768393754881,
+          "identity_sha256": "fc0f9d42818433c117822b9358c562ce24d6c38db8a2218316d6a27289264db2",
+          "patch_sha256": "71dfef2d50e83abc7ad771c4a0b95731f750d90ff89c452e9b3aa9f94f18a81a"
+        },
+        "B4": {
+          "object_auroc": 66.0,
+          "view_auroc": 62.9865255271878,
+          "identity_sha256": "ed566047b7e8c9d0897b39ec5772dd336cb9465875bcb70e10021cebbdfd5e45",
+          "patch_sha256": "a246905537326f3ace23530cd0c9e05cb51086b494874f6b34ce8eb7694332e0"
+        },
+        "B6": {
+          "object_auroc": 65.1,
+          "view_auroc": 61.62239628750597,
+          "identity_sha256": "1d24bd12c5f83569f1989cd9455de3e239a0445bb7c57ff6c936bf1c20362b8b",
+          "patch_sha256": "554c3fd45a6d7a1b9c16fce46bb98f1cfaf1dfbe346e9d52b0dd87c432b7775b"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "PASS",
+          "checkpoint_sha256": "f409ef36ee709ab0575d3a00153f5fab8cfc1b52f033fcac9d166b3138589a29",
+          "object_auroc": 90.3,
+          "view_auroc": 85.51626870085457,
+          "predictions_receipt_sha256": "256b9ad942fb814593d7403b2ebdd62014ea1febfc85f16477a9e3b964b069fb"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "1363593b58215b37534f1e414a4c307c398b79513c9625dad8bfe415605722d4",
+          "object_auroc": 82.2,
+          "view_auroc": 72.10776545166402,
+          "predictions_receipt_sha256": "4090db3d82c16ac41cbe72f579e6372a35a04b0595551669553b4c1bc3539afd"
+        }
+      }
+    },
+    "per_view_sha256": "746c5d006cead837f4e367dd1ba3f54268d4aa38faeff59549632175c94de7fc"
+  },
+  "Cube": {
+    "audit": {
+      "status": "PASS",
+      "category": "Cube",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 8.80187249998562,
+      "train_objects": 30,
+      "test_objects": 70,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 2280,
+      "vicad": {
+        "B1": {
+          "object_auroc": 83.1,
+          "view_auroc": 67.65287528005975,
+          "identity_sha256": "f08654de7a7d8006fa2511bb07f44c9ff79a0e338a8cef2a1ccfeab25a21e1b2",
+          "patch_sha256": "5893f1ea56baa8ef614d8d4b0a82e11362403ea5d4a3544e113221dfb8f134c0"
+        },
+        "B2": {
+          "object_auroc": 84.4,
+          "view_auroc": 68.36684092606423,
+          "identity_sha256": "e9af4772c3f3526ad291f5c85803e67fb1046b9e4c1a397cf513a94902030efd",
+          "patch_sha256": "ba88a0887a58deed9c985e1b9e7b37504f76af83b57f74d394c6885bbe150b3f"
+        },
+        "B3": {
+          "object_auroc": 80.0,
+          "view_auroc": 58.73159073935773,
+          "identity_sha256": "1c1cd834b1bd062a02b786500b41ea8c2cbc8a98690b4dcb16e5e43f1fbcd258",
+          "patch_sha256": "7d11b345c2a791ca0d50167595fa6296a3dae2e56c0dc3adae36e1d9675d28a9"
+        },
+        "B4": {
+          "object_auroc": 85.6,
+          "view_auroc": 73.08259895444361,
+          "identity_sha256": "d8c7331466724454e5cbefc5a535af363c22ff1383ce73bffaa1b115ad817850",
+          "patch_sha256": "bfdea136efa3dfd97ff0c3d220a0465d412f4e20a1708cc10f14020c46a85733"
+        },
+        "B6": {
+          "object_auroc": 88.3,
+          "view_auroc": 70.00926064227035,
+          "identity_sha256": "523e4f049ebc4cddc27dd873ecbdf880a3872890e953bd4a5748a14ce24552b5",
+          "patch_sha256": "b8f9cf8233383d19228989aeabc8fb46be715ca263a2d796f11cb1943d638204"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "PASS",
+          "checkpoint_sha256": "018b441df6fe42026065306750e15cd56bc96c0904afe9e8870d2b3a63fcff76",
+          "object_auroc": 90.1,
+          "view_auroc": 80.44929051530993,
+          "predictions_receipt_sha256": "aaf2cadab6e04b81168eb76353e65a63f041e68b0764c67566eefb177ce68bfa"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "6673376e9ff0cb871fdddbae441f3053aef63b76df0a2f971c265a0d2a92d028",
+          "object_auroc": 87.5,
+          "view_auroc": 77.2319641523525,
+          "predictions_receipt_sha256": "4031c2f1a64067e5dd3892e68b85cb8e15f4764f213f6d0d09b45c3d9b701632"
+        }
+      }
+    },
+    "per_view_sha256": "8a78d093644498d67e2511fac661d607b2055458403db40b494f41b88796f8bb"
+  },
+  "Doll": {
+    "audit": {
+      "status": "PASS",
+      "category": "Doll",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 5.024327200022526,
+      "train_objects": 30,
+      "test_objects": 70,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 1100,
+      "vicad": {
+        "B1": {
+          "object_auroc": 53.8,
+          "view_auroc": 57.44479064018364,
+          "identity_sha256": "fbf27a5b8dee412d32ec77f86717538139c4d98eb677cb621e102de15038e654",
+          "patch_sha256": "9f064e2a071ce6ef9babd0dbada39f06392e2f2870affa874fbd1dbf06832961"
+        },
+        "B2": {
+          "object_auroc": 49.3,
+          "view_auroc": 54.60158693088933,
+          "identity_sha256": "0e8be9802e543598b979eecc57a42a490eebcd72b9a68de6ac96695bbc963c32",
+          "patch_sha256": "737358c280e763af53eff187727c37b992eb7fe21ca2c5c96e4b6b0f3ed32569"
+        },
+        "B3": {
+          "object_auroc": 57.6,
+          "view_auroc": 51.25171594734534,
+          "identity_sha256": "993b43da2a9ea27ff9b1e7197578e870a69543c22daa70ddcdd6b2fbbd583fcc",
+          "patch_sha256": "7d6c0acb7d39997d0c167643ebb17832d838f0d42f2e4c16b354dfd82dd41773"
+        },
+        "B4": {
+          "object_auroc": 48.9,
+          "view_auroc": 55.03676826593909,
+          "identity_sha256": "8d87ab4d7db96084542a392b01f2b3dca34d43060e3e9f0c14381516e74bae60",
+          "patch_sha256": "de91d442a6d55ff86ae099ef40506de2ea526f2da21f5fd8c6847fd668a60037"
+        },
+        "B6": {
+          "object_auroc": 50.9,
+          "view_auroc": 55.931054517284785,
+          "identity_sha256": "98b5dae8feeeea561ba14af3be69851afdf23af9e6b51ffb381d985f5813a0f5",
+          "patch_sha256": "8f57c49660a052c50a535c0b26eef838226dd6f1d60d7102140d7ecaab58a447"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "OFFICIAL_FAILED"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "40c0d989d773cb108fcdd903b3cb0244060f8ab202a4b347d5c011f0c93b280a",
+          "object_auroc": 73.2,
+          "view_auroc": 75.76939946114982,
+          "predictions_receipt_sha256": "dad156e7b64bc753cfb7e8cd79ba2b048c6e78223eb3bb18f32adaa4c58cab4d"
+        }
+      }
+    },
+    "per_view_sha256": "bee20e81aa74f9bc907da9d0d00dd2e44912cdf359fe3fd9c842edc748004d49"
+  },
+  "Ring": {
+    "audit": {
+      "status": "PASS",
+      "category": "Ring",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 7.314049599983264,
+      "train_objects": 30,
+      "test_objects": 70,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 2360,
+      "vicad": {
+        "B1": {
+          "object_auroc": 84.6,
+          "view_auroc": 70.28488005050505,
+          "identity_sha256": "9adef1241867f6a49bcc01ba0beff59bd826875e9b7921b893a2a6c344697b68",
+          "patch_sha256": "0f079054f5a4d1430f7a38fc2ba4908f20371c3e47e073ad2d54ae57206b6779"
+        },
+        "B2": {
+          "object_auroc": 86.5,
+          "view_auroc": 71.58848096348096,
+          "identity_sha256": "3a2279b026745c139e763119b4bc61dc0ab19846f17b7d6b458296b305d4dc05",
+          "patch_sha256": "0d665cacf69b82bd5b270d714210e09569eb4cf0adb2aba5e38e1858b4978b63"
+        },
+        "B3": {
+          "object_auroc": 60.9,
+          "view_auroc": 62.547955516705514,
+          "identity_sha256": "c6dee7ed9e43340dca7e748c1277cc7f021e0d4c30319fa24df10f2461b7b134",
+          "patch_sha256": "7c12d6f23da4b87ae1ac008598410c9778379a03d257fef859e00b01a5d04c08"
+        },
+        "B4": {
+          "object_auroc": 90.3,
+          "view_auroc": 76.22802544677545,
+          "identity_sha256": "693b6d20010ea17bb05f7d3ac4eb63bd9c727d00fea941c619a6dd97c1b96edd",
+          "patch_sha256": "616c53f901c7bb5921a0da7e33eed7b7873c20ae7be448e4d4e164409edeeaaa"
+        },
+        "B6": {
+          "object_auroc": 90.1,
+          "view_auroc": 75.05341880341881,
+          "identity_sha256": "ff5448e1c9eab4c3560a33f443580b2d56fc96fcf2bfdceb41551fb72798e897",
+          "patch_sha256": "a41c844b6561d81896be459766d144d36fcbbe10560f2ff8de3fb82bb0645e14"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "PASS",
+          "checkpoint_sha256": "dd8164004ee5adf83a723969a1b87f3827e5cf2114e0ff22d5524aeb60feafc7",
+          "object_auroc": 95.8,
+          "view_auroc": 86.33692696192696,
+          "predictions_receipt_sha256": "377099677f632465b320e8c8988c017c82284c0aa034231fb3becf4578cdef5e"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "5ab36389530d76ef670808d6fdc55700f8f0106fd8e69ed8d4d32c695e9154c8",
+          "object_auroc": 70.2,
+          "view_auroc": 70.7525980963481,
+          "predictions_receipt_sha256": "9fff6a9b17bf3f276ef210169248fa30ee9f8e27c6ec9de1819a7b99604d726e"
+        }
+      }
+    },
+    "per_view_sha256": "eb87b0b5a902ee566469e62090df7b787f4265c6c15277f5b0232b32ef4c551d"
+  },
+  "Bird": {
+    "audit": {
+      "status": "PASS",
+      "category": "Bird",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 71.39992210001219,
+      "train_objects": 30,
+      "test_objects": 70,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 1980,
+      "vicad": {
+        "B1": {
+          "object_auroc": 84.0,
+          "view_auroc": 62.36960308614372,
+          "identity_sha256": "26094e65515d742abca0717d4d3490aacb3513642713f74529c8bd902de81830",
+          "patch_sha256": "4455f586645e0eb5ba435c47a272303436c07416260de9be8bc336d7a8887ae7"
+        },
+        "B2": {
+          "object_auroc": 73.3,
+          "view_auroc": 63.90600076085723,
+          "identity_sha256": "f71a931c2539e3fa91c9e144fe0e080e9e50fc4d43d976cda0171858e9fcb6a8",
+          "patch_sha256": "86744a6158cbad9c8f6609bbf6a5d8188261d50e84675e35d675f3e4ea0bf247"
+        },
+        "B3": {
+          "object_auroc": 53.5,
+          "view_auroc": 51.408587008029045,
+          "identity_sha256": "cfe116c0b022217c85afc9b3b70ba15cbb378779accac420eb46d55a4e19605f",
+          "patch_sha256": "2cd056a1f4df91eeaa9ce9954d8f0b1323aac2f915c69f6bff88565731c70de7"
+        },
+        "B4": {
+          "object_auroc": 69.7,
+          "view_auroc": 64.30511709859775,
+          "identity_sha256": "b2a31c1df15cbf52038e00035c9d289c87075253fea1c7058c32e962035117e4",
+          "patch_sha256": "4707cf38deab535ee24516fba8594c6be444dfd100d1b010ee9cde5521921952"
+        },
+        "B6": {
+          "object_auroc": 70.1,
+          "view_auroc": 63.94270878523136,
+          "identity_sha256": "0ae0739dcc47cc02083ad74f8485b979756dd7403d6cbc0222260098873ef059",
+          "patch_sha256": "066b084210c8a797fa27dd2db1813635ac6b99d7059cbc3eb35cccd6e40aabcc"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "PASS",
+          "checkpoint_sha256": "3c8f60b7abe5321c44d9a3b5a0c259647000d25b135596a21dc9dc5820b667da",
+          "object_auroc": 77.7,
+          "view_auroc": 75.5070713003317,
+          "predictions_receipt_sha256": "3f3986fc62791cc9ea6a3db9786483a1f17f6293070a62949f8ff1cd5aa603e5"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "fd8f0f69c06dd153d95a3be9a84f601c9667d3fc38cd36bb7ee6add2a7e7c013",
+          "object_auroc": 81.6,
+          "view_auroc": 73.3012527447591,
+          "predictions_receipt_sha256": "6f53ab79b218921d0b9fab74e5279ac4126b3bd66c571942538b9dba19175f4d"
+        }
+      }
+    },
+    "per_view_sha256": "e08236f534005da2c0ea4cd5f0b4de1e2de366b920b2c1867ac21bdbd5a8ed06"
+  },
+  "Motor": {
+    "audit": {
+      "status": "PASS",
+      "category": "Motor",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 100.09736029995838,
+      "train_objects": 30,
+      "test_objects": 70,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 1080,
+      "vicad": {
+        "B1": {
+          "object_auroc": 78.9,
+          "view_auroc": 67.69519203812727,
+          "identity_sha256": "51ee9f1deb7d9592a57c5d42e972e908132141960ebc6aad7db85a1a8a37e636",
+          "patch_sha256": "d044b3aad10dde617f75e1e34483a71743ce3fd1723df96ebd113b38e35a2a43"
+        },
+        "B2": {
+          "object_auroc": 68.7,
+          "view_auroc": 67.68993552004486,
+          "identity_sha256": "cab7a6e962e44fbf1aedc268264937d5fcbd8a0d97d90b34a1d46a0be2894df9",
+          "patch_sha256": "c04d759ed5e30700dd4ece1f3a1fd4cf90e701e60281a65205a57037195321d0"
+        },
+        "B3": {
+          "object_auroc": 59.4,
+          "view_auroc": 54.66603588449678,
+          "identity_sha256": "e6bbfd759b6882a2e11439b08bb948bed3a404600c026c34194eb3be7668dc7b",
+          "patch_sha256": "f968872d6abfe77f381d7710e9d334560df6be9abe7c478c5d7e23d274b65669"
+        },
+        "B4": {
+          "object_auroc": 82.6,
+          "view_auroc": 72.52710027100271,
+          "identity_sha256": "a6bab406390d4960abaa1a88079c021a66e852ab577e2ceef05bfd40b05ae38a",
+          "patch_sha256": "0ad75c94a7d495d2997c262e2172d797280d4c35cc59b1fc158f795b6bde809f"
+        },
+        "B6": {
+          "object_auroc": 90.1,
+          "view_auroc": 73.14678534716381,
+          "identity_sha256": "ef27f7146a20a1ef31350d3ed8f5350edf2d1b14194ebbdf455afbce0778bca1",
+          "patch_sha256": "782be733ecba0495a6bbca2151fc8ee91dcdae51af4b853ddb955cbfd13a053c"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "PASS",
+          "checkpoint_sha256": "5649b6fb8526dda9630cfd06eb086149a0f17dc9740bc47cdcbbcebae0643a45",
+          "object_auroc": 98.9,
+          "view_auroc": 92.66073264180918,
+          "predictions_receipt_sha256": "24c284801997c093c9f25bed2f58a12f40ac3aa787bf675cd56ed4020775e9be"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "4073555cd6ce730cd74d8b591f987c59f46e69ba4d81a89f519982466f973b4c",
+          "object_auroc": 89.2,
+          "view_auroc": 67.58538921596113,
+          "predictions_receipt_sha256": "09d9dd8f774e0c2cca3488ea830a7493617440071be4dec24b96d6de57633c05"
+        }
+      }
+    },
+    "per_view_sha256": "802b11874b33fe9fba7c0fb470bb3150430019572190c5ef0d52ffd30f40f845"
+  },
+  "Teapot": {
+    "audit": {
+      "status": "PASS",
+      "category": "Teapot",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 90.07490790000884,
+      "train_objects": 30,
+      "test_objects": 70,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 2690,
+      "vicad": {
+        "B1": {
+          "object_auroc": 96.2,
+          "view_auroc": 70.17644267009129,
+          "identity_sha256": "a4e70d3606aba75381a0faa8085cb960db1838bc664591131052e2a9293a4121",
+          "patch_sha256": "3e3b65286f9cd1ae0f15b6bae9bbb1e81c5e6935967935f964aa0a9a0a766b14"
+        },
+        "B2": {
+          "object_auroc": 96.5,
+          "view_auroc": 75.41947011362684,
+          "identity_sha256": "b91c736bfedacbabff69349df8e851eb6f36447dfb71c1ff2a8b57eb0c1fe178",
+          "patch_sha256": "504ad616da99e1165404f259c6b69671b22993d68ad80d3e6a36954764293e21"
+        },
+        "B3": {
+          "object_auroc": 62.9,
+          "view_auroc": 53.993690499455596,
+          "identity_sha256": "68ebcc89218320e0d1a9e74e2c8d5d0fe4449857795c90f824b55fc0eb1cefa0",
+          "patch_sha256": "05076f7b092e67597ce72e04fcb7c7f5a90bb8e46a681e540c303da2052edd92"
+        },
+        "B4": {
+          "object_auroc": 93.7,
+          "view_auroc": 78.60981601943102,
+          "identity_sha256": "58d0fb3fafac6f9f306cd86246a42f68bf4686c5bb437284d3f9855c3b77b156",
+          "patch_sha256": "991b4b712d3d7bce2da88da2ad2227991190800e8b9c1f672720bda0bde1fa49"
+        },
+        "B6": {
+          "object_auroc": 90.7,
+          "view_auroc": 78.48139255702282,
+          "identity_sha256": "8ec530b9cfcc7cf1d7f9a832bb6a055874829f58953ca103a5b40e225336125e",
+          "patch_sha256": "ed55022547653c89d243654112e11b09d4cbd5b16bb3f859f1b0739117077b00"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "PASS",
+          "checkpoint_sha256": "57470e808e8757c7c5ea476dddfaeff0a7c8358c03ec3cfb8ca7fa64964355b1",
+          "object_auroc": 100.0,
+          "view_auroc": 94.88190625087245,
+          "predictions_receipt_sha256": "1bb06065b0890a7d6119086b9d50a7274dbf511427fca07052a7041cbec4b22c"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "01f96fc7af57d4732d61d49bf097b941f4574dfc0400791006559eff1117f54b",
+          "object_auroc": 93.2,
+          "view_auroc": 86.96362265836567,
+          "predictions_receipt_sha256": "f1b81fceeebae774a843405aeb1501135c5da5edb22a00a6677a21845a0ffac8"
+        }
+      }
+    },
+    "per_view_sha256": "a3433e942e840aa0ba042570c7cff1491c2c41520ebea0021517d2f583d2914b"
+  },
+  "Tube": {
+    "audit": {
+      "status": "PASS",
+      "category": "Tube",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 57.05809040000895,
+      "train_objects": 30,
+      "test_objects": 70,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 960,
+      "vicad": {
+        "B1": {
+          "object_auroc": 88.5,
+          "view_auroc": 67.59455181842421,
+          "identity_sha256": "ae9d8a02e4f572774d006310233b5ba94f1903f1e2aa7c24a34d181e52206c7b",
+          "patch_sha256": "cff6ef26bcaeaf3ff58b727e31ede1a5c352eccbd0c95cf01aaf9ad3eaacc039"
+        },
+        "B2": {
+          "object_auroc": 85.4,
+          "view_auroc": 64.68325779020756,
+          "identity_sha256": "bb5d43869736a32f2cb519acc231fd596b844388b4799b35e48848e249d286fa",
+          "patch_sha256": "0dc6fb40226d792b5855c9981f9011479a7bd7aae88120aa4068c9acafda9266"
+        },
+        "B3": {
+          "object_auroc": 51.3,
+          "view_auroc": 50.7956137713511,
+          "identity_sha256": "a3edcdcbcdc1795c70141e13af9b36c339b5297ba58ad3a8d96b34befdb53449",
+          "patch_sha256": "9fbf27aa9a1e4cb92a6d7127cf79d2b6c5ca15a4f6a86abf2ed9b94c3c949311"
+        },
+        "B4": {
+          "object_auroc": 84.3,
+          "view_auroc": 63.633217796788045,
+          "identity_sha256": "78aaa5a476e75b5ada963a2dc85570ec03c38eefdc3c94aa0801633c1024cc46",
+          "patch_sha256": "ec47a3be0c3edd9b5e1081898c99493098876eaaf583545d68a89ad46015d6de"
+        },
+        "B6": {
+          "object_auroc": 83.6,
+          "view_auroc": 63.13911469885806,
+          "identity_sha256": "08689e7b40acfe1ed61fadc5d16ddac6316444c3cda5c8cd527405143878f27f",
+          "patch_sha256": "a6a6e6de4b00bb4fc2ec8b9571301e0f80911b9fdb93c62cf0226662f412264c"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "PASS",
+          "checkpoint_sha256": "9e9d471d629ea15041ccebd484a7a7606441b96d7c3ee85869584aaab73d2144",
+          "object_auroc": 98.3,
+          "view_auroc": 84.65387255430312,
+          "predictions_receipt_sha256": "8963224377c67dfe66c3adc54878eb8f5ac9ad5dccafde5a90fc602f7749e085"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "b35edc8232f39f33e2ee3a253e7a594f473f6cf2926b51c2bb591cad53b9a9e6",
+          "object_auroc": 81.4,
+          "view_auroc": 72.20088609533751,
+          "predictions_receipt_sha256": "e076fff985c17d73db12ca342db7c22b3d36b2f1ea70acf205dd8f82a9542e02"
+        }
+      }
+    },
+    "per_view_sha256": "8d5fb9414e0a21f7f9aac2ab1c0f5231038fe123576c6896257e6faf074a50cc"
+  },
+  "Dice": {
+    "audit": {
+      "status": "PASS",
+      "category": "Dice",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 55.290026500006206,
+      "train_objects": 29,
+      "test_objects": 70,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 340,
+      "vicad": {
+        "B1": {
+          "object_auroc": 99.2,
+          "view_auroc": 82.58313253012048,
+          "identity_sha256": "3afcc6d6ed31e476e40cceca623b01e9332e4fdc7c93df02cf0d955cb2c65dac",
+          "patch_sha256": "6fc33c208a6f57640cd59f87ac61ea81705caefc97abb97aa6fd035092530e0e"
+        },
+        "B2": {
+          "object_auroc": 99.5,
+          "view_auroc": 84.32997873848335,
+          "identity_sha256": "6ded4ef43fa18a60f86f5b5d0429e7316887e52c3bee17b0fc73281ac761e38c",
+          "patch_sha256": "d5241d1230dc8dafbd20957b3bbd6b89618867b61a06aed8f10b38270dae57e3"
+        },
+        "B3": {
+          "object_auroc": 61.7,
+          "view_auroc": 64.70361445783132,
+          "identity_sha256": "11a8fa7ad7b0e56072ac063b6dde25608111ccfa6fc218f032ec6c4f509b19d6",
+          "patch_sha256": "a0b0859d7aa76e39ac9d1ced3e1d5a1e2de5f18256ca40ff88eaecb1c264148e"
+        },
+        "B4": {
+          "object_auroc": 98.2,
+          "view_auroc": 83.8231041814316,
+          "identity_sha256": "0219dd60a2361c28deb86ec7a33ad0f6adcec46d49db398755f63736ffd31a7d",
+          "patch_sha256": "5c7482c9fc3c91e6da27c732365d4cd8a12bd910320514a8a99e7a3ae5737386"
+        },
+        "B6": {
+          "object_auroc": 98.3,
+          "view_auroc": 80.52048192771085,
+          "identity_sha256": "d6419e451cb1fabf3a176b77c0e8f25a7e94336485b73cdf1b4534205ed31b01",
+          "patch_sha256": "23a0511d0d2406bfa3d302bcbadf82961c6df329284db1b0922ecb097aa5c778"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "PASS",
+          "checkpoint_sha256": "fd9f57c778e97207669f7c5ecdf9d98f8a54c972d913c84a310ed161ae7c00d2",
+          "object_auroc": 96.4,
+          "view_auroc": 94.57689581856839,
+          "predictions_receipt_sha256": "94ca1e05cc746b71396c954bc9dd1bc4bc88a4f8112374e44cdd7d8c618bb751"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "67bcf4e93d6ebf0138a126f5eab545fd848ca30de429a3f624d506d6f23a9081",
+          "object_auroc": 92.8,
+          "view_auroc": 87.76583982990786,
+          "predictions_receipt_sha256": "8129e92eaa146f55fb3ae4119d264cffe36da8a80019735f1d8428344793c340"
+        }
+      }
+    },
+    "per_view_sha256": "baa96cc2276b968b7b3e56b29a22738d540dfe73d642617cac67da69b9212561"
+  },
+  "Holder": {
+    "audit": {
+      "status": "PASS",
+      "category": "Holder",
+      "protocol_sha256": "a7f86a5c2e0991e65d5dffa5928e6cffc658417b3fa52ccc5ebc0453f64a9e77",
+      "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+      "elapsed_seconds": 49.413913500029594,
+      "train_objects": 30,
+      "test_objects": 69,
+      "train_test_overlap": 0,
+      "visible_light_metadata_disagreements": 2650,
+      "vicad": {
+        "B1": {
+          "object_auroc": 98.06122448979592,
+          "view_auroc": 69.46520460671404,
+          "identity_sha256": "e41817c765fc022fe531f10195deb2c2077840d0e08fc3570c688f6f962ef502",
+          "patch_sha256": "1801c668eb2fbe84544dd99b4a962231d0a6722f89b97da985e436f273662514"
+        },
+        "B2": {
+          "object_auroc": 97.75510204081633,
+          "view_auroc": 72.66677897574124,
+          "identity_sha256": "bbe764a9787387fd35389bcb03af3cd6e6bc8a650c2181bc7deeed7b571d8264",
+          "patch_sha256": "6c402185e45400b0a14bd22d8d196e0964e94458d49b3d3aa719980b00ea71c3"
+        },
+        "B3": {
+          "object_auroc": 83.06122448979592,
+          "view_auroc": 54.41221514334722,
+          "identity_sha256": "5a370e77fb00465651b9e704b0f56c36ca3df2894d9bac13f5791a4681fe4d58",
+          "patch_sha256": "4c07250732ea2c6d9729033d0865d21e7e498d79e29b62bfe22d8d3f8611a75e"
+        },
+        "B4": {
+          "object_auroc": 97.65306122448979,
+          "view_auroc": 72.30994241607449,
+          "identity_sha256": "e4d11618c0d3d576ff8f40bf6fb408abe712647ab3ba00b1aa777a33b2037c27",
+          "patch_sha256": "22f685e4dd7299cdeb9d3af0e96842f81d0db52131273ed7cc1ac936e9458c79"
+        },
+        "B6": {
+          "object_auroc": 97.14285714285714,
+          "view_auroc": 70.62760352854693,
+          "identity_sha256": "558a36f65c17467dac179f1e8f5168c273d0ebba540df52a03dc47eeefa26357",
+          "patch_sha256": "86fc2fcded694de5c5db53ee65f5a1a54cfac0741055f59be55372b4ca48c2e6"
+        }
+      },
+      "official": {
+        "Dinomaly": {
+          "status": "PASS",
+          "checkpoint_sha256": "04106fbb741b87499d96753da64146b67530be23244f86e1044ded9b50b3c1e0",
+          "object_auroc": 100.0,
+          "view_auroc": 87.7266601323205,
+          "predictions_receipt_sha256": "b398220506c0b9dc043038bab120ff1a8d3f75469dd31752a8ab00ba676df773"
+        },
+        "INP-Former": {
+          "status": "PASS",
+          "checkpoint_sha256": "e74e0ab4648a7c5e4148ea8d83254a911fe0bb5e8669dbb1a6d32a916db31bf2",
+          "object_auroc": 100.0,
+          "view_auroc": 87.17915339377603,
+          "predictions_receipt_sha256": "3cfacb42fd1ece5f2cd2111dcff1650921b80f80c9653330c88b6e3ccc22e06c"
+        }
+      }
+    },
+    "per_view_sha256": "0135a34bdab186b687891f45a0ac90b6b1ac2e90bb20fd9e153c9ceef7b80629"
+  }
+}

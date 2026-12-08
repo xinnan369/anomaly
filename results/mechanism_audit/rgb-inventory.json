@@ -1,0 +1,175 @@
+{
+  "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+  "categories": {
+    "Car": {
+      "manifest_members": 12970,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    },
+    "Cube": {
+      "manifest_members": 13106,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    },
+    "Doll": {
+      "manifest_members": 13002,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    },
+    "Ring": {
+      "manifest_members": 13096,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    },
+    "Bird": {
+      "manifest_members": 12910,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    },
+    "Motor": {
+      "manifest_members": 13200,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    },
+    "Teapot": {
+      "manifest_members": 13014,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    },
+    "Tube": {
+      "manifest_members": 13010,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    },
+    "Dice": {
+      "manifest_members": 12778,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    },
+    "Holder": {
+      "manifest_members": 12834,
+      "missing_or_empty_count": 0,
+      "examples": [],
+      "official_fields": [
+        "cls_name",
+        "detectable",
+        "illumination",
+        "image_anomaly",
+        "img_path",
+        "mask_path",
+        "object_anomaly",
+        "object_name",
+        "seg_path",
+        "view"
+      ]
+    }
+  }
+}
