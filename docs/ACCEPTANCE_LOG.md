@@ -28,5 +28,8 @@
 | 2026-12-08 | TASK-005 文档收尾 | PR #6 保持开放。历史 CHANGES_REQUESTED 保留，正式 APPROVE 与合并待完成。Issue #8 等待前置结项。[历史变更请求](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6039208218) · [负责人结项协调](https://github.com/xinnan369/anomaly/pull/6#issuecomment-7437364424) | 研究验收通过（含例外），GitHub 流程待完成。 |
 | 2026-12-08 | TASK-006A 执行交付 | 依据 Issue #8 从 TASK-005 验收提交创建独立分支，完成可执行机制审计，记录子类别及 B4 等预算校准的证据缺口。[报告](../reports/TASK-006A-REPORT.md) | 待独立验收。 |
 
+| 2026-12-08 | TASK-006A 有限例外验收 | E1/E5 缺少可信子类映射，E6 部分完成。稀释事件在缺陷为 7/80，正常伪 ROI 为 14/80。研究验收以 COMMENT 记录。[验收](https://github.com/xinnan369/anomaly/pull/10#pullrequestreview-6239994473) | ACCEPTED_WITH_EXCEPTION |
+| 2026-12-08 | TASK-006B-LRI 正式交付 | 正常开发、合成干预、阶段门槛和全部对照已记录。[报告](../reports/TASK-006B-LRI-REPORT.md) | 待独立验收。 |
+
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

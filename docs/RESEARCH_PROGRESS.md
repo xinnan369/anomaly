@@ -9,6 +9,7 @@
 | TASK-003 VICAD-Syn 第一版 | ACCEPTED。四类原型及 Car 核心消融可核查，性能结论为真实负结果。 | [报告](../reports/TASK-003-REPORT.md) · [实验结果](../results/vicad_syn/README.md) |
 | TASK-004 方法改进与严格验证 | ACCEPTED_WITH_DOCUMENTED_HISTORICAL_EXCEPTION。历史审计保留，已有成果继续使用。 | [执行报告](../reports/TASK-004-REPORT.md) · [预登记](../instructions/TASK-004.md) |
 | TASK-005 完整基线和正式消融 | 十二组新增官方基线、100 条 seed 42 消融及 80 条新配对区间已完成。12/12 字节及身份核验通过。研究交付 ACCEPTED_WITH_EXCEPTION，独占时延未测。GitHub 正式审批和合并待完成。[有限例外验收](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6102320741) | [执行报告](../reports/TASK-005-REPORT.md) · [结果索引](../results/comprehensive_evaluation/README.md) |
-| TASK-006A 视角与光照机制审计 | 现有资产支持的分析已交付，待独立验收。E1/E5 受可信子类映射阻塞。 | [报告](../reports/TASK-006A-REPORT.md) |
+| TASK-006A 视角与光照机制审计 | 研究交付 ACCEPTED_WITH_EXCEPTION。E1/E5 受可信子类映射阻塞，E6 部分完成。 | [报告](../reports/TASK-006A-REPORT.md) |
+| TASK-006B-LRI 联合残差统计 | 正常开发与合成证伪交付，完整协方差未达到门槛，待独立验收。 | [报告](../reports/TASK-006B-LRI-REPORT.md) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。

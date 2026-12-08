@@ -1,0 +1,102 @@
+{
+  "block-4/scenarios.csv": {
+    "sha256": "c3bdd2abb16aa725ced2aadbebd63bccc925aeb2ffeeb8e9754ea8533dfc6fe7",
+    "bytes": 682780
+  },
+  "block-4/primary-methods.csv": {
+    "sha256": "1e4cc8d5824d61995009ae8ccfb236c0cdc1b7bcf55b82a6d55032f2a4bfea73",
+    "bytes": 1201
+  },
+  "block-4/main-effects.csv": {
+    "sha256": "58b3b37a6d40e38b762a87d231c5357c840caf4bc0f17d5725eb5e50f02c690d",
+    "bytes": 31914
+  },
+  "block-4/scenario-effects.csv": {
+    "sha256": "4c78358e5e786f0331f996b7202c3759bf25916a898916faf9901ae4c1057758",
+    "bytes": 127857
+  },
+  "block-4/normal-fpr.csv": {
+    "sha256": "e8c5e58852f859bcdb60ab4187ce7d54688025d13a3225277d3969a60b24c2dc",
+    "bytes": 5802
+  },
+  "block-4/spectra.json": {
+    "sha256": "4b104f4595cfcddc4535878d7088b0143d2aa440dcc73e8ee10aa6f792e3c8f5",
+    "bytes": 62332
+  },
+  "block-4/receipt.json": {
+    "sha256": "cb46d035ed2b494c6971544bbf5ac1aa11d1282de77d7d954bdcfa4e43b8696a",
+    "bytes": 7041
+  },
+  "block-8/scenarios.csv": {
+    "sha256": "33271c904173f52b689d647a770ab31b0b3c1b166d4bb7ce60525ac158968e55",
+    "bytes": 688664
+  },
+  "block-8/primary-methods.csv": {
+    "sha256": "fa6366dad0323fe077c52e217f2c181fba33a05e97c76f2ee0383591ad457764",
+    "bytes": 1176
+  },
+  "block-8/main-effects.csv": {
+    "sha256": "6f77213c6be0ea9bfa2e6023f2458c574d7b9d0d806b9b890367e323c9ea20a9",
+    "bytes": 33080
+  },
+  "block-8/scenario-effects.csv": {
+    "sha256": "35ceeac4c2fb5e0e041d73ce8ad62e03076915968e51bbd76ea75db9c2a310a5",
+    "bytes": 135167
+  },
+  "block-8/normal-fpr.csv": {
+    "sha256": "9a256fd76c52a639220a56c8a85309693ef499268f356f1c3b14906f403f7ea7",
+    "bytes": 5798
+  },
+  "block-8/spectra.json": {
+    "sha256": "3c475f425f4bbf1a5c5e5e727c890648ffec76c05b4560da02662ed328aa80e6",
+    "bytes": 62472
+  },
+  "block-8/receipt.json": {
+    "sha256": "80229a3b45be20a4fb4d48307dfc6d5e903d1db32de432d0604f183d43475876",
+    "bytes": 36547
+  },
+  "block-8/rgb.csv": {
+    "sha256": "2d5cbf76c3e1a7ab0a795adea1485c7bcc64554eac4e77d27b59923284708b09",
+    "bytes": 230548
+  },
+  "block-12/scenarios.csv": {
+    "sha256": "61441c63c345e662e610bcdc31334b0d05850b3bc957a22e89327f46acbfe859",
+    "bytes": 685280
+  },
+  "block-12/primary-methods.csv": {
+    "sha256": "85f6c3965d423075797b60340b3986b570e7028e9c5767536e3b39070a767743",
+    "bytes": 1153
+  },
+  "block-12/main-effects.csv": {
+    "sha256": "cd1699c3a192bb5dcea72b23ea3811a33bd65c5a92882eee826f26bb75ff700c",
+    "bytes": 33024
+  },
+  "block-12/scenario-effects.csv": {
+    "sha256": "5a38f6953bfeecdd677996196447191d4a152bc72e179299f75c255c96c56852",
+    "bytes": 132451
+  },
+  "block-12/normal-fpr.csv": {
+    "sha256": "f8f5329e86a98805cd6bd060fce18b96e79765d9e01867c92e52ef3ccc93717d",
+    "bytes": 5755
+  },
+  "block-12/spectra.json": {
+    "sha256": "83dbfec000557762e5f9f9f499a2c563a664b0dbb30237c410f936ab99f5f40d",
+    "bytes": 62515
+  },
+  "block-12/receipt.json": {
+    "sha256": "826ab0f4b0e826230e25324dd49a498c13b19c2032ccf28b54b23f39d8aa58f3",
+    "bytes": 7069
+  },
+  "smoke.json": {
+    "sha256": "4812b7eba703c77852f5b473d882135720dabaefd564514f253b725f2d218d02",
+    "bytes": 783
+  },
+  "main-effects.pdf": {
+    "sha256": "38fbb79e6e7341afe23d0a621c5c494503ac2d2f213c2ae4b0d1b5f64752e876",
+    "bytes": 20401
+  },
+  "tests.log": {
+    "sha256": "d5138f61a335ce09092e0a5f7d84b9b6ffba786c6bf2a7e1efb423c719adacf9",
+    "bytes": 337
+  }
+}
