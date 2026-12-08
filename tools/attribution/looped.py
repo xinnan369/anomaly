@@ -176,8 +176,14 @@ def smoke(model, args, config, manifest, device):
     g = next(g for g in cohort if g.view == "000")
     encoder = model.encoder
     images = torch.stack(list(Images(args.initial, g.paths))).to(device)
-    measured = torch.stack(
-        [feature(encoder, x) for x in states(encoder, images)], dim=1
+    hidden = states(encoder, images)
+    measured = torch.stack([feature(encoder, x) for x in hidden], dim=1)
+    patch_norms = measured.norm(dim=-1)
+    check(
+        all(bool(torch.isfinite(x).all()) for x in hidden)
+        and bool(torch.isfinite(patch_norms).all())
+        and float((patch_norms - 1).abs().max()) < 1e-6,
+        "hidden states or readout norms invalid",
     )
     official = model(images)
     differences = (measured - official).abs().amax(dim=(0, 2, 3)).tolist()
@@ -206,6 +212,10 @@ def smoke(model, args, config, manifest, device):
         "fp32_max_abs_B4_B8_B12": differences,
         "historical_fp16_max_abs": historical,
         "float16_rounding_max_abs": quantization,
+        "fp32_patch_norm_range": [float(patch_norms.min()), float(patch_norms.max())],
+        "mean_hidden_token_norm_B4_B8_B12": [
+            float(x.norm(dim=-1).mean()) for x in hidden
+        ],
         "historical_cache_sha256": record["sha256"],
         "object": g.identity,
         "input_sha256": [digest(args.initial / p) for p in g.paths],
