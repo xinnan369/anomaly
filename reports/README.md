@@ -9,7 +9,9 @@
 | TASK-003 | [执行报告](TASK-003-REPORT.md) · [结果与证据](../results/vicad_syn/README.md) | ACCEPTED。完整原型和真实负结果。 |
 | [TASK-004](../instructions/TASK-004.md) | [执行报告](TASK-004-REPORT.md) · [下载事实审计](TASK-004-DOWNLOAD-AUDIT.md) · [结果索引](../results/vicad_refinement/README.md) | ACCEPTED_WITH_DOCUMENTED_HISTORICAL_EXCEPTION |
 | [TASK-005](../instructions/TASK-005.md) | [执行报告](TASK-005-REPORT.md) · [结果索引](../results/comprehensive_evaluation/README.md) | 研究验收 ACCEPTED_WITH_EXCEPTION，独占时延未测。GitHub 正式审批和合并待完成。[有限例外验收](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6102320741) |
-| [TASK-006A](../instructions/TASK-006A.md) | [执行报告](TASK-006A-REPORT.md) · [结果索引](../results/mechanism_audit/README.md) | 待独立验收，E1/E5 受子类映射阻塞。 |
+| [TASK-006A](../instructions/TASK-006A.md) | [执行报告](TASK-006A-REPORT.md) · [结果索引](../results/mechanism_audit/README.md) | 研究交付 ACCEPTED_WITH_EXCEPTION，E1/E5 受子类映射阻塞，E6 部分完成。 |
+
+| [TASK-006B-LRI](../instructions/TASK-006B-LRI.md) | [执行报告](TASK-006B-LRI-REPORT.md) · [结果索引](../results/lri_mechanism/README.md) | 待独立验收。 |
 
 
 ## 初始化执行记录
