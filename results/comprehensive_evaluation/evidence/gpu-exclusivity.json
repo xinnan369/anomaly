@@ -1,0 +1,232 @@
+{
+  "windows_non_task_engine_samples": [
+    {
+      "timestamp": "2026-11-29T17:32:22.5894858+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 29028,
+      "utilization_pct": 1.837,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:22.5894858+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 40756,
+      "utilization_pct": 1.968,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:22.5894858+08:00",
+      "process_class": "Windows display compositor",
+      "process_id": 872,
+      "utilization_pct": 1.272,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:23.6712508+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 29028,
+      "utilization_pct": 1.821,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:23.6712508+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 40756,
+      "utilization_pct": 2.073,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:23.6712508+08:00",
+      "process_class": "Windows display compositor",
+      "process_id": 872,
+      "utilization_pct": 1.323,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:24.6882609+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 29028,
+      "utilization_pct": 1.847,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:24.6882609+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 40756,
+      "utilization_pct": 2.54,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:24.6882609+08:00",
+      "process_class": "Windows display compositor",
+      "process_id": 872,
+      "utilization_pct": 1.282,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:25.7033176+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 29028,
+      "utilization_pct": 1.84,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:25.7033176+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 40756,
+      "utilization_pct": 2.076,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:25.7033176+08:00",
+      "process_class": "Windows display compositor",
+      "process_id": 872,
+      "utilization_pct": 1.301,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:26.7180636+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 29028,
+      "utilization_pct": 1.838,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:26.7180636+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 40756,
+      "utilization_pct": 2.087,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:26.7180636+08:00",
+      "process_class": "Windows display compositor",
+      "process_id": 872,
+      "utilization_pct": 1.309,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:27.7353733+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 29028,
+      "utilization_pct": 1.833,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:27.7353733+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 40756,
+      "utilization_pct": 2.08,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:27.7353733+08:00",
+      "process_class": "Windows display compositor",
+      "process_id": 872,
+      "utilization_pct": 1.242,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:28.7532509+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 29028,
+      "utilization_pct": 1.84,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:28.7532509+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 40756,
+      "utilization_pct": 2.083,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:28.7532509+08:00",
+      "process_class": "Windows display compositor",
+      "process_id": 872,
+      "utilization_pct": 1.265,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:29.7638696+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 29028,
+      "utilization_pct": 1.951,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:29.7638696+08:00",
+      "process_class": "Other workstation process",
+      "process_id": 40756,
+      "utilization_pct": 2.032,
+      "engine": "3d"
+    },
+    {
+      "timestamp": "2026-11-29T17:32:29.7638696+08:00",
+      "process_class": "Windows display compositor",
+      "process_id": 872,
+      "utilization_pct": 1.24,
+      "engine": "3d"
+    }
+  ],
+  "status": "BLOCKED_BY_SHARED_WORKSTATION_GPU",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "nvidia_smi_samples": [
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 15
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 13
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 19
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 19
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 17
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 11
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 16
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 13
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 18
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 13
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 17
+    },
+    {
+      "memory_used_mib": 1764,
+      "utilization_pct": 12
+    }
+  ],
+  "memory_total_mib": 24576,
+  "ended_local": "2026-11-29T17:32:29.7738986+08:00",
+  "benchmark_load": "No TASK-005 profiling was started while the device was shared",
+  "started_local": "2026-11-29T17:32:14.5603749+08:00",
+  "thresholds": {
+    "minimum_listed_engine_utilization_pct": 0.5
+  },
+  "performed_latency_trials": 0
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "category": "Bird",
+  "seed": 42,
+  "feature_group_indices": [
+    0,
+    420,
+    839
+  ],
+  "prototype_source_checkpoint_sha256": "b1c07fd075a855d629ed2777d5048fedf2ded33c93590ffa02f5de2579533614",
+  "saved_b2_sha256": "86744a6158cbad9c8f6609bbf6a5d8188261d50e84675e35d675f3e4ea0bf247",
+  "predictor_instantiated": false,
+  "device": "CPU",
+  "values_checked": 7680,
+  "max_abs_difference": 2.384185791015625e-07,
+  "rtol": 3e-05,
+  "atol": 2e-06
+}

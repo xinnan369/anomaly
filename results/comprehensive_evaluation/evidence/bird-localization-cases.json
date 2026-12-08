@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "role": "Smallest change",
+      "instance_view": "damage_1_hole_2_scratch_1_048_270",
+      "equal_ap": 0.13062860226495923,
+      "stability_ap": 0.09891097367377569,
+      "delta_ap": -0.031717628591183544
+    },
+    {
+      "role": "Largest change",
+      "instance_view": "damage_1_hole_2_scratch_1_048_330",
+      "equal_ap": 0.1289766415213645,
+      "stability_ap": 0.17668752994092485,
+      "delta_ap": 0.04771088841956034
+    }
+  ],
+  "heatmap_scaling": "shared 99th percentile within each example; exploratory extremes"
+}
