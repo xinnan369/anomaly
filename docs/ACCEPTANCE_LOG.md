@@ -24,5 +24,7 @@
 | 2026-11-29 | TASK-005 结果补充 | 十二组官方基线及十类 seed 42 消融、物件级区间齐备。受控时延待测。历史中断与文件保留。[执行报告](../reports/TASK-005-REPORT.md) · [PR #6](https://github.com/xinnan369/anomaly/pull/6) | 实验齐备，整体验收待定 |
 
 | 2026-11-29 | TASK-005 最终验收申请 | 十二组官方原始及融合数组、检查点与配置核验通过，逐类别复核两模型的身份、标签与掩膜。已审计实际有效参数、优化器与存储成本。独占计时受共享 GPU 阻塞。[核验回执](../results/comprehensive_evaluation/evidence/official-verification.json) · [阻塞记录](../results/comprehensive_evaluation/evidence/gpu-exclusivity.json) · [PR #6](https://github.com/xinnan369/anomaly/pull/6) | 待最终独立验收，含已记录的独占时延阻塞。 |
+| 2026-11-29 | TASK-005 最终研究验收 | 冻结实验提交 `18deedcab43895bfedc6f865bd93ec7309a2231d` 的交付通过，接受独占 GPU 时延未测。由 PR 作者账号以 COMMENT 记录。[有限例外验收](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6102320741) | ACCEPTED_WITH_EXCEPTION |
+| 2026-12-08 | TASK-005 文档收尾 | PR #6 保持开放。历史 CHANGES_REQUESTED 保留，正式 APPROVE 与合并待完成。Issue #8 等待前置结项。[历史变更请求](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6039208218) · [负责人结项协调](https://github.com/xinnan369/anomaly/pull/6#issuecomment-7437364424) | 研究验收通过（含例外），GitHub 流程待完成。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

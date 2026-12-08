@@ -1,6 +1,6 @@
 # TASK-005 结果索引
 
-**十二组官方基线与正式 seed 42 消融已完成。** 十二组通过完整性回查，独占时延因 GPU 占用阻塞，等待最终独立验收。原始数据、检查点、特征缓存及数组保存在仓库外，原实验目录保持只读。
+**十二组官方基线与正式 seed 42 消融已完成。** 十二组通过完整性回查，研究交付获 ACCEPTED_WITH_EXCEPTION，独占 GPU 时延未测。PR #6 待正式审批及合并。[有限例外验收](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6102320741)。原始数据、检查点、特征缓存及数组保存在仓库外，原实验目录保持只读。
 
 - [执行报告与恢复入口](../../reports/TASK-005-REPORT.md) · [预登记协议](../../instructions/TASK-005.md)
 - [本地资产审计](evidence/resource-audit.json) · [既有证据与本轮自检](evidence/verification.md)

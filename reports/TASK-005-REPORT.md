@@ -1,6 +1,6 @@
 # TASK-005 · 完整基线对照与 seed 42 消融
 
-十二组新增官方基线均已完成训练和冻结评价。最后一组 Holder/INP-Former 于北京时间 2026-11-28 23:40:59 完成。十类 seed 42 正式消融及物件级区间齐备。十二组最终检查点、配置、所有原始与融合数组均通过完整性复核。已提交最终独立验收。独占时延存在已记录的工作站 GPU 占用阻塞。[结果索引](../results/comprehensive_evaluation/README.md) · [任务协议](../instructions/TASK-005.md) · [PR #6](https://github.com/xinnan369/anomaly/pull/6)
+十二组新增官方基线均已完成训练和冻结评价。最后一组 Holder/INP-Former 于北京时间 2026-11-28 23:40:59 完成。十类 seed 42 正式消融及物件级区间齐备。十二组最终检查点、配置、所有原始与融合数组均通过完整性复核。冻结实验提交 `18deedcab43895bfedc6f865bd93ec7309a2231d` 的研究交付已获 **ACCEPTED_WITH_EXCEPTION**，例外为独占 GPU 时延未测。最终验收由 PR 作者账号以 GitHub COMMENT 记录。PR #6 仍开放，正式 APPROVE 与合并待完成，历史变更请求仍在。[有限例外验收](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6102320741) · [历史变更请求](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6039208218)。[结果索引](../results/comprehensive_evaluation/README.md) · [任务协议](../instructions/TASK-005.md) · [PR #6](https://github.com/xinnan369/anomaly/pull/6)
 
 ## 训练与中断记录
 
@@ -78,3 +78,7 @@ python -B -m tools.comprehensive.parameter_audit \
   --weight /mnt/d/vicad-syn/task-002-stage2/inputs/weights/dinov2_vitb14_reg4_pretrain.pth \
   --output /mnt/e/date/task-005/final-20261129/parameter-audit-next.json
 ```
+
+## 2026-12-08 文档收尾自检
+
+相对冻结实验提交，差异限于八份状态文档。对其余 327 个 Git 路径逐一比较文件模式及 blob 对象 ID，均一致。按路径排序的清单 SHA-256 为 f182d64d217ab6d93ac916967edaa7e1881040a9bbce501114aa317dce6408a5。该清单含固定协议、正式指标、消融、区间、种子扩展索引和原始实验资产哈希回执。仓库外大文件沿用冻结回执，本次执行为文档核查。139 个文档相对链接与 Git 差异检查通过。新增实验资源下载 0 字节，新增训练 0 次。
