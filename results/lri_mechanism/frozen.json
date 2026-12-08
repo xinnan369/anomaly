@@ -1,0 +1,22 @@
+{
+  "parent": "13ebd24ad9ed658fe4ce9a4febacf2339c0500be",
+  "split_path": "results/mechanism_audit/frozen-splits.json",
+  "seed": 42007,
+  "primary_layer": 8,
+  "sensitivity_layers": [4, 12],
+  "shrinkage": [0.25, 0.5, 0.75],
+  "ridge_relative": 0.000001,
+  "variance_floor": 1e-12,
+  "mad_floor": 1e-8,
+  "views": ["000", "180"],
+  "count": [1, 2, 4, 10],
+  "strength": [0.5, 1.0],
+  "permutations": [[1,2,3,4,5,6,7,8,9,0],[3,4,5,6,7,8,9,0,1,2],[7,5,9,2,1,8,3,0,6,4]],
+  "bootstrap_draws": 10000,
+  "background_budget": 0.01,
+  "rgb_max_per_category": 2,
+  "rgb_scenarios": ["clean","one_weak","four_strong","all_strong","light_only"],
+  "main_ap_floor": 0.02,
+  "normal_fpr_max_increase": 0.05,
+  "ten_light_max_ap_drop": 0.02
+}
