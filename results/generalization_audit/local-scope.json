@@ -1,0 +1,279 @@
+{
+  "role": "local_scope_inventory",
+  "source_manifests": [
+    {
+      "name": "initial",
+      "sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43"
+    },
+    {
+      "name": "migrated_initial",
+      "sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43"
+    },
+    {
+      "name": "bird",
+      "sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43"
+    },
+    {
+      "name": "holdout",
+      "sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43"
+    }
+  ],
+  "sampled_migration_byte_matches": {
+    "Car": [
+      true,
+      true,
+      true
+    ],
+    "Cube": [
+      true,
+      true,
+      true
+    ],
+    "Doll": [
+      true,
+      true,
+      true
+    ],
+    "Ring": [
+      true,
+      true,
+      true
+    ]
+  },
+  "metadata_zip_members": [
+    {
+      "archive": "D:\\vicad-syn\\task-002-stage2\\cache\\jsons.zip",
+      "sha256": "bbeaa75c231c981e443c818859a701fcc0daf1769065abd91631f7e676725980",
+      "metadata_members": [
+        "meta_unsupervised.json"
+      ]
+    }
+  ],
+  "manifest_fields": [
+    "cls_name",
+    "detectable",
+    "illumination",
+    "image_anomaly",
+    "img_path",
+    "mask_path",
+    "object_anomaly",
+    "object_name",
+    "seg_path",
+    "view"
+  ],
+  "generator_sha256": "b89633c4137530360eef59c09703dbe539b7c7e1f99f526f366b09bc981947ab",
+  "local_subclass_mapping_status": "BLOCKED_TRUSTED_OBJECT_MAPPING_MISSING",
+  "classes_with_trusted_subclass_mapping": 0,
+  "checked_subclass_sources": [
+    "pinned manifest",
+    "pinned metadata generator and dataset docs",
+    "local manifest ZIP",
+    "prior 006A receipts"
+  ],
+  "independent_confirmation": "BLOCKED_INDEPENDENT_CONFIRMATION",
+  "known_project_samples": "TASK-004 rectification fit/probe are generated artifacts, not separate physical assets",
+  "excluded_project_data": "Other named crowd/UAV experiment roots were excluded by domain and separate project scope; contents not inspected",
+  "not_proven": "No external corpus with lawful access, documented physical identity, and historical non-use was verified",
+  "free_bytes": {
+    "C:": 321739231232,
+    "D:": 270276964352,
+    "E:": 362675175424
+  },
+  "train_test_identity_overlap": {
+    "full": 0,
+    "category_and_released_name": 0,
+    "bare_id_across_categories": 8,
+    "image_paths": 0
+  },
+  "local_adeval": {
+    "version": "1.1.0",
+    "source_sha256": {
+      "iterative.py": "5374cf03b63bb90d03b97424b6ab6bb8988ca9d3e1b37c10ca83eb758531f060",
+      "iterative_cuda.py": "f28bb1d579efa6c6cf6ca4ef71eb272b115fb130b122b5b594ff9c82c0f2e898",
+      "mem_effic.py": "4bd0db96f6feec1a5b166e0101e56c955e13aae08875dc3b352515bde82a5b0c",
+      "cuda_mem_effic.py": "e3856c8396b8db65856eef98a03eef484b1ad69ba5058b2fe3d78dd558b96c70"
+    }
+  },
+  "sample_dimensions_width_height": {
+    "Bird": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    },
+    "Car": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    },
+    "Cube": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    },
+    "Dice": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    },
+    "Doll": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    },
+    "Holder": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    },
+    "Motor": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    },
+    "Ring": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    },
+    "Teapot": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    },
+    "Tube": {
+      "normal_train_rgb": [
+        1024,
+        1024
+      ],
+      "normal_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomalous_test_rgb": [
+        1024,
+        1024
+      ],
+      "anomaly_mask": [
+        1024,
+        1024
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "inventory": {
+    "created": "2026-12-09T13:04:16.575201+00:00",
+    "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+    "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+    "views": [
+      "000",
+      "030",
+      "060",
+      "090",
+      "120",
+      "150",
+      "180",
+      "210",
+      "240",
+      "270",
+      "300",
+      "330"
+    ],
+    "lights": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "free_output_disk_bytes": 362648174592,
+    "category_receipts": {
+      "Bird": {
+        "Bird-files.json": "fda395717afb067c3dd7222fd596c33f9a8c0705ec703679f23af01369b654fe",
+        "Bird-identity.json": "05c82b993590a5c2edc44da64f0683ae431db15ddbf0214c984daf5e357d7dd8",
+        "Bird-summary.json": "969bb482031537ed0d3aed2494fd43029cd01c0336ce76f9353821cabb0bbfe1"
+      },
+      "Car": {
+        "Car-files.json": "9bce347ed8963b68ddcf25db850a06f28ce6ddebcecc958b73b667e7d713f666",
+        "Car-identity.json": "b420848282c80b66650eabec6ed2734870352fc8cf8de6eb6de0bfa4c231fe60",
+        "Car-summary.json": "ae0bda13d495e858a539d4b235efb893008f308ce5526c054b839575dd0ed9ba"
+      },
+      "Cube": {
+        "Cube-files.json": "02f45d7a7a4d2ca7d729782644536d7dcbcc12e615a2305d3bd2cb23c8322501",
+        "Cube-identity.json": "28c568548b9c091a5f024891a2c5c3c41362eb5cd29f99418a229045f0662b86",
+        "Cube-summary.json": "e77aa49c936124cc1beda0d2f034e3d061dc891caca20e1519ddc454b06c4cfc"
+      },
+      "Dice": {
+        "Dice-files.json": "9202c76cc3d1dbcd82bbf028e16ef7239ac234fa6b6b23535ac2e1184776b723",
+        "Dice-identity.json": "a9f16c6988786a431b9b607bb9f4cf174cc39f73072c97a8a40a0a4fea74464b",
+        "Dice-summary.json": "ecf15cbe1268d714ad6d3ce927e771027d2d56a47fcfd2eca9d772358798f888"
+      },
+      "Doll": {
+        "Doll-files.json": "6761eab9c09a753bd4bd0e954889faf341e503ae11f6b23d127cae1eb2bb377e",
+        "Doll-identity.json": "c5ed6cbcc69627f1aebb804d98dbc947282204c1095b12caaf6733740457f748",
+        "Doll-summary.json": "b4a2ab256b6ef29727a583f3dbf38ac8f2cc2446db6d7d755a540a0ac3d56c6c"
+      },
+      "Holder": {
+        "Holder-files.json": "99575039575449aa33ee94cb623ba61e1d1d271757d2ffca783be45bb72bd952",
+        "Holder-identity.json": "ab088547531f854fd6120c1d3ab3e2604d5d3e894cc6882b64e7b84f2aa73a7b",
+        "Holder-summary.json": "61e6f6583d5830cf512bdf8196b7d88d00343f01994e58e8f90dc64c749cc0be"
+      },
+      "Motor": {
+        "Motor-files.json": "54c85ec5a7b5e48196fcf353d37f97a55c4a07bbf017ec9ae345ce6378e7d009",
+        "Motor-identity.json": "19ddc2934db01b94cf86e75ee690dfe5cd909aa34b87dc1a60e11abb70069b6d",
+        "Motor-summary.json": "455a12718fccc95178c5a7ec4235ec4698aef5eda2ebb9989758156ccf85478a"
+      },
+      "Ring": {
+        "Ring-files.json": "c4dced514ef5659c4f47b7b17cd42429b96f1b7ff708986ef555f49eb4d410b1",
+        "Ring-identity.json": "b18082fa09702f8505b0661b8261b1c27b641b59e50afa2460e956b8576a8ab8",
+        "Ring-summary.json": "af32c93e2ccfbbd58edd1dd912e8eba57a7eb44aef1d9ac00a13cb0fb2496084"
+      },
+      "Teapot": {
+        "Teapot-files.json": "0eb8177abbe3ffac732af79bad3e7162917ba067a54e3397df33df8d0f32e8d9",
+        "Teapot-identity.json": "9a46c41edd32becb201e5427370ebec4b7bd46ccaa5ddf3067795b9331ba6fac",
+        "Teapot-summary.json": "23a8ab27668831aa7740c7514a50d45b5ea54fc89565538e4f028ed906fe54ba"
+      },
+      "Tube": {
+        "Tube-files.json": "f63e87108f24c935a2c5413bb3635dd5f48e1dfee57381bea9489c124338eb88",
+        "Tube-identity.json": "4ff47256c93c54229cea27d1ce2f2533b2f791eeeecf3d3ef99de066ce3b5609",
+        "Tube-summary.json": "9e139f885aa7138ea7c374492e0efc7c6c8c5be53472a85cfb9b27f617fb6e5c"
+      }
+    },
+    "experimental_download_bytes": 0,
+    "rgb_duplicate_index_sha256": "5c3ee0e7ab51932ad00a90f5750bc1a813247ece8f974c3ce4678325c920501f",
+    "rgb_sha_policy": "global file size + sample SHA-256; full SHA-256 for all candidates; non-RGB full SHA-256",
+    "scope_limit": "Byte equivalence only; recompressed or different captures may still share physical identity",
+    "training_runs": 0,
+    "model_forwards": 0,
+    "new_anomaly_scoring_runs": 0
+  },
+  "official_objects_by_role": {
+    "train_good": 299,
+    "test_ng": 499,
+    "test_good": 200
+  },
+  "normal_history": {
+    "calibration": 60,
+    "fit": 180,
+    "development": 59
+  },
+  "full_rgb_duplicate_groups": 0,
+  "duplicate_rgb_scope": {
+    "cross_category": 0,
+    "cross_object": 0,
+    "cross_train_test": 0
+  },
+  "independent_objects_verified": 0,
+  "independence": "BLOCKED_INDEPENDENT_CONFIRMATION",
+  "frozen_config_sha256": "99790bcb2ddc6a9dde960f2c99e33fd5a4ff691f817d666ed239ded8d8b20d76",
+  "P2_authorized": false,
+  "experimental_download_bytes": 0,
+  "training_runs": 0,
+  "model_forwards": 0,
+  "feature_extractions": 0,
+  "prototype_or_threshold_fits": 0,
+  "new_anomaly_scoring_runs": 0
+}

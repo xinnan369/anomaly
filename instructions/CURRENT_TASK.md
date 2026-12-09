@@ -18,4 +18,6 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-007A 获 ACCEPTED_WITH_CLARIFICATION。** 固定循环路径停止；完整 A4 为 20 次 block，非递归分支 16 次。[验收](https://github.com/xinnan369/anomaly/pull/14#pullrequestreview-6254050392)
 
-**TASK-007A2 已通过有限例外研究验收（ACCEPTED_WITH_EXCEPTION）。** P7 执行 STOP_PATH_P7。Top2 为开发性线索，P10 保留为普通路径对照。PR #16 保持开放草稿。当前无获授权的新任务，TASK-007B/C 未启动。[协议](TASK-007A2.md) · [报告](../reports/TASK-007A2-REPORT.md) · [结果索引](../results/path_fusion/README.md) · [独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288)
+**TASK-007A2 已通过有限例外研究验收（ACCEPTED_WITH_EXCEPTION）。** P7 执行 STOP_PATH_P7。Top2 为开发性线索，P10 保留为普通路径对照。PR #16 保持开放草稿。文档收尾已独立验收，TASK-007B/C 未启动。[A2 收尾验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6259879335)[协议](TASK-007A2.md) · [报告](../reports/TASK-007A2-REPORT.md) · [结果索引](../results/path_fusion/README.md) · [独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288)
+
+**TASK-007A3 P0/P1 已交付待审。独立确认资产为 BLOCKED_INDEPENDENT_CONFIRMATION，P2 待单独授权。** [授权](https://github.com/xinnan369/anomaly/issues/17) · [协议](TASK-007A3.md) · [预查报告](../reports/TASK-007A3-PRECHECK-REPORT.md)

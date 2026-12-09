@@ -2,7 +2,7 @@
 
 VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项目拟使用 M²AD 数据集，重点审计并研究 M²AD-Synergy 协议。Car、Cube、Doll、Ring 是第一阶段候选类别，类别名称、可用样本与数据设置以官方发布为准。
 
-基础模型候选为 DINOv2 ViT-B/14。光照条件化特征预测、双上下文预测稳定性、预测不确定性建模和可靠性加权异常融合均为**待验证的研究假设**。计划硬件为 NVIDIA RTX 3090 或 RTX 4090（均为 24 GB 显存），预计研究周期为 2～3 个月，投稿目标为 SCI 二区优先、三区备选。
+基础模型候选为 DINOv2 ViT-B/14。光照条件化特征预测、双上下文预测稳定性、预测不确定性建模和可靠性加权异常融合均为**待验证的研究假设**。计划硬件为 NVIDIA RTX 3090 或 RTX 4090（均为 24 GB 显存），预计研究周期为 2～3 个月。现行投稿目标为 Pattern Recognition（PR）或 IEEE Transactions on Industrial Informatics（TII），可投稿性仍取决于后续证据。
 
 ## 当前状态
 
@@ -20,6 +20,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 - **TASK-007A 已获研究验收。** 007A 获 ACCEPTED_WITH_CLARIFICATION，决策 STOP_FIXED_LOOP_DYNAMICS。完整 A4 为 20 次 block，单独 K2 和非递归联合各 16 次；旧全候选共享运行 28 次。 [报告](reports/TASK-007A-REPORT.md) · [结果与图表](results/looped_backbone/README.md)
 
 - **TASK-007A2 研究交付已通过有限例外验收（ACCEPTED_WITH_EXCEPTION）。** P7 的核心主张执行 STOP_PATH_P7。Top2 仅保留为稀疏灯位合成干预的开发性线索，P10 保留为普通路径对照。[执行报告](reports/TASK-007A2-REPORT.md) · [结果与图表](results/path_fusion/README.md) · [独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288)
+
+- **TASK-007A3 P0/P1 已交付待审。独立确认资产为 BLOCKED_INDEPENDENT_CONFIRMATION，P2 待单独授权。** [预查报告](reports/TASK-007A3-PRECHECK-REPORT.md) · [审计与冻结配置](results/generalization_audit/README.md)
 
 ## 项目文档
 

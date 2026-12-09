@@ -1,0 +1,222 @@
+{
+  "Bird": {
+    "raw_identities": 8400,
+    "raw_mask_mismatches": 0,
+    "fused_views": 840,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 455,
+    "predictions_receipt_sha256": "6f53ab79b218921d0b9fab74e5279ac4126b3bd66c571942538b9dba19175f4d",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "798f53670985dd0bf38f4a2566a00d140c85881f148bc437447124a95b09fa58",
+      "raw/obj_names.npy": "2771521a359c547ff7e98472d5b99ec6e856335905b1da04f3fa46826416287e",
+      "raw/object_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/view_list.npy": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62",
+      "raw/illumination_list.npy": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510",
+      "raw/image_anomalys.npy": "e6ef2e54cbc51dbbb5cdab93a3a6b51cf4db8fc0e32db844ff9848788b82c61f",
+      "raw/imgs_masks.npy": "a32f821dcafdd70da0cd685119bb3b5f30b376620e69bf3753fd287439583a28",
+      "fused/view_instance_cls_names.npy": "2ea257351dfb0be49d7e1d469765e27ef74cbe035705aea9316f08688e768ff2",
+      "fused/view_instance_names.npy": "889b7b0b37e51fdbd9f75a2552518d226f62c65af5982f2ef5429f0b4fcb66a7",
+      "fused/view_instance_anomalys.npy": "614c05f717764dd8df41263efe8e1b985d65110fa138ffddcd29462d6ca3006d",
+      "fused/view_instance_masks.npy": "0e186279ec8e878a4d6150ad97eaf5ffdeffc8e868d2c56c7fd1a25b90d02e26"
+    }
+  },
+  "Car": {
+    "raw_identities": 8400,
+    "raw_mask_mismatches": 0,
+    "fused_views": 840,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 485,
+    "predictions_receipt_sha256": "4090db3d82c16ac41cbe72f579e6372a35a04b0595551669553b4c1bc3539afd",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "6d8b820cc37332d0f383c6e07ca188258987c5aea89184b693bf25ec7b7c3a62",
+      "raw/obj_names.npy": "4932f57f2735568257119d464a25b737dc5c04b11d2e33bcf86e00d04b23a4ec",
+      "raw/object_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/view_list.npy": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62",
+      "raw/illumination_list.npy": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510",
+      "raw/image_anomalys.npy": "c7b93a4a1d8461f45526804de6c2af04b6f7fc8f8a7bea4f5d71a68a8e12eff8",
+      "raw/imgs_masks.npy": "f63e3e0e277b1bbb201074fd4d6452a171c7cf68ae5c08e7a4da0a0eb851d6f5",
+      "fused/view_instance_cls_names.npy": "ea0100deb579cc715c6f56deda4f30660a8fe7634eb10a11cebb33fbefe74bd5",
+      "fused/view_instance_names.npy": "54ede77f3acd4f849061dd988373ce6bbce8b0304d9f117b9da2148ba4e5b1cf",
+      "fused/view_instance_anomalys.npy": "5589fc45f3fc72509a36d054f9d76056d57ed5155428c0701d75faabb9c72460",
+      "fused/view_instance_masks.npy": "90e63865934e90fde8b7a1101d0b8922c54046e1a93ff8c58bc38c7820e55648"
+    }
+  },
+  "Cube": {
+    "raw_identities": 8400,
+    "raw_mask_mismatches": 0,
+    "fused_views": 840,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 553,
+    "predictions_receipt_sha256": "4031c2f1a64067e5dd3892e68b85cb8e15f4764f213f6d0d09b45c3d9b701632",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "d120f360252d67a8fe17138e34413299b0087810b831d14f16614eec26499020",
+      "raw/obj_names.npy": "7fb3d567c8bd2bc9406b4a503693d43a2d7e458555bec14e481da69f123f6e46",
+      "raw/object_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/view_list.npy": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62",
+      "raw/illumination_list.npy": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510",
+      "raw/image_anomalys.npy": "cea9365609b6be0bf387a12ac7f0ee1cae0d84b287965934184c7f55e3e90e8e",
+      "raw/imgs_masks.npy": "05d52feeeb517a1fafbe945235ebc3e15677fa14ee44cbff842e7b861bb79565",
+      "fused/view_instance_cls_names.npy": "952bd77223aa0690a92de6a78c47c8c9c2f8468cbf7ac1cce07236e683704d1b",
+      "fused/view_instance_names.npy": "92c8c19a0e2fadfa3dfc8eb0e94cf5d4220124eef4d56a931f22882b7aa0a335",
+      "fused/view_instance_anomalys.npy": "3d5def75f5d4eff88c33906adcf1043a86089c4917df62c354b0ea518e93332b",
+      "fused/view_instance_masks.npy": "ef1daffe0fcf150390af26cd8ec903a6b9665f9e8103663f00819779e71343c7"
+    }
+  },
+  "Dice": {
+    "raw_identities": 8400,
+    "raw_mask_mismatches": 0,
+    "fused_views": 840,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 449,
+    "predictions_receipt_sha256": "8129e92eaa146f55fb3ae4119d264cffe36da8a80019735f1d8428344793c340",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "84f4c8ae9381bd2bf33875c6067a93d2e2fefe4c5639250391a3fa7f67aebc06",
+      "raw/obj_names.npy": "e3dbc34713b5aa49ec649993f3c55d6ccc66e5fba8683ea284720e86a63aca41",
+      "raw/object_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/view_list.npy": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62",
+      "raw/illumination_list.npy": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510",
+      "raw/image_anomalys.npy": "4338cea908aeebd5608586d3b389c2306c4c3b9303b4eccb7722cf7b4a227ca7",
+      "raw/imgs_masks.npy": "b98986e54ed62c9687c2c994a84bb241958251ca3909c1c50718337280a9f48e",
+      "fused/view_instance_cls_names.npy": "39874f8967fba5cb5df308327e9ef73133974873b1ffa6029f5156f159ff8e17",
+      "fused/view_instance_names.npy": "02934dffe18eb8512efc94e0c81a0bb03fcbcb2854217245fc5dadabdaf1d24a",
+      "fused/view_instance_anomalys.npy": "e6d0451bfafc88ae2edb7a64240164bd1787df7761645127ba2d13bbc618881f",
+      "fused/view_instance_masks.npy": "5f253f7b6bb1304c0564dc0fb2e756558f88723c86c9b44bb6e508d7ac0ef59d"
+    }
+  },
+  "Doll": {
+    "raw_identities": 8400,
+    "raw_mask_mismatches": 0,
+    "fused_views": 840,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 501,
+    "predictions_receipt_sha256": "dad156e7b64bc753cfb7e8cd79ba2b048c6e78223eb3bb18f32adaa4c58cab4d",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "45b6f6314eebe4f8c0c6c0f7f45bdf676e5d0cef7d5285b43488f6fce9a981ce",
+      "raw/obj_names.npy": "539f2b8d5cb3a899c8ccb345c0556fbbe7b5f75c41730974f4d8bd2a168a0455",
+      "raw/object_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/view_list.npy": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62",
+      "raw/illumination_list.npy": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510",
+      "raw/image_anomalys.npy": "410dc104455420c38e0f7908d2c66593321e55807e6485eeace70073cf5d8568",
+      "raw/imgs_masks.npy": "9f45c9c53cccd193e08eb392744e77c236628f9694ef95379581d9078ccccb29",
+      "fused/view_instance_cls_names.npy": "49004c9d426f3c2865934be6c6a7ba7e2822d422792d44ef4c94094f8e199603",
+      "fused/view_instance_names.npy": "a34fb5052b494ea2d85a75d880aeb57135ec18d8f61aa08b702dab1a5dd8bec2",
+      "fused/view_instance_anomalys.npy": "a1845f19955888af24eb9014f592f4b5ee80b8217c0e2c32fe6caea728bacf67",
+      "fused/view_instance_masks.npy": "8cadf984a09502a53a2a927800294f558e61808b13143bd73865b182364d9dba"
+    }
+  },
+  "Holder": {
+    "raw_identities": 8280,
+    "raw_mask_mismatches": 0,
+    "fused_views": 828,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 477,
+    "predictions_receipt_sha256": "3cfacb42fd1ece5f2cd2111dcff1650921b80f80c9653330c88b6e3ccc22e06c",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "fb2df6326eebc822906912bccb3514a3f2aee8856e3cd049e93ffdbb0f8d4770",
+      "raw/obj_names.npy": "a7413df8096a0472c62da3d96fd68ec065a08560313d2a142510c41503d07e13",
+      "raw/object_anomalys.npy": "2590f1a38cd7f0779760536227b126ae008270ced2425f109b1aaba0a26d60a6",
+      "raw/view_list.npy": "e549fed823c69997d9d7c029c41b34d75352bc02a687e66c0339f1bc6403c29f",
+      "raw/illumination_list.npy": "9c518452f206e7bf179748331b8dbab6e3a5f450c817ee68b63e0bf276a50aa9",
+      "raw/image_anomalys.npy": "9e34521dcac96a0ab1380882c90f9898d8bec189ebc964e3237316e179c8c072",
+      "raw/imgs_masks.npy": "46e2ad96f990d5a4c610870d68bd2e563cf7c20be649d2adcfb1e4757e8d2648",
+      "fused/view_instance_cls_names.npy": "8b477869e1dc31c095893ee3d18521ffe25c43e7c6991eb21cbc2fc379c66406",
+      "fused/view_instance_names.npy": "57056ab64dabee9c65a6ed85c89399d9685f6c4734351ce01bad952673026d8c",
+      "fused/view_instance_anomalys.npy": "8c4563bbf03a7cc1799ae90192facb480653e06088f7600a7bc9517f1ea3cca8",
+      "fused/view_instance_masks.npy": "2ffa392a07f87f1a806d24e1e03ad0c03861d134405a850737247dce01a26cc3"
+    }
+  },
+  "Motor": {
+    "raw_identities": 8400,
+    "raw_mask_mismatches": 0,
+    "fused_views": 840,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 600,
+    "predictions_receipt_sha256": "09d9dd8f774e0c2cca3488ea830a7493617440071be4dec24b96d6de57633c05",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "1ab8256fdd9924bfc0bc268f3f7f2b79269195f433be55ac97be4c98360463b5",
+      "raw/obj_names.npy": "05a74fd392d4640f3d42dbc137b05583bdbce9b481d978e7657dee50fa49aeae",
+      "raw/object_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/view_list.npy": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62",
+      "raw/illumination_list.npy": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510",
+      "raw/image_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/imgs_masks.npy": "20fd6bd201d0381b5ef1cddc3b0a2cbfa8eb6321e62924b6562bf0eee8b6a84c",
+      "fused/view_instance_cls_names.npy": "0a2a90ddf0c9e863005a6f149a35eebf063136d377de27e0c41b1dc6656b75dc",
+      "fused/view_instance_names.npy": "ea036e2d18dd3eccee513ba315d822b42761fe167a1047369c02164b11b27dfc",
+      "fused/view_instance_anomalys.npy": "6258d9dd52a39685fe8947eef96de896182373bf9e8a09be25bf2d1af830fb7d",
+      "fused/view_instance_masks.npy": "aa00e197083e98cfe878bee7d4e9e0dbd528c84d1ccf70b8d51e63b6f6b538db"
+    }
+  },
+  "Ring": {
+    "raw_identities": 8400,
+    "raw_mask_mismatches": 0,
+    "fused_views": 840,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 548,
+    "predictions_receipt_sha256": "9fff6a9b17bf3f276ef210169248fa30ee9f8e27c6ec9de1819a7b99604d726e",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "b0ec415f860d846275aae61d23af372b264791a3acf257ac0c71cf3c8060c51f",
+      "raw/obj_names.npy": "0dc32f3bd54a9d4208a64b3ef2fedb731ec5e180ed18bc030f7b7ce5a4d7e238",
+      "raw/object_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/view_list.npy": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62",
+      "raw/illumination_list.npy": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510",
+      "raw/image_anomalys.npy": "7ac965f703c10cb71e63f32ea473546836f4c1f1d3168f1a7138c0606d721209",
+      "raw/imgs_masks.npy": "1eb430a7c85279c360b20349c8b22b9887a002b02cb9202b36e3265052972b4b",
+      "fused/view_instance_cls_names.npy": "5a4e4e2be9a3191881d8a3963edcd82e46498e6e9003dd600848a89555bbe6dc",
+      "fused/view_instance_names.npy": "ca9203043c078d625a93b72d039535af55a215f771ef9f6891320f6892c74018",
+      "fused/view_instance_anomalys.npy": "a5ffa3f78da88ded46e6c328edc1fc5e245ded7407d93f130995198345438d0c",
+      "fused/view_instance_masks.npy": "7fff625d7ad42487981cabf5a09d834d8bcaa7638b31ea0e7cfad9175be096de"
+    }
+  },
+  "Teapot": {
+    "raw_identities": 8400,
+    "raw_mask_mismatches": 0,
+    "fused_views": 840,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 507,
+    "predictions_receipt_sha256": "f1b81fceeebae774a843405aeb1501135c5da5edb22a00a6677a21845a0ffac8",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "8ed6502369f7e8061502e5e94008e9aba64d1fffce093db32fbf747166a066fb",
+      "raw/obj_names.npy": "06b2779f1afb5e31151fedddaa4c42b0a918f6bc111ce154762f14a7f00154f6",
+      "raw/object_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/view_list.npy": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62",
+      "raw/illumination_list.npy": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510",
+      "raw/image_anomalys.npy": "938c099b5825219214017ef2991766a299775ff2c69d50f7f69785e3392d8639",
+      "raw/imgs_masks.npy": "c08f00f25d9a12fda321a3a36897f4a4d7feba667446a5e1f493d928850fb008",
+      "fused/view_instance_cls_names.npy": "9699c17bcd87629116360e315e63f2e07b130a109af1112c53a282807e2081b7",
+      "fused/view_instance_names.npy": "74a9fdf744a21b178f753f82c9ed41a1404e96ffeec6fc8c9d3085f5fdeab614",
+      "fused/view_instance_anomalys.npy": "531452d9742fcfb101641e345103fbdfa57d1f9670f6a2d4497aca10dd7b936a",
+      "fused/view_instance_masks.npy": "b1066a61f71dca97f1fb98d8f7f4e15aedceba078d0d59d74b2feaa7787ce8a8"
+    }
+  },
+  "Tube": {
+    "raw_identities": 8400,
+    "raw_mask_mismatches": 0,
+    "fused_views": 840,
+    "fused_missing": 0,
+    "fused_unexpected": 0,
+    "mask_pngs_decoded": 505,
+    "predictions_receipt_sha256": "e076fff985c17d73db12ca342db7c22b3d36b2f1ea70acf205dd8f82a9542e02",
+    "checked_array_sha256": {
+      "raw/cls_names.npy": "e5c8ac1c5a7d0bf6f7034bd534b18755530c1587db80ef5c9df08de2f0ca3910",
+      "raw/obj_names.npy": "213a5767f1dacdae5c3e1e53a1fb14237d73ee7b545469d54d5fb18b597d2a29",
+      "raw/object_anomalys.npy": "a717086b1bb6b7e321d09749151713c0e14ade0c6dff385b4d3f93ac0ea77bc4",
+      "raw/view_list.npy": "d46b074878a6255c0cf65601d83159292f7721a0298114c5d7f5b98121d5dc62",
+      "raw/illumination_list.npy": "4691593e55c233a80155ec874a042f37ad1f14f8d070724a5566a91a9e2d1510",
+      "raw/image_anomalys.npy": "cc55b6d8b663eb4e9a057e8fea244459ca0c34f03195cf272a80f0ad7fab05f1",
+      "raw/imgs_masks.npy": "2df0c17cbb91bf56073a301ddc0bd76393cbf218f0c244ce6f378998b5efc2e0",
+      "fused/view_instance_cls_names.npy": "8ca9086e9a68641b8b1f3ab7a7319a82e64b5db2deacc1e0d820d77bf7015727",
+      "fused/view_instance_names.npy": "c2de3886a321dc995fb719fb7f632685232d742124f53299fbfb149082af2dcb",
+      "fused/view_instance_anomalys.npy": "885f2d07a5bc42e12f162347a304aa8f87a5c0cba411321d605f5fb9eb625e26",
+      "fused/view_instance_masks.npy": "a063b5180b49a4ddb3a642428a8d6ee93ac381bbd2fb0120df2f1110e2a65971"
+    }
+  }
+}

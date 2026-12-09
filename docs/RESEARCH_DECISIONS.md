@@ -125,3 +125,7 @@
 Top2 在 P3/P4/P5/P7 四条预登记路径均通过合成主定位和正常对照门槛，增益集中在稀疏灯位，P7 在固定强度十灯场景反而下降 0.47 个百分点。证据限于重复使用的 59 个正常开发物件及几何合成干预。保留为待验证聚合假设。后续若获授权，优先用独立物件、独立场景或真实异常标注复验，并预登记密集异常及正常局部亮度对照。[报告](../reports/TASK-007A2-REPORT.md)
 
 P10 的 B12、B4 和普通长层间方向联合保留为优先普通路径对照。新视角合成主场景的 mean/top2/max AP 为 64.85%/91.39%/97.99%，P7 为 64.45%/90.10%/95.44%。P10 单帧 12 次 block，P7 为 16 次。现有结果为已见开发物件上的描述性点估计，P10 对 P7 未预登记配对区间。[交叉结果](../results/path_fusion/README.md)
+
+## 2026-12-09 · TASK-007A3 独立证据要求
+
+先完成已知资产的物件身份及历史使用核验。现有 299 个正常训练物件均已有用途，699 个官方测试物件均已见，独立确认记 BLOCKED_INDEPENDENT_CONFIRMATION。P10/Top2、P10/Mean 与 P4/Top2 冻结为提出的比较，来自同一固定发布的可能复评只属于探索性。STOP_FULL_COVARIANCE、STOP_FIXED_LOOP_DYNAMICS、STOP_PATH_P7 维持。P2 必须另行授权。[A2 收尾验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6259879335) · [冻结协议](../instructions/TASK-007A3.md)

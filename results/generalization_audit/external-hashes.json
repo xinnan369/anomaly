@@ -1,0 +1,198 @@
+{
+  "inventory-indexed/Bird-identity.json": {
+    "sha256": "05c82b993590a5c2edc44da64f0683ae431db15ddbf0214c984daf5e357d7dd8",
+    "bytes": 15331
+  },
+  "inventory-indexed/Car-identity.json": {
+    "sha256": "b420848282c80b66650eabec6ed2734870352fc8cf8de6eb6de0bfa4c231fe60",
+    "bytes": 15331
+  },
+  "inventory-indexed/Cube-identity.json": {
+    "sha256": "28c568548b9c091a5f024891a2c5c3c41362eb5cd29f99418a229045f0662b86",
+    "bytes": 15331
+  },
+  "inventory-indexed/Dice-identity.json": {
+    "sha256": "a9f16c6988786a431b9b607bb9f4cf174cc39f73072c97a8a40a0a4fea74464b",
+    "bytes": 15184
+  },
+  "inventory-indexed/Doll-identity.json": {
+    "sha256": "c5ed6cbcc69627f1aebb804d98dbc947282204c1095b12caaf6733740457f748",
+    "bytes": 15359
+  },
+  "inventory-indexed/Holder-identity.json": {
+    "sha256": "ab088547531f854fd6120c1d3ab3e2604d5d3e894cc6882b64e7b84f2aa73a7b",
+    "bytes": 15174
+  },
+  "inventory-indexed/Motor-identity.json": {
+    "sha256": "19ddc2934db01b94cf86e75ee690dfe5cd909aa34b87dc1a60e11abb70069b6d",
+    "bytes": 15284
+  },
+  "inventory-indexed/Ring-identity.json": {
+    "sha256": "b18082fa09702f8505b0661b8261b1c27b641b59e50afa2460e956b8576a8ab8",
+    "bytes": 15269
+  },
+  "inventory-indexed/Teapot-identity.json": {
+    "sha256": "9a46c41edd32becb201e5427370ebec4b7bd46ccaa5ddf3067795b9331ba6fac",
+    "bytes": 15239
+  },
+  "inventory-indexed/Tube-identity.json": {
+    "sha256": "4ff47256c93c54229cea27d1ce2f2533b2f791eeeecf3d3ef99de066ce3b5609",
+    "bytes": 15331
+  },
+  "inventory-indexed/Bird-summary.json": {
+    "sha256": "969bb482031537ed0d3aed2494fd43029cd01c0336ce76f9353821cabb0bbfe1",
+    "bytes": 27137
+  },
+  "inventory-indexed/Bird-files.json": {
+    "sha256": "fda395717afb067c3dd7222fd596c33f9a8c0705ec703679f23af01369b654fe",
+    "bytes": 1920789
+  },
+  "inventory-indexed/Car-summary.json": {
+    "sha256": "ae0bda13d495e858a539d4b235efb893008f308ce5526c054b839575dd0ed9ba",
+    "bytes": 27161
+  },
+  "inventory-indexed/Car-files.json": {
+    "sha256": "9bce347ed8963b68ddcf25db850a06f28ce6ddebcecc958b73b667e7d713f666",
+    "bytes": 1916836
+  },
+  "inventory-indexed/Cube-summary.json": {
+    "sha256": "e77aa49c936124cc1beda0d2f034e3d061dc891caca20e1519ddc454b06c4cfc",
+    "bytes": 27198
+  },
+  "inventory-indexed/Cube-files.json": {
+    "sha256": "02f45d7a7a4d2ca7d729782644536d7dcbcc12e615a2305d3bd2cb23c8322501",
+    "bytes": 1949652
+  },
+  "inventory-indexed/Dice-summary.json": {
+    "sha256": "ecf15cbe1268d714ad6d3ce927e771027d2d56a47fcfd2eca9d772358798f888",
+    "bytes": 26876
+  },
+  "inventory-indexed/Dice-files.json": {
+    "sha256": "9202c76cc3d1dbcd82bbf028e16ef7239ac234fa6b6b23535ac2e1184776b723",
+    "bytes": 1901900
+  },
+  "inventory-indexed/Doll-summary.json": {
+    "sha256": "b4a2ab256b6ef29727a583f3dbf38ac8f2cc2446db6d7d755a540a0ac3d56c6c",
+    "bytes": 27165
+  },
+  "inventory-indexed/Doll-files.json": {
+    "sha256": "6761eab9c09a753bd4bd0e954889faf341e503ae11f6b23d127cae1eb2bb377e",
+    "bytes": 1938158
+  },
+  "inventory-indexed/Holder-summary.json": {
+    "sha256": "61e6f6583d5830cf512bdf8196b7d88d00343f01994e58e8f90dc64c749cc0be",
+    "bytes": 26874
+  },
+  "inventory-indexed/Holder-files.json": {
+    "sha256": "99575039575449aa33ee94cb623ba61e1d1d271757d2ffca783be45bb72bd952",
+    "bytes": 1934286
+  },
+  "inventory-indexed/Motor-summary.json": {
+    "sha256": "455a12718fccc95178c5a7ec4235ec4698aef5eda2ebb9989758156ccf85478a",
+    "bytes": 27210
+  },
+  "inventory-indexed/Motor-files.json": {
+    "sha256": "54c85ec5a7b5e48196fcf353d37f97a55c4a07bbf017ec9ae345ce6378e7d009",
+    "bytes": 1968875
+  },
+  "inventory-indexed/Ring-summary.json": {
+    "sha256": "af32c93e2ccfbbd58edd1dd912e8eba57a7eb44aef1d9ac00a13cb0fb2496084",
+    "bytes": 27198
+  },
+  "inventory-indexed/Ring-files.json": {
+    "sha256": "c4dced514ef5659c4f47b7b17cd42429b96f1b7ff708986ef555f49eb4d410b1",
+    "bytes": 1939205
+  },
+  "inventory-indexed/Teapot-summary.json": {
+    "sha256": "23a8ab27668831aa7740c7514a50d45b5ea54fc89565538e4f028ed906fe54ba",
+    "bytes": 27163
+  },
+  "inventory-indexed/Teapot-files.json": {
+    "sha256": "0eb8177abbe3ffac732af79bad3e7162917ba067a54e3397df33df8d0f32e8d9",
+    "bytes": 1949018
+  },
+  "inventory-indexed/Tube-summary.json": {
+    "sha256": "9e139f885aa7138ea7c374492e0efc7c6c8c5be53472a85cfb9b27f617fb6e5c",
+    "bytes": 27158
+  },
+  "inventory-indexed/Tube-files.json": {
+    "sha256": "f63e87108f24c935a2c5413bb3635dd5f48e1dfee57381bea9489c124338eb88",
+    "bytes": 1935602
+  },
+  "inventory-indexed/duplicate-rgb.json": {
+    "sha256": "5c3ee0e7ab51932ad00a90f5750bc1a813247ece8f974c3ce4678325c920501f",
+    "bytes": 817
+  },
+  "inventory-indexed/receipt.json": {
+    "sha256": "a5a2ece8f25b9cd670dc95572ba1ae556d844f8bc6e8bbd168f9bbe1cd1b265a",
+    "bytes": 4030
+  },
+  "masks/Bird.json": {
+    "sha256": "1b815378ab4662e965a183818360cce3726429aa265ae8dcb251600318d55a7e",
+    "bytes": 1384
+  },
+  "masks/Car.json": {
+    "sha256": "be9ff02547f0a6c0d2ba56b440030a8c1669da45a304c5d516875bd2483450ef",
+    "bytes": 1384
+  },
+  "masks/Cube.json": {
+    "sha256": "4e5aa70ba7616694c2239766b17266c2cfeddfad358598b2a6f11e2ab3e73e31",
+    "bytes": 1384
+  },
+  "masks/Dice.json": {
+    "sha256": "f5c97563f3f178a3bd92421ec6dcdbce22452d6377091a22f5d1e8c3dc1e7e44",
+    "bytes": 1384
+  },
+  "masks/Doll.json": {
+    "sha256": "1e45ef86b96905a4203775bbff64507757d813d55b68a1f099148de1a6cb43cc",
+    "bytes": 1384
+  },
+  "masks/Holder.json": {
+    "sha256": "6309a75eb14185ff78fdbaf5fca4363848121c48fb29ef882fdffd70d7512dfc",
+    "bytes": 1384
+  },
+  "masks/Motor.json": {
+    "sha256": "98f9f2fb867a80d657dfcf94065ce5aedad141d54dccb148f03994ed55e4258e",
+    "bytes": 1384
+  },
+  "masks/Ring.json": {
+    "sha256": "18d423b8c0f558a294d9b9ec287fd690f5295b0b90801a78b185cdd70bbc685d",
+    "bytes": 1384
+  },
+  "masks/Teapot.json": {
+    "sha256": "85359eca54dedde1deace3d96f93ecae7f72348ca2e9b67365f4e109e32bb977",
+    "bytes": 1384
+  },
+  "masks/Tube.json": {
+    "sha256": "89c304ef8e9ca6d680b36b9478955b67935420253deb7b5b378a18b29d966d3c",
+    "bytes": 1384
+  },
+  "history-reviewed/history.csv": {
+    "sha256": "0d51f6b33085e005923e199dbb98433ffee5c176cafa6511b4bdd230d4833d46",
+    "bytes": 286281
+  },
+  "history-reviewed/history-receipt.json": {
+    "sha256": "2158069ae51646ba4218f3f6097dc34af40aa55e2a8fdce61b347b6b5a85b694",
+    "bytes": 29351
+  },
+  "scope.json": {
+    "sha256": "ba3ecbb223a0fe04bc8e98937a3cb2ccefb7e5a1b88cd278cedf87633b98f1d8",
+    "bytes": 5584
+  },
+  "inventory/Bird-files.json": {
+    "sha256": "4f117f4cd5a4674c383870964d41286f0aed98678272958d03ea6948bdc3f02d",
+    "bytes": 1651499
+  },
+  "inventory.log": {
+    "sha256": "938422b81af2a824bfa4a7cbc0730698571ab75e91601a875b917fd58a2b30ee",
+    "bytes": 16
+  },
+  "inventory-indexed.log": {
+    "sha256": "8e7bc83e5c22ef47948c32db4ddeef3b28e7a875b0fb51f8ca3e6de5018eb19d",
+    "bytes": 404
+  },
+  "masks.log": {
+    "sha256": "efc340f0dcd1de6e0ab4f4f474fd9b10b103ddcd8a6745a499742ead5e716623",
+    "bytes": 1204
+  }
+}
