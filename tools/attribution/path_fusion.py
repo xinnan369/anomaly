@@ -97,10 +97,9 @@ def fit_reference(items, names):
     peaks = torch.stack(maxima).cpu().numpy().astype(np.float64)
     loc = np.median(peaks, axis=0)
     scale = np.median(np.abs(peaks - loc), axis=0).clip(1e-8)
-    stats = torch.as_tensor(
-        np.stack([loc, scale]), dtype=torch.float32, device=total.device
+    return reference(total / len(items), names), dict(
+        zip(names, zip(loc, scale), strict=True)
     )
-    return reference(total / len(items), names), stats[:, :, None, None]
 
 
 def fuse(values):
@@ -111,16 +110,29 @@ def fuse(values):
 
 
 def score(x, ref, stats, names, methods):
-    channels = ((x.float() - ref).square().sum(-1) - stats[0]) / stats[1]
-    by_name = dict(zip(names, channels, strict=True))
-    lights = torch.stack(
-        [sum(by_name[k] for k in keys) / len(keys) for keys in methods.values()]
+    raw = (x.float() - ref).square().sum(-1)
+    by_name = {
+        name: (value - loc) / spread
+        for name, value in zip(names, raw, strict=True)
+        for loc, spread in (stats[name],)
+    }
+    lights = {
+        method: sum(by_name[k] for k in keys) / len(keys)
+        for method, keys in methods.items()
+    }
+    check(
+        bool(torch.isfinite(torch.stack(tuple(lights.values()))).all()),
+        "nonfinite scores",
     )
-    check(bool(torch.isfinite(lights).all()), "nonfinite scores")
-    merged = fuse(lights).cpu().numpy().reshape(-1, 256)
+    values = (
+        torch.stack([fuse(scores) for scores in lights.values()])
+        .cpu()
+        .numpy()
+        .reshape(-1, 256)
+    )
     keys = [method + "/" + agg for method in methods for agg in AGGS]
-    return dict(zip(keys, merged, strict=True)), dict(
-        zip(methods, lights.cpu().numpy(), strict=True)
+    return dict(zip(keys, values, strict=True)), dict(
+        zip(methods, torch.stack(tuple(lights.values())).cpu().numpy(), strict=True)
     )
 
 
@@ -188,7 +200,7 @@ def deployment(encoder, images, ref, stats, names, config):
             count.clear()
             x = packet(encoder, images, subs, config["alpha"])
             methods = config["methods"] if name == "shared" else {name: channels}
-            score(x, ref[ids], stats[:, ids], subs, methods)
+            score(x, ref[ids], stats, subs, methods)
             elapsed = perf_counter() - start
             expected = 24 if name == "shared" else config["blocks"][name]
             check(
@@ -442,6 +454,10 @@ def main():
             required=key in ("manifest", "output"),
         )
     parser.add_argument("--freeze", action="store_true")
+    parser.add_argument(
+        "--replay-first",
+        help="Recheck one legacy category first; still require all categories before new metrics",
+    )
     args = parser.parse_args()
     enable_offline()
     check(digest(args.manifest) == MANIFEST, "dataset manifest differs")
@@ -493,7 +509,12 @@ def main():
             ),
             (False, cases, config["new_scenarios"]),
         ):
-            for category, registered in ledger.items():
+            order = list(ledger)
+            if old and args.replay_first:
+                order.remove(args.replay_first)
+                order.insert(0, args.replay_first)
+            for category in order:
+                registered = ledger[category]
                 category_run(
                     args,
                     manifest,

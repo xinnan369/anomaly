@@ -45,9 +45,7 @@ class PathFusionTest(unittest.TestCase):
         config = read_json(CONFIG)
         names = list(dict.fromkeys(k for m in config["methods"].values() for k in m))
         reference = torch.zeros(len(names), 10, 256, 768)
-        stats = torch.stack(
-            (torch.zeros(len(names), 1, 1), torch.ones(len(names), 1, 1))
-        )
+        stats = dict.fromkeys(names, (0.0, 1.0))
         with torch.inference_mode():
             rows = deployment(
                 encoder, torch.ones(10, 261, 768), reference, stats, names, config
