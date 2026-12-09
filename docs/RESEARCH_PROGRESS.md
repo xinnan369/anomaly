@@ -11,7 +11,7 @@
 | TASK-005 完整基线和正式消融 | 十二组新增官方基线、100 条 seed 42 消融及 80 条新配对区间已完成。12/12 字节及身份核验通过。研究交付 ACCEPTED_WITH_EXCEPTION，独占时延未测。GitHub 正式审批和合并待完成。[有限例外验收](https://github.com/xinnan369/anomaly/pull/6#pullrequestreview-6102320741) | [执行报告](../reports/TASK-005-REPORT.md) · [结果索引](../results/comprehensive_evaluation/README.md) |
 | TASK-006A 视角与光照机制审计 | 研究交付 ACCEPTED_WITH_EXCEPTION。E1/E5 受可信子类映射阻塞，E6 部分完成。 | [报告](../reports/TASK-006A-REPORT.md) |
 | TASK-006B-LRI 联合残差统计 | 研究交付 ACCEPTED，完整协方差未达到门槛。 | [报告](../reports/TASK-006B-LRI-REPORT.md) |
-| TASK-007A 冻结循环主干证伪 | 十类两视角完成，待独立验收。固定循环路径未达到预登记研发门槛，停止将当前轨迹作为核心创新。 | [报告](../reports/TASK-007A-REPORT.md) · [门槛与回执](../results/looped_backbone/receipt.json) |
-
+| TASK-007A 冻结循环主干证伪 | 007A 获 ACCEPTED_WITH_CLARIFICATION，决策 STOP_FIXED_LOOP_DYNAMICS。完整 A4 为 20 次 block，单独 K2 和非递归联合各 16 次；旧全候选共享运行 28 次。 | [报告](../reports/TASK-007A-REPORT.md) · [门槛与回执](../results/looped_backbone/receipt.json) |
+| TASK-007A2 表征路径与灯证据解耦 | 十类旧视角回归和新视角开发验证已完成，研究交付 ACCEPTED_WITH_EXCEPTION。P7 执行 STOP_PATH_P7。Top2 为开发性线索，P10 为普通路径对照。[独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288) | [报告](../reports/TASK-007A2-REPORT.md) · [结果](../results/path_fusion/README.md) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。

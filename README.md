@@ -17,7 +17,9 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 - **TASK-006B-LRI 正常开发与合成证伪已交付。** 完整协方差未达到预登记收益门槛。[报告](reports/TASK-006B-LRI-REPORT.md) · [结果索引](results/lri_mechanism/README.md)
 
-- **TASK-007A 冻结循环证伪已完成，待独立验收。** 固定循环路径未达到预登记研发门槛，停止将当前轨迹作为核心创新。 [报告](reports/TASK-007A-REPORT.md) · [结果与图表](results/looped_backbone/README.md)
+- **TASK-007A 已获研究验收。** 007A 获 ACCEPTED_WITH_CLARIFICATION，决策 STOP_FIXED_LOOP_DYNAMICS。完整 A4 为 20 次 block，单独 K2 和非递归联合各 16 次；旧全候选共享运行 28 次。 [报告](reports/TASK-007A-REPORT.md) · [结果与图表](results/looped_backbone/README.md)
+
+- **TASK-007A2 研究交付已通过有限例外验收（ACCEPTED_WITH_EXCEPTION）。** P7 的核心主张执行 STOP_PATH_P7。Top2 仅保留为稀疏灯位合成干预的开发性线索，P10 保留为普通路径对照。[执行报告](reports/TASK-007A2-REPORT.md) · [结果与图表](results/path_fusion/README.md) · [独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288)
 
 ## 项目文档
 
