@@ -12,7 +12,7 @@
 | [TASK-006A](../instructions/TASK-006A.md) | [执行报告](TASK-006A-REPORT.md) · [结果索引](../results/mechanism_audit/README.md) | 研究交付 ACCEPTED_WITH_EXCEPTION，E1/E5 受子类映射阻塞，E6 部分完成。 |
 | [TASK-006B-LRI](../instructions/TASK-006B-LRI.md) | [执行报告](TASK-006B-LRI-REPORT.md) · [结果索引](../results/lri_mechanism/README.md) | 研究交付 ACCEPTED，STOP_FULL_COVARIANCE。 |
 | [TASK-007A](../instructions/TASK-007A.md) | [执行报告](TASK-007A-REPORT.md) · [结果与图表](../results/looped_backbone/README.md) | 研究验收 ACCEPTED_WITH_CLARIFICATION，STOP_FIXED_LOOP_DYNAMICS。 |
-| [TASK-007A2](../instructions/TASK-007A2.md) | [执行报告](TASK-007A2-REPORT.md) · [结果索引](../results/path_fusion/README.md) | 十类交叉验证完成，待独立验收。 |
+| [TASK-007A2](../instructions/TASK-007A2.md) | [执行报告](TASK-007A2-REPORT.md) · [结果索引](../results/path_fusion/README.md) | ACCEPTED_WITH_EXCEPTION。停止 P7 核心主张，保留 Top2 开发性线索。[独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288) |
 
 ## 初始化执行记录
 

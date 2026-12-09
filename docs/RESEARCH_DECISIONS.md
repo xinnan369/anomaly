@@ -120,4 +120,8 @@
 
 007A 获 ACCEPTED_WITH_CLARIFICATION，决策 STOP_FIXED_LOOP_DYNAMICS。完整 A4 为 20 次 block，单独 K2 和非递归联合各 16 次；旧全候选共享运行 28 次。 [007A 独立验收](https://github.com/xinnan369/anomaly/pull/14#pullrequestreview-6254050392)
 
-十类物件在旧视角回归后，按新视角、两种能量制度和三种灯聚合交叉比较。P7 与 P9 同为 16 次 block，与普通三分支 P4/P5 的比较分列成本。P7 未通过预登记研发门槛，停止将该跳层路径作为核心创新。 跨路径正常控制和定位收益通过的聚合为 top2，仅作为后续研究线索。 新视角仍为相同正常物件。[报告](../reports/TASK-007A2-REPORT.md) · [配对效应](../results/path_fusion/new/paired.csv)
+研究交付通过有限例外验收（ACCEPTED_WITH_EXCEPTION）。P7 执行 STOP_PATH_P7。最大值融合下相对 P4 的主 ROI AP 仅增加 1.70 个百分点，区间跨零。P7 相对 P5 的四灯亮度对照也超出正常超阈率差的区间上界容差。[独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288)
+
+Top2 在 P3/P4/P5/P7 四条预登记路径均通过合成主定位和正常对照门槛，增益集中在稀疏灯位，P7 在固定强度十灯场景反而下降 0.47 个百分点。证据限于重复使用的 59 个正常开发物件及几何合成干预。保留为待验证聚合假设。后续若获授权，优先用独立物件、独立场景或真实异常标注复验，并预登记密集异常及正常局部亮度对照。[报告](../reports/TASK-007A2-REPORT.md)
+
+P10 的 B12、B4 和普通长层间方向联合保留为优先普通路径对照。新视角合成主场景的 mean/top2/max AP 为 64.85%/91.39%/97.99%，P7 为 64.45%/90.10%/95.44%。P10 单帧 12 次 block，P7 为 16 次。现有结果为已见开发物件上的描述性点估计，P10 对 P7 未预登记配对区间。[交叉结果](../results/path_fusion/README.md)

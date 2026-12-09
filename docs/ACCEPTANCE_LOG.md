@@ -36,5 +36,6 @@
 
 | 2026-12-09 | TASK-007A 独立验收 | 007A 获 ACCEPTED_WITH_CLARIFICATION，决策 STOP_FIXED_LOOP_DYNAMICS。完整 A4 为 20 次 block，单独 K2 和非递归联合各 16 次；旧全候选共享运行 28 次。 研究验收以 COMMENT 记录。[007A 独立验收](https://github.com/xinnan369/anomaly/pull/14#pullrequestreview-6254050392) | ACCEPTED_WITH_CLARIFICATION |
 | 2026-12-09 | TASK-007A2 执行交付 | 冻结配置、旧回归、新视角完整矩阵和配对对照已完成。新增实验资源下载、模型训练和官方异常评价均为零。[报告](../reports/TASK-007A2-REPORT.md) | 待独立验收。 |
+| 2026-12-09 | TASK-007A2 独立研究验收 | 审查绑定实验提交 `ad5a9bc3ab6a02a353605e40bdce39bbefbd0809`，验收以 GitHub COMMENT 记录。P7 执行 STOP_PATH_P7，Top2 仅保留为开发性线索，P10 保留为普通路径对照。[审查 6256040288](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288) | ACCEPTED_WITH_EXCEPTION。PR #16 开放草稿，等待后续任务授权。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
