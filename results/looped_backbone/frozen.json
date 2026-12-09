@@ -1,0 +1,23 @@
+{
+  "parent": "7de75baac45139d9cb1d999c74f26852bcff3a04",
+  "seed": 42008,
+  "views": ["000", "180"],
+  "fit": "results/mechanism_audit/frozen-splits.json",
+  "batch": 10,
+  "smoke_tolerance": 0.000001,
+  "alpha": 0.5,
+  "bootstrap": 10000,
+  "scenarios": {
+    "one_weak": [1, 2, 0.25],
+    "four_strong": [4, 2, 0.65],
+    "one_strong": [1, 2, 0.65],
+    "ten_strong": [10, 2, 0.65],
+    "ten_wide": [10, 4, 0.65],
+    "gain": [1, 0, 0.28]
+  },
+  "main": ["one_weak", "four_strong"],
+  "ap_margin": 0.02,
+  "minimum_positive_categories": 7,
+  "fpr_margin": 0.05,
+  "persistent_margin": 0.02
+}

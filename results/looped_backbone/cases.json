@@ -1,0 +1,2791 @@
+{
+  "Car": {
+    "split": {
+      "fit": [
+        "97561f9fc5707f07b958745a683a8b81ee6be4e940970b633209e857b43a1a6b",
+        "54931869c532aec9052cdf52c3fa29cd6ec1886a303bbaf4ec2c07cd49143e18",
+        "c1920aef4f462256ceeafd231f4f6b8284e37c44746cf7447cb030d4126217ef",
+        "f39512fb8e5030872436f7a6aa6cd462f18e8f19972e9b130bc1b2ab06b4b94f",
+        "bb0befc30e0efc38c4a26b7e789f1e7fe626d064c598b8df16f98145429dc729",
+        "8261d8fbc5d18caf6cd0a999116956bfd7f1893a4cbedf60055f7f67c3cb0aff",
+        "ae4e650842709ae3a6c43b040dbf5dea7dd744ac6d4b463395b6a6c8e2d74060",
+        "3e53187bdb004d4338e69e72bde6b3a1b54683c9f1966652c94fcb301445f702",
+        "c2689917a68dd6568f489a81e2cfb5b1356ffa644beb11ecbe545596b76d11ed",
+        "8d02ff5a8d6ccf9503ae47ecad7ca6d9bbb3de6f0e1dca68f8d3e489fb49ccc9",
+        "1d9c6abbb49104c818d8985dbde5efe8647ed2131ede8ba75668a9e2acb417dd",
+        "bba02e0ad2b0bea048fcbe0039bdf985ede3496ad1b030ee17970461257472ca",
+        "976ae449b02382f371749a0c0eaab8c9b6ae6313b44f05266e4944ce04ab69c5",
+        "d41ce867b7d23cb27d191242b0ebceb828510de6685efd676f426f8cc064cf28",
+        "b9e6c0e0703d7f05815c8f3a36d81261503d827e5261127e305ab97e53a83a5a",
+        "621d554f89b41a8d99948d0648948f8fa69d44c2fdd294a1e0eedb73694ba07d",
+        "8d527350cdc8f0cd417edf914dc6ae47dc4d2bfd682522a4923218cab849ece2",
+        "76cc3564059b25382a423fc717cce8a20806d3dadcfe18b966e7f2112a197924"
+      ],
+      "calibration": [
+        "f53d6025cc5bf52c3a336d95dc10482827041cb728e7713daecf3baeda193c37",
+        "0d3a33393f738050e23560abcd802d896bf31f4d54d921f0e51f9a130efd788c",
+        "e004a7958b7af14c853134ec44ad6fb4fd0263b508a7a745c0549ff315fa74e7",
+        "b0d5407a68abcfc8e0f4c48128059582fcc5a8589ef8f48838acad5b1b595722",
+        "b421d402762a84e20c071ddbaa470bfed03db23e56d0486083068d8fc44449d1",
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "development": [
+        "2ecbd3230158f3dcc4d7a3ec79fd5fec5c48c774bf0751ad2cbe3e70c172d198",
+        "522ebfebde639a9b0550de466799f2f8861a4a0917b36fba503ae44c1b706276",
+        "795f7980c2ccf5bcad4e30c27cdde3abdd17f6ea315fd87d363a76b05a629280",
+        "cd882ed5ea604416bd8c03eb6f89a4e156e93feaf0c0228a93b82ea8d40d3782",
+        "460c6158d0e3a061691b721787a1c78836b8f9ac57ca918aa41be2e8e9d9e301",
+        "401b3a73a412a8db29822ab51f88037dfc70c0c24d83c8b359be2455e7e73550"
+      ]
+    },
+    "path_order_sha256": "978be1cccf5a7393301b08ca6714dec4da62b40679a4906971d290b8ce7275e9",
+    "cases": {
+      "2ecbd3230158f3dcc4d7a3ec79fd5fec5c48c774bf0751ad2cbe3e70c172d198": {
+        "000": {
+          "seed": 17302392930907602072,
+          "lights": [
+            6,
+            2,
+            7,
+            9,
+            3,
+            8,
+            1,
+            5,
+            0,
+            4
+          ],
+          "wide_origin": [
+            7,
+            8
+          ]
+        },
+        "180": {
+          "seed": 10993350923151404751,
+          "lights": [
+            2,
+            7,
+            3,
+            4,
+            5,
+            6,
+            0,
+            8,
+            9,
+            1
+          ],
+          "wide_origin": [
+            5,
+            0
+          ]
+        }
+      },
+      "522ebfebde639a9b0550de466799f2f8861a4a0917b36fba503ae44c1b706276": {
+        "000": {
+          "seed": 62824769554386715,
+          "lights": [
+            0,
+            1,
+            5,
+            2,
+            6,
+            8,
+            7,
+            3,
+            9,
+            4
+          ],
+          "wide_origin": [
+            1,
+            6
+          ]
+        },
+        "180": {
+          "seed": 16394604567296731070,
+          "lights": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            7,
+            9,
+            2,
+            0,
+            1
+          ],
+          "wide_origin": [
+            1,
+            5
+          ]
+        }
+      },
+      "795f7980c2ccf5bcad4e30c27cdde3abdd17f6ea315fd87d363a76b05a629280": {
+        "000": {
+          "seed": 7015259715536915701,
+          "lights": [
+            6,
+            9,
+            8,
+            5,
+            4,
+            0,
+            3,
+            1,
+            2,
+            7
+          ],
+          "wide_origin": [
+            5,
+            5
+          ]
+        },
+        "180": {
+          "seed": 9693817777535100869,
+          "lights": [
+            3,
+            8,
+            2,
+            6,
+            0,
+            4,
+            7,
+            9,
+            1,
+            5
+          ],
+          "wide_origin": [
+            10,
+            4
+          ]
+        }
+      },
+      "cd882ed5ea604416bd8c03eb6f89a4e156e93feaf0c0228a93b82ea8d40d3782": {
+        "000": {
+          "seed": 4055608169056633863,
+          "lights": [
+            6,
+            4,
+            9,
+            1,
+            0,
+            8,
+            2,
+            7,
+            3,
+            5
+          ],
+          "wide_origin": [
+            10,
+            6
+          ]
+        },
+        "180": {
+          "seed": 10670765667568011616,
+          "lights": [
+            7,
+            5,
+            4,
+            6,
+            3,
+            1,
+            0,
+            2,
+            8,
+            9
+          ],
+          "wide_origin": [
+            7,
+            1
+          ]
+        }
+      },
+      "460c6158d0e3a061691b721787a1c78836b8f9ac57ca918aa41be2e8e9d9e301": {
+        "000": {
+          "seed": 10090188422128949670,
+          "lights": [
+            9,
+            3,
+            8,
+            7,
+            1,
+            5,
+            6,
+            2,
+            0,
+            4
+          ],
+          "wide_origin": [
+            4,
+            2
+          ]
+        },
+        "180": {
+          "seed": 8636826136420436729,
+          "lights": [
+            2,
+            4,
+            0,
+            3,
+            6,
+            5,
+            8,
+            9,
+            1,
+            7
+          ],
+          "wide_origin": [
+            11,
+            0
+          ]
+        }
+      },
+      "401b3a73a412a8db29822ab51f88037dfc70c0c24d83c8b359be2455e7e73550": {
+        "000": {
+          "seed": 5838382276221333563,
+          "lights": [
+            0,
+            2,
+            1,
+            3,
+            8,
+            4,
+            5,
+            9,
+            7,
+            6
+          ],
+          "wide_origin": [
+            7,
+            8
+          ]
+        },
+        "180": {
+          "seed": 2323233983836454305,
+          "lights": [
+            8,
+            6,
+            0,
+            5,
+            3,
+            9,
+            2,
+            4,
+            1,
+            7
+          ],
+          "wide_origin": [
+            12,
+            9
+          ]
+        }
+      }
+    }
+  },
+  "Cube": {
+    "split": {
+      "fit": [
+        "9416ce0f3f4108736cb1126b6d6230fef12deae97237eca566b5615247b7896e",
+        "63160c6b7f968499e109846a7e7271748533785b1efbbdcbe442ade9898c1668",
+        "ab8459c00b5e53e11c7216e68be5f180ab44c153f2e43d17f3f55720817ceb1b",
+        "f8d8c7c9fb055a93a9ecaa08338722b7b047d15ea250f0d226c8d48abcfb8bc4",
+        "e1854b461b2fed263eaac514f6906fdaed530c45ea4b2a18ef3e2a249b2a652b",
+        "0a52a84ff8289ca06cc4a6744be98dc6598cc38cf035adf4dabcce04b745400c",
+        "c3b69ef85a16ed582fa4d3fc58a401b285093713723031dac00cfd428aed004c",
+        "55e69a2779998ad820b04923a87f107e5f62782d27f37307c1aa1d20a5fb5037",
+        "a4e050d72e5da65d95a11d1cedaf075010e036aa68d95cd7633089e718c8df13",
+        "31491d72c0ed48cfdd70560735a7ace8cc18ef1c6bc2761218208e1bb8286487",
+        "78a68abe6554695855a8d3dd2131f250260d9de440ed1c545b3c7518e8187591",
+        "16eb08b4d62c00bcd7fa0d1733d9a2a16c7bb61ecc87a6dbc6fae112d83dbd10",
+        "4093fa5f3178c5a431b8d8a7602ca38bbc0c042d5d89992fcad9600adcd7bd55",
+        "eecc7429c1ecc326bccc6efa7e2d4415ef4dfee664b4e36b18b09fd0ed1067a7",
+        "616d05884f29bc71ba42b16079e26ac4b323abe3877f9c7dc7e1c52c2b9edd34",
+        "f855dbe5d45ac287a6edee5e6f1d2179b4ed3cd6fa77ba4fa2f8fcccced63e63",
+        "4a1ef7e088aab1ccefd7c0bd24d82897b2dd642fa36864b6e361ed9db293ebb5",
+        "e9d5fe2db3e6ec86de313e5fadde4c588636d8b9039a1d4d18f42c87fa58a404"
+      ],
+      "calibration": [
+        "9d8464283db65aa414b29d75f38db1eae3a5276cd6a42bc1a957034b22478d15",
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226",
+        "f5a94e2d205e60f27b6d1770e434fc6871d7191a03fbc3e8f80bbdd3a42f45dc",
+        "c77632b4fd597149dd28d1c4d59a86669229bc27934153b0b32d0777b9a53138",
+        "2546d741863aa31611fe5f8ca49119284a4279248791a7d2d33ba8570f2e270e",
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "development": [
+        "64bbfd31297299a53e9b6ec04b5b9ca0bb46571c6fe3c5da3d75f69f6eb32fea",
+        "b6c53bc28822824f1c965a037340a73221b4d1f2c13e7f864c0daab194513f17",
+        "f92efbe59942d0939b50a31603dfa0737f4576b73a199fadf65d27941a03b650",
+        "47c0c70d6a2b53c9582e3a012a5d679e68f1e09f927008ba86f5a29aba7fba02",
+        "a2b0aeb9c84b0d3b5ffa38b18e2a5fb295f72217bedd8ec48a261fbf7e8de62a",
+        "91e3103c7063cb446e98e52853e64dc7fa8d5e855bb15c62627e106b0611c4eb"
+      ]
+    },
+    "path_order_sha256": "7432143be5a31f9b0c70996328193b852508ca8e30d21d995955be73aed733c3",
+    "cases": {
+      "64bbfd31297299a53e9b6ec04b5b9ca0bb46571c6fe3c5da3d75f69f6eb32fea": {
+        "000": {
+          "seed": 11027787385273061865,
+          "lights": [
+            3,
+            8,
+            4,
+            5,
+            0,
+            9,
+            1,
+            2,
+            7,
+            6
+          ],
+          "wide_origin": [
+            4,
+            2
+          ]
+        },
+        "180": {
+          "seed": 17080303373539504963,
+          "lights": [
+            6,
+            3,
+            1,
+            2,
+            7,
+            9,
+            4,
+            8,
+            5,
+            0
+          ],
+          "wide_origin": [
+            0,
+            6
+          ]
+        }
+      },
+      "b6c53bc28822824f1c965a037340a73221b4d1f2c13e7f864c0daab194513f17": {
+        "000": {
+          "seed": 3890307044477056990,
+          "lights": [
+            2,
+            0,
+            5,
+            9,
+            4,
+            7,
+            3,
+            8,
+            1,
+            6
+          ],
+          "wide_origin": [
+            4,
+            0
+          ]
+        },
+        "180": {
+          "seed": 8587736390661952464,
+          "lights": [
+            3,
+            7,
+            5,
+            2,
+            0,
+            4,
+            6,
+            9,
+            1,
+            8
+          ],
+          "wide_origin": [
+            9,
+            9
+          ]
+        }
+      },
+      "f92efbe59942d0939b50a31603dfa0737f4576b73a199fadf65d27941a03b650": {
+        "000": {
+          "seed": 6188049507188777868,
+          "lights": [
+            3,
+            6,
+            4,
+            7,
+            9,
+            8,
+            0,
+            2,
+            5,
+            1
+          ],
+          "wide_origin": [
+            5,
+            1
+          ]
+        },
+        "180": {
+          "seed": 10557107158820006747,
+          "lights": [
+            4,
+            8,
+            6,
+            2,
+            0,
+            9,
+            5,
+            7,
+            1,
+            3
+          ],
+          "wide_origin": [
+            4,
+            8
+          ]
+        }
+      },
+      "47c0c70d6a2b53c9582e3a012a5d679e68f1e09f927008ba86f5a29aba7fba02": {
+        "000": {
+          "seed": 8571814505011718519,
+          "lights": [
+            8,
+            6,
+            4,
+            7,
+            9,
+            5,
+            3,
+            0,
+            1,
+            2
+          ],
+          "wide_origin": [
+            2,
+            7
+          ]
+        },
+        "180": {
+          "seed": 3675816734402196051,
+          "lights": [
+            7,
+            5,
+            3,
+            9,
+            2,
+            0,
+            8,
+            4,
+            6,
+            1
+          ],
+          "wide_origin": [
+            11,
+            6
+          ]
+        }
+      },
+      "a2b0aeb9c84b0d3b5ffa38b18e2a5fb295f72217bedd8ec48a261fbf7e8de62a": {
+        "000": {
+          "seed": 627221186454047048,
+          "lights": [
+            1,
+            7,
+            8,
+            9,
+            2,
+            6,
+            3,
+            5,
+            0,
+            4
+          ],
+          "wide_origin": [
+            1,
+            8
+          ]
+        },
+        "180": {
+          "seed": 4493071542799729584,
+          "lights": [
+            4,
+            6,
+            9,
+            5,
+            1,
+            7,
+            3,
+            0,
+            8,
+            2
+          ],
+          "wide_origin": [
+            12,
+            11
+          ]
+        }
+      },
+      "91e3103c7063cb446e98e52853e64dc7fa8d5e855bb15c62627e106b0611c4eb": {
+        "000": {
+          "seed": 3239759974856444287,
+          "lights": [
+            6,
+            7,
+            1,
+            8,
+            5,
+            0,
+            9,
+            2,
+            4,
+            3
+          ],
+          "wide_origin": [
+            9,
+            6
+          ]
+        },
+        "180": {
+          "seed": 16785396863854511488,
+          "lights": [
+            8,
+            3,
+            0,
+            1,
+            2,
+            6,
+            9,
+            4,
+            7,
+            5
+          ],
+          "wide_origin": [
+            10,
+            4
+          ]
+        }
+      }
+    }
+  },
+  "Doll": {
+    "split": {
+      "fit": [
+        "6caaf20dd3cbb226a7bbaf9984c20cac5ad85df1e763cee7f38320a287aa3c15",
+        "3a52235f5721a3f70cb0eb40cdb4a51fd160094c40bcbe456438e1bce8d8273c",
+        "8975d7e1b3f5223e4231fccf8cee584eaa986575b6c1dc07895c40c69706f805",
+        "48bf028659c3fa95faca2e281c6fe25cedd4b61462d401ea28e6e4fd801ff803",
+        "289719ae2b7079aa230e37ea6b8aa5167f03a8476a266613bb9e18ed90a033b1",
+        "2b4dedd77f643e050c63bb09aec22a6e040cc3afc6c93f522ac3eee4fe48beb5",
+        "e19c69390f5fe6d9ca52e1a44191104c66c990af575ce5f335007773b3c70c12",
+        "5990be7be111911a7db1454ac2bd33ada57e632b0072762e54688fb116c1c343",
+        "e145d70a1ca80bc41431791a971b5f5efe3bf80af595f26010e7d16a7e5e71c8",
+        "31b942e6dd505bdabc447a346c42c88c31e721d936309ad8596024b4e08bd6f4",
+        "7668352d2b6e869e6035972447afc53ec7b8014d564a5b5f3ef456c7d55a3fb8",
+        "237620cf9cc091f94a365a9579aa4918441552d3c3b8be93820215ce5b4a0963",
+        "c6a6b5ba5770f1522d53d2cbb5f5a3760c5abcd9370c441d8fb19d5e84a67a70",
+        "980f796af986b6bebf1404f65b4d7db4e85b647e3bc3abf762d2b52b8b916e11",
+        "dcee957de5814ab8f5ec707687ebbf46b58fe7894684fa441c662ee0df152770",
+        "6c71fc0d1ff5a030a524a44bec5e1d2d339f21b388600eaf75a0c5fdff89641b",
+        "bff2c6a71d462dd7a7d16308ad056edb04278789e994307e4d3781bf29abc4aa",
+        "07d2b590076086f695268620620772070d87d125514e1fb02a34bce7eb8e3cc4"
+      ],
+      "calibration": [
+        "72a90804ace25eb870609f0a6e715ae9db112ecf607b21568776b755bee285e9",
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f",
+        "942bd65aba5b5036e7f686ffd4eb396768210bbb8e6c0248653706afbb263809",
+        "77849586593052ecdd7f2e491a4167dffc050909219fad04e5efa4b8ce7e29db",
+        "1a6849e70eb3e915a12903984b692bb8517caafa108c3340151f760fa7e1a583",
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "development": [
+        "c438f47c0cf616d1af93ff9e11108e20733f7fb2cf625005b7c5d702522428d2",
+        "964748bb72f8f8a43d4effe56eb76891697a6bab3d3eac5469ccc82e2c80ca55",
+        "d198b272e8d756a91ab1758b5a168a27fe04f8bc501a4d980505c3cd8251b3d9",
+        "ee6b1a6a2f02875bb5134c6377c44830d3ea2315ddc8058d87dbcf3c0af1a89b",
+        "f7eb0e175bb035d0122195ac9720f3bb8a1e27896c72213030e4e594187811ce",
+        "c06875bdd03766a00199cdc48a0a2414d9629b0ef4aab8194afb820bd3750ba5"
+      ]
+    },
+    "path_order_sha256": "1a8ab5df524e04f30119a2c3893d34d1363e1d7f095dfce38cf4309c5db5591f",
+    "cases": {
+      "c438f47c0cf616d1af93ff9e11108e20733f7fb2cf625005b7c5d702522428d2": {
+        "000": {
+          "seed": 9816128713022623946,
+          "lights": [
+            4,
+            8,
+            7,
+            9,
+            6,
+            3,
+            2,
+            1,
+            5,
+            0
+          ],
+          "wide_origin": [
+            1,
+            10
+          ]
+        },
+        "180": {
+          "seed": 17198210279606846880,
+          "lights": [
+            5,
+            8,
+            1,
+            2,
+            7,
+            0,
+            9,
+            6,
+            3,
+            4
+          ],
+          "wide_origin": [
+            12,
+            1
+          ]
+        }
+      },
+      "964748bb72f8f8a43d4effe56eb76891697a6bab3d3eac5469ccc82e2c80ca55": {
+        "000": {
+          "seed": 12635055883562791520,
+          "lights": [
+            0,
+            3,
+            8,
+            5,
+            2,
+            9,
+            6,
+            7,
+            1,
+            4
+          ],
+          "wide_origin": [
+            5,
+            5
+          ]
+        },
+        "180": {
+          "seed": 5529016733454369658,
+          "lights": [
+            6,
+            3,
+            4,
+            8,
+            0,
+            7,
+            5,
+            9,
+            2,
+            1
+          ],
+          "wide_origin": [
+            1,
+            6
+          ]
+        }
+      },
+      "d198b272e8d756a91ab1758b5a168a27fe04f8bc501a4d980505c3cd8251b3d9": {
+        "000": {
+          "seed": 16407758824751311192,
+          "lights": [
+            2,
+            1,
+            8,
+            6,
+            3,
+            4,
+            5,
+            9,
+            0,
+            7
+          ],
+          "wide_origin": [
+            0,
+            7
+          ]
+        },
+        "180": {
+          "seed": 8444995389330962521,
+          "lights": [
+            7,
+            2,
+            8,
+            1,
+            6,
+            3,
+            5,
+            0,
+            4,
+            9
+          ],
+          "wide_origin": [
+            9,
+            12
+          ]
+        }
+      },
+      "ee6b1a6a2f02875bb5134c6377c44830d3ea2315ddc8058d87dbcf3c0af1a89b": {
+        "000": {
+          "seed": 13295351958645334059,
+          "lights": [
+            7,
+            6,
+            0,
+            1,
+            3,
+            8,
+            5,
+            9,
+            4,
+            2
+          ],
+          "wide_origin": [
+            4,
+            11
+          ]
+        },
+        "180": {
+          "seed": 6382928442915111518,
+          "lights": [
+            8,
+            6,
+            3,
+            5,
+            2,
+            7,
+            1,
+            4,
+            0,
+            9
+          ],
+          "wide_origin": [
+            0,
+            5
+          ]
+        }
+      },
+      "f7eb0e175bb035d0122195ac9720f3bb8a1e27896c72213030e4e594187811ce": {
+        "000": {
+          "seed": 3417394768878518596,
+          "lights": [
+            7,
+            1,
+            9,
+            3,
+            0,
+            5,
+            8,
+            4,
+            6,
+            2
+          ],
+          "wide_origin": [
+            4,
+            10
+          ]
+        },
+        "180": {
+          "seed": 15876903120919959972,
+          "lights": [
+            9,
+            5,
+            1,
+            7,
+            2,
+            6,
+            3,
+            8,
+            4,
+            0
+          ],
+          "wide_origin": [
+            3,
+            11
+          ]
+        }
+      },
+      "c06875bdd03766a00199cdc48a0a2414d9629b0ef4aab8194afb820bd3750ba5": {
+        "000": {
+          "seed": 385286461988609645,
+          "lights": [
+            7,
+            4,
+            8,
+            6,
+            0,
+            9,
+            5,
+            1,
+            3,
+            2
+          ],
+          "wide_origin": [
+            6,
+            1
+          ]
+        },
+        "180": {
+          "seed": 16766191433013844617,
+          "lights": [
+            2,
+            1,
+            0,
+            9,
+            8,
+            5,
+            6,
+            3,
+            7,
+            4
+          ],
+          "wide_origin": [
+            4,
+            2
+          ]
+        }
+      }
+    }
+  },
+  "Ring": {
+    "split": {
+      "fit": [
+        "e06d98350dc3de1b112118f7fb6f4f16a89ff6b02574b387a8aa56cdf5eb02fc",
+        "9b64c62bdaa0ebf6dbc2ffddbb3c2a8e1d784164cb35c3d29cd0f9157948dd7c",
+        "632b9a5eafcdeca63b0152460c6d60e5e80ef85a428baee506e1a262dcbc57f1",
+        "bca9960407bbfabaca5f272a0e6e124ab0f711ac9b8e212405d89771cab55cff",
+        "a46d43fb00a412c3461083b7c8f019bc6434da99532ab65756446214a5270397",
+        "1443a2490858dcd295ee8648841055afcada9a80ae3d307cfd4f69e6303515ab",
+        "1f9b00405a614e73580240ee78a62c5227ceb473897d33b0f93bb678e80ba226",
+        "ae719dc049617507350e910f3e9fd8fc4ba48a55ee63441361687f381284fff2",
+        "11fa134774cf1a3f096bace2df9c2480187bc48408ec5974fcd4d277517ab623",
+        "4642cef802a7184385921353b56ef6758c4062b888d1d82134548a97920f577a",
+        "2581224d4d81331390d20a4485cf0d39f5535066855bfc3e487e48bdd08a3169",
+        "0443271ba28ca1d29746e8f47ee7575c4dcd06f082cf21919743c5cb410e6c0c",
+        "b184657085503d57cd062b56fba6350a01fe850f465d8dbd430a3fc5dab07305",
+        "f1e51c037c4393396c1e1829ec96eb01dbe9e714801f2f24641eb78d8ade494c",
+        "3da2a99478f8bcf42ccff87a5ec20f637f6e9476ed6bbddd07b206ed20926b79",
+        "86b8b4766601418da4b434dfd6031ca04d9cdde2891ed313abc7aaf539087829",
+        "67411758e0a45f354e3e29cc5bbbf283cd9be0720f3d96499eee43354cb0e5d7",
+        "708dd3f0257763dde4a1e7c5c1dec8dd0fcf4531067fe4bc957df1382e549599"
+      ],
+      "calibration": [
+        "e5429785b40b834ce87d8e0b3e401f12ca811740745980503d5b97a6f9ec3d15",
+        "e74058e406b9a32de8ae2aa0edab992740ee22dba8507e1ee0555a4213ae8c03",
+        "3cf5206cd990912f610bdadd999eb9bc56315477a9cc967c4ec1e4c888b60c98",
+        "f5c73f36ef582ea9ed7e2725ea34ede72b609ffa39fe38fb7215cd45b8be4f89",
+        "a0c82b6d7e0627ba71f2c094217a883de5dfc80a0c5080fa8e84cd9b3c2bc0dd",
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "development": [
+        "7e9b50dbf08fb6338088da5a0baaae7c556d389025ff89758514a091fc398d16",
+        "b876acd473c9eb53cb9b329c5f63d89c8dc2e5f1832325ebc784bf2423c5941f",
+        "356f6fdefd215a55b7f1d59e7f9d3b18406961f5fc514234e24eb02a017a560c",
+        "3363f41085015d89504b2c2974e112cf9344311ffaa30f1af794d47541e3cbb2",
+        "5c58be34f205ce3c91b4877eee69df29bd724c15c99e29e31cd277e945ee76c7",
+        "7ce41a37930277a738163ff56d60d634ac5d9f0a1ad94cde4c749c747e569516"
+      ]
+    },
+    "path_order_sha256": "c58e03e348e04f58fa942294b79108801c7ee77e8e9b415449d7cc8ce2e9cec9",
+    "cases": {
+      "7e9b50dbf08fb6338088da5a0baaae7c556d389025ff89758514a091fc398d16": {
+        "000": {
+          "seed": 12072534707342015781,
+          "lights": [
+            1,
+            2,
+            8,
+            7,
+            0,
+            6,
+            9,
+            4,
+            3,
+            5
+          ],
+          "wide_origin": [
+            9,
+            7
+          ]
+        },
+        "180": {
+          "seed": 9078584280751121871,
+          "lights": [
+            9,
+            4,
+            5,
+            3,
+            1,
+            8,
+            0,
+            2,
+            6,
+            7
+          ],
+          "wide_origin": [
+            10,
+            7
+          ]
+        }
+      },
+      "b876acd473c9eb53cb9b329c5f63d89c8dc2e5f1832325ebc784bf2423c5941f": {
+        "000": {
+          "seed": 5291565093171713594,
+          "lights": [
+            6,
+            8,
+            7,
+            5,
+            4,
+            2,
+            3,
+            9,
+            0,
+            1
+          ],
+          "wide_origin": [
+            1,
+            9
+          ]
+        },
+        "180": {
+          "seed": 17588685397902919116,
+          "lights": [
+            2,
+            9,
+            0,
+            6,
+            1,
+            3,
+            5,
+            4,
+            7,
+            8
+          ],
+          "wide_origin": [
+            11,
+            2
+          ]
+        }
+      },
+      "356f6fdefd215a55b7f1d59e7f9d3b18406961f5fc514234e24eb02a017a560c": {
+        "000": {
+          "seed": 4730268673179901469,
+          "lights": [
+            2,
+            0,
+            6,
+            7,
+            9,
+            8,
+            5,
+            3,
+            1,
+            4
+          ],
+          "wide_origin": [
+            11,
+            12
+          ]
+        },
+        "180": {
+          "seed": 6584750867095401280,
+          "lights": [
+            1,
+            4,
+            0,
+            2,
+            7,
+            8,
+            5,
+            3,
+            6,
+            9
+          ],
+          "wide_origin": [
+            3,
+            8
+          ]
+        }
+      },
+      "3363f41085015d89504b2c2974e112cf9344311ffaa30f1af794d47541e3cbb2": {
+        "000": {
+          "seed": 18392458604342271811,
+          "lights": [
+            6,
+            2,
+            1,
+            5,
+            7,
+            4,
+            3,
+            0,
+            9,
+            8
+          ],
+          "wide_origin": [
+            2,
+            5
+          ]
+        },
+        "180": {
+          "seed": 6630738731441273655,
+          "lights": [
+            1,
+            6,
+            4,
+            3,
+            5,
+            0,
+            7,
+            9,
+            8,
+            2
+          ],
+          "wide_origin": [
+            6,
+            3
+          ]
+        }
+      },
+      "5c58be34f205ce3c91b4877eee69df29bd724c15c99e29e31cd277e945ee76c7": {
+        "000": {
+          "seed": 3635493487766901953,
+          "lights": [
+            8,
+            9,
+            2,
+            4,
+            3,
+            6,
+            0,
+            1,
+            7,
+            5
+          ],
+          "wide_origin": [
+            5,
+            1
+          ]
+        },
+        "180": {
+          "seed": 13851101650171911317,
+          "lights": [
+            4,
+            5,
+            9,
+            3,
+            2,
+            1,
+            7,
+            0,
+            6,
+            8
+          ],
+          "wide_origin": [
+            7,
+            12
+          ]
+        }
+      },
+      "7ce41a37930277a738163ff56d60d634ac5d9f0a1ad94cde4c749c747e569516": {
+        "000": {
+          "seed": 846725347431896149,
+          "lights": [
+            0,
+            9,
+            3,
+            2,
+            8,
+            1,
+            5,
+            7,
+            4,
+            6
+          ],
+          "wide_origin": [
+            9,
+            6
+          ]
+        },
+        "180": {
+          "seed": 10485227011531423717,
+          "lights": [
+            9,
+            6,
+            5,
+            0,
+            2,
+            7,
+            4,
+            1,
+            8,
+            3
+          ],
+          "wide_origin": [
+            1,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "Bird": {
+    "split": {
+      "fit": [
+        "f56cb2565c68a994c6a16e6d72491e250734924691b7f0db78570c9469cf5e3e",
+        "498db04097bbdad6e82e4d1f185c662abf24440aad72b4d4d06a5c88af5186de",
+        "598ab702fbde32e636ac754670157e966260c90dc78c7f346c8ee4d4917332d3",
+        "4d04c3dcab2614cd809616ac2639f7c4bdb65bcfdb867f9daeb2f96ed0a46ea7",
+        "4d9bae4310f83dd5df1a51fb2b3111f0df3b347864edd6148dc3bb83ec0c703f",
+        "df6a3c0c23fb5981a7cf517dc7f3732c0daf55f08f49b9ee3aaadbaee36f6ba6",
+        "2e5998e315769c813acbe58777d8078f0c0c2080f933030f893a3348e1cc719c",
+        "020cf9061d4fdfcead43f7eb97ecdf4adf8838f10024583ebed89334e365d99f",
+        "530fbf73fac004ed33b4595f9473ec8f3c2ad0e2a1188c9dfec4ff04763c37ec",
+        "4cd1f919594fbbc7b5ab415cf7c7ea415536bc7a8cefe891a71151ca4e2e7a7d",
+        "a96c24106a9f666e228ed80e278b75b5dac3ad288dc3d7213c4658da741b1bda",
+        "ed0f203564d7b0d029336e92a13e23b6bdd3a69c25c0f91f7b031154fd7ee90d",
+        "683f36c240323a323ed0d6100b8dc3e7d75481739c4a2ea11e50aba068e6fc87",
+        "f25e60c9b448c30ee2faae339e1ac552b196b4398246e9c7ad33681746ef1509",
+        "70e18009bf98ba6a31a1f1622658d354beb65effa6a7a20b24f7187fc97ec264",
+        "da1b2997a65aa444e173fd3031a72081d240ef50220aece9c69c827a6ba796bd",
+        "d86a8f256cd8f001130bfa8e219090ce96f7eb5df971357e88edec6b7b16cf34",
+        "127fe3a50909a4a17396c7aeb6b7f5ed411f3e5bcb755bb69fb3c3eb73d40e54"
+      ],
+      "calibration": [
+        "677e88aa4357e918d619a81f1f8db0b70b6c4a07ae6cd7420884eec643832018",
+        "b4203d0b3fabfdcaefd1df41f877e33d048dae702c155b3a3e53bc8e0b62b250",
+        "41e1afcb544b067e6408d1ce47000fac2a3bdcd9bbba3085087dc3881bfe8db0",
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd",
+        "eda9f243adaabddf0eb5a4432726b586bc681792d52c99f72b59518c9d7838fc",
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "development": [
+        "f10c3601ae05661fb07f6ea5ff1debd4ab01d58e3de32d7dd43e4b2d16bd79cd",
+        "77a7fde53446dae95cb270fa30960991075c673561313df6c5d846154508fbb6",
+        "e64e69552a3671e46f14877de4c4c3620a30ded1e63e7436ae4dee0b6e7baa0a",
+        "5673dde4dac6fba210fb943f03b2d2c76e2a6017313133b0fd91af6a8ee77000",
+        "0e7d2d669ca985044f62f09e2fefe4ed622dfd781288b93972a38f39275303f4",
+        "c555e371b86f29044ee596d646e2ba1b73cb83e66de8bd494e09838f35f7b224"
+      ]
+    },
+    "path_order_sha256": "81fd58edc1513bfa6844a06d4b822b03edefc93e3eb97bc67f68b610cf9976e3",
+    "cases": {
+      "f10c3601ae05661fb07f6ea5ff1debd4ab01d58e3de32d7dd43e4b2d16bd79cd": {
+        "000": {
+          "seed": 4960571799743001613,
+          "lights": [
+            0,
+            9,
+            7,
+            2,
+            1,
+            3,
+            8,
+            4,
+            5,
+            6
+          ],
+          "wide_origin": [
+            1,
+            7
+          ]
+        },
+        "180": {
+          "seed": 7323917396113058841,
+          "lights": [
+            1,
+            9,
+            0,
+            3,
+            4,
+            2,
+            6,
+            7,
+            8,
+            5
+          ],
+          "wide_origin": [
+            8,
+            2
+          ]
+        }
+      },
+      "77a7fde53446dae95cb270fa30960991075c673561313df6c5d846154508fbb6": {
+        "000": {
+          "seed": 12582739092939096692,
+          "lights": [
+            3,
+            5,
+            8,
+            6,
+            1,
+            4,
+            7,
+            2,
+            9,
+            0
+          ],
+          "wide_origin": [
+            2,
+            9
+          ]
+        },
+        "180": {
+          "seed": 11535052504273868925,
+          "lights": [
+            9,
+            5,
+            4,
+            0,
+            2,
+            1,
+            6,
+            3,
+            7,
+            8
+          ],
+          "wide_origin": [
+            7,
+            8
+          ]
+        }
+      },
+      "e64e69552a3671e46f14877de4c4c3620a30ded1e63e7436ae4dee0b6e7baa0a": {
+        "000": {
+          "seed": 16606628052222229005,
+          "lights": [
+            8,
+            6,
+            2,
+            7,
+            0,
+            4,
+            9,
+            1,
+            3,
+            5
+          ],
+          "wide_origin": [
+            12,
+            8
+          ]
+        },
+        "180": {
+          "seed": 31757061682237039,
+          "lights": [
+            9,
+            4,
+            0,
+            7,
+            2,
+            1,
+            3,
+            8,
+            6,
+            5
+          ],
+          "wide_origin": [
+            7,
+            5
+          ]
+        }
+      },
+      "5673dde4dac6fba210fb943f03b2d2c76e2a6017313133b0fd91af6a8ee77000": {
+        "000": {
+          "seed": 9580056099764252889,
+          "lights": [
+            3,
+            2,
+            6,
+            4,
+            7,
+            5,
+            0,
+            8,
+            1,
+            9
+          ],
+          "wide_origin": [
+            0,
+            7
+          ]
+        },
+        "180": {
+          "seed": 13062408116975031724,
+          "lights": [
+            7,
+            4,
+            0,
+            2,
+            1,
+            8,
+            5,
+            9,
+            3,
+            6
+          ],
+          "wide_origin": [
+            0,
+            3
+          ]
+        }
+      },
+      "0e7d2d669ca985044f62f09e2fefe4ed622dfd781288b93972a38f39275303f4": {
+        "000": {
+          "seed": 12677515654895663642,
+          "lights": [
+            9,
+            3,
+            6,
+            5,
+            4,
+            0,
+            1,
+            2,
+            7,
+            8
+          ],
+          "wide_origin": [
+            4,
+            11
+          ]
+        },
+        "180": {
+          "seed": 9052398461647633036,
+          "lights": [
+            8,
+            1,
+            5,
+            0,
+            6,
+            7,
+            9,
+            2,
+            3,
+            4
+          ],
+          "wide_origin": [
+            7,
+            9
+          ]
+        }
+      },
+      "c555e371b86f29044ee596d646e2ba1b73cb83e66de8bd494e09838f35f7b224": {
+        "000": {
+          "seed": 906362932971846001,
+          "lights": [
+            1,
+            4,
+            9,
+            7,
+            5,
+            0,
+            3,
+            8,
+            2,
+            6
+          ],
+          "wide_origin": [
+            2,
+            6
+          ]
+        },
+        "180": {
+          "seed": 74906533200197872,
+          "lights": [
+            1,
+            3,
+            7,
+            0,
+            9,
+            8,
+            4,
+            2,
+            5,
+            6
+          ],
+          "wide_origin": [
+            5,
+            4
+          ]
+        }
+      }
+    }
+  },
+  "Motor": {
+    "split": {
+      "fit": [
+        "423c15608d4ec07a000acf4f305a01c2ce5bf44ec05e091685fbb13d7bb0f421",
+        "d6448d989e2a9566d913be009641c02acf709dc9d17d389c0cd4fa17e5b86be5",
+        "7ad12987f54e610f59a9a2d38caf9c37a5b84e33cea97ace75ac8807e9f77914",
+        "f36d1cd7b6e899d3ffb2ee56fb701db468513606afae0edf9f5c77d5dd283932",
+        "9017be37b397a9ff31a2027d06c0fd569592ec928916617251b32ce660ac325f",
+        "38c2151d0ec0e3904953d9a939376591da68740f3594de8fd4dd91253aef4831",
+        "286f0f089d8e8e71971bba2e9b1d8535b1b7e347b1d129070917c2a5666c6207",
+        "f99f2815a3232057b9d0f7aa12b516f2be64005bf8752872bad48a02634ee0c8",
+        "dfb275bf0cae2e3b334a332abbb6a05c20379953b7f917a9d0d07eeedaae766e",
+        "24df16fad4dcaee079af922aa93271b115c9d314065a688131ff38c4dd44b60e",
+        "b509819e55b7945cf0d44bc8264811a2f8a9f17434ade7665a2dd110ff3bd165",
+        "7f48a3c484c2ee181cb24704d6d6a6b713e4dcb9c0f60dd7d1680f7dc88a27f9",
+        "53330c3535c7fbdf51ff994c91cc5d447346fbca61fe578f6cf26ba1384fa7cd",
+        "186e0347a161c7f2734145e5776e80553f54488fbf1549fa0112c7649498e746",
+        "1a8105b6740009d694b91f87f2f3b8d6a93a30ffb687d684615697e3d5b09651",
+        "643fcfedd5f3b5c3a377b32a69f184f93ac9b7f17136d5a64e1b50172d925017",
+        "586b9a5d34534cabaedddc1bbc07dea8a05ad39aaf29d129067548edcf2ad1cc",
+        "87ea22e0a33d7b46cfa5221c6422e508dd14b23a7d059ae29ba56c43ac0e272e"
+      ],
+      "calibration": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02",
+        "2393935f7b4767c7027ebaf4f2e451fc655e6a88781919298be56b6859baedf2",
+        "0d7d0683aa1bfd7f1df86ed7fb9ad36d84b0a35b597a9c58050bb8b3fa296873",
+        "6cf6f6aa78a9aa26eed75d0b7208214e0ec98e22fa91e29513c97f8a5a2cd3aa",
+        "be5c99f0021bb5446197310463a6d8aa45c2c958144144b3025a41faa4ea7bb2",
+        "ffdbe06b2b8686a8419557da166a29be5dc71907067822644fec5a03975d85f4"
+      ],
+      "development": [
+        "37ac7c20d1ad9c899b0b2e466a7148fd9c8a325c43bb7d59017968a744a32596",
+        "2836dbfed18340ba1d10a7f22e4954e41133b0da2352a986ba89cebddd9b71a8",
+        "a03945eeacdeebf65e91513c2d0cde006fa70cd3fb8eb704655e4e14da4c21fe",
+        "30053707e4e8e469ec0bcc0bdab518894fce9bf801d7a86354abd365d4641e0c",
+        "267ddbedb7deef0a9f4efc2866209f5f4a5ae42e7060088c0e213a12de0193d0",
+        "489c8061aa4e7a181a06f9a5a9e48af0d393d2c2664e56cb8df9cdd1d8e53a6b"
+      ]
+    },
+    "path_order_sha256": "0ddaf8572f31d29aa7bc5f6d5fbf583c5e7fa709583f3414149db379d3cecb2d",
+    "cases": {
+      "37ac7c20d1ad9c899b0b2e466a7148fd9c8a325c43bb7d59017968a744a32596": {
+        "000": {
+          "seed": 15835082349198380416,
+          "lights": [
+            2,
+            5,
+            8,
+            3,
+            7,
+            1,
+            0,
+            4,
+            6,
+            9
+          ],
+          "wide_origin": [
+            12,
+            11
+          ]
+        },
+        "180": {
+          "seed": 14014623976649963024,
+          "lights": [
+            0,
+            2,
+            8,
+            3,
+            4,
+            1,
+            5,
+            7,
+            6,
+            9
+          ],
+          "wide_origin": [
+            10,
+            2
+          ]
+        }
+      },
+      "2836dbfed18340ba1d10a7f22e4954e41133b0da2352a986ba89cebddd9b71a8": {
+        "000": {
+          "seed": 2074344528543734347,
+          "lights": [
+            1,
+            9,
+            7,
+            0,
+            6,
+            5,
+            8,
+            3,
+            2,
+            4
+          ],
+          "wide_origin": [
+            12,
+            8
+          ]
+        },
+        "180": {
+          "seed": 11835028815189888584,
+          "lights": [
+            6,
+            2,
+            8,
+            5,
+            4,
+            0,
+            9,
+            1,
+            7,
+            3
+          ],
+          "wide_origin": [
+            11,
+            0
+          ]
+        }
+      },
+      "a03945eeacdeebf65e91513c2d0cde006fa70cd3fb8eb704655e4e14da4c21fe": {
+        "000": {
+          "seed": 14176727391624105408,
+          "lights": [
+            2,
+            1,
+            9,
+            0,
+            4,
+            6,
+            7,
+            3,
+            5,
+            8
+          ],
+          "wide_origin": [
+            0,
+            4
+          ]
+        },
+        "180": {
+          "seed": 5648516532210507282,
+          "lights": [
+            0,
+            3,
+            9,
+            6,
+            8,
+            1,
+            2,
+            7,
+            4,
+            5
+          ],
+          "wide_origin": [
+            6,
+            8
+          ]
+        }
+      },
+      "30053707e4e8e469ec0bcc0bdab518894fce9bf801d7a86354abd365d4641e0c": {
+        "000": {
+          "seed": 2021266471208747441,
+          "lights": [
+            0,
+            7,
+            4,
+            9,
+            1,
+            3,
+            8,
+            6,
+            2,
+            5
+          ],
+          "wide_origin": [
+            12,
+            11
+          ]
+        },
+        "180": {
+          "seed": 1882539413885664367,
+          "lights": [
+            2,
+            0,
+            1,
+            7,
+            6,
+            4,
+            5,
+            9,
+            8,
+            3
+          ],
+          "wide_origin": [
+            10,
+            12
+          ]
+        }
+      },
+      "267ddbedb7deef0a9f4efc2866209f5f4a5ae42e7060088c0e213a12de0193d0": {
+        "000": {
+          "seed": 6851404752097836166,
+          "lights": [
+            0,
+            5,
+            7,
+            2,
+            1,
+            9,
+            3,
+            8,
+            4,
+            6
+          ],
+          "wide_origin": [
+            6,
+            4
+          ]
+        },
+        "180": {
+          "seed": 15426195265690574759,
+          "lights": [
+            9,
+            3,
+            5,
+            4,
+            2,
+            8,
+            6,
+            1,
+            7,
+            0
+          ],
+          "wide_origin": [
+            8,
+            4
+          ]
+        }
+      },
+      "489c8061aa4e7a181a06f9a5a9e48af0d393d2c2664e56cb8df9cdd1d8e53a6b": {
+        "000": {
+          "seed": 3034355836796456596,
+          "lights": [
+            6,
+            4,
+            8,
+            0,
+            2,
+            9,
+            1,
+            7,
+            5,
+            3
+          ],
+          "wide_origin": [
+            11,
+            1
+          ]
+        },
+        "180": {
+          "seed": 4741275943806329604,
+          "lights": [
+            9,
+            4,
+            7,
+            6,
+            1,
+            8,
+            2,
+            5,
+            3,
+            0
+          ],
+          "wide_origin": [
+            5,
+            8
+          ]
+        }
+      }
+    }
+  },
+  "Teapot": {
+    "split": {
+      "fit": [
+        "011732649b41906ec354df8305e2cfc3bce69a45a14759cef76f3ec50e9a11a0",
+        "47632f85a117425508070149dc0e9da831d33a2078711f4f580ceb43756f304b",
+        "a5e4a41bd18174eb84f682de2d9b83d5ca4aad1611003bb7160640dd64176fbc",
+        "c1b797e61fb28dbbe30a39bf0daa620a4fa745e52528c76701e1534e77812c30",
+        "c67d38b19d8d095a809a622e4571c8edab09760d1221d54b54df9d973f873b42",
+        "ea6b7a6c5b6c3c8f90ad78fcc832b84c8abd9dbf966a9b353488c4d61d9489d6",
+        "10b87e869f417cfd572eebb5d78946f45d7f7a69e9a7122554400c96263685d2",
+        "477576778c9985b5616ea9874087feff77b94ceff446f24764cad09dfec555e4",
+        "c681d16eb4fd84cfd0b2f4930740824040dc80ec5fb3a56bfb178150aae1355d",
+        "f7d0dd715fe069e6636fc00dc71c4b5fb1788f5ccb903c648fe0102d40a1f052",
+        "d14e771d846cd56a131a4e34b0b0071ecea48c4db22e1cfb3676d773e23a99d1",
+        "9c0b5d3986c3b04cfc1ccf5ea7a2d8728142a9851f4c815ec1cb72f5a299764f",
+        "94bfc9b310578dd203f5fc08554d96e819399e5685c635cd4b818d6b3f63af35",
+        "7541684f99d5910a94d71684138307f6e1bf1627a7c1c122a4015b15fce4cc27",
+        "32c45f9830c5ca03b5c39ea890ae89c1054daa1151a456217136fc4b82ff41cd",
+        "380093b86a0e46782079b16fb58eaf1820e9489aeda0e43260b509a1c05a5e78",
+        "ee44f302b2d217fc0546a357bfcc678e8af23058f81daf3437acc1ab44cdff20",
+        "899542e48e650c8604af9c87f90f3f3094bd065602afc14dc51ad9567347c503"
+      ],
+      "calibration": [
+        "4607b21b07d187ee198ec357c929bd896b350791b08d3347f3fc8c4a2085b6f1",
+        "512aee2d0ec616bbead4564cc39fddccf535b738a47e1f7bd26b6f24933df638",
+        "91ee62066ae912691633998b3f06c3ed1d84bb4030b89a3c9204d39968d71101",
+        "385aba111520fa49d0e2014d292b42f984b642a4fd656d304795cb87cca331de",
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526",
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "development": [
+        "1a89e36a2839a66620d4f7a4217160b5dcae84e45e8606fece9dc10d0c8915ea",
+        "9f993d82337e36aad370d5a0024a636b15199084a4e600aa1b34b5329de1e16d",
+        "02b1b9f8176d1a640ee6e9477672cd7f883c1fd56286921eec2fd050c51a7ed2",
+        "9400a6532db2bce598f4df5ca0c484a51f927f09de3d43f76518729e68ba00df",
+        "8f9b97a2aedbbd58c58cc4f19fd2655df201bd582634cf4f93a8a96334784ca4",
+        "afa2a4777e32f4b396fa2a84c7bc32d44baf67e14aa8ec1122c55a9b0347da4b"
+      ]
+    },
+    "path_order_sha256": "abaf44103dc14963f77c9301a53ab1cf1b53d8c4357571e93e948379da78dfc8",
+    "cases": {
+      "1a89e36a2839a66620d4f7a4217160b5dcae84e45e8606fece9dc10d0c8915ea": {
+        "000": {
+          "seed": 2799442504829408322,
+          "lights": [
+            7,
+            3,
+            1,
+            4,
+            6,
+            5,
+            8,
+            0,
+            2,
+            9
+          ],
+          "wide_origin": [
+            3,
+            5
+          ]
+        },
+        "180": {
+          "seed": 18378029857793647027,
+          "lights": [
+            2,
+            4,
+            1,
+            0,
+            9,
+            8,
+            3,
+            6,
+            5,
+            7
+          ],
+          "wide_origin": [
+            12,
+            2
+          ]
+        }
+      },
+      "9f993d82337e36aad370d5a0024a636b15199084a4e600aa1b34b5329de1e16d": {
+        "000": {
+          "seed": 896179167398083867,
+          "lights": [
+            4,
+            9,
+            8,
+            6,
+            1,
+            7,
+            5,
+            2,
+            3,
+            0
+          ],
+          "wide_origin": [
+            5,
+            1
+          ]
+        },
+        "180": {
+          "seed": 12648457340885692532,
+          "lights": [
+            9,
+            4,
+            8,
+            3,
+            5,
+            7,
+            6,
+            2,
+            1,
+            0
+          ],
+          "wide_origin": [
+            1,
+            10
+          ]
+        }
+      },
+      "02b1b9f8176d1a640ee6e9477672cd7f883c1fd56286921eec2fd050c51a7ed2": {
+        "000": {
+          "seed": 13202296040400766510,
+          "lights": [
+            2,
+            3,
+            9,
+            7,
+            5,
+            4,
+            8,
+            0,
+            1,
+            6
+          ],
+          "wide_origin": [
+            6,
+            1
+          ]
+        },
+        "180": {
+          "seed": 3410019554694140692,
+          "lights": [
+            0,
+            9,
+            4,
+            2,
+            3,
+            5,
+            7,
+            8,
+            6,
+            1
+          ],
+          "wide_origin": [
+            0,
+            11
+          ]
+        }
+      },
+      "9400a6532db2bce598f4df5ca0c484a51f927f09de3d43f76518729e68ba00df": {
+        "000": {
+          "seed": 5077355268664738579,
+          "lights": [
+            5,
+            7,
+            9,
+            4,
+            2,
+            1,
+            6,
+            3,
+            8,
+            0
+          ],
+          "wide_origin": [
+            3,
+            2
+          ]
+        },
+        "180": {
+          "seed": 11441974004243565859,
+          "lights": [
+            7,
+            1,
+            3,
+            9,
+            8,
+            5,
+            0,
+            2,
+            6,
+            4
+          ],
+          "wide_origin": [
+            1,
+            6
+          ]
+        }
+      },
+      "8f9b97a2aedbbd58c58cc4f19fd2655df201bd582634cf4f93a8a96334784ca4": {
+        "000": {
+          "seed": 7347058324182634642,
+          "lights": [
+            1,
+            0,
+            4,
+            9,
+            7,
+            6,
+            5,
+            2,
+            8,
+            3
+          ],
+          "wide_origin": [
+            0,
+            10
+          ]
+        },
+        "180": {
+          "seed": 7044520563233817526,
+          "lights": [
+            3,
+            6,
+            4,
+            0,
+            9,
+            2,
+            8,
+            5,
+            7,
+            1
+          ],
+          "wide_origin": [
+            11,
+            1
+          ]
+        }
+      },
+      "afa2a4777e32f4b396fa2a84c7bc32d44baf67e14aa8ec1122c55a9b0347da4b": {
+        "000": {
+          "seed": 15040834588842058238,
+          "lights": [
+            0,
+            6,
+            8,
+            1,
+            9,
+            7,
+            4,
+            5,
+            3,
+            2
+          ],
+          "wide_origin": [
+            12,
+            7
+          ]
+        },
+        "180": {
+          "seed": 13640307388437721687,
+          "lights": [
+            4,
+            8,
+            6,
+            0,
+            2,
+            5,
+            1,
+            7,
+            3,
+            9
+          ],
+          "wide_origin": [
+            10,
+            9
+          ]
+        }
+      }
+    }
+  },
+  "Tube": {
+    "split": {
+      "fit": [
+        "dd3f0b997f7b8c2b22a586c27f80d2f6ec73db8e34093abe1ec552218489dcf2",
+        "b0201eaedea8f3ae003c896227cb4523ed779fe7138c666f3a106836e4cbfde1",
+        "c9a95af4306915c2072422663295e7b9e41bec3b9fb40dc4c3194fa31e3c1407",
+        "f1778aa59a02deb62edaacddbc69d8f538f2391308bfc50a03e53ab8e8d77c82",
+        "da7d34ad8a09555f471492caad9d8598c048399f24fa94b9443cc11e8c3a5779",
+        "3f83841c53d916b3cbc918b9416a768e77980d675d22970b550e56be5fc6d05a",
+        "270cb2f2c0aced618cd537243fb01bc5c3cca94408b972c51544361f55b28985",
+        "db6d928ab5c76e112fec13b33a0ec5286c04a33b5157b4dc493feffb18da4c60",
+        "da5d29c087b878437b4dc12ff476f5d7c40b9fa6cebaaa7835d1219503e7ed0a",
+        "d623e73166eaa039bcf4336ea81006111ebe2e32b2cdd6555166bfcc8c52cf44",
+        "7ab800ef8f08e6eb4c362e6dc4767799077ef4c4b6b09203a3dbc9490b2890b6",
+        "c1055d8a54a055e134cb1bab07ce2c49b313aac6566185366f398b8ec69d13f0",
+        "2d9362f1f303e1a9deb40af77229e2be3a5b22f4f2db1c15b7d444b145c857b4",
+        "46e32ae5c56ba4d840dbf9ae99103a46e75ddb56a1b97c079d80b6c490426970",
+        "f7337c802e2a7859770818b526db8b26f457b261f6efb657e7ade2caed172db8",
+        "e7c85f52b2a5f0f44270414353e741556172700128fc2e93c45f710d11957f47",
+        "dfb528eae62eb3c5c9314831ebc64ac8f6da63199e5e04258b863a1cc2cbf179",
+        "ca2c37dd2fcff1be23d1b1025db94d819b0ba3a1e77484888a039407c739ddf6"
+      ],
+      "calibration": [
+        "11ab8acc166231c1ce605f5efa737b68c1cd22690616a8840ad74c7508029fe6",
+        "ec6feca02620613d0b2e4501f063072b88727519e6e6e56c2554b8daa1f8df15",
+        "831070f334a54a8c983f7241a83c2497d6bf23bea4112fb5d29c9385c28d5e29",
+        "9f89d9708a77b2fd8e89a36536be8f2b318408d90a10544fce10bb3e37f61520",
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c",
+        "a8c42c6b2cef4a8b3ffe7301655313a6fe99105b6fbff8faa37f61d26697d9de"
+      ],
+      "development": [
+        "3ee2512b0f0fd669e856000cb80f759d90a31d57db646ed677c8fbe2c00a8f3f",
+        "854f50fca796f997a2a16ecdd0a97a38b3613fffb4fc70a1a6c3b9a1c7ad406e",
+        "7a5ba6ad460d5a597b4aa4d7d95041eece1b6210520c8ef76f5e28814ef45d22",
+        "ea7d8299854c89cd40c2bd3408825b7143adc793b2a480097a7ba0decff88610",
+        "25272d3d3fee6bc322cfb04c5d10d2a7ea2bc9e7d93215939777c8f55fb5ce47",
+        "a246cfe381fc83ffff0933df5d8b16794a7ea3ee943babf7b0f5d51f6fb0576d"
+      ]
+    },
+    "path_order_sha256": "d4509536a2086c7d3e5689bef9add5b23078a7e8a4544d9e342d468d8c493b65",
+    "cases": {
+      "3ee2512b0f0fd669e856000cb80f759d90a31d57db646ed677c8fbe2c00a8f3f": {
+        "000": {
+          "seed": 9803006136959562338,
+          "lights": [
+            1,
+            0,
+            3,
+            6,
+            9,
+            4,
+            5,
+            8,
+            7,
+            2
+          ],
+          "wide_origin": [
+            7,
+            7
+          ]
+        },
+        "180": {
+          "seed": 7653964568473332127,
+          "lights": [
+            2,
+            4,
+            7,
+            9,
+            6,
+            8,
+            0,
+            5,
+            3,
+            1
+          ],
+          "wide_origin": [
+            3,
+            3
+          ]
+        }
+      },
+      "854f50fca796f997a2a16ecdd0a97a38b3613fffb4fc70a1a6c3b9a1c7ad406e": {
+        "000": {
+          "seed": 2733260519960874754,
+          "lights": [
+            1,
+            9,
+            6,
+            3,
+            8,
+            0,
+            4,
+            5,
+            7,
+            2
+          ],
+          "wide_origin": [
+            5,
+            0
+          ]
+        },
+        "180": {
+          "seed": 17845140224991453039,
+          "lights": [
+            0,
+            8,
+            6,
+            3,
+            2,
+            1,
+            7,
+            9,
+            5,
+            4
+          ],
+          "wide_origin": [
+            10,
+            0
+          ]
+        }
+      },
+      "7a5ba6ad460d5a597b4aa4d7d95041eece1b6210520c8ef76f5e28814ef45d22": {
+        "000": {
+          "seed": 12295567219938777814,
+          "lights": [
+            7,
+            3,
+            8,
+            6,
+            0,
+            5,
+            4,
+            2,
+            9,
+            1
+          ],
+          "wide_origin": [
+            1,
+            3
+          ]
+        },
+        "180": {
+          "seed": 2062813298600804972,
+          "lights": [
+            7,
+            6,
+            2,
+            3,
+            5,
+            8,
+            9,
+            1,
+            0,
+            4
+          ],
+          "wide_origin": [
+            3,
+            9
+          ]
+        }
+      },
+      "ea7d8299854c89cd40c2bd3408825b7143adc793b2a480097a7ba0decff88610": {
+        "000": {
+          "seed": 14336740676367837873,
+          "lights": [
+            0,
+            5,
+            8,
+            9,
+            2,
+            7,
+            1,
+            6,
+            4,
+            3
+          ],
+          "wide_origin": [
+            5,
+            1
+          ]
+        },
+        "180": {
+          "seed": 13246091851452024694,
+          "lights": [
+            6,
+            0,
+            8,
+            3,
+            1,
+            9,
+            2,
+            7,
+            4,
+            5
+          ],
+          "wide_origin": [
+            2,
+            8
+          ]
+        }
+      },
+      "25272d3d3fee6bc322cfb04c5d10d2a7ea2bc9e7d93215939777c8f55fb5ce47": {
+        "000": {
+          "seed": 14197461102474388126,
+          "lights": [
+            0,
+            8,
+            4,
+            6,
+            9,
+            7,
+            5,
+            2,
+            1,
+            3
+          ],
+          "wide_origin": [
+            4,
+            6
+          ]
+        },
+        "180": {
+          "seed": 1646327997495570981,
+          "lights": [
+            7,
+            1,
+            6,
+            9,
+            5,
+            8,
+            2,
+            4,
+            3,
+            0
+          ],
+          "wide_origin": [
+            8,
+            11
+          ]
+        }
+      },
+      "a246cfe381fc83ffff0933df5d8b16794a7ea3ee943babf7b0f5d51f6fb0576d": {
+        "000": {
+          "seed": 8312853720027200212,
+          "lights": [
+            6,
+            3,
+            8,
+            9,
+            2,
+            4,
+            0,
+            1,
+            5,
+            7
+          ],
+          "wide_origin": [
+            7,
+            8
+          ]
+        },
+        "180": {
+          "seed": 12353782316297077972,
+          "lights": [
+            1,
+            6,
+            4,
+            5,
+            7,
+            2,
+            8,
+            0,
+            3,
+            9
+          ],
+          "wide_origin": [
+            4,
+            7
+          ]
+        }
+      }
+    }
+  },
+  "Dice": {
+    "split": {
+      "fit": [
+        "8d8cb4d27d1c050091a066edc1f0132cbdd5ed04276fed27fc1720ee8a52fa8b",
+        "264d5dad1450d66329d4e32ce820228488871a512eb04c06b9ba62d2fb979225",
+        "8f5b3500db1480020385845e58b303ce1276f88522935e2e416c87d7737057ff",
+        "9d99f33a3e4114f8215956f775e32edb402feea7b90fbe5fe655bb1a6eac4f21",
+        "8e48f870ef963678c40ded489f3d23713d26452b0b310ae3e08dffdeb33f4ea6",
+        "78c2dc70ad71bb4b41b4ae30540c74856a2db46ed9663c93472e65b47435d3dd",
+        "cbf9dc5fb3afee4b4e145a749c8dd381f3d7e069b90ba1e6cda44fc525188963",
+        "9e1afb23e4f35107e930659958cbfd96d43986e89f92667c42ef72daba2fe6e8",
+        "1610cfc4a8c64012a1b6e86a142dfd66618d7bc42c2020236f298f42832f2650",
+        "23d6fd7b6e379137c65cf3f65f4e806358b1cd966584c194530de6991626e419",
+        "0812f78a3a8361c4353f3c9807fb1a0645960b0f2bc54185609d16433a1430a8",
+        "f067e82a9483aa1c0afc33b878788c3c7ab0f19136a24c4c42626ad00d41a7e6",
+        "b23d452d1a74bbb2d8ce55990737308cd7221aee0bb5e596238dba482edd95ec",
+        "fa4748dbf9bf6b951419c3f01a06c2b1119624934a67280d016fb84b87146f55",
+        "87b07d84129f71cdc20a3c9640dbd57be16c07b3c3f9cf154cffd4f83f386e91",
+        "91cded7f25f7d1f02e8c333ab697fe4b2088c71a2770fca2cc6be013782db9e9",
+        "ce646c93b3f1ee9cbfe26f36a3bafb59cda41ec39d284af06f182373eafb1f12",
+        "64390cedcf55e7fb6b3eb60ab20d8d3db4a229c05c44f8468da185617ee665ee"
+      ],
+      "calibration": [
+        "ac5b49aaaf89903b0ba0651cf5329375be6759e3b320a35ee8f9b60e9c4b097b",
+        "4c16bd0c5980a23cfbc168390f2e610a696caa3a9481bf1d207b713a0ad76cdb",
+        "f27d2e57a2ecec3211460dad00c149ae01999f6925a539206e90c687a09d54de",
+        "9a30c86fc70dcffcc031963848c0ca1fe14a36a98790fb67e5146a1c5382d43e",
+        "99dfa4303b9ca47aa84461c92dcf61b2166c5637701fb92ca8ff997e4bc2c746",
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "development": [
+        "25840dce9a9f395118d068fcbf90f04926d9fa063fb40adce5133663cc1ac527",
+        "891f41e044d9de02e3ffa3ff8eae70326a24ce618a7c10181c0b83b0aa6475f7",
+        "55271f12fadeeb5f4818fdfd39a49b2cf7353759246533bb6d0273f71b5730ff",
+        "c9e7929b68092c3fcad6d4198a5f226040aaed5763a3a583608dca086398a772",
+        "95ab3d9f265731436739d8b40a02cfc6348ab3c8fb22b3794d36eccf56f0d326"
+      ]
+    },
+    "path_order_sha256": "f6856071e610723ddb367b8096de6adffe565af020912321fdab32fa3cf259bb",
+    "cases": {
+      "25840dce9a9f395118d068fcbf90f04926d9fa063fb40adce5133663cc1ac527": {
+        "000": {
+          "seed": 9425124501114846064,
+          "lights": [
+            8,
+            0,
+            2,
+            5,
+            3,
+            4,
+            6,
+            9,
+            7,
+            1
+          ],
+          "wide_origin": [
+            8,
+            1
+          ]
+        },
+        "180": {
+          "seed": 15187105676244621984,
+          "lights": [
+            2,
+            5,
+            1,
+            8,
+            4,
+            3,
+            9,
+            0,
+            6,
+            7
+          ],
+          "wide_origin": [
+            7,
+            4
+          ]
+        }
+      },
+      "891f41e044d9de02e3ffa3ff8eae70326a24ce618a7c10181c0b83b0aa6475f7": {
+        "000": {
+          "seed": 13370294314164816823,
+          "lights": [
+            8,
+            3,
+            5,
+            1,
+            7,
+            0,
+            4,
+            6,
+            9,
+            2
+          ],
+          "wide_origin": [
+            10,
+            9
+          ]
+        },
+        "180": {
+          "seed": 9352286886300948890,
+          "lights": [
+            6,
+            5,
+            4,
+            1,
+            8,
+            3,
+            0,
+            9,
+            2,
+            7
+          ],
+          "wide_origin": [
+            10,
+            8
+          ]
+        }
+      },
+      "55271f12fadeeb5f4818fdfd39a49b2cf7353759246533bb6d0273f71b5730ff": {
+        "000": {
+          "seed": 4714725220548134959,
+          "lights": [
+            8,
+            5,
+            7,
+            2,
+            1,
+            4,
+            6,
+            0,
+            3,
+            9
+          ],
+          "wide_origin": [
+            6,
+            9
+          ]
+        },
+        "180": {
+          "seed": 10956864095249064605,
+          "lights": [
+            7,
+            6,
+            3,
+            2,
+            4,
+            5,
+            1,
+            8,
+            9,
+            0
+          ],
+          "wide_origin": [
+            4,
+            11
+          ]
+        }
+      },
+      "c9e7929b68092c3fcad6d4198a5f226040aaed5763a3a583608dca086398a772": {
+        "000": {
+          "seed": 13457322722287916718,
+          "lights": [
+            1,
+            2,
+            6,
+            5,
+            4,
+            9,
+            8,
+            3,
+            7,
+            0
+          ],
+          "wide_origin": [
+            6,
+            2
+          ]
+        },
+        "180": {
+          "seed": 11012801349143253945,
+          "lights": [
+            9,
+            7,
+            2,
+            5,
+            4,
+            8,
+            1,
+            0,
+            6,
+            3
+          ],
+          "wide_origin": [
+            8,
+            4
+          ]
+        }
+      },
+      "95ab3d9f265731436739d8b40a02cfc6348ab3c8fb22b3794d36eccf56f0d326": {
+        "000": {
+          "seed": 3532652597166165992,
+          "lights": [
+            4,
+            0,
+            2,
+            1,
+            6,
+            3,
+            7,
+            8,
+            9,
+            5
+          ],
+          "wide_origin": [
+            0,
+            7
+          ]
+        },
+        "180": {
+          "seed": 17531238006310206160,
+          "lights": [
+            6,
+            3,
+            2,
+            5,
+            7,
+            1,
+            0,
+            4,
+            8,
+            9
+          ],
+          "wide_origin": [
+            11,
+            10
+          ]
+        }
+      }
+    }
+  },
+  "Holder": {
+    "split": {
+      "fit": [
+        "a0dbada0bf7152cc0ca2650ce42f2d9b0fb6942b7217a6fd86d733f4a510c81b",
+        "f697dbf6b7b801095d19a66160ef595d7f17d820deda211d970f70fbfdce8278",
+        "c2b15155d5391dc916f43e0b73c2fe4d67b9b4740433e6410839add19357b503",
+        "bac62acaafe86443b03aa6e449f93107796b8cd49ba1b6e78bc533e87588dde5",
+        "cd00d5f6951a45376915261434030e14b13ba283dfb9b0714016f77d780aa970",
+        "cb8c839c0613f411db8801e8c5f1409fb7c371f883d3805460cfa211eee56987",
+        "d443be4f80895c0fa761bfcda04bd445aac070d183f4a18337770b6300d9bc28",
+        "24c53395ebd827aa94e8ed82095f77b61ae518c47bab7ca70d83e99bd0a7cdee",
+        "856e0376f4a4bfdf519ab789c90864d01b0c6391f38f0a64d5346deea9ac8743",
+        "617e694d5d4e11ea8d0c03ee54b317bed3fc16cd1e3db0f3c4b9099b29de1b59",
+        "6aaddd7e2fb5c05651d1950637747265bc5897a8c09a14c28895140d9902d02b",
+        "62ea5420fac0b3efe87c617fa60209f63e6c8ae04deacd83da7040678ed19201",
+        "2d4cf492eae06126d217783ccd1d0eba5964392d4e669c2de64aa97810b7641e",
+        "e20fc6953dbbd972198f59381d8130bb05ee5f61c211150b9685c60ea9c79539",
+        "c3d6b73a40ba09a48f2c5c91c350f8331aa8ee5ff45a03247ed62150db738b17",
+        "313c2351d441f970a03f8831939397e729b0e4cba1aef440b845e6cc7a7e6cbb",
+        "1a50fd6ddbf13be506ba65d9094393f5c96b37a5aecec28e60e4d4f20caaeee7",
+        "8e6f6e3f6f0b02719dcb4cceee866aa82b4a4a7004c14392e2ecaa521493ce65"
+      ],
+      "calibration": [
+        "ba363877cce46f34ca63208ed4742158fc4a0373bc97b77cb3db44df92818d7b",
+        "93cf32ad3efcfd062e505f85e836df6948fd1d86545a58fa5931bcca38f0f39b",
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8",
+        "f8f204566618cffed313f4ab5288a4827088653a0b3ec4824c4a0a4909f229fe",
+        "ddb2d6611ff434a70f4740261c949e0b6807ae8ffd73101a517af0073d05dbce",
+        "a354fa561becc7c7ba8b995ff4f7e9cd5933584be8564da48271a9225daca1da"
+      ],
+      "development": [
+        "4881cf49ef73a79621d348a4c6028f91a5f138bc441283236f328a9f5c358f86",
+        "1d955a40bc991742db9c9fa9a3c3a4a704c963e59637fe9063db9a7eb34a4389",
+        "6c4eae3669cf64ee77c42f3fa9d4adb8b9101db177116760f2c9d2d87ef273db",
+        "0d791b085ab345c3ec691cb6ff197adc6ed0a08daad8f768bfd0104b00bd297b",
+        "6c9d3ab635a7b134f31d065e4cc76997fa1b4ce45d6ff7c395aa549bbd0e8660",
+        "38472e02710c5844db2a65edffe6496d1f83f73bb5ee54ead2d32e88a7e02914"
+      ]
+    },
+    "path_order_sha256": "306acbf02bb781f9d3c1022d379a3038c16fe66992e4c6601f3fa5a639d842d6",
+    "cases": {
+      "4881cf49ef73a79621d348a4c6028f91a5f138bc441283236f328a9f5c358f86": {
+        "000": {
+          "seed": 16372200737296944450,
+          "lights": [
+            8,
+            6,
+            1,
+            4,
+            3,
+            0,
+            7,
+            9,
+            2,
+            5
+          ],
+          "wide_origin": [
+            8,
+            7
+          ]
+        },
+        "180": {
+          "seed": 10617395938633226537,
+          "lights": [
+            5,
+            1,
+            6,
+            9,
+            4,
+            7,
+            3,
+            0,
+            8,
+            2
+          ],
+          "wide_origin": [
+            2,
+            7
+          ]
+        }
+      },
+      "1d955a40bc991742db9c9fa9a3c3a4a704c963e59637fe9063db9a7eb34a4389": {
+        "000": {
+          "seed": 11887635018263742642,
+          "lights": [
+            1,
+            7,
+            8,
+            9,
+            4,
+            6,
+            3,
+            0,
+            5,
+            2
+          ],
+          "wide_origin": [
+            12,
+            11
+          ]
+        },
+        "180": {
+          "seed": 14164376088029643468,
+          "lights": [
+            1,
+            3,
+            4,
+            9,
+            5,
+            0,
+            7,
+            8,
+            6,
+            2
+          ],
+          "wide_origin": [
+            8,
+            8
+          ]
+        }
+      },
+      "6c4eae3669cf64ee77c42f3fa9d4adb8b9101db177116760f2c9d2d87ef273db": {
+        "000": {
+          "seed": 9510656252550851370,
+          "lights": [
+            8,
+            1,
+            4,
+            0,
+            3,
+            7,
+            9,
+            5,
+            2,
+            6
+          ],
+          "wide_origin": [
+            4,
+            8
+          ]
+        },
+        "180": {
+          "seed": 6340095466265711705,
+          "lights": [
+            2,
+            3,
+            4,
+            5,
+            1,
+            8,
+            0,
+            7,
+            6,
+            9
+          ],
+          "wide_origin": [
+            10,
+            12
+          ]
+        }
+      },
+      "0d791b085ab345c3ec691cb6ff197adc6ed0a08daad8f768bfd0104b00bd297b": {
+        "000": {
+          "seed": 7759201691944959861,
+          "lights": [
+            6,
+            0,
+            3,
+            2,
+            8,
+            7,
+            5,
+            4,
+            9,
+            1
+          ],
+          "wide_origin": [
+            6,
+            9
+          ]
+        },
+        "180": {
+          "seed": 4320071260029807356,
+          "lights": [
+            2,
+            4,
+            5,
+            3,
+            0,
+            9,
+            1,
+            8,
+            7,
+            6
+          ],
+          "wide_origin": [
+            9,
+            9
+          ]
+        }
+      },
+      "6c9d3ab635a7b134f31d065e4cc76997fa1b4ce45d6ff7c395aa549bbd0e8660": {
+        "000": {
+          "seed": 11141015295171189322,
+          "lights": [
+            8,
+            9,
+            4,
+            2,
+            5,
+            3,
+            1,
+            7,
+            0,
+            6
+          ],
+          "wide_origin": [
+            5,
+            0
+          ]
+        },
+        "180": {
+          "seed": 14954689096873954176,
+          "lights": [
+            1,
+            3,
+            2,
+            9,
+            7,
+            5,
+            8,
+            6,
+            4,
+            0
+          ],
+          "wide_origin": [
+            11,
+            12
+          ]
+        }
+      },
+      "38472e02710c5844db2a65edffe6496d1f83f73bb5ee54ead2d32e88a7e02914": {
+        "000": {
+          "seed": 725265657599684391,
+          "lights": [
+            8,
+            3,
+            1,
+            2,
+            0,
+            4,
+            6,
+            7,
+            9,
+            5
+          ],
+          "wide_origin": [
+            7,
+            0
+          ]
+        },
+        "180": {
+          "seed": 4693166360423579745,
+          "lights": [
+            4,
+            7,
+            9,
+            3,
+            1,
+            5,
+            6,
+            2,
+            0,
+            8
+          ],
+          "wide_origin": [
+            5,
+            9
+          ]
+        }
+      }
+    }
+  }
+}

@@ -17,6 +17,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 - **TASK-006B-LRI 正常开发与合成证伪已交付。** 完整协方差未达到预登记收益门槛。[报告](reports/TASK-006B-LRI-REPORT.md) · [结果索引](results/lri_mechanism/README.md)
 
+- **TASK-007A 冻结循环证伪已完成，待独立验收。** 固定循环路径未达到预登记研发门槛，停止将当前轨迹作为核心创新。 [报告](reports/TASK-007A-REPORT.md) · [结果与图表](results/looped_backbone/README.md)
+
 ## 项目文档
 
 - [协作规则](AGENTS.md)

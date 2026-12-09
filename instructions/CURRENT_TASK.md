@@ -14,4 +14,6 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-006A 已获有限例外研究验收。** 按 Issue #8 完成现有资产可支持的 E0–E6 审计。可信子类别映射缺失，E1 与 E5 阻塞。[任务协议](TASK-006A.md)
 
-**当前任务为 TASK-006B-LRI。** 006A 研究交付已有限例外验收。缺陷 7/80 与正常伪 ROI 14/80 的稀释对照作为本轮证伪依据。正常开发与合成干预阶段已交付，等待独立验收。PR #10 与 #6 仍开放。[冻结协议](TASK-006B-LRI.md) · [负责人授权](https://github.com/xinnan369/anomaly/issues/11)
+**TASK-006B-LRI 已获研究验收。** 006A 研究交付已有限例外验收。缺陷 7/80 与正常伪 ROI 14/80 的稀释对照作为本轮证伪依据。正常开发与合成干预研究交付通过。完整协方差研发门槛未通过。PR #12、#10 与 #6 仍开放。[冻结协议](TASK-006B-LRI.md) · [负责人授权](https://github.com/xinnan369/anomaly/issues/11)
+
+**当前任务为 TASK-007A，执行完成待独立验收。** 固定循环路径未达到预登记研发门槛，停止将当前轨迹作为核心创新。 TASK-007B/C 待独立授权。[协议](TASK-007A.md) · [授权](https://github.com/xinnan369/anomaly/issues/13) · [报告](../reports/TASK-007A-REPORT.md) · [结果索引](../results/looped_backbone/README.md)

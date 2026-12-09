@@ -1,0 +1,789 @@
+{
+  "input_run": {
+    "state_sha256_before_after": "5a58bc350a500ff27f566579918ceabc6491d1e91b8585019037b8ed773d8bd0",
+    "weight_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+    "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+    "config_sha256": "6e16ae626fa5e672c423ecb119830c2b8f00db118f973c94da739d3a6bcef466",
+    "cases_sha256": "9b9358302bc92e4da71a5e802fb6bfae27372a703281b43909b4461dbad26f6e",
+    "device": "cuda",
+    "views": [
+      "000",
+      "180"
+    ],
+    "free_cuda_bytes_start": 24436015104,
+    "free_disk_bytes_start": 362848452608,
+    "peak_cuda_allocated_bytes": 3339201536,
+    "torch": "2.2.2+cu121",
+    "experimental_download_bytes": 0,
+    "training_runs": 0,
+    "official_evaluation_runs": 0
+  },
+  "categories": {
+    "Car": {
+      "elapsed_seconds": 109.61154749600001,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 13.148641586303711,
+          "relative_update": 4.427578926086426,
+          "prefix_cosine": 0.7108246684074402,
+          "forward_seconds": 0.040086997000003066
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 14.123764038085938,
+          "relative_update": 0.3227992355823517,
+          "prefix_cosine": 0.671407163143158,
+          "forward_seconds": 0.05166014899999993
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.487524032592773,
+          "relative_update": 0.6455984711647034,
+          "prefix_cosine": 0.6239519119262695,
+          "forward_seconds": 0.051373703000010096
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 16.1715087890625,
+          "relative_update": 0.27109718322753906,
+          "prefix_cosine": 0.6092524528503418,
+          "forward_seconds": 0.06329480900001272
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 18.785640716552734,
+          "relative_update": 0.232138529419899,
+          "prefix_cosine": 0.5402194857597351,
+          "forward_seconds": 0.07668338699998856
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.1474931240081787,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.052880351999988306
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 6
+      },
+      "view_count": 2,
+      "image_files": 600,
+      "scores.csv_sha256": "b6297a063a59812c41887263a2bca649fbbee6a44c2dd8c81bd6abc115ce2af2",
+      "trajectory.csv_sha256": "fc1ae4e82aad8bfb6bbbc006914f8908695874175b00cd7c0f1cea52f4a96c06",
+      "image-hashes.json_sha256": "efe61f7a83279cd79e78c48761fbf9e35027f3151335f626936954447d61da81"
+    },
+    "Cube": {
+      "elapsed_seconds": 109.49202308100001,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 12.972371101379395,
+          "relative_update": 4.3634209632873535,
+          "prefix_cosine": 0.7401235699653625,
+          "forward_seconds": 0.0386910940000007
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 14.16089916229248,
+          "relative_update": 0.32156211137771606,
+          "prefix_cosine": 0.6986033320426941,
+          "forward_seconds": 0.050377086999986886
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.654916763305664,
+          "relative_update": 0.6431242227554321,
+          "prefix_cosine": 0.6486700177192688,
+          "forward_seconds": 0.05152268200001231
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 16.261655807495117,
+          "relative_update": 0.26978206634521484,
+          "prefix_cosine": 0.6325830817222595,
+          "forward_seconds": 0.0643754779999881
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 18.849523544311523,
+          "relative_update": 0.23109808564186096,
+          "prefix_cosine": 0.5594508647918701,
+          "forward_seconds": 0.07430661099999725
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.173931837081909,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.05258679100001018
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 6
+      },
+      "view_count": 2,
+      "image_files": 600,
+      "scores.csv_sha256": "15d8c5247ec5516ce9897c6f305dc304e48693ac4ac92a2240d4598a861e06bc",
+      "trajectory.csv_sha256": "7098b4274bbfc3d077f87631168524a9dee48e0391e4d2df73c8d91974e3e5c2",
+      "image-hashes.json_sha256": "109aaeb60fa55d90434625908a4939d21ecdb574249a64f14940fbfe358a7111"
+    },
+    "Doll": {
+      "elapsed_seconds": 90.45518059700004,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 13.051779747009277,
+          "relative_update": 4.362043857574463,
+          "prefix_cosine": 0.6987890601158142,
+          "forward_seconds": 0.04156276999998454
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 13.934222221374512,
+          "relative_update": 0.3207722306251526,
+          "prefix_cosine": 0.6638054847717285,
+          "forward_seconds": 0.05302535700002409
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.21491813659668,
+          "relative_update": 0.6415444612503052,
+          "prefix_cosine": 0.61971116065979,
+          "forward_seconds": 0.0568253870000035
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 15.84982967376709,
+          "relative_update": 0.27043935656547546,
+          "prefix_cosine": 0.6076388359069824,
+          "forward_seconds": 0.06868105200004493
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 18.35722541809082,
+          "relative_update": 0.2342214733362198,
+          "prefix_cosine": 0.543561577796936,
+          "forward_seconds": 0.08308011700000861
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.189209222793579,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.057203030000039234
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 6
+      },
+      "view_count": 2,
+      "image_files": 600,
+      "scores.csv_sha256": "d1ceae3aecabcb5d0556bf7d9aeafe52917f81a24c52e2d057896deaee5c44f8",
+      "trajectory.csv_sha256": "215d537e9f5220710c37e3d3efdad161802e22177e666309274bedf552046e87",
+      "image-hashes.json_sha256": "314eee188438e1d16691c384d053d093421afe9d802f67bd042998be1a60f5a2"
+    },
+    "Ring": {
+      "elapsed_seconds": 82.74267206600001,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 13.345209121704102,
+          "relative_update": 4.454922199249268,
+          "prefix_cosine": 0.7401670217514038,
+          "forward_seconds": 0.058029180000005454
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 14.224421501159668,
+          "relative_update": 0.3175894320011139,
+          "prefix_cosine": 0.700063169002533,
+          "forward_seconds": 0.05373122699995747
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.503507614135742,
+          "relative_update": 0.6351788640022278,
+          "prefix_cosine": 0.6512416005134583,
+          "forward_seconds": 0.05177105399997117
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 16.1417293548584,
+          "relative_update": 0.2658931314945221,
+          "prefix_cosine": 0.6357554793357849,
+          "forward_seconds": 0.06583379500000319
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 18.630949020385742,
+          "relative_update": 0.22865135967731476,
+          "prefix_cosine": 0.5627739429473877,
+          "forward_seconds": 0.07874623300000394
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.183622360229492,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.053428652000036436
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 6
+      },
+      "view_count": 2,
+      "image_files": 600,
+      "scores.csv_sha256": "e8838b52b2080a81a94c5e7b5b43a2d1814f6aea8d58fa4fbfe5cc1d8a3751e0",
+      "trajectory.csv_sha256": "6eb9544451f36f4897bb8d6fc34833a83029c5d898de7dd3120b54d0039797d6",
+      "image-hashes.json_sha256": "c0401407b50e9e4a74f387bae631ec5055456812e77be14dd245481467bf55a4"
+    },
+    "Bird": {
+      "elapsed_seconds": 78.29505867300003,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 13.137473106384277,
+          "relative_update": 4.437044143676758,
+          "prefix_cosine": 0.735447108745575,
+          "forward_seconds": 0.04216674700001022
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 14.083910942077637,
+          "relative_update": 0.32057398557662964,
+          "prefix_cosine": 0.6996732354164124,
+          "forward_seconds": 0.05581961699999738
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.389745712280273,
+          "relative_update": 0.6411479711532593,
+          "prefix_cosine": 0.6545717120170593,
+          "forward_seconds": 0.0562867720000213
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 16.054466247558594,
+          "relative_update": 0.26709771156311035,
+          "prefix_cosine": 0.6398568153381348,
+          "forward_seconds": 0.07306468899997753
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 18.550779342651367,
+          "relative_update": 0.22875501215457916,
+          "prefix_cosine": 0.5709111094474792,
+          "forward_seconds": 0.08378172300001552
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.0902345180511475,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.05872121699997024
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 6
+      },
+      "view_count": 2,
+      "image_files": 600,
+      "scores.csv_sha256": "74e8e5a8bb7f8825bd41381ad44a352f7ecbd964fa805d1b417b76f6f136a800",
+      "trajectory.csv_sha256": "1d60f9f8834c6deff41377650ba4d9ad6a4be709b127f5d0876f1fa7df8dbc31",
+      "image-hashes.json_sha256": "976995598cbf030cd8f06f59e6ea174381782efd2e2e8a2e09ec183bd43ba1cd"
+    },
+    "Motor": {
+      "elapsed_seconds": 76.44922707499995,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 13.29041862487793,
+          "relative_update": 4.522501468658447,
+          "prefix_cosine": 0.7293882369995117,
+          "forward_seconds": 0.04278724499999953
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 14.07438850402832,
+          "relative_update": 0.31719815731048584,
+          "prefix_cosine": 0.6891757845878601,
+          "forward_seconds": 0.053249252000000524
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.25884246826172,
+          "relative_update": 0.6343963146209717,
+          "prefix_cosine": 0.6393703818321228,
+          "forward_seconds": 0.05236131399999522
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 15.92790699005127,
+          "relative_update": 0.2673962712287903,
+          "prefix_cosine": 0.6254498958587646,
+          "forward_seconds": 0.0647444879999739
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 18.409269332885742,
+          "relative_update": 0.23205934464931488,
+          "prefix_cosine": 0.5526022911071777,
+          "forward_seconds": 0.0798386249999794
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.0738697052001953,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.056286520000071505
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 6
+      },
+      "view_count": 2,
+      "image_files": 600,
+      "scores.csv_sha256": "062c3ffdd20563b8f6a59d6d595488788029934be60e5d8d49435eb6db834389",
+      "trajectory.csv_sha256": "9e9ab8475ca18e91da95b4f4036da0f019c9e1b27f11784d1333d687f7a17de7",
+      "image-hashes.json_sha256": "93b7a1b946f8d069785f835fe4e2008855d784e3acf7eb91ab30938268dd6055"
+    },
+    "Teapot": {
+      "elapsed_seconds": 79.15389250999999,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 13.279641151428223,
+          "relative_update": 4.492365837097168,
+          "prefix_cosine": 0.7330752611160278,
+          "forward_seconds": 0.05173478300002898
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 14.129536628723145,
+          "relative_update": 0.31838458776474,
+          "prefix_cosine": 0.6941680312156677,
+          "forward_seconds": 0.053160309999952915
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.37312126159668,
+          "relative_update": 0.6367690563201904,
+          "prefix_cosine": 0.6473160982131958,
+          "forward_seconds": 0.05435590800004775
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 16.059404373168945,
+          "relative_update": 0.2678990364074707,
+          "prefix_cosine": 0.6332732439041138,
+          "forward_seconds": 0.06558022100000471
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 18.561246871948242,
+          "relative_update": 0.22996769845485687,
+          "prefix_cosine": 0.5655816793441772,
+          "forward_seconds": 0.07945854900003724
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.0920639038085938,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.05328817299994171
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 6
+      },
+      "view_count": 2,
+      "image_files": 600,
+      "scores.csv_sha256": "994aa0964f57af279499133790b71461f3afcf4a9f61c761f6b9dc04771e9a7e",
+      "trajectory.csv_sha256": "22f12b5101c6f1d93bb669d35770a6bb7dd868d4adbdbf745e6d811d43c9046d",
+      "image-hashes.json_sha256": "8ee72747a5b80c95a5e4657e60afb4843167ec66211d9fd7477482f69234ce69"
+    },
+    "Tube": {
+      "elapsed_seconds": 79.80852056900005,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 13.008566856384277,
+          "relative_update": 4.442707538604736,
+          "prefix_cosine": 0.7335785031318665,
+          "forward_seconds": 0.04061715400007415
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 13.994800567626953,
+          "relative_update": 0.3194602429866791,
+          "prefix_cosine": 0.6925986409187317,
+          "forward_seconds": 0.05430946999990738
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.34000587463379,
+          "relative_update": 0.6389204859733582,
+          "prefix_cosine": 0.6434697508811951,
+          "forward_seconds": 0.053574144999970486
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 16.038503646850586,
+          "relative_update": 0.269815593957901,
+          "prefix_cosine": 0.628283679485321,
+          "forward_seconds": 0.06767679199992926
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 18.64847755432129,
+          "relative_update": 0.23178964853286743,
+          "prefix_cosine": 0.5569527745246887,
+          "forward_seconds": 0.08204504599996199
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.11368465423584,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.05767261700009385
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 6
+      },
+      "view_count": 2,
+      "image_files": 600,
+      "scores.csv_sha256": "e16faab237e5efa8add4ff0637947569388ee07c0a7e8c83ea6177d1d0bfe893",
+      "trajectory.csv_sha256": "58988d661652d5eaac8f0c12152a4c4c20b147600f4b39c11a21d0370a0b7328",
+      "image-hashes.json_sha256": "0644151703af918820ab387975033e8f26fd86d1df393d11fb4d1deba491d35e"
+    },
+    "Dice": {
+      "elapsed_seconds": 77.43780367600004,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 13.506983757019043,
+          "relative_update": 4.326083660125732,
+          "prefix_cosine": 0.6852934956550598,
+          "forward_seconds": 0.040865475999908085
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 14.604175567626953,
+          "relative_update": 0.31202059984207153,
+          "prefix_cosine": 0.6490775346755981,
+          "forward_seconds": 0.0531441770000356
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.967573165893555,
+          "relative_update": 0.6240411996841431,
+          "prefix_cosine": 0.6055326461791992,
+          "forward_seconds": 0.055320446999985506
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 16.62839698791504,
+          "relative_update": 0.26266738772392273,
+          "prefix_cosine": 0.5905682444572449,
+          "forward_seconds": 0.06795033100002001
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 19.156585693359375,
+          "relative_update": 0.2269274741411209,
+          "prefix_cosine": 0.5242549777030945,
+          "forward_seconds": 0.08121592699990288
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.3073599338531494,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.05511109300005046
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 5
+      },
+      "view_count": 2,
+      "image_files": 580,
+      "scores.csv_sha256": "6997973345060e073d64f4ca5a1bced78fccb503e3d88066f2bca5126398da75",
+      "trajectory.csv_sha256": "be707e58ff048db8fc7e8329b382c2fef8d7b9ccc091c7a7fa3ed4ff48c56192",
+      "image-hashes.json_sha256": "adadd257fbccb7aed55c3366fd529b4d304daac5ca763f4dfbcaced20779b9e3"
+    },
+    "Holder": {
+      "elapsed_seconds": 95.031595208,
+      "sensitivity": [
+        {
+          "path": "original",
+          "K": 1,
+          "alpha": 1,
+          "block_calls": 12,
+          "token_norm": 12.893237113952637,
+          "relative_update": 4.325994491577148,
+          "prefix_cosine": 0.7126414179801941,
+          "forward_seconds": 0.04684728100005486
+        },
+        {
+          "path": "main",
+          "K": 2,
+          "alpha": 0.5,
+          "block_calls": 16,
+          "token_norm": 13.987090110778809,
+          "relative_update": 0.32570376992225647,
+          "prefix_cosine": 0.6660203337669373,
+          "forward_seconds": 0.06037847800007512
+        },
+        {
+          "path": "direct",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 16.42833709716797,
+          "relative_update": 0.6514075398445129,
+          "prefix_cosine": 0.6146160364151001,
+          "forward_seconds": 0.05356908299995666
+        },
+        {
+          "path": "k3",
+          "K": 3,
+          "alpha": 0.5,
+          "block_calls": 20,
+          "token_norm": 16.101594924926758,
+          "relative_update": 0.2741157114505768,
+          "prefix_cosine": 0.5987966060638428,
+          "forward_seconds": 0.06563814000003276
+        },
+        {
+          "path": "k4",
+          "K": 4,
+          "alpha": 0.5,
+          "block_calls": 24,
+          "token_norm": 18.740293502807617,
+          "relative_update": 0.2336004376411438,
+          "prefix_cosine": 0.526951014995575,
+          "forward_seconds": 0.0772386280000319
+        },
+        {
+          "path": "nonrecursive",
+          "K": 2,
+          "alpha": 1,
+          "block_calls": 16,
+          "token_norm": 3.166841745376587,
+          "relative_update": 0.0,
+          "prefix_cosine": 1.0,
+          "forward_seconds": 0.053393292999999176
+        }
+      ],
+      "normal_objects": {
+        "fit": 18,
+        "calibration": 6,
+        "development": 6
+      },
+      "view_count": 2,
+      "image_files": 600,
+      "scores.csv_sha256": "8016c91bde8cd638b31ed21f78650b503ac101512613951f58f7923b3cce82aa",
+      "trajectory.csv_sha256": "f47bcc0a66219f5599eeeed87a079dedc1ceb1875de9ba13aa42e6e4a2cf53e0",
+      "image-hashes.json_sha256": "5e505995d399f5d10ee2c50feda0f3b90e6db90a89e7aac60a40859354390a4e"
+    }
+  },
+  "decision": {
+    "gates": {
+      "matched_ap": false,
+      "no_dynamic_ap": true,
+      "static_and_equal_compute": false,
+      "recall": false,
+      "normal_false_alarm": true,
+      "sustained": true,
+      "gain_false_alarm": true
+    },
+    "proceed": false,
+    "bootstrap_draws": 10000,
+    "seed": 42008
+  },
+  "score_rows": 27434,
+  "objects_sha256": "3f58c45f42d4e8fe3018f380015b621f68923cc065ea9c78e08969469ccb1fa0"
+}

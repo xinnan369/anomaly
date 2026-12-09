@@ -1,0 +1,106 @@
+{
+  "scenes.csv": {
+    "bytes": 261864,
+    "sha256": "7279fb4c2f0ae4df675036c12b2199c4133de25cde6cb9f08efba127c8b5d7b3"
+  },
+  "paired.csv": {
+    "bytes": 54703,
+    "sha256": "d442a8457117dd5b119fabb2327dd4a214b3cd44ed54bb4716221dfae6ffd0ff"
+  },
+  "trajectory.csv": {
+    "bytes": 4706,
+    "sha256": "a0a9edf39beb340c6fb408a397a91e06c35a48e81c8ba3a7cf17f6133d50fc2b"
+  },
+  "receipt.json": {
+    "bytes": 24851,
+    "sha256": "d3d8f061af38896c894a0225e0b460234a4363da8a6d765dba2929a41ae560b2"
+  },
+  "smoke.json": {
+    "bytes": 1083,
+    "sha256": "ec3bdd5a9f733f5f1cc097c8157d672204602ae2ecb75ae40d22b495cdf91338"
+  },
+  "norm-smoke.json": {
+    "bytes": 1280,
+    "sha256": "6fba4fe7eef3dd8b8ca401a66d9176a7f011579fbb840218cee00adbaa651766"
+  },
+  "norm-smoke-receipt.json": {
+    "bytes": 750,
+    "sha256": "ab5ba45e4a053fd25559c8897db43981e983f0a1b56cef8a821e82b0e0a05939"
+  },
+  "tests.log": {
+    "bytes": 341,
+    "sha256": "7ab0031ed3f02a7eb10757f71fa3cdae8edf92d78914e3a9123ee9fe8e32b965"
+  },
+  "effects.pdf": {
+    "bytes": 22113,
+    "sha256": "9be815bc5b2e686f6e00d9e140e463132d74b4f297e077b9193c89947a05bcce"
+  },
+  "costs.csv": {
+    "bytes": 5793,
+    "sha256": "5de0fee73bec890398ffc21558bab567ef44dc3961a8eeabc226bc55be8ab708"
+  },
+  "objects/Bird.csv": {
+    "bytes": 267560,
+    "sha256": "542ea5abb60fd3bec04251145abf0e2a3cd6e7cc6add129b4d3196223ca48da6"
+  },
+  "objects/Car.csv": {
+    "bytes": 263093,
+    "sha256": "51a35dbcab0cc275edadcf9f9a0169107d6e3d6569d0304dfb43f2077958e4d2"
+  },
+  "objects/Cube.csv": {
+    "bytes": 266205,
+    "sha256": "779dfa91f7c590dcfcc88b0cb54809fecda56ccbcf0c03f5f0fc32f684ad7f7f"
+  },
+  "objects/Dice.csv": {
+    "bytes": 221302,
+    "sha256": "7af4a768303e058f874484fe93601dc412a2f54a5c2bdebd64f775154751fa48"
+  },
+  "objects/Doll.csv": {
+    "bytes": 269410,
+    "sha256": "c8007dab5727bab4156c8f1f1965e9f8d5460e6500f441f4d4a93a9a053437be"
+  },
+  "objects/Holder.csv": {
+    "bytes": 268883,
+    "sha256": "05721880c274ef0655d036e85e2b46dbf1ef7a4ae2ac79c77bd8eaf44be0692a"
+  },
+  "objects/Motor.csv": {
+    "bytes": 266268,
+    "sha256": "740306b033c0ee396ae13915ecadd72f13ee2f4aff492b70a449a97bc59a6df9"
+  },
+  "objects/Ring.csv": {
+    "bytes": 264350,
+    "sha256": "3a74e73ec7f2bddfbc55a672f6954e65b696c07dff173c8bbfba9a45840ac1f2"
+  },
+  "objects/Teapot.csv": {
+    "bytes": 266297,
+    "sha256": "286a1f16ec248d2593cdfea1d67e4739dd479f2bfdfa4a6f95dc07e35c7796b1"
+  },
+  "objects/Tube.csv": {
+    "bytes": 266091,
+    "sha256": "20b0806fd782db8df6285db916f948e780c6d900a265cf9858497e7e85f2e85a"
+  },
+  "threshold-peak_max.csv": {
+    "bytes": 201882,
+    "sha256": "1b185a90c01623213ed209225e05cc4e2e4677dbfaeb0d4c978c9341148b5e68"
+  },
+  "threshold-peak_mean.csv": {
+    "bytes": 201231,
+    "sha256": "ebabe7cdcf583419c8853515d531db930d43829eccbee29e6dc75f85cfad385a"
+  },
+  "threshold-top5_max.csv": {
+    "bytes": 207188,
+    "sha256": "4540a8aead8157672a5fd0f68bffc64fa71d3cdbe97606475ff142fee70a6abc"
+  },
+  "threshold-top5_mean.csv": {
+    "bytes": 202129,
+    "sha256": "d3109c6e7f632324c59a92f1978ef6362acab296b2d73b2970c6e04588058e64"
+  },
+  "source-hashes.json": {
+    "bytes": 1166,
+    "sha256": "34f517a97ada311b77d00b3da7affc8e458c91bce769412003ed2023d2523b97"
+  },
+  "external-hashes.json": {
+    "bytes": 6824,
+    "sha256": "9c85a0ec8eb1fbc8e1d195c271d675182e3b46b31cd4b1ed96945f76254dfe66"
+  }
+}

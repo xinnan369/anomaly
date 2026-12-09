@@ -1,0 +1,19 @@
+{
+  "state_sha256_before_after": "5a58bc350a500ff27f566579918ceabc6491d1e91b8585019037b8ed773d8bd0",
+  "weight_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+  "config_sha256": "6e16ae626fa5e672c423ecb119830c2b8f00db118f973c94da739d3a6bcef466",
+  "cases_sha256": "9b9358302bc92e4da71a5e802fb6bfae27372a703281b43909b4461dbad26f6e",
+  "device": "cuda",
+  "views": [
+    "000",
+    "180"
+  ],
+  "free_cuda_bytes_start": 24436015104,
+  "free_disk_bytes_start": 362842161152,
+  "peak_cuda_allocated_bytes": 554648576,
+  "torch": "2.2.2+cu121",
+  "experimental_download_bytes": 0,
+  "training_runs": 0,
+  "official_evaluation_runs": 0
+}
