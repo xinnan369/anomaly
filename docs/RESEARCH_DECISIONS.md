@@ -109,3 +109,9 @@
 
 - 006A 的独立验收确认，稀疏光照衰减在缺陷为 7/80、正常伪 ROI 为 14/80，配对描述性区间跨零。结合正常条件标准化不稳定的结果，先做有方向联合统计的最小证伪。[验收记录](https://github.com/xinnan369/anomaly/pull/10#pullrequestreview-6239994473)
 - 固定共同中心、trace 尺度和收缩，用正常物件隔离及匹配合成 ROI 对照完整、对角、单位及简单融合。Block 8 完整协方差对角对照仅 +0.077 个百分点，联合对照为 −0.126 个百分点。三层均未通过门槛，停止将完整协方差作为核心创新。[冻结协议](../instructions/TASK-006B-LRI.md) · [报告](../reports/TASK-006B-LRI-REPORT.md)
+
+## 2026-12-08 · TASK-007A 冻结循环证伪
+
+沿用 TASK-006B-LRI 的 STOP_FULL_COVARIANCE 决策，采用固定 DINOv2 5–8 block、K=2/0.5 和正常物件隔离。用普通层间方向变化、无动态、原始外观和同调用量非递归分支拆分贡献。[协议](../instructions/TASK-007A.md)
+
+固定循环路径未达到预登记研发门槛，停止将当前轨迹作为核心创新。 当前结果属于正常物件与合成干预机制证据。保留静态原型锚点及层间对照。后续阶段采用负责人独立授权。[主配对差值](../results/looped_backbone/paired.csv) · [执行报告](../reports/TASK-007A-REPORT.md)

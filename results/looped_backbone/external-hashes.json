@@ -1,0 +1,178 @@
+{
+  "E:/date/task-007a-progress.log": {
+    "bytes": 541,
+    "sha256": "734bc995227bc64d0c9a505f76ade32e26a431c73f3bd5c1eeed4be736162a0d"
+  },
+  "E:/date/task-007a/main/smoke.json": {
+    "bytes": 1083,
+    "sha256": "ec3bdd5a9f733f5f1cc097c8157d672204602ae2ecb75ae40d22b495cdf91338"
+  },
+  "E:/date/task-007a/main/receipt.json": {
+    "bytes": 751,
+    "sha256": "d9aec225b5e3a4c2b36fc299b6402e08221694d9c548a7da70b9f7c9b5fcc265"
+  },
+  "E:/date/task-007a/main/Car/scores.csv": {
+    "bytes": 649154,
+    "sha256": "b6297a063a59812c41887263a2bca649fbbee6a44c2dd8c81bd6abc115ce2af2"
+  },
+  "E:/date/task-007a/main/Car/trajectory.csv": {
+    "bytes": 13045,
+    "sha256": "fc1ae4e82aad8bfb6bbbc006914f8908695874175b00cd7c0f1cea52f4a96c06"
+  },
+  "E:/date/task-007a/main/Car/image-hashes.json": {
+    "bytes": 59403,
+    "sha256": "efe61f7a83279cd79e78c48761fbf9e35027f3151335f626936954447d61da81"
+  },
+  "E:/date/task-007a/main/Car/receipt.json": {
+    "bytes": 2052,
+    "sha256": "7aa58d0d8ffb8cbd2097a8d4f7b61ef63822f1e668559d9d72b7bb033ef7c035"
+  },
+  "E:/date/task-007a/main/Cube/scores.csv": {
+    "bytes": 655750,
+    "sha256": "15d8c5247ec5516ce9897c6f305dc304e48693ac4ac92a2240d4598a861e06bc"
+  },
+  "E:/date/task-007a/main/Cube/trajectory.csv": {
+    "bytes": 13087,
+    "sha256": "7098b4274bbfc3d077f87631168524a9dee48e0391e4d2df73c8d91974e3e5c2"
+  },
+  "E:/date/task-007a/main/Cube/image-hashes.json": {
+    "bytes": 60003,
+    "sha256": "109aaeb60fa55d90434625908a4939d21ecdb574249a64f14940fbfe358a7111"
+  },
+  "E:/date/task-007a/main/Cube/receipt.json": {
+    "bytes": 2053,
+    "sha256": "e17bba089a4522c0009a2560d443b574cb231f18a833b197d505dac833c02cba"
+  },
+  "E:/date/task-007a/main/Doll/scores.csv": {
+    "bytes": 662091,
+    "sha256": "d1ceae3aecabcb5d0556bf7d9aeafe52917f81a24c52e2d057896deaee5c44f8"
+  },
+  "E:/date/task-007a/main/Doll/trajectory.csv": {
+    "bytes": 13112,
+    "sha256": "215d537e9f5220710c37e3d3efdad161802e22177e666309274bedf552046e87"
+  },
+  "E:/date/task-007a/main/Doll/image-hashes.json": {
+    "bytes": 60003,
+    "sha256": "314eee188438e1d16691c384d053d093421afe9d802f67bd042998be1a60f5a2"
+  },
+  "E:/date/task-007a/main/Doll/receipt.json": {
+    "bytes": 2045,
+    "sha256": "e697358ceb0fe1d8445b700ae18f280ee0191b6b15a187829bfa8f58e4ee7764"
+  },
+  "E:/date/task-007a/main/Ring/scores.csv": {
+    "bytes": 650721,
+    "sha256": "e8838b52b2080a81a94c5e7b5b43a2d1814f6aea8d58fa4fbfe5cc1d8a3751e0"
+  },
+  "E:/date/task-007a/main/Ring/trajectory.csv": {
+    "bytes": 13066,
+    "sha256": "6eb9544451f36f4897bb8d6fc34833a83029c5d898de7dd3120b54d0039797d6"
+  },
+  "E:/date/task-007a/main/Ring/image-hashes.json": {
+    "bytes": 60003,
+    "sha256": "c0401407b50e9e4a74f387bae631ec5055456812e77be14dd245481467bf55a4"
+  },
+  "E:/date/task-007a/main/Ring/receipt.json": {
+    "bytes": 2050,
+    "sha256": "51ad710acfc24167f68ebed347d571cf8bede254d25cccfdcaa82e9b9256b292"
+  },
+  "E:/date/task-007a/main/Bird/scores.csv": {
+    "bytes": 659361,
+    "sha256": "74e8e5a8bb7f8825bd41381ad44a352f7ecbd964fa805d1b417b76f6f136a800"
+  },
+  "E:/date/task-007a/main/Bird/trajectory.csv": {
+    "bytes": 13084,
+    "sha256": "1d60f9f8834c6deff41377650ba4d9ad6a4be709b127f5d0876f1fa7df8dbc31"
+  },
+  "E:/date/task-007a/main/Bird/image-hashes.json": {
+    "bytes": 60003,
+    "sha256": "976995598cbf030cd8f06f59e6ea174381782efd2e2e8a2e09ec183bd43ba1cd"
+  },
+  "E:/date/task-007a/main/Bird/receipt.json": {
+    "bytes": 2052,
+    "sha256": "e23489ff4a7b73dc918144be982dd97e38beb7f62a4ff12c308d7d634c8b1ecc"
+  },
+  "E:/date/task-007a/main/Motor/scores.csv": {
+    "bytes": 656408,
+    "sha256": "062c3ffdd20563b8f6a59d6d595488788029934be60e5d8d49435eb6db834389"
+  },
+  "E:/date/task-007a/main/Motor/trajectory.csv": {
+    "bytes": 13147,
+    "sha256": "9e9ab8475ca18e91da95b4f4036da0f019c9e1b27f11784d1333d687f7a17de7"
+  },
+  "E:/date/task-007a/main/Motor/image-hashes.json": {
+    "bytes": 60603,
+    "sha256": "93b7a1b946f8d069785f835fe4e2008855d784e3acf7eb91ab30938268dd6055"
+  },
+  "E:/date/task-007a/main/Motor/receipt.json": {
+    "bytes": 2049,
+    "sha256": "76914b55d223ea715b274577f46a4f76e543c105add2f8356537922e338ddb9e"
+  },
+  "E:/date/task-007a/main/Teapot/scores.csv": {
+    "bytes": 657073,
+    "sha256": "994aa0964f57af279499133790b71461f3afcf4a9f61c761f6b9dc04771e9a7e"
+  },
+  "E:/date/task-007a/main/Teapot/trajectory.csv": {
+    "bytes": 13190,
+    "sha256": "22f12b5101c6f1d93bb669d35770a6bb7dd868d4adbdbf745e6d811d43c9046d"
+  },
+  "E:/date/task-007a/main/Teapot/image-hashes.json": {
+    "bytes": 61203,
+    "sha256": "8ee72747a5b80c95a5e4657e60afb4843167ec66211d9fd7477482f69234ce69"
+  },
+  "E:/date/task-007a/main/Teapot/receipt.json": {
+    "bytes": 2050,
+    "sha256": "0c2901e4add6f38d6c15c8783ae66b938e20609a9505f88a3634f6a1b3b6e9dc"
+  },
+  "E:/date/task-007a/main/Tube/scores.csv": {
+    "bytes": 655496,
+    "sha256": "e16faab237e5efa8add4ff0637947569388ee07c0a7e8c83ea6177d1d0bfe893"
+  },
+  "E:/date/task-007a/main/Tube/trajectory.csv": {
+    "bytes": 13081,
+    "sha256": "58988d661652d5eaac8f0c12152a4c4c20b147600f4b39c11a21d0370a0b7328"
+  },
+  "E:/date/task-007a/main/Tube/image-hashes.json": {
+    "bytes": 60003,
+    "sha256": "0644151703af918820ab387975033e8f26fd86d1df393d11fb4d1deba491d35e"
+  },
+  "E:/date/task-007a/main/Tube/receipt.json": {
+    "bytes": 2047,
+    "sha256": "d1024e6e0736b9ad624d0d318502b4dc175f9cc352723078f52dfb31d386a5fe"
+  },
+  "E:/date/task-007a/main/Dice/scores.csv": {
+    "bytes": 553905,
+    "sha256": "6997973345060e073d64f4ca5a1bced78fccb503e3d88066f2bca5126398da75"
+  },
+  "E:/date/task-007a/main/Dice/trajectory.csv": {
+    "bytes": 12658,
+    "sha256": "be707e58ff048db8fc7e8329b382c2fef8d7b9ccc091c7a7fa3ed4ff48c56192"
+  },
+  "E:/date/task-007a/main/Dice/image-hashes.json": {
+    "bytes": 58003,
+    "sha256": "adadd257fbccb7aed55c3366fd529b4d304daac5ca763f4dfbcaced20779b9e3"
+  },
+  "E:/date/task-007a/main/Dice/receipt.json": {
+    "bytes": 2053,
+    "sha256": "839b09d39c1f951dd6a31614ca197f244d96e12f1daf35f6d703dd2bee350208"
+  },
+  "E:/date/task-007a/main/Holder/scores.csv": {
+    "bytes": 660813,
+    "sha256": "8016c91bde8cd638b31ed21f78650b503ac101512613951f58f7923b3cce82aa"
+  },
+  "E:/date/task-007a/main/Holder/trajectory.csv": {
+    "bytes": 13204,
+    "sha256": "f47bcc0a66219f5599eeeed87a079dedc1ceb1875de9ba13aa42e6e4a2cf53e0"
+  },
+  "E:/date/task-007a/main/Holder/image-hashes.json": {
+    "bytes": 61203,
+    "sha256": "5e505995d399f5d10ee2c50feda0f3b90e6db90a89e7aac60a40859354390a4e"
+  },
+  "E:/date/task-007a/main/Holder/receipt.json": {
+    "bytes": 2044,
+    "sha256": "89918220f1c894eb6c01ca6ee132bc951c1f8da67f82daf3757388767dfc2af1"
+  },
+  "E:/date/task-007a/summary/object-primary.csv": {
+    "bytes": 2618298,
+    "sha256": "3f58c45f42d4e8fe3018f380015b621f68923cc065ea9c78e08969469ccb1fa0"
+  }
+}

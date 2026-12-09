@@ -1,0 +1,13 @@
+{
+  "tools/attribution/looped.py": "4da2cdfc1c43542e81bd0b8c6dc4b2afbaf73e05e71568e0322f7f4ada64a16c",
+  "tools/attribution/looped_experiment.py": "1a5e6ba8d7f5316e7c851027af8c3291a7f41e04d5a83bbed6e31527f2e60e71",
+  "tools/attribution/looped_summary.py": "25f8ff55b433b0ef74752c5cab519fb62d79c43c620f9eff0e9f6bd525142e70",
+  "tools/attribution/looped_plot.py": "b66c20b519a2341b0fadc03d8076391d3ad843a4df387d426ea67bee197db292",
+  "vicad_syn/data/cache.py": "4ea9f1a6b4f05ddda6e4ce2c3401372d2ec47ccbb796a6f5c9c6f030f27e24a5",
+  "vicad_refinement/model.py": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+  "vicad_syn/configs/experiment.json": "7ba923b32acf7f85bda32415e6ce4429fa22612932f68978494a6ca661e012ab",
+  "instructions/TASK-007A.md": "a8227a4bdf2cc1fb95460c14eb0702c56cea0754a2d4bbd4d1bef572782b8ff8",
+  "results/looped_backbone/frozen.json": "6e16ae626fa5e672c423ecb119830c2b8f00db118f973c94da739d3a6bcef466",
+  "results/looped_backbone/cases.json": "9b9358302bc92e4da71a5e802fb6bfae27372a703281b43909b4461dbad26f6e",
+  "results/mechanism_audit/frozen-splits.json": "b1ec0b579a581f96bc9ef1d15d6bb689ae54b35686a0260b3144ded723350e4a"
+}

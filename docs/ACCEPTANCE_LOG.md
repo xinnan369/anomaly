@@ -31,5 +31,8 @@
 | 2026-12-08 | TASK-006A 有限例外验收 | E1/E5 缺少可信子类映射，E6 部分完成。稀释事件在缺陷为 7/80，正常伪 ROI 为 14/80。研究验收以 COMMENT 记录。[验收](https://github.com/xinnan369/anomaly/pull/10#pullrequestreview-6239994473) | ACCEPTED_WITH_EXCEPTION |
 | 2026-12-08 | TASK-006B-LRI 正式交付 | 正常开发、合成干预、阶段门槛和全部对照已记录。[报告](../reports/TASK-006B-LRI-REPORT.md) | 待独立验收。 |
 
+| 2026-12-08 | TASK-006B-LRI 科研验收 | 研究交付通过，完整协方差研发门槛 FAIL，决策 STOP_FULL_COVARIANCE。以 COMMENT 记录。[验收](https://github.com/xinnan369/anomaly/pull/12#pullrequestreview-6240550483) | ACCEPTED |
+| 2026-12-09 | TASK-007A 执行交付 | 按 Issue #13 冻结十类两视角、RGB 合成场景和配对门槛，完成工程核查与真实负对照。新增实验资源下载、模型训练与官方异常测试均为零。[执行报告](../reports/TASK-007A-REPORT.md) | 待独立验收。 |
+
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
