@@ -16,4 +16,6 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-006B-LRI 已获研究验收。** 006A 研究交付已有限例外验收。缺陷 7/80 与正常伪 ROI 14/80 的稀释对照作为本轮证伪依据。正常开发与合成干预研究交付通过。完整协方差研发门槛未通过。PR #12、#10 与 #6 仍开放。[冻结协议](TASK-006B-LRI.md) · [负责人授权](https://github.com/xinnan369/anomaly/issues/11)
 
-**当前任务为 TASK-007A，执行完成待独立验收。** 固定循环路径未达到预登记研发门槛，停止将当前轨迹作为核心创新。 TASK-007B/C 待独立授权。[协议](TASK-007A.md) · [授权](https://github.com/xinnan369/anomaly/issues/13) · [报告](../reports/TASK-007A-REPORT.md) · [结果索引](../results/looped_backbone/README.md)
+**TASK-007A 获 ACCEPTED_WITH_CLARIFICATION。** 固定循环路径停止；完整 A4 为 20 次 block，非递归分支 16 次。[验收](https://github.com/xinnan369/anomaly/pull/14#pullrequestreview-6254050392)
+
+**当前任务为 TASK-007A2。** 隔离正常物件、冻结表征和灯聚合交叉验证。[预登记](TASK-007A2.md) · [授权](https://github.com/xinnan369/anomaly/issues/15)
