@@ -18,4 +18,4 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-007A 获 ACCEPTED_WITH_CLARIFICATION。** 固定循环路径停止；完整 A4 为 20 次 block，非递归分支 16 次。[验收](https://github.com/xinnan369/anomaly/pull/14#pullrequestreview-6254050392)
 
-**当前任务为 TASK-007A2。** 隔离正常物件、冻结表征和灯聚合交叉验证。[预登记](TASK-007A2.md) · [授权](https://github.com/xinnan369/anomaly/issues/15)
+**当前任务为 TASK-007A2，执行完成待独立验收。** P7 未通过预登记研发门槛，停止将该跳层路径作为核心创新。 跨路径正常控制和定位收益通过的聚合为 top2，仅作为后续研究线索。 [协议](TASK-007A2.md) · [授权](https://github.com/xinnan369/anomaly/issues/15) · [报告](../reports/TASK-007A2-REPORT.md) · [结果索引](../results/path_fusion/README.md)

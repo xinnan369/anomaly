@@ -1,0 +1,25 @@
+{
+  "elapsed_seconds": 64.499683876,
+  "costs": [],
+  "replay": {
+    "rows": 108,
+    "max_errors": {
+      "ap": 6.400409626215742e-05,
+      "recall": 0.0,
+      "peak_max": 1.9073486328125e-06,
+      "peak_mean": 9.5367431640625e-07,
+      "top5_max": 1.9073486328125e-06,
+      "top5_mean": 9.5367431640625e-07
+    },
+    "passed": false
+  },
+  "image_files": 600,
+  "rows": 5472,
+  "objects": {
+    "fit": 18,
+    "calibration": 6,
+    "development": 6
+  },
+  "scores.csv_sha256": "9bb96b587cb4db924929f5dc1ba2cce2805ba869a000d2f774b4d0f1a8b89e89",
+  "input-hashes.json_sha256": "93b7a1b946f8d069785f835fe4e2008855d784e3acf7eb91ab30938268dd6055"
+}

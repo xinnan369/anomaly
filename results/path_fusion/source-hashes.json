@@ -1,0 +1,10 @@
+{
+  "instructions/TASK-007A2.md": "06650176a44349e318466052e89250328b39d615b525bc1119b0c336e9c610c0",
+  "results/path_fusion/cases.json": "b3782c04f14e79896a3582120be5e24f0ef6e05d9c4da0f99f63fe245fbe5a6b",
+  "results/path_fusion/frozen.json": "a152126c73b88764111b1bf5da1fef63c08f2f2eda1825fc5221e7887d1eaa23",
+  "tests/attribution/test_path_fusion.py": "8164901abf3d13df17196b6dcc71afa6194b99a1d0897e00e264ad5db6bf5ffd",
+  "tools/attribution/path_fusion.py": "7fb0ce4ddea2fc50d98d0a9d2235a5f989d89d73e2af98d7ebbf1ee90da78d2f",
+  "tools/attribution/path_fusion_export.py": "8b196471558b8fcf97aa2888f684aede821f6f79cd73ab0ac5823a75a5d3cb17",
+  "tools/attribution/path_fusion_plot.py": "281a9d5a8b49af2697211735238ef4e9d75addaecc2c1ffb28c6e9033b2e3e40",
+  "tools/attribution/path_fusion_summary.py": "eeb17ebe6756994a3cda3068dfa2019216a521daa9184aa8bce979390913d18b"
+}

@@ -34,5 +34,7 @@
 | 2026-12-08 | TASK-006B-LRI 科研验收 | 研究交付通过，完整协方差研发门槛 FAIL，决策 STOP_FULL_COVARIANCE。以 COMMENT 记录。[验收](https://github.com/xinnan369/anomaly/pull/12#pullrequestreview-6240550483) | ACCEPTED |
 | 2026-12-09 | TASK-007A 执行交付 | 按 Issue #13 冻结十类两视角、RGB 合成场景和配对门槛，完成工程核查与真实负对照。新增实验资源下载、模型训练与官方异常测试均为零。[执行报告](../reports/TASK-007A-REPORT.md) | 待独立验收。 |
 
+| 2026-12-09 | TASK-007A 独立验收 | 007A 获 ACCEPTED_WITH_CLARIFICATION，决策 STOP_FIXED_LOOP_DYNAMICS。完整 A4 为 20 次 block，单独 K2 和非递归联合各 16 次；旧全候选共享运行 28 次。 研究验收以 COMMENT 记录。[007A 独立验收](https://github.com/xinnan369/anomaly/pull/14#pullrequestreview-6254050392) | ACCEPTED_WITH_CLARIFICATION |
+| 2026-12-09 | TASK-007A2 执行交付 | 冻结配置、旧回归、新视角完整矩阵和配对对照已完成。新增实验资源下载、模型训练和官方异常评价均为零。[报告](../reports/TASK-007A2-REPORT.md) | 待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

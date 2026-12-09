@@ -115,3 +115,9 @@
 沿用 TASK-006B-LRI 的 STOP_FULL_COVARIANCE 决策，采用固定 DINOv2 5–8 block、K=2/0.5 和正常物件隔离。用普通层间方向变化、无动态、原始外观和同调用量非递归分支拆分贡献。[协议](../instructions/TASK-007A.md)
 
 固定循环路径未达到预登记研发门槛，停止将当前轨迹作为核心创新。 当前结果属于正常物件与合成干预机制证据。保留静态原型锚点及层间对照。后续阶段采用负责人独立授权。[主配对差值](../results/looped_backbone/paired.csv) · [执行报告](../reports/TASK-007A-REPORT.md)
+
+## 2026-12-09 · TASK-007A2 表征与光照
+
+007A 获 ACCEPTED_WITH_CLARIFICATION，决策 STOP_FIXED_LOOP_DYNAMICS。完整 A4 为 20 次 block，单独 K2 和非递归联合各 16 次；旧全候选共享运行 28 次。 [007A 独立验收](https://github.com/xinnan369/anomaly/pull/14#pullrequestreview-6254050392)
+
+十类物件在旧视角回归后，按新视角、两种能量制度和三种灯聚合交叉比较。P7 与 P9 同为 16 次 block，与普通三分支 P4/P5 的比较分列成本。P7 未通过预登记研发门槛，停止将该跳层路径作为核心创新。 跨路径正常控制和定位收益通过的聚合为 top2，仅作为后续研究线索。 新视角仍为相同正常物件。[报告](../reports/TASK-007A2-REPORT.md) · [配对效应](../results/path_fusion/new/paired.csv)
