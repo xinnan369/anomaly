@@ -1,0 +1,239 @@
+{
+  "stage": "P0_P1_ONLY",
+  "p2_authorized": false,
+  "parent": "b9262f55e2f37a7da1c1038cbdad08bd1a996311",
+  "seed": 42010,
+  "examples": {
+    "dataset": "M²AD fixed release",
+    "scope": "SEEN_EXPLORATORY_ONLY",
+    "independent": "BLOCKED_INDEPENDENT_CONFIRMATION",
+    "data_revision": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+    "categories": [
+      "Bird",
+      "Car",
+      "Cube",
+      "Dice",
+      "Doll",
+      "Holder",
+      "Motor",
+      "Ring",
+      "Teapot",
+      "Tube"
+    ]
+  },
+  "views": [
+    "000",
+    "030",
+    "060",
+    "090",
+    "120",
+    "150",
+    "180",
+    "210",
+    "240",
+    "270",
+    "300",
+    "330"
+  ],
+  "light_permutations": [
+    [
+      5,
+      10,
+      8,
+      4,
+      7,
+      3,
+      2,
+      9,
+      1,
+      6
+    ],
+    [
+      4,
+      9,
+      6,
+      5,
+      8,
+      3,
+      2,
+      7,
+      1,
+      10
+    ],
+    [
+      2,
+      5,
+      8,
+      9,
+      4,
+      6,
+      3,
+      10,
+      7,
+      1
+    ]
+  ],
+  "light_counts": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "aggregations": [
+    "mean",
+    "top2",
+    "max"
+  ],
+  "main_lights": 10,
+  "frozen_feature": {
+    "weights": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+    "layers": [
+      4,
+      8,
+      12
+    ],
+    "token_in": 261,
+    "patch_tokens": 256,
+    "cache_precision": "float16 packed after FP32 normalized readout and FP32 signed differences",
+    "mean_branch": "arithmetic_equal_after_LOO_standardization",
+    "mad_floor": 1e-08
+  },
+  "paths": {
+    "P3": [
+      "b8",
+      "b12"
+    ],
+    "P4": [
+      "b12",
+      "b8",
+      "old48"
+    ],
+    "P5": [
+      "b12",
+      "b8",
+      "old812"
+    ],
+    "P7": [
+      "b12",
+      "skip12",
+      "skip_delta"
+    ],
+    "P10": [
+      "b12",
+      "b4",
+      "old412"
+    ],
+    "P10_no_delta": [
+      "b12",
+      "b4"
+    ],
+    "P10_delta_only": [
+      "old412"
+    ],
+    "B4": [
+      "b4"
+    ],
+    "B12": [
+      "b12"
+    ]
+  },
+  "blocks": {
+    "P3": 12,
+    "P4": 12,
+    "P5": 12,
+    "P7": 16,
+    "P10": 12,
+    "P10_no_delta": 12,
+    "P10_delta_only": 12,
+    "B4": 4,
+    "B12": 12
+  },
+  "history_controls": [
+    "B2",
+    "B4",
+    "B6"
+  ],
+  "main": [
+    "P10/top2",
+    "P10/mean",
+    "P4/top2"
+  ],
+  "calibration": {
+    "objects_per_category": 6,
+    "pixel": "maximum of six per-object higher P99s pooling 12 aligned fused view maps",
+    "object": "maximum of six 12-view mean scores",
+    "strict": "greater_than",
+    "rank_resolution": 0.16666666666666666
+  },
+  "pixel": {
+    "size": [
+      224,
+      224
+    ],
+    "resampling": "bilinear align_corners=false after patch-level light aggregation",
+    "mask": "official preprocessing and per-view max across 10 binary input masks",
+    "primary": "exact noninterpolated pooled per-class Pixel AP, equal macro class weights",
+    "background_area": "normal test pixels, mean per object then per class"
+  },
+  "inference": {
+    "object_score": "mean of view maxima",
+    "view_score": "maximum of the evaluated fused map",
+    "official_metrics": [
+      "O-AUROC",
+      "I-AUROC",
+      "AUPRO@0.30"
+    ],
+    "exploratory_extra": [
+      "AUPRO@0.05"
+    ],
+    "adeval": {
+      "version": "1.1.0",
+      "official_nstrips": 50,
+      "connected_component_connectivity": 8,
+      "fpr_limits": [
+        0.3,
+        0.05
+      ],
+      "primary_integral": "ADEval 1.1.0 AUPRO 0.30",
+      "low_fpr_integral": "Reuse validated weighted PRO curve; interpolate at 0.05 and normalize by 0.05",
+      "paired_feasibility": "verify weighted replicate against explicit repeated toy objects before any evidence gate"
+    }
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "unit": "physical_object",
+    "strata": [
+      "category",
+      "object_anomaly"
+    ],
+    "paired": true,
+    "pixel_ap_min_delta": 0.02,
+    "min_positive_classes": 7,
+    "main_confidence": 0.975,
+    "descriptive_confidence": 0.95,
+    "noninferiority": -0.01,
+    "normal_area_upper": 0.01
+  },
+  "budget": {
+    "experimental_download_bytes": 0,
+    "model_forwards": 0,
+    "feature_extractions": 0,
+    "train_runs": 0,
+    "prototype_or_threshold_fits": 0,
+    "new_anomaly_scoring_runs": 0
+  },
+  "normal_controls": {
+    "scope": "seen official test normals only, run after calibration if P2 authorized",
+    "views": [
+      "000",
+      "180"
+    ],
+    "roi_patch_side": 2,
+    "local_gain": 0.05,
+    "global_gain": 0.28,
+    "sustained_texture_mix": 0.65,
+    "global_gain_lights": 4,
+    "ledger": "normal-control-cases.csv"
+  }
+}

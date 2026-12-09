@@ -13,5 +13,6 @@
 | TASK-006B-LRI 联合残差统计 | 研究交付 ACCEPTED，完整协方差未达到门槛。 | [报告](../reports/TASK-006B-LRI-REPORT.md) |
 | TASK-007A 冻结循环主干证伪 | 007A 获 ACCEPTED_WITH_CLARIFICATION，决策 STOP_FIXED_LOOP_DYNAMICS。完整 A4 为 20 次 block，单独 K2 和非递归联合各 16 次；旧全候选共享运行 28 次。 | [报告](../reports/TASK-007A-REPORT.md) · [门槛与回执](../results/looped_backbone/receipt.json) |
 | TASK-007A2 表征路径与灯证据解耦 | 十类旧视角回归和新视角开发验证已完成，研究交付 ACCEPTED_WITH_EXCEPTION。P7 执行 STOP_PATH_P7。Top2 为开发性线索，P10 为普通路径对照。[独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288) | [报告](../reports/TASK-007A2-REPORT.md) · [结果](../results/path_fusion/README.md) |
+| TASK-007A3 P0/P1 真实缺陷验证预查 | P0/P1 已交付待审，独立确认资产未证实。P2 待单独授权。 | [报告](../reports/TASK-007A3-PRECHECK-REPORT.md) · [冻结配置](../results/generalization_audit/frozen.json) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。

@@ -1,0 +1,46 @@
+{
+  "asset-receipt.json": {
+    "sha256": "2158069ae51646ba4218f3f6097dc34af40aa55e2a8fdce61b347b6b5a85b694",
+    "bytes": 29351
+  },
+  "coverage.csv": {
+    "sha256": "f4b4355edfff4c5cac9d4bdc6b896c22233628d2a7b83809fe60bbadea01c6fd",
+    "bytes": 1443
+  },
+  "external-hashes.json": {
+    "sha256": "2f0edf7cbd4b0cad9ac4bfcd7fbf2b6f70b3d45c3a25135b2af255d4f641f8ac",
+    "bytes": 7007
+  },
+  "frozen.json": {
+    "sha256": "99790bcb2ddc6a9dde960f2c99e33fd5a4ff691f817d666ed239ded8d8b20d76",
+    "bytes": 4571
+  },
+  "local-scope.json": {
+    "sha256": "ba3ecbb223a0fe04bc8e98937a3cb2ccefb7e5a1b88cd278cedf87633b98f1d8",
+    "bytes": 5584
+  },
+  "mask-binding.json": {
+    "sha256": "2a8537797c609be4133a06f1553cc942c008b4b2df2b565126b505245ead8d42",
+    "bytes": 14377
+  },
+  "normal-control-cases.csv": {
+    "sha256": "b10cb450d277db15c9892c4e9872d43aced0be0b8d4b411d7634122b7a4bfdc7",
+    "bytes": 38754
+  },
+  "object-history.csv": {
+    "sha256": "96523596986ac9154e47c432ef5d4d87588ffc3cef13a1c991fa20443a1169e3",
+    "bytes": 302829
+  },
+  "receipt.json": {
+    "sha256": "eb28e1ab86984031b99a15eefe675950383d444d8ad7539fc354578d6788374f",
+    "bytes": 4947
+  },
+  "subclass.csv": {
+    "sha256": "4cc6f579b1909ea4727b189a92153cbf2efb4a4ef05a63705079ec793793f718",
+    "bytes": 550
+  },
+  "tests.log": {
+    "sha256": "8f2b99ed4879b0cb3489a7732e3943c2cba9e9c26a19cc8df3fc87f86485133c",
+    "bytes": 349
+  }
+}
