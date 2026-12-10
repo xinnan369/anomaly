@@ -24,4 +24,6 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-007A3-P2 独立研究验收为 ACCEPTED_WITH_EXCEPTION。STOP_P10_TOP2 / STOP_P10_LONG_DELTA。** PR #20 保持开放草稿。[P2 独立验收](https://github.com/xinnan369/anomaly/pull/20#pullrequestreview-6272175036)
 
-**当前任务为 TASK-008B，已交付待独立验收。** VICR-AD v2 仅为研究假设，独立确认仍阻塞。P2 之后未授权任何模型运行，TASK-008C 未启动。[协议](TASK-008B.md) · [TASK-008B 报告](../reports/TASK-008B-FEASIBILITY-REPORT.md)
+**TASK-008B 已获 ACCEPTED_WITH_CLARIFICATIONS。** 原 VICR 科研决定为 REVISE。[008B 独立验收](https://github.com/xinnan369/anomaly/pull/22#pullrequestreview-6273649857)
+
+**当前任务为 TASK-008C，前置核查完成待独立验收。** 结果 BLOCKED_ALIGNMENT，后续拟合和 H1/H2 未执行。独立确认仍为 BLOCKED_INDEPENDENT_CONFIRMATION，TASK-008D/E 未启动。[协议](TASK-008C.md) · [执行报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md)

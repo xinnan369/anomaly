@@ -1,0 +1,42 @@
+{
+  "alignment/by-light.csv": {
+    "bytes": 2314,
+    "sha256": "21f1624dec85c741dc27655a99cde8de2bd2e8b04458c5475878637e2174ea1f"
+  },
+  "alignment/categories.csv": {
+    "bytes": 190,
+    "sha256": "d09b5df0b95d5b70e4c2520c7777b4e4ecc9907f5c288f5d2c9015c30be10740"
+  },
+  "alignment/groups.csv": {
+    "bytes": 5621,
+    "sha256": "6915c316220c46127580193ea9cafbb2972472ab8d7adaa9893948967d2eccf6"
+  },
+  "alignment/image-ledger.csv": {
+    "bytes": 101919,
+    "sha256": "fe3dd70070c2b726f779c7268700917d1431b93ad1a28b3ec37b4feccdcd1cf3"
+  },
+  "alignment/pairs.csv": {
+    "bytes": 90916,
+    "sha256": "588977e292b38ae6830821578ebc2d14505c36035544db0f5aee514ac1219b13"
+  },
+  "alignment/receipt.json": {
+    "bytes": 1178,
+    "sha256": "eb9b0cdb864aa0528bb2e1a5c8a86ba8ca74358c9d7f6992413a4c10d9206975"
+  },
+  "alignment.log": {
+    "bytes": 215,
+    "sha256": "678f6ee7365bd50c64a149e498220dad5d6aca4e458a55a2370e73b93822dc1d"
+  },
+  "alignment-exit.txt": {
+    "bytes": 3,
+    "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+  },
+  "virtual-tests.log": {
+    "bytes": 108,
+    "sha256": "d70b5aea06278fb384cd3258ec1bda0652811d1535ae9e197f3513562c8a269c"
+  },
+  "virtual-first-failure.log": {
+    "bytes": 1756,
+    "sha256": "a4d70ac367bc106981cb647414a5dd7eeff00ee996e04f33f6b31e7325ffd5b8"
+  }
+}
