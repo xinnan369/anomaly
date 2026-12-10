@@ -1,0 +1,102 @@
+{
+  "phase": "preflight",
+  "config_sha256": "0d2e0a59eaaa63df188977a072fbee562c8f9282ba161badbdf557c8770a7c1d",
+  "weight_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "device": "NVIDIA GeForce RTX 3090",
+  "commit": "b63dfd29e302ccdbe7d68b4ec103c4c8b90af087",
+  "state_sha256": "5a58bc350a500ff27f566579918ceabc6491d1e91b8585019037b8ed773d8bd0",
+  "result": {
+    "normal_objects": [
+      "1d9c6abbb49104c818d8985dbde5efe8647ed2131ede8ba75668a9e2acb417dd",
+      "3e53187bdb004d4338e69e72bde6b3a1b54683c9f1966652c94fcb301445f702"
+    ],
+    "regression": [
+      {
+        "ordinary_fp16_max_abs": 0.0,
+        "shared_path_fp16_max_abs": 0.0
+      },
+      {
+        "ordinary_fp16_max_abs": 0.0,
+        "shared_path_fp16_max_abs": 0.0
+      }
+    ],
+    "AP_toy": {
+      "cpu": 6,
+      "cuda": 6
+    },
+    "PRO_toy": {
+      "official_point": 0.07473245575869408,
+      "explicit_copy_error": 2.7755575615628914e-17,
+      "low_FPR_explicit_copy_error": 0.0,
+      "fixed_histogram_bounds": true
+    },
+    "normal_score_readout_checks": 2,
+    "probe": {
+      "pixels": 42147840,
+      "positive_thresholds": 342218,
+      "preparation_seconds": 5.326374893999969,
+      "draws": 64,
+      "draw_seconds": 0.19516225500001383,
+      "table_bytes": 191642080,
+      "linear_10000_draw_seconds": 30.49410234375216
+    },
+    "resources": {
+      "minimum_cuda_bytes": 6442450944,
+      "minimum_free_disk_bytes": 64424509440,
+      "AP_interval_timeout_seconds": 120,
+      "AP_draws": 10000,
+      "prefetch_workers": 5,
+      "expected_host_RAM_GiB": 26
+    },
+    "no_new_test_scores": true,
+    "K1": {
+      "fp32_max_abs_B4_B8_B12": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "historical_fp16_max_abs": 0.00048828125,
+      "float16_rounding_max_abs": 0.00024402141571044922,
+      "fp32_patch_norm_range": [
+        0.9999998211860657,
+        1.0000001192092896
+      ],
+      "mean_hidden_token_norm_B4_B8_B12": [
+        3.1561756134033203,
+        13.166525840759277,
+        128.79856872558594
+      ],
+      "historical_cache_sha256": "48072c788b46dd5ad3a84f9695ca0a3b8bdcdb7b96844875e8ca1f2abc0cd1e3",
+      "object": "0d3a33393f738050e23560abcd802d896bf31f4d54d921f0e51f9a130efd788c",
+      "input_sha256": [
+        "0e9d1938ce24da21da75a631ea9d534b19e909da3a8662712fd736c65029a8d8",
+        "900d2efa40a35870c3ede317e6d5caaf31c71f81ef1a8fb04b7561f5cf2299fb",
+        "2580f761d622fc9a9f22e1b0edadb288bb0470a37b78bcce37f3b68bf351a38d",
+        "77e3edd9454f44b66a0ba54f0d759efaa2dffb16df90b220b6b6c6e53fb8e023",
+        "b108531d8b05487ffcfe84095938de770eae4851ff116235e57303ecd59493fb",
+        "78b14a94d95d1a144c72ed4edf60ae0ce61b054d752bb9d14d5051e1b0599a7b",
+        "446605eea406992ead67d2b3b4df1261fcb9d84edb0e0e8516c3b58486e04958",
+        "cff0c04f79260daa79e803fdbeb0459f09d47748442a1644442bc196d602d8ab",
+        "c628fe15653f6cae249d993e4f42261d45c49bbb2079c4439a51d0778551b913",
+        "50a009e9aa0d736ee14e1026616c10e6eb4fadcb92db92cb9135f601d4141c57"
+      ]
+    },
+    "source": {
+      "tools/attribution/p2_metrics.py": "5aa333a22f9bb94afe521bf0238a025f1b83217d6a59d1d85e0d2b34d8c45b11",
+      "tools/attribution/p2_run.py": "6ddf32cff895fe10529de6c6b2c8e40fedbabe0c1a5827875b40f993748ab746",
+      "tools/attribution/p2_preflight.py": "c34874f70f1c598e10e6e6daa2c0577f9162411fe9efe732d6dcf0b5806705b3",
+      "tools/attribution/p2_evaluate.py": "78329aead7c7f13d1d6c71d0ac748c3890e710ed8fc814b44fdf6f601ff5fca5"
+    }
+  },
+  "total_seconds": 87.28384883500007,
+  "peak_cuda_allocated": 1422374912,
+  "completed_utc": "2026-12-09T15:08:00.026570+00:00",
+  "training_runs": 0,
+  "experimental_download_bytes": 0,
+  "source": {
+    "tools/attribution/p2_metrics.py": "5aa333a22f9bb94afe521bf0238a025f1b83217d6a59d1d85e0d2b34d8c45b11",
+    "tools/attribution/p2_run.py": "6ddf32cff895fe10529de6c6b2c8e40fedbabe0c1a5827875b40f993748ab746",
+    "tools/attribution/p2_preflight.py": "c34874f70f1c598e10e6e6daa2c0577f9162411fe9efe732d6dcf0b5806705b3",
+    "tools/attribution/p2_evaluate.py": "78329aead7c7f13d1d6c71d0ac748c3890e710ed8fc814b44fdf6f601ff5fca5"
+  }
+}

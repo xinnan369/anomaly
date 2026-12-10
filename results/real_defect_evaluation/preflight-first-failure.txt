@@ -1,0 +1,1 @@
+First preflight stopped before model load: Linux Git cannot resolve the Windows worktree pointer. Exit 1, Git 128.

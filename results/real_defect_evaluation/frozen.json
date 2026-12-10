@@ -1,0 +1,49 @@
+{
+  "authorization": "https://github.com/xinnan369/anomaly/issues/19",
+  "parent": "b63dfd29e302ccdbe7d68b4ec103c4c8b90af087",
+  "scope": "SEEN_EXPLORATORY_ONLY",
+  "independent_confirmation": "BLOCKED_INDEPENDENT_CONFIRMATION",
+  "p0_p1_review": "https://github.com/xinnan369/anomaly/pull/18#pullrequestreview-6262641862",
+  "inputs_sha256": {
+    "results/generalization_audit/frozen.json": "99790bcb2ddc6a9dde960f2c99e33fd5a4ff691f817d666ed239ded8d8b20d76",
+    "results/generalization_audit/object-history.csv": "96523596986ac9154e47c432ef5d4d87588ffc3cef13a1c991fa20443a1169e3",
+    "results/generalization_audit/normal-control-cases.csv": "b10cb450d277db15c9892c4e9872d43aced0be0b8d4b411d7634122b7a4bfdc7",
+    "results/generalization_audit/mask-binding.json": "2a8537797c609be4133a06f1553cc942c008b4b2df2b565126b505245ead8d42",
+    "results/generalization_audit/asset-receipt.json": "2158069ae51646ba4218f3f6097dc34af40aa55e2a8fdce61b347b6b5a85b694",
+    "results/mechanism_audit/frozen-splits.json": "b1ec0b579a581f96bc9ef1d15d6bb689ae54b35686a0260b3144ded723350e4a",
+    "vicad_syn/configs/experiment.json": "7ba923b32acf7f85bda32415e6ce4429fa22612932f68978494a6ca661e012ab",
+    "tools/attribution/path_fusion.py": "7fb0ce4ddea2fc50d98d0a9d2235a5f989d89d73e2af98d7ebbf1ee90da78d2f",
+    "vicad_syn/data/cache.py": "4ea9f1a6b4f05ddda6e4ce2c3401372d2ec47ccbb796a6f5c9c6f030f27e24a5"
+  },
+  "resources": {
+    "minimum_cuda_bytes": 6442450944,
+    "minimum_free_disk_bytes": 64424509440,
+    "AP_interval_timeout_seconds": 120,
+    "AP_draws": 10000,
+    "prefetch_workers": 5,
+    "expected_host_RAM_GiB": 26
+  },
+  "resources_policy": {
+    "fixed_points": "ten classes \u00d7 all 27 path/aggregation combinations",
+    "exact_AP_intervals": [
+      "P10/top2",
+      "P10/mean",
+      "P4/top2",
+      "P7/top2",
+      "P10_no_delta/top2"
+    ],
+    "subsets": "fixed 13 distinct sets \u00d7 all 27 combinations, compare object and view metrics with the full mask",
+    "AP_fail": "an unavailable full exact interval is null and its gate is indeterminate; no reduced draw count",
+    "AUPRO_resampling": "official nstrips=50 at common class/method full frozen bounds; carry bins per object and region weights, verify explicit replication at those bounds",
+    "normal_controls": "fixed 000/180 with other ten views clean",
+    "scoring_fail": "preserve scratch and logs; resume only the same frozen source, identities, thresholds and weights",
+    "predictor_training_runs": 0,
+    "experimental_download_bytes": 0
+  },
+  "executable_paths": [
+    "tools/attribution/p2_metrics.py",
+    "tools/attribution/p2_run.py",
+    "tools/attribution/p2_preflight.py",
+    "tools/attribution/p2_evaluate.py"
+  ]
+}

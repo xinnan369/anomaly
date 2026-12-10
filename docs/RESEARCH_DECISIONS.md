@@ -129,3 +129,7 @@ P10 的 B12、B4 和普通长层间方向联合保留为优先普通路径对照
 ## 2026-12-09 · TASK-007A3 独立证据要求
 
 先完成已知资产的物件身份及历史使用核验。现有 299 个正常训练物件均已有用途，699 个官方测试物件均已见，独立确认记 BLOCKED_INDEPENDENT_CONFIRMATION。P10/Top2、P10/Mean 与 P4/Top2 冻结为提出的比较，来自同一固定发布的可能复评只属于探索性。STOP_FULL_COVARIANCE、STOP_FIXED_LOOP_DYNAMICS、STOP_PATH_P7 维持。P2 必须另行授权。[A2 收尾验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6259879335) · [冻结协议](../instructions/TASK-007A3.md)
+
+## 2026-12-10 · TASK-007A3-P2 实证停止决定
+
+P10/Top2 对同路径均值和 P4/Top2 的真实 Pixel AP 差为 +0.125 和 −0.212 个百分点，均未达到 +2 个百分点、7/10 同方向及 97.5% 区间下界为正的门槛。相对 P4/Top2 的 AUPRO@0.30 与 @0.05 也未达非劣性。长层差相对同外观双分支的宏 Pixel AP 为 −0.109 个百分点。停止以该冻结 P10/Top2 及长层差作为核心方法路线。保留光度、稀疏灯位和 AUPRO 的实测规律，真实缺陷结论限于已见对象。STOP_FULL_COVARIANCE、STOP_FIXED_LOOP_DYNAMICS、STOP_PATH_P7 维持。[执行报告](../reports/TASK-007A3-P2-REPORT.md)

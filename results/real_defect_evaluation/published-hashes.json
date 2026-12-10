@@ -1,0 +1,106 @@
+{
+  "controls-macro.csv": {
+    "bytes": 5615,
+    "sha256": "981f53d8e8c3c5b5af902570fac69c12446418743798dd6c8b51ebb113cd24a9"
+  },
+  "effects.csv": {
+    "bytes": 2482,
+    "sha256": "5e781e5fe90bef8fc73abe6faa108127e95d8f117c5c078e02e6a7e51c21359d"
+  },
+  "external-hashes.json": {
+    "bytes": 44125,
+    "sha256": "5194275abb08291b3b81a409408fcdc334327d7ec1249c96312c4cf7ae4474b5"
+  },
+  "fit-receipt.json": {
+    "bytes": 1473,
+    "sha256": "6393179201bf7dc459047e942ef41588105b602bfe9c2cd25e05e96f9fbc0f1e"
+  },
+  "frozen.json": {
+    "bytes": 2714,
+    "sha256": "0d2e0a59eaaa63df188977a072fbee562c8f9282ba161badbdf557c8770a7c1d"
+  },
+  "historical.csv": {
+    "bytes": 12445,
+    "sha256": "007cc8757974a8439425a1cf3ef2f2b231a14e6e5dd5474fcb662fdd36804a18"
+  },
+  "independent-AP-check.json": {
+    "bytes": 451,
+    "sha256": "4131fb75dc42e111b6aa54a42fbeabbbd6aef58ac1e61455a5f92c8b3ea35819"
+  },
+  "macro.csv": {
+    "bytes": 4278,
+    "sha256": "0f2749654f060af61a04c04a9782cd571a97e7f4d53261c54a9d9d6cf1948a38"
+  },
+  "metrics.csv": {
+    "bytes": 52245,
+    "sha256": "bb365b6aaee975f94fdab39a016bd0f25227b08a5961bb27ab63e67fd264dc93"
+  },
+  "normal-thresholds.json": {
+    "bytes": 183611,
+    "sha256": "d0cb0d5b03d4fe6b66d9693dabb883cc19d486e998ed81f5251c0970cf1b5762"
+  },
+  "objects-Bird.csv": {
+    "bytes": 238617,
+    "sha256": "d0bba4a3568d22c358b29ba7fb0b03c28ba50b376204e9443973dad0456288d6"
+  },
+  "objects-Car.csv": {
+    "bytes": 220735,
+    "sha256": "47ecc0c485ee38d69a0feb120879c51b70e84419e6a78c382457c1c5aa7e6281"
+  },
+  "objects-Cube.csv": {
+    "bytes": 238459,
+    "sha256": "26811a26b7356055c3c1dbb42decb4898f190f3a076c0fba774789ddbef7dfdf"
+  },
+  "objects-Dice.csv": {
+    "bytes": 236686,
+    "sha256": "873391c6ebb3c8a620339db0343b59e7a26ea7e884eb0c78abc189ca6bc86f33"
+  },
+  "objects-Doll.csv": {
+    "bytes": 232451,
+    "sha256": "fbf567ba9610308a5e9cd849f9efa5f53353e6b004f0f96b88a89437d58ce51c"
+  },
+  "objects-Holder.csv": {
+    "bytes": 235800,
+    "sha256": "d2e60554b371461947a70969eaf26b16be78e79becd6eae159be83510b30a0b5"
+  },
+  "objects-Motor.csv": {
+    "bytes": 220646,
+    "sha256": "c9f29656ea6dfbef4aaf7a24d79a7b762475dff617212f1bee51ef615339ea1f"
+  },
+  "objects-Ring.csv": {
+    "bytes": 238511,
+    "sha256": "77f4b06f82d858a990515ad2ca9d7a6004fa40f9cfa17cff32f1b583c0f40ca4"
+  },
+  "objects-Teapot.csv": {
+    "bytes": 241446,
+    "sha256": "811d74daaebcb140702b63816c3d786a9d058a1b4fd49f10307abe98185b6b01"
+  },
+  "objects-Tube.csv": {
+    "bytes": 237814,
+    "sha256": "1dd24f28ce6b22f577ebf519940b39ba4076bc190f8aae253a00163362f4afba"
+  },
+  "preflight-first-failure.txt": {
+    "bytes": 115,
+    "sha256": "cbf8fd11c8a02fa213c59a87cd9cdf2566b99915e36b42a45f416d95f536f2b9"
+  },
+  "preflight.json": {
+    "bytes": 4147,
+    "sha256": "d16973dc080f12322819f4653ce3a4e2e7dad8c3a61a2b97f833f40418da2e76"
+  },
+  "receipt.json": {
+    "bytes": 9287,
+    "sha256": "6720dd711b3aa5cbe44cbedac9ad620bc241f315fae04c8eb65af3c531dcaa58"
+  },
+  "subset-macro.csv": {
+    "bytes": 19110,
+    "sha256": "d6dedd07006a48c8065d71bf37bf07547c1c3221b48dc9acbe9d0819aabbc440"
+  },
+  "test-receipt.json": {
+    "bytes": 1560,
+    "sha256": "85a150c88a714931fa270dcad26b321372502bb06d23fe4883d77192755a38ad"
+  },
+  "tests.log": {
+    "bytes": 353,
+    "sha256": "88f291c9f74b8c3a1287273922609dabd32f4eb675323d1f4b67dc55257422b1"
+  }
+}
