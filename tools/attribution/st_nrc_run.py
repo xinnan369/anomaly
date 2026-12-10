@@ -84,11 +84,13 @@ def resource():
 
     counters = Counters()
     counters.cb = ctypes.sizeof(counters)
-    kernel = ctypes.windll.kernel32
+    handle = ctypes.windll.kernel32.GetCurrentProcess
+    handle.restype = ctypes.c_void_p
+    get_memory = ctypes.windll.psapi.GetProcessMemoryInfo
+    get_memory.argtypes = (ctypes.c_void_p, ctypes.POINTER(Counters), ctypes.c_ulong)
+    get_memory.restype = ctypes.c_int
     ensure(
-        ctypes.windll.psapi.GetProcessMemoryInfo(
-            kernel.GetCurrentProcess(), ctypes.byref(counters), counters.cb
-        ),
+        get_memory(handle(), ctypes.byref(counters), counters.cb),
         "could not query process memory",
     )
     return counters.peak_ws
