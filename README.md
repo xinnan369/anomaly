@@ -21,7 +21,9 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 - **TASK-007A2 研究交付已通过有限例外验收（ACCEPTED_WITH_EXCEPTION）。** P7 的核心主张执行 STOP_PATH_P7。Top2 仅保留为稀疏灯位合成干预的开发性线索，P10 保留为普通路径对照。[执行报告](reports/TASK-007A2-REPORT.md) · [结果与图表](results/path_fusion/README.md) · [独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288)
 
-- **TASK-007A3 P0/P1 已交付待审。独立确认资产为 BLOCKED_INDEPENDENT_CONFIRMATION，P2 待单独授权。** [预查报告](reports/TASK-007A3-PRECHECK-REPORT.md) · [审计与冻结配置](results/generalization_audit/README.md)
+- **TASK-007A3 P0/P1 已获 ACCEPTED_WITH_CLARIFICATIONS。独立确认资产仍为 BLOCKED_INDEPENDENT_CONFIRMATION。** [P0/P1 独立验收](https://github.com/xinnan369/anomaly/pull/18#pullrequestreview-6262641862) [预查报告](reports/TASK-007A3-PRECHECK-REPORT.md) · [审计与冻结配置](results/generalization_audit/README.md)
+
+- **TASK-007A3-P2 已完成，待独立验收。** 已见十类的冻结探索性结果未通过两项主 Pixel AP 门槛。停止以本次 P10/Top2 作为核心方法路线。[报告](reports/TASK-007A3-P2-REPORT.md) · [结果索引](results/real_defect_evaluation/README.md)
 
 ## 项目文档
 

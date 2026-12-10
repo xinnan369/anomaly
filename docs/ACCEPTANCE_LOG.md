@@ -39,5 +39,7 @@
 | 2026-12-09 | TASK-007A2 独立研究验收 | 审查绑定实验提交 `ad5a9bc3ab6a02a353605e40bdce39bbefbd0809`，验收以 GitHub COMMENT 记录。P7 执行 STOP_PATH_P7，Top2 仅保留为开发性线索，P10 保留为普通路径对照。[审查 6256040288](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288) | ACCEPTED_WITH_EXCEPTION。PR #16 开放草稿，等待后续任务授权。 |
 | 2026-12-09 | TASK-007A2 文档收尾复验 | 文档提交 `b9262f55e2f37a7da1c1038cbdad08bd1a996311` 获 ACCEPTED。研究验收仍是 ACCEPTED_WITH_EXCEPTION，STOP_PATH_P7 维持。GitHub 记录为 COMMENT。[A2 收尾验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6259879335) | 收尾验收通过，PR #16 开放草稿。 |
 | 2026-12-09 | TASK-007A3 P0/P1 交付 | 固定发布及历史使用账本、掩膜身份对照、待授权协议和局限均已登记。独立确认资产未证实。[报告](../reports/TASK-007A3-PRECHECK-REPORT.md) | P0/P1 待独立验收，P2 未获授权。 |
+| 2026-12-09 | TASK-007A3 P0/P1 验收 | 固定资产与预登记通过。独立确认及子类映射仍阻塞。实验授权见 Issue #19。[P0/P1 独立验收](https://github.com/xinnan369/anomaly/pull/18#pullrequestreview-6262641862) | ACCEPTED_WITH_CLARIFICATIONS，GitHub COMMENT。 |
+| 2026-12-10 | TASK-007A3-P2 交付 | 十类完整矩阵及全部预登记主比较的 10,000 次配对区间已交付。两项主门槛均失败。[执行报告](../reports/TASK-007A3-P2-REPORT.md) | 待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

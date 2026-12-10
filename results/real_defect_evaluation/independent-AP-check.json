@@ -1,0 +1,28 @@
+{
+  "Car": {
+    "method": "P10/top2",
+    "point_absolute_error": 0.0,
+    "draw_ids": [
+      0,
+      9999
+    ],
+    "draw_absolute_errors": [
+      3.2526065174565133e-19,
+      2.168404344971009e-19
+    ],
+    "num_pixels": 42147840
+  },
+  "Motor": {
+    "method": "P10/top2",
+    "point_absolute_error": 0.0,
+    "draw_ids": [
+      0,
+      9999
+    ],
+    "draw_absolute_errors": [
+      0.0,
+      0.0
+    ],
+    "num_pixels": 42147840
+  }
+}

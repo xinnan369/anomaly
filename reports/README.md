@@ -13,7 +13,8 @@
 | [TASK-006B-LRI](../instructions/TASK-006B-LRI.md) | [执行报告](TASK-006B-LRI-REPORT.md) · [结果索引](../results/lri_mechanism/README.md) | 研究交付 ACCEPTED，STOP_FULL_COVARIANCE。 |
 | [TASK-007A](../instructions/TASK-007A.md) | [执行报告](TASK-007A-REPORT.md) · [结果与图表](../results/looped_backbone/README.md) | 研究验收 ACCEPTED_WITH_CLARIFICATION，STOP_FIXED_LOOP_DYNAMICS。 |
 | [TASK-007A2](../instructions/TASK-007A2.md) | [执行报告](TASK-007A2-REPORT.md) · [结果索引](../results/path_fusion/README.md) | ACCEPTED_WITH_EXCEPTION。停止 P7 核心主张，保留 Top2 开发性线索。[独立验收](https://github.com/xinnan369/anomaly/pull/16#pullrequestreview-6256040288) |
-| [TASK-007A3](../instructions/TASK-007A3.md) | [P0/P1 预查报告](TASK-007A3-PRECHECK-REPORT.md) · [证据索引](../results/generalization_audit/README.md) | P0/P1 待独立验收，独立确认 BLOCKED_INDEPENDENT_CONFIRMATION，P2 待单独授权。 |
+| [TASK-007A3](../instructions/TASK-007A3.md) | [P0/P1 预查报告](TASK-007A3-PRECHECK-REPORT.md) · [证据索引](../results/generalization_audit/README.md) | P0/P1 已获 ACCEPTED_WITH_CLARIFICATIONS，独立确认 BLOCKED_INDEPENDENT_CONFIRMATION。[P0/P1 独立验收](https://github.com/xinnan369/anomaly/pull/18#pullrequestreview-6262641862) |
+| [TASK-007A3-P2](../instructions/TASK-007A3-P2.md) | [单次探索评价](TASK-007A3-P2-REPORT.md) · [证据索引](../results/real_defect_evaluation/README.md) | 工程完成、研发门槛未通过，待独立验收。 |
 
 ## 初始化执行记录
 
