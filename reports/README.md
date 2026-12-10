@@ -16,7 +16,8 @@
 | [TASK-007A3](../instructions/TASK-007A3.md) | [P0/P1 预查报告](TASK-007A3-PRECHECK-REPORT.md) · [证据索引](../results/generalization_audit/README.md) | P0/P1 已获 ACCEPTED_WITH_CLARIFICATIONS，独立确认 BLOCKED_INDEPENDENT_CONFIRMATION。[P0/P1 独立验收](https://github.com/xinnan369/anomaly/pull/18#pullrequestreview-6262641862) |
 | [TASK-007A3-P2](../instructions/TASK-007A3-P2.md) | [单次探索评价](TASK-007A3-P2-REPORT.md) · [证据索引](../results/real_defect_evaluation/README.md) | ACCEPTED_WITH_EXCEPTION。STOP_P10_TOP2 / STOP_P10_LONG_DELTA。[P2 独立验收](https://github.com/xinnan369/anomaly/pull/20#pullrequestreview-6272175036) |
 | [TASK-008B](../instructions/TASK-008B.md) | [VICR 可行性审计](TASK-008B-FEASIBILITY-REPORT.md) · [证据索引](../results/vicr_audit/README.md) | ACCEPTED_WITH_CLARIFICATIONS，REVISE。独立确认阻塞。[008B 独立验收](https://github.com/xinnan369/anomaly/pull/22#pullrequestreview-6273649857) |
-| [TASK-008C](../instructions/TASK-008C.md) | [NRC-AD 正常前置审计](TASK-008C-NRC-MECHANISM-REPORT.md) · [证据](../results/nrc_mechanism/README.md) | BLOCKED_ALIGNMENT，交付待审，H1/H2 未执行。 |
+| [TASK-008C](../instructions/TASK-008C.md) | [NRC-AD 正常前置审计](TASK-008C-NRC-MECHANISM-REPORT.md) · [证据](../results/nrc_mechanism/README.md) | BLOCKED_ALIGNMENT，交付已获 ACCEPTED_WITH_CLARIFICATIONS，H1/H2 未执行。[独立验收](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537) |
+| [TASK-008C2](../instructions/TASK-008C2.md) | [ST-NRC 正常机制](TASK-008C2-ST-NRC-REPORT.md) · [证据](../results/st_nrc_mechanism/README.md) | 研究交付 ACCEPTED_WITH_EXCEPTION，GO_NORMAL_MECHANISM。正式报告补交待验收。[独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) |
 
 ## 初始化执行记录
 

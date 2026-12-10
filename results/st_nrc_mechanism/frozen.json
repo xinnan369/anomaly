@@ -1,0 +1,36 @@
+{
+  "authority": "https://github.com/xinnan369/anomaly/issues/25",
+  "bindings": {
+    "inventory": "898c7427754ad929b87a6ad5848357f05e16f1e9eb6459a310321f4e8a2c8f50",
+    "p0_ledger": "eed99f1116f2317fcda750b3c9b675e871fb896639ea32d16cf10b4c08a329f3",
+    "splits": "8fb709aa679174433c26c88767de72908daf169ad9fd96a88e068d111e69cb9e",
+    "upstream_freeze": "41fb52634e61a5023cd8172c83d9982f075eedfc65a6cf807bdca8286b4e503f"
+  },
+  "bootstrap": {
+    "quantiles": [
+      0.0083333333,
+      0.9916666667
+    ],
+    "repeats": 10000,
+    "seed": 42012
+  },
+  "cal_dev_references": 18,
+  "distance_absolute_tol": 2e-06,
+  "fit_loocv": 17,
+  "layer": 8,
+  "near_duplicate": "all distinct fit pairs at aligned same view/light/patch; flag mean cosine >=0.999 or >=90% of patch cosines >=0.9995; also flag byte-identical cached 3-layer frame across fit identities; any flag stops for adjudication",
+  "norm_tolerance": 0.005,
+  "p99": "higher",
+  "penalty_multiplier": 0.05,
+  "prototype": "mean_then_L2_normalize",
+  "radius": 1,
+  "resource": {
+    "device": "Windows CPU NumPy/OpenBLAS four threads",
+    "patch_batch": 64,
+    "peak_working_set_bytes": 8589934592,
+    "seconds_per_stage": 5400
+  },
+  "ring_support_rule": "positive macro, positive in >=7/10 classes, same adjusted lower bound >0 (descriptive control, not a fourth primary hypothesis)",
+  "scale": "raw object-view patch mean; fit median/MAD floor 1e-6; patch maps standardized with same scale",
+  "sha_parent": "1c98d5008d56de5d838d9d68464583d7de2e0e2b"
+}

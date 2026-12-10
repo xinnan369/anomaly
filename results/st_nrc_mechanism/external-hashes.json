@@ -1,0 +1,214 @@
+{
+  "audit.claim": {
+    "size": 42,
+    "sha256": "a5887ca23520e24c3dc4dd1f8b32680b84178e1af8a345eaeca3372912cc2131"
+  },
+  "audit.json": {
+    "size": 9128,
+    "sha256": "7bdc3ba13d4980e0ab51fd5273c6c140f41d8f9b57b8b9c0a41227af2a1e7612"
+  },
+  "calibration-Bird-maps.npz": {
+    "size": 3780703,
+    "sha256": "9fe6fff5b08c048b88a12a5f96a299f6396dee498c05701d84cc3ace136e4046"
+  },
+  "calibration-Car-maps.npz": {
+    "size": 3561998,
+    "sha256": "b45189c3a6918c1057b7682289a1bd1761ab2e1c23a5539922ec8adfa167a962"
+  },
+  "calibration-Cube-maps.npz": {
+    "size": 3820377,
+    "sha256": "517fc7841e0d6f9d211ddf5ce30f7829f52e5245d0dd71c74bcb204c20d9eb47"
+  },
+  "calibration-Dice-maps.npz": {
+    "size": 3571461,
+    "sha256": "f5032a5f44409cf742dededff41a103ef603583c542c3c5ac98c173080897cae"
+  },
+  "calibration-Doll-maps.npz": {
+    "size": 3839967,
+    "sha256": "d05f82f7ab6fa2a55c481f7723a4c410ac61e1896ead5bd03a7c5202a4ff830f"
+  },
+  "calibration-Holder-maps.npz": {
+    "size": 3540579,
+    "sha256": "1e00972e7ca43312f1f27cea0422c0ce220c952631dd78b089422248772fc32a"
+  },
+  "calibration-Motor-maps.npz": {
+    "size": 3728821,
+    "sha256": "dbbd423cf9bfe9621be5aa436aa50b735cc7bf90541c09ad6700ed00d9dbdc18"
+  },
+  "calibration-norms.csv": {
+    "size": 11380,
+    "sha256": "853ab84e2dd31a6bfe0ca196b19e47df549245121b047a9ed0c0457d6b8ee081"
+  },
+  "calibration-objects.csv": {
+    "size": 37303,
+    "sha256": "bc10708f48d9c2267e429d6c4f5d5ff84a85220a6dd0375327c75e3ea78678dc"
+  },
+  "calibration-Ring-maps.npz": {
+    "size": 3617507,
+    "sha256": "c0abe2aa4b44e5bdd0c4b2cd3df84b0c35a638792de96b912ac55e9d2a97d681"
+  },
+  "calibration-Teapot-maps.npz": {
+    "size": 3602455,
+    "sha256": "82b9c3db70468e5063e032b580286af0d187e1139147aa253bf379d8675c04d1"
+  },
+  "calibration-Tube-maps.npz": {
+    "size": 3589352,
+    "sha256": "82f546cbafb908b631e3cc486046e850191a9cb014b6c988878b6d4ac3b4a55a"
+  },
+  "calibration.claim": {
+    "size": 42,
+    "sha256": "f4cb0467c0669f3014609df7edc6635db12a4fc3aa96c910bc50c83f0c5961f5"
+  },
+  "calibration.exit": {
+    "size": 1,
+    "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  "calibration.json": {
+    "size": 10502,
+    "sha256": "8bf8dda51793c563e815d94a55ca66d6f71bbc82bb5e01f456eaa9095b88353b"
+  },
+  "calibration.log": {
+    "size": 336,
+    "sha256": "5a23136967aa3a11529746198110771e3e11c999979e397d40808e16673bf080"
+  },
+  "development-Bird-maps.npz": {
+    "size": 3784545,
+    "sha256": "a383b1734158fe5bf8bbab0d89a09028b159b7409de10eccb204a0401e2b65cd"
+  },
+  "development-Car-maps.npz": {
+    "size": 3549467,
+    "sha256": "d0b41080483ccee97cbe4ed8a5d58d650b3f712cc85a75f1603b2737a26b3559"
+  },
+  "development-Cube-maps.npz": {
+    "size": 3838195,
+    "sha256": "1e8f7c5d07fde3de316132b243da6174b8e6a02c926992da9e307c2082e0ff12"
+  },
+  "development-Dice-maps.npz": {
+    "size": 2973106,
+    "sha256": "8642f794316f14ee8dafa1b2908cb4c11df477df18005cca86014394b7a77c99"
+  },
+  "development-Doll-maps.npz": {
+    "size": 3908966,
+    "sha256": "e1f81c5ec05000f543590ad659e1b860604884b9eb14229e0901352155e72e2b"
+  },
+  "development-Holder-maps.npz": {
+    "size": 3554835,
+    "sha256": "29a9a16e849577e63415fe753703fa560cb0c4f5b328a23c5eaab0ef5cce0939"
+  },
+  "development-lamp-diagnostics.csv": {
+    "size": 187832,
+    "sha256": "a244378cfa16ff679d728d119a739ddf0b6ae6dfbf059e2118ad57fcf5d3e54f"
+  },
+  "development-Motor-maps.npz": {
+    "size": 3676874,
+    "sha256": "03a66fae150698962bf1d8256e789bebc267fcc38b86d5ac3a2346ebced01f9a"
+  },
+  "development-norms.csv": {
+    "size": 11413,
+    "sha256": "e3ed2596f74cccf30aec21853f53f735453a33fca073c9ef98f5ea7c0d35b06d"
+  },
+  "development-objects.csv": {
+    "size": 51684,
+    "sha256": "3a3f5b38c8f0db4088ec9a29c65cc1ebc8adb1b55a2be67c2ecfd485264e31b4"
+  },
+  "development-patch-diagnostics.csv": {
+    "size": 93727,
+    "sha256": "e586f4b197bbc249d77f9e4f50bb162ee7605f02370e28f8e497ed430fa140f2"
+  },
+  "development-Ring-maps.npz": {
+    "size": 3611776,
+    "sha256": "4a4b62a03972e7aa99c8516166576aeaaaa24e2e3855915bc663f3664ad108e0"
+  },
+  "development-Teapot-maps.npz": {
+    "size": 3602572,
+    "sha256": "c152ff908f3ceb271e61ba1e2f3a5fd900f88ca81f7997c324ea897476484bf5"
+  },
+  "development-Tube-maps.npz": {
+    "size": 3664474,
+    "sha256": "098b039e567940afa6f0bcca143dc37dca082f0ab7ea205794e017784885ebde"
+  },
+  "development.claim": {
+    "size": 42,
+    "sha256": "40f00ee73ca3e9cdf79b5cc02720ba9a20b809a8a3e4c882d3e564e68a79c512"
+  },
+  "development.exit": {
+    "size": 1,
+    "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  "development.json": {
+    "size": 3250,
+    "sha256": "4c15eb6b1c737d06d648333f9330bcbe36b0cc3cdd28dc487a7f1a67bc536a3d"
+  },
+  "development.log": {
+    "size": 337,
+    "sha256": "1caf51a9257fa406f832c382c9a290102c0e2612ec4635aa9e1c1b74483d5b0d"
+  },
+  "fit-Bird-maps.npz": {
+    "size": 11326454,
+    "sha256": "fd94fec1e49b5f4a099fc136c199c5dc20d00c52a002302367f0d7577c4596b9"
+  },
+  "fit-Car-maps.npz": {
+    "size": 10622006,
+    "sha256": "941f843474577f3867500660b0fb0f75b0f52c82bf34ef364d9c00e759b34e3e"
+  },
+  "fit-Cube-maps.npz": {
+    "size": 11456041,
+    "sha256": "17e8481de5944cb72d83509a48238036e2de50e207ef91d4f55e0dc4677b814b"
+  },
+  "fit-Dice-maps.npz": {
+    "size": 10874293,
+    "sha256": "efc1c8424f26090f60176ac9086b065063f581275bfa586ddad0b79a25de97d4"
+  },
+  "fit-Doll-maps.npz": {
+    "size": 11487893,
+    "sha256": "df367e8c1a2c42b8c8d8b45773e6b2fbf9c15b88f68e102dd8ee2491c89a9c88"
+  },
+  "fit-Holder-maps.npz": {
+    "size": 10734154,
+    "sha256": "61f8374c55071d219a439da57569b8cffed29b27414edd6856e5f1328debbcf9"
+  },
+  "fit-identity-pairs.csv": {
+    "size": 281998,
+    "sha256": "5e695f16b5f20c308902a2588650f6d9d567c61fba17afcac538ed64bb8f26cc"
+  },
+  "fit-Motor-maps.npz": {
+    "size": 11179828,
+    "sha256": "4f0565727a1c460e5486d0f30034f9c91e59900a2fed545140a139235748d0d0"
+  },
+  "fit-norms.csv": {
+    "size": 10234,
+    "sha256": "5d6a0a2004712c22bf65a51ba1df93a85c9a3735adcbbc005f24eefd10e8c462"
+  },
+  "fit-objects.csv": {
+    "size": 111001,
+    "sha256": "92a6ffbeaa8fbaba9db39b2d3633ad5abb2c9af189b3d60388fa06bae263598c"
+  },
+  "fit-Ring-maps.npz": {
+    "size": 10992665,
+    "sha256": "138729a35947e65ec20280c0e214cd4521c4d107822038b17917bc1a29faca8e"
+  },
+  "fit-Teapot-maps.npz": {
+    "size": 10679462,
+    "sha256": "9a53794c1c22b3c847207bc775fbae2bf54a91c159044d2fc562d6f12a29d235"
+  },
+  "fit-Tube-maps.npz": {
+    "size": 10690421,
+    "sha256": "a74f014d8dd2738f89db51f2adbd61d4a0a97a26ff9f2104f024e6fffc1d79e1"
+  },
+  "fit.claim": {
+    "size": 42,
+    "sha256": "7492558c8b06b7790fffc3c1cd00b9ef00a89e18ee0afb3b08b99e57e93bc4e0"
+  },
+  "fit.exit": {
+    "size": 1,
+    "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  "fit.json": {
+    "size": 109846,
+    "sha256": "00dc99ec36587a6f4d94c7baea3b049a3501129c35423c76256f8539a48eabfa"
+  },
+  "fit.log": {
+    "size": 267,
+    "sha256": "ee6ed9235b835c6e5812cfd0e6722ba695a4579fe7b354becd867b69843ba62c"
+  }
+}

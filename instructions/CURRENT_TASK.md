@@ -26,4 +26,6 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-008B 已获 ACCEPTED_WITH_CLARIFICATIONS。** 原 VICR 科研决定为 REVISE。[008B 独立验收](https://github.com/xinnan369/anomaly/pull/22#pullrequestreview-6273649857)
 
-**当前任务为 TASK-008C，前置核查完成待独立验收。** 结果 BLOCKED_ALIGNMENT，后续拟合和 H1/H2 未执行。独立确认仍为 BLOCKED_INDEPENDENT_CONFIRMATION，TASK-008D/E 未启动。[协议](TASK-008C.md) · [执行报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md)
+**TASK-008C 已获 ACCEPTED_WITH_CLARIFICATIONS。** BLOCKED_ALIGNMENT 保留，H1/H2 未执行。[研究验收](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537) · [报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md)
+
+**当前仍为 TASK-008C2。研究交付 ACCEPTED_WITH_EXCEPTION，科研决策 GO_NORMAL_MECHANISM。正式报告补交待验收。** [独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 未授权，独立确认仍为 BLOCKED_INDEPENDENT_CONFIRMATION，TASK-008D/E 未启动。[协议](TASK-008C2.md) · [执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md)

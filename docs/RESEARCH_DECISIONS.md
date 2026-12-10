@@ -145,3 +145,9 @@ VICR-AD v2 的假设以同视角名义工况为条件。已有缓存覆盖足够
 008B 只读审计通过，原 VICR 路线为 REVISE。新 NRC-AD 假设重新预登记为跨物件正常参考匹配与目标工况条件预测。[008B 独立验收](https://github.com/xinnan369/anomaly/pull/22#pullrequestreview-6273649857)
 
 TASK-008C 正常局部配准未通过固定门槛，决策 BLOCKED_ALIGNMENT。未执行特征缓存读取、正常拟合、校准、H1/H2 或异常评价。现有证据只报告固定几何诊断的覆盖与失败，不能裁定未经执行的机制。保持历史停止决定与独立确认阻塞。[执行报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md)
+
+## 2026-12-10 · ST-NRC 正常机制
+
+008C 独立研究验收为 ACCEPTED_WITH_CLARIFICATIONS，BLOCKED_ALIGNMENT 和 H1/H2 未执行结论保留。[008C 验收](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537)
+
+008C2 依照 Issue #25 用同视角有限邻域检验正常参考约束代价，科研决策为 GO_NORMAL_MECHANISM，研究交付 ACCEPTED_WITH_EXCEPTION，正式报告补交待验收。[独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 未验证。共享位置和身份是有约束的匹配计算，旧的 STOP 与独立确认阻塞继续有效。[决策证据](../reports/TASK-008C2-ST-NRC-REPORT.md)

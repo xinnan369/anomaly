@@ -1,0 +1,259 @@
+{
+  "caches": [
+    {
+      "bytes": 4246732928,
+      "category": "Bird",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 2.5623117000213824,
+      "metadata_sha256": "36dcc55696e2b1a7ff1c745bec834b42605478e7cc6e61e9c5c1d7dc30fc5171",
+      "order_sha256": "a4b09d83fb3937d220fe6b24b4a50172e4d27344e7b8b0ece2f3fa1b2d140ab0",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 6,
+        "fit": 18
+      },
+      "scan_seconds": 9.480637200002093,
+      "sha256": "6e1030fcc1807363ee4d1d0ec77a4b7e36cc6aacb10040506a5dbaa1a9d631f6",
+      "shape": [
+        3600,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    },
+    {
+      "bytes": 4246732928,
+      "category": "Car",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 8.81091679999372,
+      "metadata_sha256": "c03029cbc680d2e15f4321781d911b72ce54707f897386b479f9ab04a616f16f",
+      "order_sha256": "2d8e3c0997b8792d76e15e4f8b71fcaf7c0b6457ef6277830ce6b2356594da13",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 6,
+        "fit": 18
+      },
+      "scan_seconds": 16.44832630001474,
+      "sha256": "48072c788b46dd5ad3a84f9695ca0a3b8bdcdb7b96844875e8ca1f2abc0cd1e3",
+      "shape": [
+        3600,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    },
+    {
+      "bytes": 4246732928,
+      "category": "Cube",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 8.136950800020713,
+      "metadata_sha256": "a5a61284288246d4eab9a8a5db1eb73a390b5eb0a2aa95b1463d63b4f8c6fb2f",
+      "order_sha256": "3df62936908bfd5b2bbe8c38a5c231a577055c1545b84be3a621372f409068f2",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 6,
+        "fit": 18
+      },
+      "scan_seconds": 16.75747060001595,
+      "sha256": "f9622a752b73d90ae0a4a46a5f211e07349dcbcf887c3b271391b61e0d4a0c07",
+      "shape": [
+        3600,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    },
+    {
+      "bytes": 4105175168,
+      "category": "Dice",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 6.6543635000125505,
+      "metadata_sha256": "f4870301690a41f43ea6239f2a6716e51d939879dd04e74167dfe169963712a6",
+      "order_sha256": "c27f281351e7bd76745b297e4c1b66b06d2a95d151feb82b2a343b085d333f00",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 5,
+        "fit": 18
+      },
+      "scan_seconds": 14.972946399997454,
+      "sha256": "d881dbf6fcf08b836622a6a6eed895ebc2c46bcdb14239352d97e996e356f1e2",
+      "shape": [
+        3480,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    },
+    {
+      "bytes": 4246732928,
+      "category": "Doll",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 9.4724013999803,
+      "metadata_sha256": "e4fec250cd95ab9f1d08588fcbf5bcfdc30ae3b8991b9ce0cc8251813dddfc12",
+      "order_sha256": "f78140bdf5b5484113965efa4e819237e5a50af404b174a342c9c8c4a79fdb70",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 6,
+        "fit": 18
+      },
+      "scan_seconds": 18.008450300025288,
+      "sha256": "94ff7f251a3f128394e78b3f0260401b2bf97f7fc1f1e28d28ad791516063ea2",
+      "shape": [
+        3600,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    },
+    {
+      "bytes": 4246732928,
+      "category": "Holder",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 6.994035099982284,
+      "metadata_sha256": "db9bd03301cc34a48e2ab31c120d6c26a0302caff0cf9bb9da94102bc6e8585c",
+      "order_sha256": "b56be81d3d3253d67c45cbb62044ad82660e8582bf8c8da330a54cafc86cfb39",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 6,
+        "fit": 18
+      },
+      "scan_seconds": 14.897092599945609,
+      "sha256": "5a166ab2ab281fb3e9f6c1a493d0c35fc6c14b2eaf6f23ec7ce4ac3e322d0fd6",
+      "shape": [
+        3600,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    },
+    {
+      "bytes": 4246732928,
+      "category": "Motor",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 9.748801800014917,
+      "metadata_sha256": "042499f78fcf74703e8ec4eea9a79c504e313e46786cc5284628e8c4077df02a",
+      "order_sha256": "61e0faa23ced3bd59384dc97a011e7a8909531b186e4ab53220bee423b0e9dbc",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 6,
+        "fit": 18
+      },
+      "scan_seconds": 17.409987799997907,
+      "sha256": "1df82581fd79418f2e9cf070983aac1b3735ea0712c592bcc63df48a1dc82664",
+      "shape": [
+        3600,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    },
+    {
+      "bytes": 4246732928,
+      "category": "Ring",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 11.227503900008742,
+      "metadata_sha256": "c0a2c4af8d0d6d6d413c4bdd90217ace4991de0de4d24db4372858922529ef3c",
+      "order_sha256": "e8c9f685f8d061cd1cf6a485874a96d4ea2eeda1bbf50efc0ad3256fa41590e9",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 6,
+        "fit": 18
+      },
+      "scan_seconds": 18.837368300009985,
+      "sha256": "f5d57e7dd7f99f087845f6f1665dd48c65f97eee0da732e2be12ff40dcd6b420",
+      "shape": [
+        3600,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    },
+    {
+      "bytes": 4246732928,
+      "category": "Teapot",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 7.767488999990746,
+      "metadata_sha256": "ef6589d1f611840de88a53067edc5c19ccab16399b3d627cb6b82d6f1273a773",
+      "order_sha256": "ccb7c99c677136caf47b38a40777b6fbd3bb3e15b17a05b2aa1c60b65fb4c867",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 6,
+        "fit": 18
+      },
+      "scan_seconds": 15.595248099998571,
+      "sha256": "68c08cc892880a3dd24e7002fbac6491b449be568b72f6360009134b00b8b155",
+      "shape": [
+        3600,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    },
+    {
+      "bytes": 4246732928,
+      "category": "Tube",
+      "encoder_sha256": "6b9e05fe9e1396ffe3d66d6006258630a65a95707b217e8c01a3cca67d61d27b",
+      "exact_cross_object": [],
+      "hash_seconds": 8.250755699991714,
+      "metadata_sha256": "e44e817d20f13272d439560ef265223993d3f4db437e6d89017084c19ffc1031",
+      "order_sha256": "b0be00c1c8aa564d2043a97a4f4554a8da0a27dcdf67ca1b49b78ff3e2c8f6c8",
+      "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+      "roles": {
+        "calibration": 6,
+        "development": 6,
+        "fit": 18
+      },
+      "scan_seconds": 17.964098099968396,
+      "sha256": "601b4d252a5bda57ee2da4ca021f4eaece077fe5a39200921f956a2fd1219bad",
+      "shape": [
+        3600,
+        3,
+        256,
+        768
+      ],
+      "suspect_pairs": 0,
+      "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+    }
+  ],
+  "peak_rss_bytes": 2757689344,
+  "read_test_arrays": 0,
+  "seconds": 161.262615500018,
+  "status": "PASS",
+  "value_validation": "Block8 fit scanned; cal/dev value checks deferred until authorized phase"
+}
