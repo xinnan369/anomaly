@@ -133,3 +133,9 @@ P10 的 B12、B4 和普通长层间方向联合保留为优先普通路径对照
 ## 2026-12-10 · TASK-007A3-P2 实证停止决定
 
 P10/Top2 对同路径均值和 P4/Top2 的真实 Pixel AP 差为 +0.125 和 −0.212 个百分点，均未达到 +2 个百分点、7/10 同方向及 97.5% 区间下界为正的门槛。相对 P4/Top2 的 AUPRO@0.30 与 @0.05 也未达非劣性。长层差相对同外观双分支的宏 Pixel AP 为 −0.109 个百分点。停止以该冻结 P10/Top2 及长层差作为核心方法路线。保留光度、稀疏灯位和 AUPRO 的实测规律，真实缺陷结论限于已见对象。STOP_FULL_COVARIANCE、STOP_FIXED_LOOP_DYNAMICS、STOP_PATH_P7 维持。[执行报告](../reports/TASK-007A3-P2-REPORT.md)
+
+## 2026-12-10 · P2 验收与 VICR 的证据边界
+
+P2 研究交付 ACCEPTED_WITH_EXCEPTION。STOP_P10_TOP2 / STOP_P10_LONG_DELTA。掩膜与元数据的 I-AUROC 标签在 1,820 个视角不同，P10/Top2 正常物件超阈率为 11.5%。独立验收复算发布小表，外部字节及 GPU 结果仍依赖执行回执。[P2 独立验收](https://github.com/xinnan369/anomaly/pull/20#pullrequestreview-6272175036)
+
+VICR-AD v2 的假设以同视角名义工况为条件。已有缓存覆盖足够提出正常原型，逐工况物理灯态、严格跨灯及跨视角对应、独立资产均缺证。对于未来检索，只允许 180 个 fit 物件，校准、开发和全部测试集均排除。保留既有停止决定。当前没有新模型实验或 TASK-008C 授权。[TASK-008B 报告](../reports/TASK-008B-FEASIBILITY-REPORT.md)

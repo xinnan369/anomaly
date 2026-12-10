@@ -1,0 +1,17 @@
+question,status,evidence,source,limit
+same_view_index,VERIFIED_INDEX,class/object/view/lamp bindings,vicad_syn/data/manifest.py:24-45,ordering and identity only
+strict_pixel_alignment_all_lamps,UNKNOWN,no transforms or local displacement fields found,reports/TASK-001-REPORT.md:57 and 203,no new pixel inspection
+cross_view_surface_correspondence,UNKNOWN,positions or projection/depth absent in local manifest,results/vicr_audit/camera-capture-metadata.csv,patch indices across views are not surface IDs
+mask_identity,PRIOR_P0_VERIFIED,"83,880 rows and 8,388 fused views previously bound",results/generalization_audit/mask-binding.json,label binding does not establish alignment or visibility
+rgb_preprocessing,VERSIONED_CODE,PIL RGB; bilinear 224x224; ImageNet channel normalization,vicad_syn/data/cache.py:17-29,full release frame resized; geometric provenance before release unknown
+patch_grid,VERSIONED_CODE,ViT B/14; 16x16 row-major; only patch tokens,vicad_refinement/model.py:12-27,shared grid convention lacks validated physical correspondence
+heatmap_resize,VERSIONED_CODE,bilinear 16x16 to 224x224; align_corners=False,tools/attribution/p2_run.py:108-117,"sampling coordinates, not a registration transform"
+mask_resize,PRIOR_P0_VERIFIED,binarize; PIL bilinear; retain 255; OR ten lamps per view,tools/attribution/generalization_masks.py:30-36; TASK-007A3-PRECHECK-REPORT.md,not evidence of per-lamp optical visibility
+Car_000_I01_to_I05,HISTORICAL_GLOBAL_SAMPLE,dx=0.431;dy=0.006;response=0.3465,reports/evidence/TASK-001/archive-summary.json,"one normal object; original pixels; gradient phase correlation, not local flow"
+Car_000_I01_to_I10,HISTORICAL_GLOBAL_SAMPLE,dx=0.262;dy=0.071;response=0.5824,reports/evidence/TASK-001/archive-summary.json,"one normal object; original pixels; gradient phase correlation, not local flow"
+Cube_000_I01_to_I05,HISTORICAL_GLOBAL_SAMPLE,dx=0.096;dy=-0.105;response=0.4629,reports/evidence/TASK-001/archive-summary.json,"one normal object; original pixels; gradient phase correlation, not local flow"
+Cube_000_I01_to_I10,HISTORICAL_GLOBAL_SAMPLE,dx=0.023;dy=0.017;response=0.6504,reports/evidence/TASK-001/archive-summary.json,"one normal object; original pixels; gradient phase correlation, not local flow"
+Doll_000_I01_to_I05,HISTORICAL_GLOBAL_SAMPLE,dx=-0.001;dy=0.166;response=0.1565,reports/evidence/TASK-001/archive-summary.json,"one normal object; original pixels; gradient phase correlation, not local flow"
+Doll_000_I01_to_I10,HISTORICAL_GLOBAL_SAMPLE,dx=-0.026;dy=0.06;response=0.6551,reports/evidence/TASK-001/archive-summary.json,"one normal object; original pixels; gradient phase correlation, not local flow"
+Ring_000_I01_to_I05,HISTORICAL_GLOBAL_SAMPLE,dx=0.087;dy=0.051;response=0.2696,reports/evidence/TASK-001/archive-summary.json,"one normal object; original pixels; gradient phase correlation, not local flow"
+Ring_000_I01_to_I10,HISTORICAL_GLOBAL_SAMPLE,dx=0.13;dy=-0.038;response=0.6969,reports/evidence/TASK-001/archive-summary.json,"one normal object; original pixels; gradient phase correlation, not local flow"

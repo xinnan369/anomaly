@@ -1,0 +1,80 @@
+{
+  "scan_scope": {
+    "vicad_root": "PRESENT_FIRST_LEVEL_CHECKED",
+    "dated_root": "PRESENT_FIRST_LEVEL_CHECKED",
+    "project": "PRESENT_FIRST_LEVEL_CHECKED",
+    "stage002_archives": "PRESENT_FIRST_LEVEL_CHECKED",
+    "stage002_cache": "PRESENT_FIRST_LEVEL_CHECKED",
+    "stage004_archives": "PRESENT_FIRST_LEVEL_CHECKED",
+    "task001_cache": "ABSENT"
+  },
+  "candidate_name_matches": {
+    "eyecandies": [],
+    "piad": []
+  },
+  "release_objects": {
+    "train_good": 299,
+    "test_good": 200,
+    "test_ng": 499
+  },
+  "manifest_fields": [
+    "cls_name",
+    "detectable",
+    "illumination",
+    "image_anomaly",
+    "img_path",
+    "mask_path",
+    "object_anomaly",
+    "object_name",
+    "seg_path",
+    "view"
+  ],
+  "views": [
+    "000",
+    "030",
+    "060",
+    "090",
+    "120",
+    "150",
+    "180",
+    "210",
+    "240",
+    "270",
+    "300",
+    "330"
+  ],
+  "lamps": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "source_files_sha256": {
+    "README.md": "76ea95e7d4aa4c565668f619201d9524c53190a7616ee0c613e1f7d83c43f4a1",
+    "data/README.md": "20817254309c7f32f6ba62b047e7fe7e144b59166720858cec45e046f257ab8b",
+    "data/gen_metadata/m2ad.py": "b89633c4137530360eef59c09703dbe539b7c7e1f99f526f366b09bc981947ab",
+    "data/ad_dataset.py": "ab3cbdfbbc06a4b8aceeb1279fe50651e0a34db075ef2eb6f708b5095ab5a99a",
+    "util/m2ad_utils.py": "e22c05165b65542d41f7f45828b0eb641614a0f84a7347ec9c1d17e1b855f009"
+  },
+  "source_commit_expected": "a606aa0e1614f23dad70da26430dd66095192141",
+  "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+  "metadata_archive_members": [
+    "meta_unsupervised.json"
+  ],
+  "metadata_archive_sha256": "bbeaa75c231c981e443c818859a701fcc0daf1769065abd91631f7e676725980",
+  "cache_seal_commit": "91ec34558507cb6d9a23aeed6dc51ca51d21e50a",
+  "cache_seal_sha256": "41fb52634e61a5023cd8172c83d9982f075eedfc65a6cf807bdca8286b4e503f",
+  "weight_bytes": 346393545,
+  "weight_historical_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "tensor_payload_bytes": 141274644480,
+  "verified_headers": 20,
+  "model_forwards": 0,
+  "new_scores": 0,
+  "experimental_download_bytes": 0
+}
