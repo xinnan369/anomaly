@@ -16,6 +16,7 @@
 | TASK-007A3 P0/P1 真实缺陷验证预查 | P0/P1 已获 ACCEPTED_WITH_CLARIFICATIONS，独立确认仍受阻。[P0/P1 独立验收](https://github.com/xinnan369/anomaly/pull/18#pullrequestreview-6262641862) | [报告](../reports/TASK-007A3-PRECHECK-REPORT.md) · [冻结配置](../results/generalization_audit/frozen.json) |
 | TASK-007A3-P2 冻结真实缺陷探索评价 | 699 个已见物件、8,388 个视角、270 组合点完成。两项主门槛失败，研究交付 ACCEPTED_WITH_EXCEPTION。STOP_P10_TOP2 / STOP_P10_LONG_DELTA。[P2 独立验收](https://github.com/xinnan369/anomaly/pull/20#pullrequestreview-6272175036) | [执行报告](../reports/TASK-007A3-P2-REPORT.md) · [结果索引](../results/real_defect_evaluation/README.md) |
 | TASK-008B VICR-AD v2 只读审计 | ACCEPTED_WITH_CLARIFICATIONS，REVISE。名义工况缓存完整，工况物理解释、配准和独立确认缺证。[008B 独立验收](https://github.com/xinnan369/anomaly/pull/22#pullrequestreview-6273649857) | [TASK-008B 报告](../reports/TASK-008B-FEASIBILITY-REPORT.md) |
-| TASK-008C NRC-AD 正常前置门槛 | 十类固定配准审计完成，未达进入缓存检索的门槛。BLOCKED_ALIGNMENT，待独立验收。 | [执行报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md) |
+| TASK-008C NRC-AD 正常前置门槛 | 十类固定配准审计完成，未达进入缓存检索的门槛。BLOCKED_ALIGNMENT，已获 ACCEPTED_WITH_CLARIFICATIONS。[验收](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537) | [执行报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md) |
+| TASK-008C2 ST-NRC | GO_NORMAL_MECHANISM，等待独立验收。H3 未执行，独立确认仍阻塞。 | [执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。

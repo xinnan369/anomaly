@@ -1,0 +1,20 @@
+{
+  "ready_for_independent_review": true,
+  "decision": "GO_NORMAL_MECHANISM",
+  "H3": "NOT_AUTHORIZED_NOT_TESTED",
+  "independent_confirmation": "BLOCKED_INDEPENDENT_CONFIRMATION",
+  "new_experiment_download_bytes": 0,
+  "training_runs": 0,
+  "model_forwards": 0,
+  "feature_extractions": 0,
+  "official_test_content_reads": 0,
+  "official_test_evaluations": 0,
+  "real_rgb_alignment_runs": 0,
+  "synthetic_defect_runs": 0,
+  "stages": {
+    "audit": "PASS",
+    "fit": "COMPLETE",
+    "calibration": "COMPLETE",
+    "development": "COMPLETE"
+  }
+}

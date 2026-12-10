@@ -45,5 +45,7 @@
 | 2026-12-10 | TASK-008B 只读交付 | 光源、采集映射、对齐、缓存与独立资产审计。VICR 仍为待验证研究假设。[TASK-008B 报告](../reports/TASK-008B-FEASIBILITY-REPORT.md) | 待独立验收。 |
 | 2026-12-10 | TASK-008B 独立验收 | 只读审计交付通过，VICR 原方案为 REVISE。[008B 独立验收](https://github.com/xinnan369/anomaly/pull/22#pullrequestreview-6273649857) | ACCEPTED_WITH_CLARIFICATIONS，GitHub COMMENT。 |
 | 2026-12-10 | TASK-008C 前置交付 | 正常配准未达预登记门槛，停止后续缓存拟合与 H1/H2。[执行报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md) | BLOCKED_ALIGNMENT，待独立验收。 |
+| 2026-12-10 | TASK-008C 独立研究验收 | 审阅提交 1c98d5008d56de5d838d9d68464583d7de2e0e2b，保留 BLOCKED_ALIGNMENT。H1/H2 未执行。[审查 6278567537](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537) | ACCEPTED_WITH_CLARIFICATIONS，GitHub COMMENT。 |
+| 2026-12-10 | TASK-008C2 交付 | GO_NORMAL_MECHANISM。H3 未执行，历史停止决定维持。[执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md) | 待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
