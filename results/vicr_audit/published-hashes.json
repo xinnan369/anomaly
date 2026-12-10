@@ -1,0 +1,11 @@
+{
+  "alignment-evidence.csv": "57088ff2a1f14813bac129d9f57f27ec02b3d92f0343db15d16673214dd2eb8f",
+  "camera-capture-metadata.csv": "20403819481f69ea32e110b243d8763b163583e9f4c496d021238b5f3ffcb404",
+  "dataset-availability.csv": "b76c61b0465184e440db708d8e4cb9bba518693385471305f6aec6e3bc076288",
+  "feature-cache-inventory.csv": "46a517010d5aafd022d8654d3ab5d57669f2c04946e12ae7bbfba9b524899b63",
+  "history-usage.csv": "be23e713aee495e815502597f16fda135cfe2a1b51f66d63e9736df0ad2f38ae",
+  "inventory-receipt.json": "e9dba19ee750580e6573f30fdf89ef0a2f6abce417593ac913048e955f3fc292",
+  "light-source-matrix.csv": "0b15ace4c3e59a41da7ab53122ae98f055f1e87f6b6f35bc4d7ea9a883d2c7e5",
+  "risk-register.csv": "6d69f79c101c50cc66bdd1ebc9e8149e120e37b6f4fc1c08b4eb737151395799",
+  "tests.log": "b6a161abed43b9a0dba9259cd451b39b20b10425ac13cc14786554c0e6fac7f1"
+}

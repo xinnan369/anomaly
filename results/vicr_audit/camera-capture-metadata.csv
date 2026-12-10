@@ -1,0 +1,12 @@
+field,value,status,source,limit
+nominal_view_ids,000|030|060|090|120|150|180|210|240|270|300|330,MANIFEST_VERIFIED,fixed manifest view; upstream data/gen_metadata/m2ad.py:76,labels are not calibrated poses
+nominal_view_step_deg,30,MANIFEST_LABEL_DELTA,fixed manifest view,not measured angle
+rig_design,single camera; fixture; rotation stage,HISTORICAL_PAPER_RECORD,reports/TASK-001-REPORT.md:57,no frame-level log or measured stability
+camera_serial_sensor_identity,UNKNOWN,MISSING,fixed manifest fields,single-camera rig description does not identify the unit
+camera_intrinsics_distortion,UNKNOWN,MISSING,fixed manifest fields and local jsons.zip,no calibration record
+camera_extrinsics_absolute_azimuth,UNKNOWN,MISSING,fixed manifest fields and local jsons.zip,no metric camera/object transform
+acquisition_order_timestamps,UNKNOWN,MISSING,"upstream data/gen_metadata/m2ad.py:11-16,76-77",sort order is not acquisition order
+exposure_gain_white_balance,UNKNOWN,MISSING,fixed manifest fields,cannot separate adjustment from changes in illumination
+focus_and_aperture,UNKNOWN,MISSING,fixed manifest fields,no acquisition or camera log
+mechanical_drift_and_motion,UNKNOWN,MISSING,reports/TASK-001-REPORT.md:57 and 203,fixed fixture described; no per-frame record
+published_resolution_sample,1024x1024,HISTORICAL_HEADER_AUDIT,results/generalization_audit/local-scope.json sample_dimensions_width_height,"40 headers, not a resize/crop history"

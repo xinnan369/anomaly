@@ -1,0 +1,13 @@
+risk,consequence,mitigation_or_control,status
+physical illumination vs exposure/pose/material,unidentifiable causes of feature change,condition on nominal configuration only; require acquisition metadata to claim separation,BLOCKED_PHYSICAL_IDENTIFICATION
+local registration,same index sees different surface,future normal-only checks on local textured anchors with held-out calibration; record occlusion,BLOCKED_STRICT_CORRESPONDENCE
+target leakage,distance uses hidden lamp via normalization/selection,"nine visible channels only for statistics, weights, K, indices; counterfactual target replacement must preserve retrieval",FUTURE_GATE
+identity leakage,memorizes the same object or near duplicate,"hash physical IDs in each fold; exclude query ID, same-source repeats and suspects; group held-out objects across views/lamps",FUTURE_GATE
+persistent contamination,most/all nine context lights carry defect,compare static prototypes; Huber/median cannot remove coherent majority contamination,FUTURE_GATE
+single-lamp defect,can be signal when hidden target; outlier when in context,"evaluate both target/context placement, preserve absolute scores by light",FUTURE_GATE
+specular response and occlusion,"healthy tail, bright normals or unobservable patches",hold-out clean controls and visibility uncertainty; report coverage and failures,FUTURE_GATE
+nonpredictive target,target condition has large irreducible variation,compare leave-one-light mean and independent target prototype; assess prediction intervals on held-out normals,FUTURE_GATE
+local covariance rank,18 fit trajectories imply centered rank<=17 before KNN subsetting,diagonal/robust scale first; no full covariance route or inverse fit,STOP_FULL_COVARIANCE
+robust aggregation erases sparse evidence,median/Huber may attenuate localized defect,report independent per-lamp residuals and compare equal weighting before adding aggregation,FUTURE_GATE
+cached precision mismatch,FP16 static vectors lose exact FP32 differences,use static cache only for a cache-native prototype; new precision requires separate run authorization,KNOWN_LIMIT
+lack of independent confirmation,cannot identify true transfer or generalization,do not relabel held-out same-release objects; require documented independent acquisition,BLOCKED_INDEPENDENT_CONFIRMATION

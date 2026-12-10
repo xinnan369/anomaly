@@ -22,4 +22,6 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-007A3 P0/P1 已获 ACCEPTED_WITH_CLARIFICATIONS。** 独立确认 BLOCKED_INDEPENDENT_CONFIRMATION，缺少可信子类映射。[验收](https://github.com/xinnan369/anomaly/pull/18#pullrequestreview-6262641862) · [预查报告](../reports/TASK-007A3-PRECHECK-REPORT.md)
 
-**当前任务为 TASK-007A3-P2，执行完成待独立验收。** 已见官方集合仅作一次冻结探索评价，两项主 Pixel AP 门槛未通过。独立确认仍为 BLOCKED_INDEPENDENT_CONFIRMATION，007B/C 未启动。[执行报告](../reports/TASK-007A3-P2-REPORT.md)[Issue #19](https://github.com/xinnan369/anomaly/issues/19) · [协议](TASK-007A3-P2.md)
+**TASK-007A3-P2 独立研究验收为 ACCEPTED_WITH_EXCEPTION。STOP_P10_TOP2 / STOP_P10_LONG_DELTA。** PR #20 保持开放草稿。[P2 独立验收](https://github.com/xinnan369/anomaly/pull/20#pullrequestreview-6272175036)
+
+**当前任务为 TASK-008B，已交付待独立验收。** VICR-AD v2 仅为研究假设，独立确认仍阻塞。P2 之后未授权任何模型运行，TASK-008C 未启动。[协议](TASK-008B.md) · [TASK-008B 报告](../reports/TASK-008B-FEASIBILITY-REPORT.md)

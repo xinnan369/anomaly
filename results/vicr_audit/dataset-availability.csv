@@ -1,0 +1,5 @@
+dataset,local_status,version,provenance_license,categories_objects_and_split,view_light_coverage,geometry_masks,history,independence,source
+M2AD,PRESENT,05abc5d03167354a7ef98541236b5c0bd00abadf,registered local project use; redistribution license not verified,10;998;299 train-normal/200 test-normal/499 test-anomalous,12x10,view mask binding verified historically; strict geometry UNKNOWN,all 998 historically used,SEEN_ONLY,P0 object-history and mask-binding
+Eyecandies,NOT_FOUND_IN_SCOPED_ROOTS,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NOT_VERIFIED,inventory-receipt scope and name matches
+PIAD,NOT_FOUND_IN_SCOPED_ROOTS,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NOT_VERIFIED,inventory-receipt scope and name matches
+OTHER,NO_REGISTERED_COMPATIBLE_ASSET,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NOT_VERIFIED,project scopes only; unrelated assets excluded

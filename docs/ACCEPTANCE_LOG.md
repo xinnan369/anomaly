@@ -41,5 +41,7 @@
 | 2026-12-09 | TASK-007A3 P0/P1 交付 | 固定发布及历史使用账本、掩膜身份对照、待授权协议和局限均已登记。独立确认资产未证实。[报告](../reports/TASK-007A3-PRECHECK-REPORT.md) | P0/P1 待独立验收，P2 未获授权。 |
 | 2026-12-09 | TASK-007A3 P0/P1 验收 | 固定资产与预登记通过。独立确认及子类映射仍阻塞。实验授权见 Issue #19。[P0/P1 独立验收](https://github.com/xinnan369/anomaly/pull/18#pullrequestreview-6262641862) | ACCEPTED_WITH_CLARIFICATIONS，GitHub COMMENT。 |
 | 2026-12-10 | TASK-007A3-P2 交付 | 十类完整矩阵及全部预登记主比较的 10,000 次配对区间已交付。两项主门槛均失败。[执行报告](../reports/TASK-007A3-P2-REPORT.md) | 待独立验收。 |
+| 2026-12-10 | TASK-007A3-P2 独立研究验收 | 审查绑定 4ff71195f3c20e09f4a34fc805a7033434e8e04f。ACCEPTED_WITH_EXCEPTION。STOP_P10_TOP2 / STOP_P10_LONG_DELTA。[P2 独立验收](https://github.com/xinnan369/anomaly/pull/20#pullrequestreview-6272175036) | GitHub COMMENT，PR #20 保持开放草稿。 |
+| 2026-12-10 | TASK-008B 只读交付 | 光源、采集映射、对齐、缓存与独立资产审计。VICR 仍为待验证研究假设。[TASK-008B 报告](../reports/TASK-008B-FEASIBILITY-REPORT.md) | 待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
