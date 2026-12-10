@@ -47,5 +47,7 @@
 | 2026-12-10 | TASK-008C 前置交付 | 正常配准未达预登记门槛，停止后续缓存拟合与 H1/H2。[执行报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md) | BLOCKED_ALIGNMENT，待独立验收。 |
 | 2026-12-10 | TASK-008C 独立研究验收 | 审阅提交 1c98d5008d56de5d838d9d68464583d7de2e0e2b，保留 BLOCKED_ALIGNMENT。H1/H2 未执行。[审查 6278567537](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537) | ACCEPTED_WITH_CLARIFICATIONS，GitHub COMMENT。 |
 | 2026-12-10 | TASK-008C2 交付 | GO_NORMAL_MECHANISM。H3 未执行，历史停止决定维持。[执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md) | 待独立验收。 |
+| 2026-12-10 | TASK-008C2 独立研究验收 | 审查绑定 `df28468d746e80dbbb43af26adb749a0b91f82f0`。GO_NORMAL_MECHANISM 仅限正常缓存，H3 未执行，独立确认仍阻塞。[独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) | ACCEPTED_WITH_EXCEPTION，GitHub COMMENT。原报告缺主体。 |
+| 2026-12-10 | TASK-008C2 正式报告补交 | 依据原代码、冻结配置、回执、结果及审查记录补齐报告。研究结果与历史停止决定继续有效。[正式报告](../reports/TASK-008C2-ST-NRC-REPORT.md) | 文档待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
