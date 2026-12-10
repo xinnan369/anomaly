@@ -1,0 +1,23 @@
+{
+  "preregistration": "6d57685f6973a68f5415d9d390d02bd50c570086",
+  "release_and_fit_cohort_metadata": "PASS",
+  "geometry": "BLOCKED_ALIGNMENT",
+  "full_cache_sha_and_value_validation": "NOT_RUN_BLOCKED_ALIGNMENT",
+  "fit_near_duplicate_screening": "NOT_RUN_BLOCKED_ALIGNMENT",
+  "NRC_fit": "NOT_RUN_BLOCKED_ALIGNMENT",
+  "calibration": "NOT_RUN_BLOCKED_ALIGNMENT",
+  "permutations": "NOT_GENERATED_BLOCKED_ALIGNMENT",
+  "development": "NOT_RUN_BLOCKED_ALIGNMENT",
+  "H1": "NOT_RUN_BLOCKED_ALIGNMENT",
+  "H2": "NOT_RUN_BLOCKED_ALIGNMENT",
+  "independent_confirmation": "BLOCKED_INDEPENDENT_CONFIRMATION",
+  "new_experiments": {
+    "download_bytes": 0,
+    "model_forwards": 0,
+    "training_runs": 0,
+    "feature_extractions": 0,
+    "official_test_reads": 0,
+    "synthetic_defect_runs": 0,
+    "official_test_scores": 0
+  }
+}

@@ -139,3 +139,9 @@ P10/Top2 对同路径均值和 P4/Top2 的真实 Pixel AP 差为 +0.125 和 −0
 P2 研究交付 ACCEPTED_WITH_EXCEPTION。STOP_P10_TOP2 / STOP_P10_LONG_DELTA。掩膜与元数据的 I-AUROC 标签在 1,820 个视角不同，P10/Top2 正常物件超阈率为 11.5%。独立验收复算发布小表，外部字节及 GPU 结果仍依赖执行回执。[P2 独立验收](https://github.com/xinnan369/anomaly/pull/20#pullrequestreview-6272175036)
 
 VICR-AD v2 的假设以同视角名义工况为条件。已有缓存覆盖足够提出正常原型，逐工况物理灯态、严格跨灯及跨视角对应、独立资产均缺证。对于未来检索，只允许 180 个 fit 物件，校准、开发和全部测试集均排除。保留既有停止决定。当前没有新模型实验或 TASK-008C 授权。[TASK-008B 报告](../reports/TASK-008B-FEASIBILITY-REPORT.md)
+
+## 2026-12-10 · 008B 独立验收与 NRC-AD 停止门槛
+
+008B 只读审计通过，原 VICR 路线为 REVISE。新 NRC-AD 假设重新预登记为跨物件正常参考匹配与目标工况条件预测。[008B 独立验收](https://github.com/xinnan369/anomaly/pull/22#pullrequestreview-6273649857)
+
+TASK-008C 正常局部配准未通过固定门槛，决策 BLOCKED_ALIGNMENT。未执行特征缓存读取、正常拟合、校准、H1/H2 或异常评价。现有证据只报告固定几何诊断的覆盖与失败，不能裁定未经执行的机制。保持历史停止决定与独立确认阻塞。[执行报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md)

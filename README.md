@@ -25,7 +25,9 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 - **TASK-007A3-P2 已获 ACCEPTED_WITH_EXCEPTION。STOP_P10_TOP2 / STOP_P10_LONG_DELTA。** 两项主 Pixel AP 门槛失败。[P2 独立验收](https://github.com/xinnan369/anomaly/pull/20#pullrequestreview-6272175036)[报告](reports/TASK-007A3-P2-REPORT.md) · [结果索引](results/real_defect_evaluation/README.md)
 
-- **TASK-008B VICR-AD v2 只读审计已交付待审。** 缓存可支撑待授权的正常机制原型，实际工况灯态、严格配准和独立确认缺证。VICR 仍为研究假设。[报告](reports/TASK-008B-FEASIBILITY-REPORT.md) · [证据](results/vicr_audit/README.md)
+- **TASK-008B 只读审计已获 ACCEPTED_WITH_CLARIFICATIONS，原 VICR 方案科研决定为 REVISE。** [008B 独立验收](https://github.com/xinnan369/anomaly/pull/22#pullrequestreview-6273649857) 缓存可支撑待授权的正常机制原型，实际工况灯态、严格配准和独立确认缺证。VICR 仍为研究假设。[报告](reports/TASK-008B-FEASIBILITY-REPORT.md) · [证据](results/vicr_audit/README.md)
+
+- **TASK-008C 正常几何前置审计已完成待审，BLOCKED_ALIGNMENT。** NRC-AD 未进入正常拟合或开发评分。独立确认仍阻塞。[执行报告](reports/TASK-008C-NRC-MECHANISM-REPORT.md) · [证据](results/nrc_mechanism/README.md)
 
 ## 项目文档
 

@@ -1,0 +1,58 @@
+{
+  "parent": "1ed954ad2448006af1e4de381bde9507a8c04512",
+  "issue": "https://github.com/xinnan369/anomaly/issues/23",
+  "fold_sha256": "8fb709aa679174433c26c88767de72908daf169ad9fd96a88e068d111e69cb9e",
+  "seed": 42011,
+  "primary_layer": 8,
+  "alignment": {
+    "template_radius": 12,
+    "search_radius": 9,
+    "texture_std": 0.006,
+    "ncc_min": 0.55,
+    "uniqueness_radius": 2,
+    "uniqueness_gap": 0.03,
+    "round_trip_px": 1.5,
+    "displacement_px": 3.5,
+    "coverage_min": 0.5,
+    "within_valid_min": 0.9,
+    "minimum_groups_per_category": 5,
+    "minimum_categories": 9,
+    "group_gate": "all_nine_lamp_pairs_must_pass",
+    "anchors": "all 256 nominal patch centers; border/texture/unmatched count against coverage",
+    "fit_objects": "first three in frozen fit order",
+    "views": [
+      "000",
+      "180"
+    ],
+    "anchor_light": "01"
+  },
+  "resources": {
+    "rgb_workers": 4,
+    "camera_resolution": 1024,
+    "analysis_resolution": 224,
+    "cpu_only_for_alignment": true
+  },
+  "phase_order": [
+    "virtual_regression",
+    "frozen_alignment",
+    "cache_integrity",
+    "fit",
+    "calibration_freeze",
+    "development"
+  ],
+  "hard_stop": "alignment fail prevents opening cache tensor values, normal fit, calibration and development",
+  "hypotheses": {
+    "H1": {
+      "scale": "nats",
+      "threshold": 0.05
+    },
+    "H2": {
+      "scale": "relative squared prediction error reduction",
+      "threshold": 0.05
+    },
+    "positive_classes": 7,
+    "bootstrap_replicates": 10000,
+    "confidence": 0.975,
+    "mismatches": 10
+  }
+}

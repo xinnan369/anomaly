@@ -1,0 +1,32 @@
+{
+  "stage": "E0_ALIGNMENT",
+  "decision": "BLOCKED_ALIGNMENT",
+  "passed_categories": 0,
+  "categories": 10,
+  "tested_images": 600,
+  "pairs": 540,
+  "passing_pairs": 0,
+  "valid_anchors": 16587,
+  "candidate_anchors": 138240,
+  "elapsed_seconds": 37.12255610001739,
+  "frozen_config_sha256": "469eb735986b11ea404aecc0579f844480c2d7a7b902ae8da62e5c2f82e4ed54",
+  "manifest_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+  "cpu_opencv": "4.13.0",
+  "numpy": "2.3.5",
+  "model_forwards": 0,
+  "fit_runs": 0,
+  "feature_extractions": 0,
+  "cache_tensor_reads": 0,
+  "synthetic_defect_runs": 0,
+  "official_test_reads": 0,
+  "training_runs": 0,
+  "new_scores": 0,
+  "download_bytes": 0,
+  "artifacts": {
+    "by-light.csv": "21f1624dec85c741dc27655a99cde8de2bd2e8b04458c5475878637e2174ea1f",
+    "categories.csv": "d09b5df0b95d5b70e4c2520c7777b4e4ecc9907f5c288f5d2c9015c30be10740",
+    "groups.csv": "6915c316220c46127580193ea9cafbb2972472ab8d7adaa9893948967d2eccf6",
+    "image-ledger.csv": "fe3dd70070c2b726f779c7268700917d1431b93ad1a28b3ec37b4feccdcd1cf3",
+    "pairs.csv": "588977e292b38ae6830821578ebc2d14505c36035544db0f5aee514ac1219b13"
+  }
+}
