@@ -1,0 +1,11 @@
+{
+  "decision": "STOP_FULL_ST_NRC",
+  "new_download_bytes": 0,
+  "model_forwards": 0,
+  "feature_extractions": 0,
+  "training_runs": 0,
+  "normal_fit_or_recalibration_runs": 0,
+  "independent_confirmation": "BLOCKED_INDEPENDENT_CONFIRMATION",
+  "score_view_receipts": 120,
+  "metric_category_receipts": 10
+}

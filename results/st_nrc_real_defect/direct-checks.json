@@ -1,0 +1,194 @@
+[
+  {
+    "abs_error": 0.0,
+    "category": "Bird",
+    "direct": 0.00495817276374666,
+    "draw": "point",
+    "fast": 0.00495817276374666,
+    "method": "T2"
+  },
+  {
+    "abs_error": 1.734723475976807e-18,
+    "category": "Bird",
+    "direct": 0.007143890803510181,
+    "draw": "draw0",
+    "fast": 0.007143890803510179,
+    "method": "T2"
+  },
+  {
+    "abs_error": 0.0,
+    "category": "Bird",
+    "direct": 0.005872702037493627,
+    "draw": "draw9999",
+    "fast": 0.005872702037493627,
+    "method": "T2"
+  },
+  {
+    "abs_error": 8.673617379884035e-19,
+    "category": "Bird",
+    "direct": 0.006520349833627405,
+    "draw": "point",
+    "fast": 0.006520349833627404,
+    "method": "T3"
+  },
+  {
+    "abs_error": 1.734723475976807e-18,
+    "category": "Bird",
+    "direct": 0.00929547141308288,
+    "draw": "draw0",
+    "fast": 0.009295471413082882,
+    "method": "T3"
+  },
+  {
+    "abs_error": 3.469446951953614e-18,
+    "category": "Bird",
+    "direct": 0.008134355647523161,
+    "draw": "draw9999",
+    "fast": 0.008134355647523158,
+    "method": "T3"
+  },
+  {
+    "abs_error": 8.673617379884035e-19,
+    "category": "Bird",
+    "direct": 0.00552115494248087,
+    "draw": "point",
+    "fast": 0.005521154942480871,
+    "method": "T4"
+  },
+  {
+    "abs_error": 0.0,
+    "category": "Bird",
+    "direct": 0.007850915222187678,
+    "draw": "draw0",
+    "fast": 0.007850915222187678,
+    "method": "T4"
+  },
+  {
+    "abs_error": 8.673617379884035e-19,
+    "category": "Bird",
+    "direct": 0.006718660755726915,
+    "draw": "draw9999",
+    "fast": 0.0067186607557269155,
+    "method": "T4"
+  },
+  {
+    "abs_error": 2.6020852139652106e-18,
+    "category": "Bird",
+    "direct": 0.0025966481417918808,
+    "draw": "point",
+    "fast": 0.002596648141791878,
+    "method": "T5"
+  },
+  {
+    "abs_error": 0.0,
+    "category": "Bird",
+    "direct": 0.0032852679313652637,
+    "draw": "draw0",
+    "fast": 0.0032852679313652637,
+    "method": "T5"
+  },
+  {
+    "abs_error": 4.336808689942018e-19,
+    "category": "Bird",
+    "direct": 0.0031254338220039215,
+    "draw": "draw9999",
+    "fast": 0.003125433822003922,
+    "method": "T5"
+  },
+  {
+    "abs_error": 3.469446951953614e-18,
+    "category": "Car",
+    "direct": 0.012172422378616949,
+    "draw": "point",
+    "fast": 0.012172422378616952,
+    "method": "T2"
+  },
+  {
+    "abs_error": 0.0,
+    "category": "Car",
+    "direct": 0.014870725263673664,
+    "draw": "draw0",
+    "fast": 0.014870725263673664,
+    "method": "T2"
+  },
+  {
+    "abs_error": 0.0,
+    "category": "Car",
+    "direct": 0.013478272491644048,
+    "draw": "draw9999",
+    "fast": 0.013478272491644048,
+    "method": "T2"
+  },
+  {
+    "abs_error": 0.0,
+    "category": "Car",
+    "direct": 0.011195056491872324,
+    "draw": "point",
+    "fast": 0.011195056491872324,
+    "method": "T3"
+  },
+  {
+    "abs_error": 1.734723475976807e-18,
+    "category": "Car",
+    "direct": 0.013729253288518626,
+    "draw": "draw0",
+    "fast": 0.013729253288518624,
+    "method": "T3"
+  },
+  {
+    "abs_error": 1.734723475976807e-18,
+    "category": "Car",
+    "direct": 0.012127615449030491,
+    "draw": "draw9999",
+    "fast": 0.012127615449030493,
+    "method": "T3"
+  },
+  {
+    "abs_error": 1.734723475976807e-18,
+    "category": "Car",
+    "direct": 0.010641591382873652,
+    "draw": "point",
+    "fast": 0.010641591382873654,
+    "method": "T4"
+  },
+  {
+    "abs_error": 0.0,
+    "category": "Car",
+    "direct": 0.013201926610624568,
+    "draw": "draw0",
+    "fast": 0.013201926610624568,
+    "method": "T4"
+  },
+  {
+    "abs_error": 1.734723475976807e-18,
+    "category": "Car",
+    "direct": 0.011881025186298227,
+    "draw": "draw9999",
+    "fast": 0.011881025186298225,
+    "method": "T4"
+  },
+  {
+    "abs_error": 2.168404344971009e-19,
+    "category": "Car",
+    "direct": 0.0011390876699064953,
+    "draw": "point",
+    "fast": 0.001139087669906495,
+    "method": "T5"
+  },
+  {
+    "abs_error": 2.168404344971009e-19,
+    "category": "Car",
+    "direct": 0.0014711335714367164,
+    "draw": "draw0",
+    "fast": 0.0014711335714367166,
+    "method": "T5"
+  },
+  {
+    "abs_error": 2.168404344971009e-19,
+    "category": "Car",
+    "direct": 0.001111299875060946,
+    "draw": "draw9999",
+    "fast": 0.0011112998750609459,
+    "method": "T5"
+  }
+]
