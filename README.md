@@ -29,7 +29,9 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 - **TASK-008C 工程交付已获 ACCEPTED_WITH_CLARIFICATIONS，科研状态 BLOCKED_ALIGNMENT。** NRC-AD 未进入正常拟合或开发评分。独立确认仍阻塞。[执行报告](reports/TASK-008C-NRC-MECHANISM-REPORT.md) · [证据](results/nrc_mechanism/README.md)
 
-- **TASK-008C2 研究交付为 ACCEPTED_WITH_EXCEPTION，科研决策为 GO_NORMAL_MECHANISM。正式报告补交待验收。** [独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 未执行，独立确认仍阻塞。[执行报告](reports/TASK-008C2-ST-NRC-REPORT.md) · [证据](results/st_nrc_mechanism/README.md)
+- **TASK-008C2 研究交付为 ACCEPTED_WITH_EXCEPTION，科研决策为 GO_NORMAL_MECHANISM。正式报告已验收。** [008C2 文档验收](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6280345681) [独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 未执行，独立确认仍阻塞。[执行报告](reports/TASK-008C2-ST-NRC-REPORT.md) · [证据](results/st_nrc_mechanism/README.md)
+
+- **TASK-008C3** 研究交付 STOP_FULL_ST_NRC，等待独立验收。保留 BLOCKED_INDEPENDENT_CONFIRMATION，未启动 TASK-008D/E。 [报告](reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md)
 
 ## 项目文档
 

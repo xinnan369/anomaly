@@ -28,4 +28,6 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-008C 已获 ACCEPTED_WITH_CLARIFICATIONS。** BLOCKED_ALIGNMENT 保留，H1/H2 未执行。[研究验收](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537) · [报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md)
 
-**当前仍为 TASK-008C2。研究交付 ACCEPTED_WITH_EXCEPTION，科研决策 GO_NORMAL_MECHANISM。正式报告补交待验收。** [独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 未授权，独立确认仍为 BLOCKED_INDEPENDENT_CONFIRMATION，TASK-008D/E 未启动。[协议](TASK-008C2.md) · [执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md)
+**TASK-008C2。研究交付 ACCEPTED_WITH_EXCEPTION，科研决策 GO_NORMAL_MECHANISM。正式报告已验收。** [008C2 文档验收](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6280345681) [独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 未授权，独立确认仍为 BLOCKED_INDEPENDENT_CONFIRMATION，TASK-008D/E 未启动。[协议](TASK-008C2.md) · [执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md)
+
+**当前任务为 TASK-008C3。** 研究交付 STOP_FULL_ST_NRC，等待独立验收。保留 BLOCKED_INDEPENDENT_CONFIRMATION，未启动 TASK-008D/E。 [任务协议](TASK-008C3.md) · [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md)

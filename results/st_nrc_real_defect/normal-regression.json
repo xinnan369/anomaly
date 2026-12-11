@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "a383b1734158fe5bf8bbab0d89a09028b159b7409de10eccb204a0401e2b65cd",
+  "category": "Bird",
+  "max_errors": {
+    "calibrated": 0.0,
+    "diagnostic": 0.0,
+    "raw": 0.0
+  },
+  "object_sha256": "f10c3601ae05661fb07f6ea5ff1debd4ab01d58e3de32d7dd43e4b2d16bd79cd",
+  "view": "000"
+}

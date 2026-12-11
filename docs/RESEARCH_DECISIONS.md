@@ -151,3 +151,9 @@ TASK-008C 正常局部配准未通过固定门槛，决策 BLOCKED_ALIGNMENT。�
 008C 独立研究验收为 ACCEPTED_WITH_CLARIFICATIONS，BLOCKED_ALIGNMENT 和 H1/H2 未执行结论保留。[008C 验收](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537)
 
 008C2 依照 Issue #25 用同视角有限邻域检验正常参考约束代价，科研决策为 GO_NORMAL_MECHANISM，研究交付 ACCEPTED_WITH_EXCEPTION，正式报告补交待验收。[独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 未验证。共享位置和身份是有约束的匹配计算，旧的 STOP 与独立确认阻塞继续有效。[决策证据](../reports/TASK-008C2-ST-NRC-REPORT.md)
+
+## 2026-12-11 · ST-NRC 已见真实缺陷
+
+008C2 文档 ACCEPTED，科研范围维持正常机制。[008C2 文档验收](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6280345681)
+
+008C3 使用冻结后的已见测试物件，研究交付 STOP_FULL_ST_NRC，等待独立验收。保留 BLOCKED_INDEPENDENT_CONFIRMATION，未启动 TASK-008D/E。 [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md)
