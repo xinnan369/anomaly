@@ -1,0 +1,65 @@
+{
+  "parent_sha": "e5e370771c84ee906e6b6afa74b6e4cffdd939ff",
+  "issue": 27,
+  "seed": 42013,
+  "bootstrap_draws": 10000,
+  "score_wall_seconds": 14400,
+  "metric_wall_seconds": 14400,
+  "host_rss_bytes": 8589934592,
+  "output_bytes": 12884901888,
+  "reserve_free_bytes": 25769803776,
+  "cpu_threads": 4,
+  "patch_batch": 64,
+  "authorizations": {
+    "new_download_bytes": 0,
+    "model_forwards": 0,
+    "training_runs": 0,
+    "feature_extractions": 0,
+    "fit_calibration_runs": 0,
+    "use_existing_official_test_assets": true
+  },
+  "reporting": {
+    "main_pixel_ap": "sklearn-equivalent class-pooled exact AP, common object weights",
+    "primary_interval": [
+      0.00625,
+      0.99375
+    ],
+    "primary_delta": 0.002,
+    "min_positive_classes": 7,
+    "bootstrap_strata": "class × official object anomaly, seed 42013, common weighted draws",
+    "predeclared_direct_checks": {
+      "classes": [
+        "Bird",
+        "Car"
+      ],
+      "draws": [
+        0,
+        9999
+      ]
+    },
+    "aupro": "P2 50-bin ADEval CUDA, 8-connectivity, caps 0.30 and 0.05",
+    "localization": "FP32 align_corners=False 16×16→224×224; view maximum on native grid",
+    "threshold": "inherit calibration strict greater-than; no normal refitting",
+    "region_area": "8-connected, tiny<196, small196..784, large>784",
+    "region_hit": "coverage>=0.5",
+    "macro_region_missing": "exclude classes without the region stratum, mark CI unavailable if any retained class has a draw with no region mass"
+  },
+  "inherited_sha256": {
+    "results/st_nrc_mechanism/fit.json": "00dc99ec36587a6f4d94c7baea3b049a3501129c35423c76256f8539a48eabfa",
+    "results/st_nrc_mechanism/calibration.json": "8bf8dda51793c563e815d94a55ca66d6f71bbc82bb5e01f456eaa9095b88353b",
+    "results/st_nrc_mechanism/permutations.json.gz": "bf33dde90fdb892ee36e06d151455633e7d5e2855e9061434f7a1fd79cac4f03",
+    "results/st_nrc_mechanism/frozen.json": "0be7a0d86b4e3cb236ca9a5973be1daf7e4b609d6b59402b606231a9bfe5c7da",
+    "results/st_nrc_mechanism/audit.json": "7bdc3ba13d4980e0ab51fd5273c6c140f41d8f9b57b8b9c0a41227af2a1e7612",
+    "results/st_nrc_mechanism/audit-seal.json": "9e3edc7e37eafc8edeb7d469973b09d2ea55553233d4319f5f6719dd91c339d2",
+    "results/st_nrc_mechanism/fit-seal.json": "756cb2e74655393a9571b7865e34013840da9c6390bfeb7ffedd32f256f37edf",
+    "results/st_nrc_mechanism/calibration-seal.json": "404f3c8e220a5888a56fc6a9efac71e29c0657795f2017b79d7092346ed71ce0",
+    "tools/attribution/st_nrc_math.py": "1ae3d6e66b84dacd36a29907f232815edfede8bd0ce99081d72df5f3da7309a5",
+    "tools/attribution/st_nrc_run.py": "4aa30f60e1fd7fe3af79686b2da220342dcd3854ca68e4ef4319e465dc19344e",
+    "tools/attribution/p2_metrics.py": "5aa333a22f9bb94afe521bf0238a025f1b83217d6a59d1d85e0d2b34d8c45b11",
+    "results/mechanism_audit/frozen-splits.json": "b1ec0b579a581f96bc9ef1d15d6bb689ae54b35686a0260b3144ded723350e4a",
+    "results/generalization_audit/object-history.csv": "96523596986ac9154e47c432ef5d4d87588ffc3cef13a1c991fa20443a1169e3",
+    "results/vicr_audit/feature-cache-inventory.csv": "46a517010d5aafd022d8654d3ab5d57669f2c04946e12ae7bbfba9b524899b63",
+    "results/real_defect_evaluation/external-hashes.json": "5194275abb08291b3b81a409408fcdc334327d7ec1249c96312c4cf7ae4474b5",
+    "results/real_defect_evaluation/historical.csv": "007cc8757974a8439425a1cf3ef2f2b231a14e6e5dd5474fcb662fdd36804a18"
+  }
+}
