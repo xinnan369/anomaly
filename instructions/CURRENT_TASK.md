@@ -28,6 +28,8 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-008C 已获 ACCEPTED_WITH_CLARIFICATIONS。** BLOCKED_ALIGNMENT 保留，H1/H2 未执行。[研究验收](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537) · [报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md)
 
-**TASK-008C2。研究交付 ACCEPTED_WITH_EXCEPTION，科研决策 GO_NORMAL_MECHANISM。正式报告已验收。** [008C2 文档验收](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6280345681) [独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 未授权，独立确认仍为 BLOCKED_INDEPENDENT_CONFIRMATION，TASK-008D/E 未启动。[协议](TASK-008C2.md) · [执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md)
+**TASK-008C2。研究交付 ACCEPTED_WITH_EXCEPTION，科研决策 GO_NORMAL_MECHANISM。正式报告已验收。** [008C2 文档验收](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6280345681) [独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 随后在 008C3 获授权并执行，独立确认仍为 BLOCKED_INDEPENDENT_CONFIRMATION，TASK-008D/E 未启动。[协议](TASK-008C2.md) · [执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md)
 
-**当前任务为 TASK-008C3。** 研究交付 STOP_FULL_ST_NRC，等待独立验收。保留 BLOCKED_INDEPENDENT_CONFIRMATION，未启动 TASK-008D/E。 [任务协议](TASK-008C3.md) · [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md)
+**TASK-008C3。** ACCEPTED_WITH_EXCEPTION，维持 STOP_FULL_ST_NRC。T2 仅作实用参照。[研究验收](https://github.com/xinnan369/anomaly/pull/28#pullrequestreview-6309341790)（COMMENT，非 GitHub APPROVE）。 [任务协议](TASK-008C3.md) · [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md)
+
+**当前任务为 TASK-009A。** 已见数据定位差距诊断，数学分解指向 B/C，尺度混杂下判为 MIXED，待独立验收。[协议](TASK-009A.md) · [报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) 保留全部旧 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。未启动 008D/E 或 009B–D。

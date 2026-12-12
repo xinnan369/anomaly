@@ -51,5 +51,7 @@
 | 2026-12-10 | TASK-008C2 正式报告补交 | 依据原代码、冻结配置、回执、结果及审查记录补齐报告。研究结果与历史停止决定继续有效。[正式报告](../reports/TASK-008C2-ST-NRC-REPORT.md) | 文档待独立验收。 |
 | 2026-12-10 | TASK-008C2 文档验收 | 精确绑定 e5e370771c84ee906e6b6afa74b6e4cffdd939ff。[008C2 文档验收](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6280345681) | ACCEPTED，GitHub COMMENT。 |
 | 2026-12-11 | TASK-008C3 交付 | 研究交付 STOP_FULL_ST_NRC，等待独立验收。保留 BLOCKED_INDEPENDENT_CONFIRMATION，未启动 TASK-008D/E。 [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md) | 待独立验收。 |
+| 2026-12-12 | TASK-008C3 | ACCEPTED_WITH_EXCEPTION，维持 STOP_FULL_ST_NRC。T2 仅作实用参照。[研究验收](https://github.com/xinnan369/anomaly/pull/28#pullrequestreview-6309341790)（COMMENT，非 GitHub APPROVE）。 | #28 未合并，精确提交 62dea5333e602513023fa2b9fc93019ffc1f2270。 |
+| 2026-12-12 | TASK-009A | TASK-009A · 已见数据定位差距诊断，数学分解指向 B/C，尺度混杂下判为 MIXED，待独立验收。[报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) | 等待独立验收，未授权后续阶段。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

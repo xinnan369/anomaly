@@ -156,4 +156,8 @@ TASK-008C 正常局部配准未通过固定门槛，决策 BLOCKED_ALIGNMENT。�
 
 008C2 文档 ACCEPTED，科研范围维持正常机制。[008C2 文档验收](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6280345681)
 
-008C3 使用冻结后的已见测试物件，研究交付 STOP_FULL_ST_NRC，等待独立验收。保留 BLOCKED_INDEPENDENT_CONFIRMATION，未启动 TASK-008D/E。 [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md)
+008C3 使用冻结后的已见测试物件，ACCEPTED_WITH_EXCEPTION，维持 STOP_FULL_ST_NRC。T2 仅作实用参照。[研究验收](https://github.com/xinnan369/anomaly/pull/28#pullrequestreview-6309341790)（COMMENT，非 GitHub APPROVE）。 [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md)
+
+## 2026-12-12 · TASK-009A 定位差距
+
+TASK-009A · 已见数据定位差距诊断，数学分解指向 B/C，尺度混杂下判为 MIXED，待独立验收。 ABC 的有符号差达到门槛，但跨视角尺度与局部扩散均影响解释。保留 T2 参照，不据此选算法。 仅做已见集数学归因。保留旧 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。[报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md)

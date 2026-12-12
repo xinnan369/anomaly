@@ -1,0 +1,4 @@
+dataset,real_or_synthetic,grouped_light_images,object_isolation,masks,license,prior_use,storage_bytes,local_evidence,allowed_conclusion
+Eyecandies,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,TASK-008B scoped inventory no match,No independent claim
+MVTec AD 2,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No registered project evidence identified,No independent claim
+Real-IAD D³,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,No registered project evidence identified,No independent claim
