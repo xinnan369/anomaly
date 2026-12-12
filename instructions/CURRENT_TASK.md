@@ -32,4 +32,6 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-008C3。** ACCEPTED_WITH_EXCEPTION，维持 STOP_FULL_ST_NRC。T2 仅作实用参照。[研究验收](https://github.com/xinnan369/anomaly/pull/28#pullrequestreview-6309341790)（COMMENT，非 GitHub APPROVE）。 [任务协议](TASK-008C3.md) · [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md)
 
-**当前任务为 TASK-009A。** 已见数据定位差距诊断，数学分解指向 B/C，尺度混杂下判为 MIXED，待独立验收。[协议](TASK-009A.md) · [报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) 保留全部旧 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。未启动 008D/E 或 009B–D。
+**TASK-009A。** [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pullrequestreview-6309679121) ACCEPTED_WITH_CLARIFICATIONS，MIXED。ABC 数学损失主导，机制归因未定。[协议](TASK-009A.md) · [报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) 保留全部旧 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。未启动 008D/E 或 009C–D。
+
+**当前任务为 TASK-009B。** BLOCKED_C2_REGRESSION。Cube 严格超阈回归不一致，未封存校准阈值，未评价开发集。[冻结协议](TASK-009B.md) · [报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md) 等待负责人决定，未授权修改冻结代码或启动 009C。

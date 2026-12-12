@@ -1,0 +1,71 @@
+{
+  "status": "BLOCKED_C2_REGRESSION",
+  "command": "python -B -m tools.attribution.score_calibration calibration",
+  "exit_code": 1,
+  "error": "ValueError: C2 decisions",
+  "execution_commit": "64575536caef28b9b542dc87aadc3bdc7ef70a93",
+  "failed_at": "Cube",
+  "calibration_sealed": false,
+  "development_scores_opened": false,
+  "diagnostic_only": {
+    "Bird": {
+      "z_equal": true,
+      "patch_differences": 0,
+      "object_differences": 0,
+      "strided_equal_count": 6,
+      "historical_max": 33.41304568093543,
+      "replay_max": 33.41304568093543,
+      "max_error": 3.552713678800501e-15
+    },
+    "Car": {
+      "z_equal": true,
+      "patch_differences": 0,
+      "object_differences": 0,
+      "strided_equal_count": 6,
+      "historical_max": 31.69222270081269,
+      "replay_max": 31.69222270081269,
+      "max_error": 0.0
+    },
+    "Cube": {
+      "z_equal": true,
+      "patch_differences": 0,
+      "object_differences": 1,
+      "strided_equal_count": 6,
+      "historical_max": 28.473657057933043,
+      "replay_max": 28.473657057933053,
+      "max_error": 1.0658141036401503e-14,
+      "identity": "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226",
+      "peaks": [
+        37.689223499555496,
+        46.685691414711286,
+        48.09043461282093,
+        23.845423250338605,
+        19.702065250442313,
+        13.743361232009049,
+        20.299150990568023,
+        13.154874522366308,
+        30.645520273491023,
+        25.35700493264569,
+        37.544272161255975,
+        24.926862554991885
+      ],
+      "archived": 28.473657057933043,
+      "sequential": 28.473657057933043,
+      "contiguous": 28.473657057933053,
+      "ulps": 3.0,
+      "mapped_object": 0.4446332052492041,
+      "mapped_max": 0.4446332052492041,
+      "historical_exceed": false,
+      "replay_exceed": true,
+      "mapped_exceed": false
+    }
+  },
+  "diagnostic_resources": {
+    "checks": 7,
+    "seconds": 0.09299999999348074,
+    "peak_process_bytes": 48115712,
+    "min_free": 343209148416,
+    "output_bytes": 4750436,
+    "system_peak": null
+  }
+}
