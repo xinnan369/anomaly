@@ -1,0 +1,28 @@
+{
+  "role": "calibration",
+  "commit": "f69739f6af662e9740b1abb03d0572e97aba2c0d",
+  "numpy": "2.3.5",
+  "python": "3.13.2",
+  "resources": {
+    "seconds": 0.5431910998886451,
+    "checks": 22,
+    "peak_process_bytes": 50774016,
+    "free_min": 343207837696,
+    "output_bytes": 241793,
+    "system_peak": null
+  },
+  "tracked": {
+    "tools/attribution/raw_t2.py": "a03c58a13bca9d9ccb7de4e4f16b881c2ee9d0514e68e0d69a6bd158f2192da8",
+    "instructions/TASK-009B2.md": "b42f956082a085a0dacfdd663cec13e0053eacceaba047f958e4fd89378860de",
+    "tests/attribution/test_raw_t2.py": "2fc8a59c820505f1d759f180fb2066627a9677b4834b610e29094d59ff2f89f7",
+    "results/raw_t2_baseline/assets.json": "7a8593036ab6174eb1fbdbe34fec5063d20ee53388ef854fbb65090bb0be363b",
+    "results/raw_t2_baseline/calibration-checks.csv": "ec0fe9ad4a6bfca20af35ec16cab3927fb0683b5e70ab14a562df80ae1e21da5",
+    "results/raw_t2_baseline/calibration-objects.csv": "afa85df38aa37c9ce4d80aaf73346d8a5eed825323d015c01b80704990c2bee6",
+    "results/raw_t2_baseline/calibration-views.csv": "e739c6eea120643f0caa78f2a02f5ac097e646dc17e6d41e60c70bf5a3a98327",
+    "results/raw_t2_baseline/cube.json": "5c916171ad8a8ce7d4cf79886f292076523eb5e0e7b97dd5e6c5efea4ec452cb",
+    "results/raw_t2_baseline/fit-checks.csv": "c13f9e0e2006891343ca343d69dc84ecc1692ea83670582aa667b7846523dd49",
+    "results/raw_t2_baseline/fit-seal.json": "8885b86bfc97cbfeb8fff6e8a07784df532b9565b3d9f2fa800484a5486abf74",
+    "results/raw_t2_baseline/frozen.json": "8a63dc0e4e068ea4b41c3b74630eef6715f829f317141ddbb2ee35ac5ea0c037",
+    "results/raw_t2_baseline/thresholds.json": "0b4c4b7424618976979ad498c0d815d005eb0f17b8ebc3e1f0ce7e99e54ac707"
+  }
+}
