@@ -1,0 +1,28 @@
+{
+  "status": "BASELINE_READY",
+  "risk": {
+    "patch": {
+      "limit": 0.01,
+      "passed": true,
+      "point": -0.0006944444444444454,
+      "lower": -0.001139350043402778,
+      "upper": -0.00019420030381944484,
+      "valid": 10000
+    },
+    "object": {
+      "limit": 0.05,
+      "passed": true,
+      "point": -0.016666666666666677,
+      "lower": -0.05,
+      "upper": 0.0,
+      "valid": 10000
+    }
+  },
+  "draw_sha": "c83cb1b7cbcfb53596431cefd7afc796f79dad2fc6751bd0fadb09d747fd1993",
+  "columns": [
+    "R0_patch",
+    "R1_patch",
+    "R0_object",
+    "R1_object"
+  ]
+}

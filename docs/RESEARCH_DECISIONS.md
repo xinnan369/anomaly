@@ -164,4 +164,8 @@ TASK-009A · [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pu
 
 ## 2026-12-12 · TASK-009B 正常分数校准
 
-BLOCKED_C2_REGRESSION。Cube 严格超阈回归不一致，未封存校准阈值，未评价开发集。连续轴与跨步轴求均值相差 3 ULP，严格比较发生翻转。保留原门槛和冻结代码。H1、H2 及风险护栏未判定。[报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md)
+[009B 验收](https://github.com/xinnan369/anomaly/pull/32#pullrequestreview-6309822644) ACCEPTED_PARTIAL / BLOCKED_C2_REGRESSION，维持 STOP_C6_STRUCTURAL_GATE。六类恒等于 raw，正向最多四类，H1/H2 未实测。连续轴与跨步轴求均值相差 3 ULP，严格比较发生翻转。保留原门槛和冻结代码。H1、H2 及风险护栏未判定。[报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md)
+
+## 2026-12-12 · TASK-009B2 原生尺度风险基线
+
+BASELINE_READY。原生回归与两项正常风险检查通过，待独立验收。只在各自原生单位严格比较。raw T2 为未来主要定位参照，旧 z T2 为次要参照。物件差异仅来自 Doll 一件，不能推断真实缺陷表现。保留全部历史停止和阻塞决定。[报告](../reports/TASK-009B2-RAW-BASELINE-REPORT.md)

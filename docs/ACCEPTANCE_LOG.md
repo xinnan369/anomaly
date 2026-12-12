@@ -55,5 +55,7 @@
 | 2026-12-12 | TASK-009A | TASK-009A · 已见数据定位差距诊断，数学分解指向 B/C，尺度混杂下判为 MIXED，待独立验收。[报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) | 等待独立验收，未授权后续阶段。 |
 | 2026-12-12 | TASK-009A 研究验收 | [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pullrequestreview-6309679121) ACCEPTED_WITH_CLARIFICATIONS，MIXED。ABC 数学损失主导，机制归因未定。 | GitHub COMMENT，未合并。 |
 | 2026-12-12 | TASK-009B | BLOCKED_C2_REGRESSION。Cube 严格超阈回归不一致，未封存校准阈值，未评价开发集。[报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md) | 待独立审查阻塞证据。 |
+| 2026-12-12 | TASK-009B 研究验收 | [009B 验收](https://github.com/xinnan369/anomaly/pull/32#pullrequestreview-6309822644) ACCEPTED_PARTIAL / BLOCKED_C2_REGRESSION，维持 STOP_C6_STRUCTURAL_GATE。六类恒等于 raw，正向最多四类，H1/H2 未实测。 | GitHub COMMENT，未合并。 |
+| 2026-12-12 | TASK-009B2 | BASELINE_READY。原生回归与两项正常风险检查通过，待独立验收。[报告](../reports/TASK-009B2-RAW-BASELINE-REPORT.md) | 等待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

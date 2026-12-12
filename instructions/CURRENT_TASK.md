@@ -34,4 +34,6 @@ PR #6 仍开放，历史 CHANGES_REQUESTED 保留，正式审批和合并待完�
 
 **TASK-009A。** [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pullrequestreview-6309679121) ACCEPTED_WITH_CLARIFICATIONS，MIXED。ABC 数学损失主导，机制归因未定。[协议](TASK-009A.md) · [报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) 保留全部旧 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。未启动 008D/E 或 009C–D。
 
-**当前任务为 TASK-009B。** BLOCKED_C2_REGRESSION。Cube 严格超阈回归不一致，未封存校准阈值，未评价开发集。[冻结协议](TASK-009B.md) · [报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md) 等待负责人决定，未授权修改冻结代码或启动 009C。
+**TASK-009B。** [009B 验收](https://github.com/xinnan369/anomaly/pull/32#pullrequestreview-6309822644) ACCEPTED_PARTIAL / BLOCKED_C2_REGRESSION，维持 STOP_C6_STRUCTURAL_GATE。六类恒等于 raw，正向最多四类，H1/H2 未实测。[冻结协议](TASK-009B.md) · [报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md)
+
+**当前任务为 TASK-009B2。** BASELINE_READY。原生回归与两项正常风险检查通过，待独立验收。[协议](TASK-009B2.md) · [报告](../reports/TASK-009B2-RAW-BASELINE-REPORT.md) 保留历史 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。未授权 009C、010A 或其他实验。
