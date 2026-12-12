@@ -1,0 +1,43 @@
+{
+  "parent": "dded66780fc26f1a20573ea69ffb36cdf1f9ec3c",
+  "issue": 33,
+  "methods": [
+    "R0",
+    "R1"
+  ],
+  "index": 2,
+  "seed": 42092,
+  "draws": 10000,
+  "batch": 500,
+  "risk_upper": [
+    0.01,
+    0.05
+  ],
+  "lamp_tol": 2e-06,
+  "seconds": 1800,
+  "process_GiB": 8,
+  "output_GiB": 2,
+  "free_GiB": 5,
+  "python": "3.13.2",
+  "numpy": "2.3.5",
+  "bindings": {
+    "results/st_nrc_mechanism/external-hashes.json": "f28dec16365588751046429afd37e4cb40b889dceabba381be4146fe84d366e9",
+    "results/st_nrc_mechanism/frozen.json": "0be7a0d86b4e3cb236ca9a5973be1daf7e4b609d6b59402b606231a9bfe5c7da",
+    "results/st_nrc_mechanism/fit.json": "00dc99ec36587a6f4d94c7baea3b049a3501129c35423c76256f8539a48eabfa",
+    "results/st_nrc_mechanism/calibration.json": "8bf8dda51793c563e815d94a55ca66d6f71bbc82bb5e01f456eaa9095b88353b",
+    "results/st_nrc_mechanism/fit-objects.csv": "92a6ffbeaa8fbaba9db39b2d3633ad5abb2c9af189b3d60388fa06bae263598c",
+    "results/st_nrc_mechanism/calibration-objects.csv": "bc10708f48d9c2267e429d6c4f5d5ff84a85220a6dd0375327c75e3ea78678dc",
+    "results/st_nrc_mechanism/development-objects.csv": "3a3f5b38c8f0db4088ec9a29c65cc1ebc8adb1b55a2be67c2ecfd485264e31b4",
+    "results/score_calibration/assets.json": "1fb578c717f4f8d7868638f049cfd8b667e4a5b42220c694e2dd2f76bacd3f89",
+    "results/score_calibration/audit-seal.json": "2fd8117a6e52a38fc5929c40a877a38121d754b8cea224a98f4d8dbe8be7b0d9",
+    "results/score_calibration/fit-seal.json": "bdcccad981803644ad46a4862ddd6f3a59f8d3f07de03748b7a42fc2e9fa7376",
+    "results/score_calibration/fit.json": "a8162386a991dca7f11e65c9d840c6db5f6e21fd3c39c21ed3bcdf1b3dc0b01e",
+    "results/score_calibration/blocked.json": "4122c02259cc2e7b615367a9e25f0ebb77b9c0a44d38a04e2e61df7e77b01f83",
+    "results/score_calibration/frozen.json": "8d2924021e31684ce6ffabdb61c16e502d44f9e3ec1be90b6c3f3101ee793e61",
+    "tools/attribution/score_calibration.py": "2e98313003cbf0d4d3048807eaf44da3cc032ab90af2c75ae4ccfb8e9bd104cf",
+    "tools/attribution/st_nrc_math.py": "1ae3d6e66b84dacd36a29907f232815edfede8bd0ce99081d72df5f3da7309a5",
+    "tools/attribution/st_nrc_run.py": "4aa30f60e1fd7fe3af79686b2da220342dcd3854ca68e4ef4319e465dc19344e",
+    "results/mechanism_audit/frozen-splits.json": "b1ec0b579a581f96bc9ef1d15d6bb689ae54b35686a0260b3144ded723350e4a",
+    "results/generalization_audit/object-history.csv": "96523596986ac9154e47c432ef5d4d87588ffc3cef13a1c991fa20443a1169e3"
+  }
+}

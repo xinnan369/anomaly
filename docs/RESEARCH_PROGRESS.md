@@ -20,6 +20,7 @@
 | TASK-008C2 ST-NRC | 研究交付 ACCEPTED_WITH_EXCEPTION，GO_NORMAL_MECHANISM。正式报告已验收。[独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 随后在 008C3 执行，独立确认仍阻塞。 | [执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md) |
 | TASK-008C3 | ACCEPTED_WITH_EXCEPTION，维持 STOP_FULL_ST_NRC。T2 仅作实用参照。[研究验收](https://github.com/xinnan369/anomaly/pull/28#pullrequestreview-6309341790)（COMMENT，非 GitHub APPROVE）。 | [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md) |
 | TASK-009A | TASK-009A · [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pullrequestreview-6309679121) ACCEPTED_WITH_CLARIFICATIONS，MIXED。ABC 数学损失主导，机制归因未定。 | [报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) |
-| TASK-009B | BLOCKED_C2_REGRESSION。Cube 严格超阈回归不一致，未封存校准阈值，未评价开发集。 | [报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md) |
+| TASK-009B | [009B 验收](https://github.com/xinnan369/anomaly/pull/32#pullrequestreview-6309822644) ACCEPTED_PARTIAL / BLOCKED_C2_REGRESSION，维持 STOP_C6_STRUCTURAL_GATE。六类恒等于 raw，正向最多四类，H1/H2 未实测。 | [报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md) |
+| TASK-009B2 | BASELINE_READY。原生回归与两项正常风险检查通过，待独立验收。正常归档 180/60/59 件。 | [报告](../reports/TASK-009B2-RAW-BASELINE-REPORT.md) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。
