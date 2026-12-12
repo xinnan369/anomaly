@@ -1,0 +1,842 @@
+[
+  {
+    "name": "fit-Bird-maps.npz",
+    "size": 11326454,
+    "sha256": "fd94fec1e49b5f4a099fc136c199c5dc20d00c52a002302367f0d7577c4596b9",
+    "ids_sha": "3ef0d24f1caca506c1543aa8fc6162272aa226f9472b5d8c78f0ed64bd96f681",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Bird-maps.npz",
+    "size": 3780703,
+    "sha256": "9fe6fff5b08c048b88a12a5f96a299f6396dee498c05701d84cc3ace136e4046",
+    "ids_sha": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Bird-maps.npz",
+    "size": 3784545,
+    "sha256": "a383b1734158fe5bf8bbab0d89a09028b159b7409de10eccb204a0401e2b65cd",
+    "ids_sha": "6b8854bd3783417d97305bd0df6637cb9f8db1a8fe32731a9269c75ba688d8e7",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "fit-Car-maps.npz",
+    "size": 10622006,
+    "sha256": "941f843474577f3867500660b0fb0f75b0f52c82bf34ef364d9c00e759b34e3e",
+    "ids_sha": "0fd6a15dfb3c031f600d2d941594c106499acb1cf0738732333f5dfee478b898",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Car-maps.npz",
+    "size": 3561998,
+    "sha256": "b45189c3a6918c1057b7682289a1bd1761ab2e1c23a5539922ec8adfa167a962",
+    "ids_sha": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Car-maps.npz",
+    "size": 3549467,
+    "sha256": "d0b41080483ccee97cbe4ed8a5d58d650b3f712cc85a75f1603b2737a26b3559",
+    "ids_sha": "105953d2f18443626f13849d7a0f936a101cf20ddf6364263e46efca25f883e8",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "fit-Cube-maps.npz",
+    "size": 11456041,
+    "sha256": "17e8481de5944cb72d83509a48238036e2de50e207ef91d4f55e0dc4677b814b",
+    "ids_sha": "2ea27dd84be22689cfd1c72aa53e41202560c21bde54d1d83d8acfbb0a9126a2",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Cube-maps.npz",
+    "size": 3820377,
+    "sha256": "517fc7841e0d6f9d211ddf5ce30f7829f52e5245d0dd71c74bcb204c20d9eb47",
+    "ids_sha": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Cube-maps.npz",
+    "size": 3838195,
+    "sha256": "1e8f7c5d07fde3de316132b243da6174b8e6a02c926992da9e307c2082e0ff12",
+    "ids_sha": "16ac53fb65b6375b243c786ad992a8caeef3118d9cc7c2a38c98773cb1323a86",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "fit-Dice-maps.npz",
+    "size": 10874293,
+    "sha256": "efc1c8424f26090f60176ac9086b065063f581275bfa586ddad0b79a25de97d4",
+    "ids_sha": "d1b73bc5d357e40c8b7304eee3d1fb26255392709649859f234c38586e6493d7",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Dice-maps.npz",
+    "size": 3571461,
+    "sha256": "f5032a5f44409cf742dededff41a103ef603583c542c3c5ac98c173080897cae",
+    "ids_sha": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Dice-maps.npz",
+    "size": 2973106,
+    "sha256": "8642f794316f14ee8dafa1b2908cb4c11df477df18005cca86014394b7a77c99",
+    "ids_sha": "3675f3aa41285dfceb425ae25e003cb393522e1007f30f7c7d82453abd8e9f8f",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        5,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        5,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        5,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "fit-Doll-maps.npz",
+    "size": 11487893,
+    "sha256": "df367e8c1a2c42b8c8d8b45773e6b2fbf9c15b88f68e102dd8ee2491c89a9c88",
+    "ids_sha": "0cad3625fceac9df39d254feb084acb137cc3bf7d57a816f99b2a460c6f3b426",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Doll-maps.npz",
+    "size": 3839967,
+    "sha256": "d05f82f7ab6fa2a55c481f7723a4c410ac61e1896ead5bd03a7c5202a4ff830f",
+    "ids_sha": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Doll-maps.npz",
+    "size": 3908966,
+    "sha256": "e1f81c5ec05000f543590ad659e1b860604884b9eb14229e0901352155e72e2b",
+    "ids_sha": "bc05be2d20f5362f8f1b54f163bf4f5f3ba6484271929122b88f4cdbea0f995b",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "fit-Holder-maps.npz",
+    "size": 10734154,
+    "sha256": "61f8374c55071d219a439da57569b8cffed29b27414edd6856e5f1328debbcf9",
+    "ids_sha": "74f8de12822c383cd71ba7e834f47ef3afa757401946239ffad4f8f7fdb06f47",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Holder-maps.npz",
+    "size": 3540579,
+    "sha256": "1e00972e7ca43312f1f27cea0422c0ce220c952631dd78b089422248772fc32a",
+    "ids_sha": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Holder-maps.npz",
+    "size": 3554835,
+    "sha256": "29a9a16e849577e63415fe753703fa560cb0c4f5b328a23c5eaab0ef5cce0939",
+    "ids_sha": "3a9afdcb31226bb7ac981101a621cf4a8892fa853fe90c2d3e5b14e33489d8c1",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "fit-Motor-maps.npz",
+    "size": 11179828,
+    "sha256": "4f0565727a1c460e5486d0f30034f9c91e59900a2fed545140a139235748d0d0",
+    "ids_sha": "b6d2a167e36ffc71f51240df2d2f299ccc13e7bbc34df69c17fbf446e99e4513",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Motor-maps.npz",
+    "size": 3728821,
+    "sha256": "dbbd423cf9bfe9621be5aa436aa50b735cc7bf90541c09ad6700ed00d9dbdc18",
+    "ids_sha": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Motor-maps.npz",
+    "size": 3676874,
+    "sha256": "03a66fae150698962bf1d8256e789bebc267fcc38b86d5ac3a2346ebced01f9a",
+    "ids_sha": "d04c2efc49cf2872841fcdf24f8641250903ab9728d39a44972ab7ec24b86f1e",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "fit-Ring-maps.npz",
+    "size": 10992665,
+    "sha256": "138729a35947e65ec20280c0e214cd4521c4d107822038b17917bc1a29faca8e",
+    "ids_sha": "b5cea1b2e6f9fb92736504e0182e7672141e41ce61321a1519b22476e469e412",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Ring-maps.npz",
+    "size": 3617507,
+    "sha256": "c0abe2aa4b44e5bdd0c4b2cd3df84b0c35a638792de96b912ac55e9d2a97d681",
+    "ids_sha": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Ring-maps.npz",
+    "size": 3611776,
+    "sha256": "4a4b62a03972e7aa99c8516166576aeaaaa24e2e3855915bc663f3664ad108e0",
+    "ids_sha": "af5e0249656736e070c80c3e4279fa2cc1223844c2fd1bca034dce249841dc27",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "fit-Teapot-maps.npz",
+    "size": 10679462,
+    "sha256": "9a53794c1c22b3c847207bc775fbae2bf54a91c159044d2fc562d6f12a29d235",
+    "ids_sha": "62d906aae8345af2f05ef63780f5e3f28fe355f4f38b0e81da59cd0f8e9d8ac1",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Teapot-maps.npz",
+    "size": 3602455,
+    "sha256": "82b9c3db70468e5063e032b580286af0d187e1139147aa253bf379d8675c04d1",
+    "ids_sha": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Teapot-maps.npz",
+    "size": 3602572,
+    "sha256": "c152ff908f3ceb271e61ba1e2f3a5fd900f88ca81f7997c324ea897476484bf5",
+    "ids_sha": "991bd06e1e623d3be1c0f169fc7584388f5a64d907c650b04c57077eec327fe2",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "fit-Tube-maps.npz",
+    "size": 10690421,
+    "sha256": "a74f014d8dd2738f89db51f2adbd61d4a0a97a26ff9f2104f024e6fffc1d79e1",
+    "ids_sha": "c525eb8cd5b8cdb96890fd8fe2fb83602c498f02b88532ed5cbf5c0a16f5c2ea",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        18,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        18,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        18,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "calibration-Tube-maps.npz",
+    "size": 3589352,
+    "sha256": "82f546cbafb908b631e3cc486046e850191a9cb014b6c988878b6d4ac3b4a55a",
+    "ids_sha": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  },
+  {
+    "name": "development-Tube-maps.npz",
+    "size": 3664474,
+    "sha256": "098b039e567940afa6f0bcca143dc37dca082f0ab7ea205794e017784885ebde",
+    "ids_sha": "a710d40338175da39f656a27a85a0de9e8ae677e3fcff1c0dae392879741098e",
+    "dtype": "float64",
+    "order": "C",
+    "shapes": {
+      "raw": [
+        6,
+        12,
+        15,
+        256
+      ],
+      "standardized": [
+        6,
+        12,
+        13,
+        256
+      ],
+      "diagnostics": [
+        6,
+        12,
+        256,
+        38
+      ]
+    }
+  }
+]
