@@ -1,0 +1,24 @@
+{
+  "stage": "fit",
+  "execution_commit": "36a4da3d0344d5a8ff8bb539f4c063300bb6f08f",
+  "tracked": {
+    "instructions/TASK-009B.md": "8b64cd88b283743c1975c7ae62b253c3018000c6deb6424da4b3934594434a54",
+    "tools/attribution/score_calibration.py": "2e98313003cbf0d4d3048807eaf44da3cc032ab90af2c75ae4ccfb8e9bd104cf",
+    "tests/attribution/test_score_calibration.py": "54cc58f678d11e98dbfdc4122603c2b6517711583cc945c7207a54faca8aa116",
+    "results/score_calibration/assets.json": "1fb578c717f4f8d7868638f049cfd8b667e4a5b42220c694e2dd2f76bacd3f89",
+    "results/score_calibration/audit-seal.json": "2fd8117a6e52a38fc5929c40a877a38121d754b8cea224a98f4d8dbe8be7b0d9",
+    "results/score_calibration/fit-checks.csv": "fdc09cdf2a5a3f87805fbef9265168df411d3b0f868cfb981c8924b70aacf116",
+    "results/score_calibration/fit.json": "a8162386a991dca7f11e65c9d840c6db5f6e21fd3c39c21ed3bcdf1b3dc0b01e",
+    "results/score_calibration/frozen.json": "8d2924021e31684ce6ffabdb61c16e502d44f9e3ec1be90b6c3f3101ee793e61",
+    "results/score_calibration/shrinkage.csv": "582b496814d8ae8b91dd0396f2e2bb417f958ea3abe1f66a3ec953f41510eb77"
+  },
+  "external": {},
+  "resources": {
+    "checks": 23,
+    "seconds": 1.952999999979511,
+    "peak_process_bytes": 90599424,
+    "min_free": 343209410560,
+    "output_bytes": 4749101,
+    "system_peak": null
+  }
+}

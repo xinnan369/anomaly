@@ -160,4 +160,8 @@ TASK-008C 正常局部配准未通过固定门槛，决策 BLOCKED_ALIGNMENT。�
 
 ## 2026-12-12 · TASK-009A 定位差距
 
-TASK-009A · 已见数据定位差距诊断，数学分解指向 B/C，尺度混杂下判为 MIXED，待独立验收。 ABC 的有符号差达到门槛，但跨视角尺度与局部扩散均影响解释。保留 T2 参照，不据此选算法。 仅做已见集数学归因。保留旧 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。[报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md)
+TASK-009A · [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pullrequestreview-6309679121) ACCEPTED_WITH_CLARIFICATIONS，MIXED。ABC 数学损失主导，机制归因未定。 ABC 的有符号差达到门槛，但跨视角尺度与局部扩散均影响解释。保留 T2 参照，不据此选算法。 仅做已见集数学归因。保留旧 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。[报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md)
+
+## 2026-12-12 · TASK-009B 正常分数校准
+
+BLOCKED_C2_REGRESSION。Cube 严格超阈回归不一致，未封存校准阈值，未评价开发集。连续轴与跨步轴求均值相差 3 ULP，严格比较发生翻转。保留原门槛和冻结代码。H1、H2 及风险护栏未判定。[报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md)

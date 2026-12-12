@@ -1,0 +1,41 @@
+{
+  "stage": "audit",
+  "execution_commit": "a8147c52210a435aff78edb4e81d14e8f8540a50",
+  "tracked": {
+    "instructions/TASK-009B.md": "8b64cd88b283743c1975c7ae62b253c3018000c6deb6424da4b3934594434a54",
+    "tools/attribution/score_calibration.py": "2e98313003cbf0d4d3048807eaf44da3cc032ab90af2c75ae4ccfb8e9bd104cf",
+    "tests/attribution/test_score_calibration.py": "54cc58f678d11e98dbfdc4122603c2b6517711583cc945c7207a54faca8aa116",
+    "results/score_calibration/assets.json": "1fb578c717f4f8d7868638f049cfd8b667e4a5b42220c694e2dd2f76bacd3f89",
+    "results/score_calibration/frozen.json": "8d2924021e31684ce6ffabdb61c16e502d44f9e3ec1be90b6c3f3101ee793e61"
+  },
+  "external": {
+    "Bird-pairs.npy": "c0ad46ba964ef920107f41b3507b145dbaf834ed3bdabd01916309288922935f",
+    "Bird-weights.npy": "89430e312a00ca64acb2feced7b57cea2f2e9a994207f91ca6cde7453e073c98",
+    "Car-pairs.npy": "8b5351e4d22f9ea4640bb75b5818a3e4284212f55c63b832bd84417ae45a0f16",
+    "Car-weights.npy": "9df0fcad659035c2919990607974391e31da72a61968b475cd94791da5b8a6ca",
+    "Cube-pairs.npy": "5330485a611d4c2b4efbb541ad21da40606573517cc5ecb4244df16ff8f7db6e",
+    "Cube-weights.npy": "9ea0a3e9aef9c550012723aa6607341346b24e1c814ece22b879123083fa179a",
+    "Dice-pairs.npy": "6345f5f377ee51a599bf340383f998ca7bf66da30f48774670822150173c9e66",
+    "Dice-weights.npy": "dbd93e557ac57a5166308619fda85a1975df6ee90ee8f60cd1764f963bd34f81",
+    "Doll-pairs.npy": "bed35f0714465bacf75112b2537228a3f31f97c060ca938e2a56ccb975d698d3",
+    "Doll-weights.npy": "63e440ee5f1c69324372c602617ee0ef3d1811f25badefa949c79684b7dae055",
+    "Holder-pairs.npy": "6921f427304cb5487bba8f70aa2a391926b25d61129d0b70128175b96fa23bab",
+    "Holder-weights.npy": "2612cf8f56446cf026d9038a897c6c43760780ada0b083681476a929c2299f70",
+    "Motor-pairs.npy": "b39f5ac8ddc4ac9c8feb9b94697c74725c7b71b235341076b5abe86df6ff40ac",
+    "Motor-weights.npy": "ee33b83b7b5a6f2973a746af9dc5156836a66c96e0268885389ae3aad67b63a1",
+    "Ring-pairs.npy": "75f413b98f93f4517a3338a0dba12395cb27f2b3dfd0bd85b48091270a6cb9fd",
+    "Ring-weights.npy": "211c2689fe75ba6266f4f3b87dadaae4a360bc6cb262f5b8d9789b2891294610",
+    "Teapot-pairs.npy": "b11947a1a379b3b07752ed358f5440c137dc61865de660d680e3507143f4a173",
+    "Teapot-weights.npy": "82f64b00201817de94a6e3ef1dc70540dbd7963516a1e3314aadecca90b1e160",
+    "Tube-pairs.npy": "c5813044ecc2bb37d5976f8eff195cc7ca5b963a2f6316c107fdf9b3582d08d3",
+    "Tube-weights.npy": "acdfb7dfc27b989f1cda73adbc75dbc056175466b8842b2be36a9a376f8bfcda"
+  },
+  "resources": {
+    "checks": 23,
+    "seconds": 7.844000000040978,
+    "peak_process_bytes": 44244992,
+    "min_free": 343209672704,
+    "output_bytes": 4599035,
+    "system_peak": null
+  }
+}

@@ -53,5 +53,7 @@
 | 2026-12-11 | TASK-008C3 交付 | 研究交付 STOP_FULL_ST_NRC，等待独立验收。保留 BLOCKED_INDEPENDENT_CONFIRMATION，未启动 TASK-008D/E。 [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md) | 待独立验收。 |
 | 2026-12-12 | TASK-008C3 | ACCEPTED_WITH_EXCEPTION，维持 STOP_FULL_ST_NRC。T2 仅作实用参照。[研究验收](https://github.com/xinnan369/anomaly/pull/28#pullrequestreview-6309341790)（COMMENT，非 GitHub APPROVE）。 | #28 未合并，精确提交 62dea5333e602513023fa2b9fc93019ffc1f2270。 |
 | 2026-12-12 | TASK-009A | TASK-009A · 已见数据定位差距诊断，数学分解指向 B/C，尺度混杂下判为 MIXED，待独立验收。[报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) | 等待独立验收，未授权后续阶段。 |
+| 2026-12-12 | TASK-009A 研究验收 | [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pullrequestreview-6309679121) ACCEPTED_WITH_CLARIFICATIONS，MIXED。ABC 数学损失主导，机制归因未定。 | GitHub COMMENT，未合并。 |
+| 2026-12-12 | TASK-009B | BLOCKED_C2_REGRESSION。Cube 严格超阈回归不一致，未封存校准阈值，未评价开发集。[报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md) | 待独立审查阻塞证据。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

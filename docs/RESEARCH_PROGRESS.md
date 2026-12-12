@@ -19,6 +19,7 @@
 | TASK-008C NRC-AD 正常前置门槛 | 十类固定配准审计完成，未达进入缓存检索的门槛。BLOCKED_ALIGNMENT，已获 ACCEPTED_WITH_CLARIFICATIONS。[验收](https://github.com/xinnan369/anomaly/pull/24#pullrequestreview-6278567537) | [执行报告](../reports/TASK-008C-NRC-MECHANISM-REPORT.md) |
 | TASK-008C2 ST-NRC | 研究交付 ACCEPTED_WITH_EXCEPTION，GO_NORMAL_MECHANISM。正式报告已验收。[独立研究审查](https://github.com/xinnan369/anomaly/pull/26#pullrequestreview-6279637965) H3 随后在 008C3 执行，独立确认仍阻塞。 | [执行报告](../reports/TASK-008C2-ST-NRC-REPORT.md) |
 | TASK-008C3 | ACCEPTED_WITH_EXCEPTION，维持 STOP_FULL_ST_NRC。T2 仅作实用参照。[研究验收](https://github.com/xinnan369/anomaly/pull/28#pullrequestreview-6309341790)（COMMENT，非 GitHub APPROVE）。 | [报告](../reports/TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md) |
-| TASK-009A | TASK-009A · 已见数据定位差距诊断，数学分解指向 B/C，尺度混杂下判为 MIXED，待独立验收。 | [报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) |
+| TASK-009A | TASK-009A · [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pullrequestreview-6309679121) ACCEPTED_WITH_CLARIFICATIONS，MIXED。ABC 数学损失主导，机制归因未定。 | [报告](../reports/TASK-009A-AP-DIAGNOSIS-REPORT.md) |
+| TASK-009B | BLOCKED_C2_REGRESSION。Cube 严格超阈回归不一致，未封存校准阈值，未评价开发集。 | [报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。
