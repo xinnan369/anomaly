@@ -1,0 +1,13 @@
+{
+  "files": 191,
+  "asset_records": 350,
+  "cells": 7647,
+  "status": "PASS",
+  "historical": [
+    "ap",
+    "within",
+    "angle",
+    "peak_distance"
+  ],
+  "draws": 10000
+}

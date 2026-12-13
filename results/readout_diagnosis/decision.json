@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "objects": 699,
+    "normal": 200,
+    "abnormal": 499,
+    "views": 8388,
+    "pixels": 420876288,
+    "positive": 88383,
+    "regions": 5681,
+    "nonempty": 3260,
+    "disagreement": 1820
+  },
+  "gap": 0.028464032862488185,
+  "background": true,
+  "flip": false,
+  "oracle_pass": true,
+  "result": "MIXED"
+}

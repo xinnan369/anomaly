@@ -59,5 +59,7 @@
 | 2026-12-12 | TASK-009B2 | BASELINE_READY。原生回归与两项正常风险检查通过，待独立验收。[报告](../reports/TASK-009B2-RAW-BASELINE-REPORT.md) | 等待独立验收。 |
 | 2026-12-13 | TASK-009B2 研究验收同步 | [009B2 研究验收](https://github.com/xinnan369/anomaly/pull/34#pullrequestreview-6309961659) ACCEPTED_WITH_CLARIFICATIONS / BASELINE_READY。原生回归及两项风险检查通过。 | GitHub COMMENT，未合并。 |
 | 2026-12-13 | TASK-010A | STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。未进入真实缺陷评价，待独立验收。[报告](../reports/TASK-010A-LOCAL-RESPONSE-REPORT.md) | 等待独立验收。 |
+| 2026-12-13 | TASK-010A [研究验收](https://github.com/xinnan369/anomaly/pull/36#pullrequestreview-6319533422) | ACCEPTED_WITH_CLARIFICATIONS。保留 STOP_NORMAL_RISK、STOP_L4_STRUCTURAL_GATE。七类 L4 恒等 L2，最多三类严格正向，E3 NOT_RUN。 | 保留原失败记录。 |
+| 2026-12-13 | TASK-010B | MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到半 G，二者均有背景混杂。已见数据只读诊断，待独立验收。[报告](../reports/TASK-010B-READOUT-DIAGNOSIS-REPORT.md) | 等待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

@@ -1,0 +1,769 @@
+{
+  "root": "/mnt/e/date/task-010b/a1",
+  "files": {
+    "Bird/H0.npy": {
+      "bytes": 80136,
+      "sha256": "624f934e5136b66024367e8334bde76cd2d7628e88e939993684397ee8fc5903"
+    },
+    "Bird/H1.npy": {
+      "bytes": 80136,
+      "sha256": "845670c21dcabcbbf9eb154c4dfe92106520bac41a6f894bb9faef91ec76261d"
+    },
+    "Bird/H2.npy": {
+      "bytes": 80136,
+      "sha256": "34a2164e71a05f75e03b692dcff1abcc8973f5e63ca318fdc2be91f6b7ff94c0"
+    },
+    "Bird/ORACLE_NOT_MODEL.csv": {
+      "bytes": 569,
+      "sha256": "4ad62a1b24810f4c7422ccd8cbd3b109c84253c92883f3e199f0eaeeaad22997"
+    },
+    "Bird/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 23543,
+      "sha256": "1d202ec6254fd31b92aaf00608e1a46d6ed232341333b1589caa21c13b74147e"
+    },
+    "Bird/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 23423,
+      "sha256": "e29626ee80cfdc85e5e8e2d3a8574c2b500b1fd127c072f857bd91651dbcf668"
+    },
+    "Bird/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 23584,
+      "sha256": "6f7fa0adcadf052edd56783ad9bfc456a49af915fb52344afc028fa570aeb098"
+    },
+    "Bird/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 7178,
+      "sha256": "e3d789e9602a284b44fee8e5dc3432edc9b224ee16eef9240f5ec38da62c59e3"
+    },
+    "Bird/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1432,
+      "sha256": "deefa0f8285af2c12f4c4760d68206cec37d5b8032ae05e179ac6588b33031c6"
+    },
+    "Bird/assets.json": {
+      "bytes": 7851,
+      "sha256": "eede1f593cfa56b2d7b83b4d3bcc9528c1c5ee7ceb2230de3073ac3e66dc0656"
+    },
+    "Bird/cell_objects.csv": {
+      "bytes": 28099,
+      "sha256": "8b576b3ec0ac1f1fd9a6a746dec214716e55806c0c458126894a792c319be96c"
+    },
+    "Bird/cells.csv": {
+      "bytes": 235034,
+      "sha256": "1e8cd9ce06898ee44c21d811c978e4e9aa62cb6c24846bb4dd28ad5cdb03a444"
+    },
+    "Bird/empty.csv": {
+      "bytes": 3031,
+      "sha256": "0e9f551db82ab323f8832eaccaa8573ad224d177a3875bb75f72cf71daedc95a"
+    },
+    "Bird/metrics.csv": {
+      "bytes": 6277,
+      "sha256": "0bcbfbfd28f770d2a4e00da5962e81ae2557fed9373e794cc4c05972baafda30"
+    },
+    "Bird/native.csv": {
+      "bytes": 2775,
+      "sha256": "0eac6e419201c143155cb42e170058a8dd8b4898193671c2a453bca63a543ef7"
+    },
+    "Bird/objects.csv": {
+      "bytes": 25991,
+      "sha256": "94ffbd021d8092d57aad6c90166159ff76c2aea94cd68dea5998223c2c6ef6b0"
+    },
+    "Bird/operating.csv": {
+      "bytes": 14259,
+      "sha256": "1f4855707f48f811c03931186213ca90776fb9d2abb6c82b267f873edc14bed0"
+    },
+    "Bird/seal.json": {
+      "bytes": 2335,
+      "sha256": "b977080f18f7785d72ddc162e2687fb8163f711d02768e6b29066822fbd1fa33"
+    },
+    "Bird/weights.npy": {
+      "bytes": 1400128,
+      "sha256": "c49bce23e2c75359a771430eae9638a82eb48682ac856e746208241413719621"
+    },
+    "Car/H0.npy": {
+      "bytes": 80136,
+      "sha256": "4ae28451b01f615c53051a896be4e61c40319a9008225b157850f8539e801a37"
+    },
+    "Car/H1.npy": {
+      "bytes": 80136,
+      "sha256": "3175f657c536c424ad3dd698cc03005b54bcb7e5f6b345ba0369bd26669ef491"
+    },
+    "Car/H2.npy": {
+      "bytes": 80136,
+      "sha256": "073d32ee649dfc49abf7e6af757fe5183eebacafb303fd4e6bedca4e6f571ec7"
+    },
+    "Car/ORACLE_NOT_MODEL.csv": {
+      "bytes": 565,
+      "sha256": "219dd940cd450a97f592fb2f57dea989b97907284b4a265c9be6bd1eedbddbf0"
+    },
+    "Car/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 18809,
+      "sha256": "ecd567a99224ed9e8b23c81872fac4a2c11e404427c1218c1d473c4c8e2f4b1c"
+    },
+    "Car/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 18719,
+      "sha256": "4a27ba1e117811389ad482c1997b027a2cb1fe99f4d031a99f940f3d00ee95e4"
+    },
+    "Car/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 18860,
+      "sha256": "cb2da31135ec2fbd2852af9439af0086136b9f578052a38531ff577ed3fcb564"
+    },
+    "Car/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 5549,
+      "sha256": "1d57eff6574c54c892515c951efcde440c88ee00e4127c192feeec9b5eb7e852"
+    },
+    "Car/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1257,
+      "sha256": "90e2e11b03f4ecb1cca8f99ef1eb2e300f8f59e6f54f3a5ade0e952f1ed7f676"
+    },
+    "Car/assets.json": {
+      "bytes": 7583,
+      "sha256": "ae6ff464352d346e1fd112b38041e9e3c373107bb45e92dd9895fe8e688dee2b"
+    },
+    "Car/cell_objects.csv": {
+      "bytes": 20225,
+      "sha256": "44c5f7732d5a5ac8b7f656b034284d09dcf7875c0b9fceb1be17d7eeb5c4e4af"
+    },
+    "Car/cells.csv": {
+      "bytes": 171522,
+      "sha256": "85d4bf60f33b95e762c43b5e589d61b0f5279952aa7d74bdbe086999e2938892"
+    },
+    "Car/empty.csv": {
+      "bytes": 3042,
+      "sha256": "5919cb2cb8c0b843e7ca9142a6f2975ad2cd0135813a1eb2d6309bb7c29353b1"
+    },
+    "Car/metrics.csv": {
+      "bytes": 6233,
+      "sha256": "0d43fe01a1dc44df69842c016bdf1aad7227fa9c7a6ed3d25a63d8ebe08f7cdb"
+    },
+    "Car/native.csv": {
+      "bytes": 2778,
+      "sha256": "4957dae9f4213d5b6bf541e31fd6bd40db1c0ecdb59278cf196ea45439b9a2e7"
+    },
+    "Car/objects.csv": {
+      "bytes": 20651,
+      "sha256": "368b58ce3f56494299ecbd69102ee35dd00a500b1c659f4bddbbae8838ffe5f4"
+    },
+    "Car/operating.csv": {
+      "bytes": 14784,
+      "sha256": "880e601cf0e21bc2f8929b51300fe759d0feb6a80adcf92291cdc3e394c22617"
+    },
+    "Car/seal.json": {
+      "bytes": 2335,
+      "sha256": "01abc94b5e4aabbfdcb7d0595ef417deb24354cdee7311f1bd04d1a516135b60"
+    },
+    "Car/weights.npy": {
+      "bytes": 1400128,
+      "sha256": "4f8608a9476b0cbdae3a694e6aa114304c52a4ee743e7af0ebe475b7d5936018"
+    },
+    "Cube/H0.npy": {
+      "bytes": 80136,
+      "sha256": "78195d1465fa45faf733150fabf2bdc0868059904073b816f451bc42962e1c2e"
+    },
+    "Cube/H1.npy": {
+      "bytes": 80136,
+      "sha256": "bc7f9685faec5d787832e84c752f8d91b9fe7bf4eed8f5136e81fa3e47466006"
+    },
+    "Cube/H2.npy": {
+      "bytes": 80136,
+      "sha256": "a061ec4e6a83b8f24a12b6e880f9d847e2841fdf9f85dc9a56ef0ae696e0bfc2"
+    },
+    "Cube/ORACLE_NOT_MODEL.csv": {
+      "bytes": 549,
+      "sha256": "d1fd7a4341d72f6465323e1a7e491a84dea080d3a1c81fde0ee3b1ab8a149040"
+    },
+    "Cube/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 45351,
+      "sha256": "f09716c5988b0cfc82e7f5411ca316ee9a33d3add7ae75d3ca42641df60e8385"
+    },
+    "Cube/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 44875,
+      "sha256": "f742a1cbb4497365bdb2e7771134efc3b2767e24d5ce1b1dfb9035664226ffc3"
+    },
+    "Cube/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 45309,
+      "sha256": "391d723e5e3de5cddbff6444657972528545826b6d9aa837bfa7102a8697fa45"
+    },
+    "Cube/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 13645,
+      "sha256": "dc3434242745c2ea755ca4ce2a6752e9d33de4d448b950216cbcb3c122bfee88"
+    },
+    "Cube/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1427,
+      "sha256": "5fffd8af5dbe43ab161bb75f05db7e9d322c55cbe073b92b769fb06ff9f49e7c"
+    },
+    "Cube/assets.json": {
+      "bytes": 7624,
+      "sha256": "b93c220a1b53a03f2c256a9bd9c7150e9a0f3cd87617c00330b03dfb911b6606"
+    },
+    "Cube/cell_objects.csv": {
+      "bytes": 32026,
+      "sha256": "08bd5afaf10110c8d117665d22058a7eef51e6ba4944813178726c4ae7136347"
+    },
+    "Cube/cells.csv": {
+      "bytes": 272098,
+      "sha256": "083ed006f190c95d6912e4dbbd03f7cdb7b9fd1284d964972b910c87b863a445"
+    },
+    "Cube/empty.csv": {
+      "bytes": 3015,
+      "sha256": "4db7385142d320f93e85a73c36e953c259ded844bfc29bab71c9dbc54bdae021"
+    },
+    "Cube/metrics.csv": {
+      "bytes": 6050,
+      "sha256": "b2b6c9b4c0a9c2e91eeee32d9c6259cc50d92a20a4c70cd6db349e1af4d4cbcc"
+    },
+    "Cube/native.csv": {
+      "bytes": 2764,
+      "sha256": "635ff19fd6483903a64ab30e3ee1f8db013b184b60b1500c6abf92cdc5a86b0f"
+    },
+    "Cube/objects.csv": {
+      "bytes": 29082,
+      "sha256": "b150e3d4279cb6265c5c0984a289239c52c8ae7540c51a6d4a5bee39a4dc46a9"
+    },
+    "Cube/operating.csv": {
+      "bytes": 14589,
+      "sha256": "39861e0c62e57d6f3afa85e4043da67dc45fd3c6e5ef5995dc1122a0e04dd883"
+    },
+    "Cube/seal.json": {
+      "bytes": 2336,
+      "sha256": "2512d528c0d2373aac8ff428ed88428f2e9555f653bcaf1a6f6df39ced8280fb"
+    },
+    "Cube/weights.npy": {
+      "bytes": 1400128,
+      "sha256": "c1aaf34d0b73e93135a27909c74188b230ea8833212844970b57b2f40f19637e"
+    },
+    "Dice/H0.npy": {
+      "bytes": 80136,
+      "sha256": "180058973817c734bcbc8a4d6d3e0af678d960c800f6b2818b5fa8b651aef4c4"
+    },
+    "Dice/H1.npy": {
+      "bytes": 80136,
+      "sha256": "0daa2edf666bddd2e4fafda8fd1020d46fd48c44da5ee77beb9103cf84426ebf"
+    },
+    "Dice/H2.npy": {
+      "bytes": 80136,
+      "sha256": "c2319ba0fd7ae3682131c48713f1c039b48f2a657069750c552a922516a4db50"
+    },
+    "Dice/ORACLE_NOT_MODEL.csv": {
+      "bytes": 585,
+      "sha256": "d8d85a0d180fd48523d3fd324fd9afaed3c137196ef0bcb70983821744f78d75"
+    },
+    "Dice/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 92330,
+      "sha256": "71bfa91115fe83a7bb95b5c20eef10f71ac4877f87ea099af07fd25e740ebda6"
+    },
+    "Dice/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 91669,
+      "sha256": "c62fafdf9a3a576f1a89584754e4e45b65f81017be4701087eaef7ee285f4831"
+    },
+    "Dice/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 92217,
+      "sha256": "681a9373639d9ed1fa00e2b68abf8b34cca8cea940c20de6f7e2957b90b1e3ca"
+    },
+    "Dice/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 27613,
+      "sha256": "ce2fcd31828effec4ab77159475074e416b480fe165a6924fc26ccacd6d66254"
+    },
+    "Dice/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1265,
+      "sha256": "e847e308e51034b806a9adc779ae897ecf8c2ef9502c5f505be59edbfd1ed23e"
+    },
+    "Dice/assets.json": {
+      "bytes": 7855,
+      "sha256": "fb9e06efe07310dab2d47951becc54e3bf3dc9dcee46735862c798cdce2eaf20"
+    },
+    "Dice/cell_objects.csv": {
+      "bytes": 33724,
+      "sha256": "16e54294d124f46e23fe5a948527ded6550c2a719b7ddedc3864df2b8fd60692"
+    },
+    "Dice/cells.csv": {
+      "bytes": 490731,
+      "sha256": "4586a505be27d273c19943e112ca8506d9b760023efb7470907ae625fd75b024"
+    },
+    "Dice/empty.csv": {
+      "bytes": 3058,
+      "sha256": "9665a671a2f288abc7f1a6af714f4e3940931e7a20a6cc2bbecaa2926c76f0ae"
+    },
+    "Dice/metrics.csv": {
+      "bytes": 6205,
+      "sha256": "b1d8a6d8aa48aac7dd426a4f08da4fb3418e8595ad1f60da3bf38a49a57d78ea"
+    },
+    "Dice/native.csv": {
+      "bytes": 2779,
+      "sha256": "06956da15a960853764aaf523e7d3f0268ff8ad64edf2b02aecbf952f7abccce"
+    },
+    "Dice/objects.csv": {
+      "bytes": 28907,
+      "sha256": "ed12e2310a355d9814abf5782f2d8f6ae2445fe6160a3bfe61740be8d4652ee3"
+    },
+    "Dice/operating.csv": {
+      "bytes": 12527,
+      "sha256": "eec919315da57c2201cefca8ad329210d431287666224b39f3495225f7e557d8"
+    },
+    "Dice/seal.json": {
+      "bytes": 2336,
+      "sha256": "7a0df4150dd5a49de217d679aa4c537fe8e44aff1c28d777d6cfaec5d67a7527"
+    },
+    "Dice/weights.npy": {
+      "bytes": 1400128,
+      "sha256": "e397829a73990e45cb8de1cee9c0448317d61d9257505678a9844dd441087903"
+    },
+    "Doll/H0.npy": {
+      "bytes": 80136,
+      "sha256": "5c92781d3bb77eb18d674d34aece36b00ad3840f28b59a909acccbb39fa8c605"
+    },
+    "Doll/H1.npy": {
+      "bytes": 80136,
+      "sha256": "a1ba3799e05826270386bea78595a2af997186011d24a8b84cbd12d217a7b04c"
+    },
+    "Doll/H2.npy": {
+      "bytes": 80136,
+      "sha256": "5cbc08a62cd237f1ca568d68319badd8161d9ccb9bd9ae89fece5ce823e4b5fa"
+    },
+    "Doll/ORACLE_NOT_MODEL.csv": {
+      "bytes": 562,
+      "sha256": "663fd2b25d73479e9ebf12775ddce848f4414dde7b46a19b73272402346ddfbd"
+    },
+    "Doll/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 40549,
+      "sha256": "49b49b4c518694ad4dc0b30eb2ec7e45f273b136363f35aaad0f4b33760149de"
+    },
+    "Doll/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 40250,
+      "sha256": "57d0d52c3369d78f3a414a67119033fcb3ac317397e511f6fe5ba2b324e7c4d3"
+    },
+    "Doll/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 40549,
+      "sha256": "10e3d0606838829e879315e5b24793feff3d446f904a5c1a067621d3d971b287"
+    },
+    "Doll/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 12549,
+      "sha256": "d5c5c0bf325782324b16a91c62dae117dfa51a3506d1f8322ff9c0aff3137b7f"
+    },
+    "Doll/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1538,
+      "sha256": "5ba84ff2abec89a59dcc8295d8f3dbea2abc0fccbfd8ff9cc818c2ef578257a1"
+    },
+    "Doll/assets.json": {
+      "bytes": 7621,
+      "sha256": "a52b58ca0a97bbb48248c7ff945762d5e44f3708b4320ae907238dd6276e07c6"
+    },
+    "Doll/cell_objects.csv": {
+      "bytes": 35976,
+      "sha256": "105050c25f1a25f1af5e7f721e86cf54aed9efb56ee8475c9b553b2d82562bdf"
+    },
+    "Doll/cells.csv": {
+      "bytes": 606609,
+      "sha256": "56a785bc0350c7fe35c1574a04613f51660397b224e4631050d44c8b347a1ccf"
+    },
+    "Doll/empty.csv": {
+      "bytes": 3018,
+      "sha256": "57b0b84888d1d1b0f0e4e992c7febf355b60ac087f05775cdd2321e24cc998b2"
+    },
+    "Doll/metrics.csv": {
+      "bytes": 6194,
+      "sha256": "bc3bd62af3135af39b26050ce3da975303c59b89285edc1411111a261836e826"
+    },
+    "Doll/native.csv": {
+      "bytes": 2779,
+      "sha256": "e0712290dc8beda1cc76e7491a11b9d1b5594ceddc29f71cd41429394a8abb9b"
+    },
+    "Doll/objects.csv": {
+      "bytes": 28904,
+      "sha256": "919d0be7bdc5e663a043440021524c098502861cfde19dff3fd11ccd9aec4366"
+    },
+    "Doll/operating.csv": {
+      "bytes": 14831,
+      "sha256": "9734b697b015142da993e284eae8f8e99e1d933b93ba5f5cb6ffa052c0f04de2"
+    },
+    "Doll/seal.json": {
+      "bytes": 2336,
+      "sha256": "8563c273238604978141c5fbb3b8d462d9db2fd7063a801b74d3c1fb5fbba7b4"
+    },
+    "Doll/weights.npy": {
+      "bytes": 1400128,
+      "sha256": "084598bb2c51f8b91be698008fd240401745d1e9f2aae10e8c2750f2ab655c4b"
+    },
+    "Holder/H0.npy": {
+      "bytes": 80136,
+      "sha256": "6e0d8b320df80ea7207025909dd998e72231f0fdb3c343ecdaa9b2ea09bf1dc4"
+    },
+    "Holder/H1.npy": {
+      "bytes": 80136,
+      "sha256": "f9ff92cf6bf42be1860b5976c9af1094142d9fdcdc3768b4967ff16da8cebf67"
+    },
+    "Holder/H2.npy": {
+      "bytes": 80136,
+      "sha256": "0e316dda7358cd121ae492035dda0b8f645289969c52b1234f821c76230cf423"
+    },
+    "Holder/ORACLE_NOT_MODEL.csv": {
+      "bytes": 593,
+      "sha256": "71852a1ee0ebd3d20139f0a74630277ecd3c0dde4eee0eacf25898a4b51b4778"
+    },
+    "Holder/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 19365,
+      "sha256": "2e37354dc56395cf36ae6bd09b89ad374c68ef7a0ed7109e9827d43013f8ab92"
+    },
+    "Holder/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 19228,
+      "sha256": "11fc2add6f72faa330b4f9eae60e8d58b1188c18a9baf071fc1a3c73e29c5b8c"
+    },
+    "Holder/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 19336,
+      "sha256": "ad1f5b266e59c181dac1867bccd8de534ffb35a983a442b2d8c3ad12ec1439d8"
+    },
+    "Holder/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 6185,
+      "sha256": "c82142769a86e6536f01e09d29b7081505f891fa79c55d8d6725bebdb0fe31d5"
+    },
+    "Holder/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1295,
+      "sha256": "1ff47629d7a41a7ac9f30247748946da78111d26fb7db0bf606f973e8eafd6ef"
+    },
+    "Holder/assets.json": {
+      "bytes": 7925,
+      "sha256": "fcb9f81412da9ef4fa3b0b545e50f2f6b528993ab1b8b51d488c3fb6ade968ad"
+    },
+    "Holder/cell_objects.csv": {
+      "bytes": 20970,
+      "sha256": "862a8c8bd9f72c013fc1b461db5d6b168d4d136c8494befc23fa3cadf961aedc"
+    },
+    "Holder/cells.csv": {
+      "bytes": 100235,
+      "sha256": "d4207d1183f3ba356639beef0644c7fa2c774982133baa1d3384e11cf7f5d0f3"
+    },
+    "Holder/empty.csv": {
+      "bytes": 3086,
+      "sha256": "42eddcaf5939b19919e2c178c7f14114ca4d2bfa93ddaaf7bb50ca5bcd75cfe4"
+    },
+    "Holder/metrics.csv": {
+      "bytes": 6108,
+      "sha256": "364593a9fa1eb5ee84ea1273b709829f06d0a659c305cd1695c33e53107d296c"
+    },
+    "Holder/native.csv": {
+      "bytes": 2782,
+      "sha256": "cef120b05d6f60de12e9f6542a2856d96068c3f50cc36da370aaaada5ae2578f"
+    },
+    "Holder/objects.csv": {
+      "bytes": 23020,
+      "sha256": "e78f8c3074ccfdd8ed568453caae7739671d3493a1de032b89fbd81f4773fd73"
+    },
+    "Holder/operating.csv": {
+      "bytes": 14912,
+      "sha256": "c95554c09f3e25eb9c7da986b63d6d55e3d4dcab3316ed478cbed044e007e5c8"
+    },
+    "Holder/seal.json": {
+      "bytes": 2335,
+      "sha256": "04005f2c02bd365a4a353f19b68ed3a187f1785a239bbb7225b41da1e798fd79"
+    },
+    "Holder/weights.npy": {
+      "bytes": 1380128,
+      "sha256": "48f1ec899136ec88bd2550ea037a4c6591b2504deef3fda8a20f7512420b6bf9"
+    },
+    "Motor/H0.npy": {
+      "bytes": 80136,
+      "sha256": "8de809cc87591321a8c72fbffe41e8d5290040b1a2e7d4254ff16fdef0c9f2c1"
+    },
+    "Motor/H1.npy": {
+      "bytes": 80136,
+      "sha256": "7a58b7ca0885a9d314b10261a5a4002c611ccd8628e8ac58da51004507f210ce"
+    },
+    "Motor/H2.npy": {
+      "bytes": 80136,
+      "sha256": "990b06dcf8fb6a511e844c3d3f9a33c1e726083753d15329e106fc9f0f3e507f"
+    },
+    "Motor/ORACLE_NOT_MODEL.csv": {
+      "bytes": 591,
+      "sha256": "a7ac3fec9a059332e11526f3249040a2886e0de3afe602d27671d376e6314e15"
+    },
+    "Motor/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 58003,
+      "sha256": "9b58e2e90db20d42e1f53866651578abfb819341613ddec2d8cebaf32d1e1b7e"
+    },
+    "Motor/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 57661,
+      "sha256": "c91a91e0c455729bad934167d1b4b3db9bb621a0deef0a13cc8419087b76d5e5"
+    },
+    "Motor/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 58072,
+      "sha256": "5d804480fe1ba84198f5b66ae26af417cee96328a68251a8d1f33be63b8f2bc2"
+    },
+    "Motor/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 18130,
+      "sha256": "80ff83d4164ffb49dd2a1981a61e81eeeffd5aa5858713a2bb512e59590ff9c6"
+    },
+    "Motor/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1287,
+      "sha256": "8e6f0471fb3d8738bf14046d0ca7e59b0677a1e6db766e8d0145ac9ab855fb85"
+    },
+    "Motor/assets.json": {
+      "bytes": 7888,
+      "sha256": "3ce62a5ec039c32385652854316ba1b5f29ed8f18f62ab4f8a0f19e981ff4b35"
+    },
+    "Motor/cell_objects.csv": {
+      "bytes": 34462,
+      "sha256": "0da41ea94e4a265eeb1e4b9504a52b8b74729bab139b4464d25422e7982d49aa"
+    },
+    "Motor/cells.csv": {
+      "bytes": 525572,
+      "sha256": "49402bb57779d257b2e512dba2d264888164d52472e0c7ee0854b3d2ff9d4128"
+    },
+    "Motor/empty.csv": {
+      "bytes": 3076,
+      "sha256": "1079e236e0e1dba35623ed167453d8ad906064cfbcea7ae98953055629215c63"
+    },
+    "Motor/metrics.csv": {
+      "bytes": 6171,
+      "sha256": "77487c94f80484408421b1267da550390362e0437964146bcaa59c71986f52a1"
+    },
+    "Motor/native.csv": {
+      "bytes": 2784,
+      "sha256": "f270e63808f7c77b7cf67db6cf9c26c157520d26ab690b760e747e51a06cc420"
+    },
+    "Motor/objects.csv": {
+      "bytes": 29040,
+      "sha256": "68907762076757f06bf0354b9b29a40991b915729f5885d5c29a18722059d7a9"
+    },
+    "Motor/operating.csv": {
+      "bytes": 14951,
+      "sha256": "d2d5049435b5bd84142a014bf6a0a59c7aa66469381533212f92f5a5ebf0d55c"
+    },
+    "Motor/seal.json": {
+      "bytes": 2336,
+      "sha256": "b570823d74209d6a2cc0f8dbd1ac25947719a24f0ea50c3ccfb99dfdd72db65f"
+    },
+    "Motor/weights.npy": {
+      "bytes": 1400128,
+      "sha256": "d44ec2a6606c0680cec04227bbe9da1ba2815a61cb804326cb490b542ba8c59a"
+    },
+    "Ring/H0.npy": {
+      "bytes": 80136,
+      "sha256": "e3e98afbf28b7d89238ece076ffd0cc28f0d6f151df1570b63fb95d6b23fa5cd"
+    },
+    "Ring/H1.npy": {
+      "bytes": 80136,
+      "sha256": "c6d99d322bc4234f37b7fbe326f04d3cd58f31e064a93557439a406ced84fcee"
+    },
+    "Ring/H2.npy": {
+      "bytes": 80136,
+      "sha256": "ccac6dac4e47c10dd023e1470e52c86e4b9a1b60b36e0c21a9a200f38ddf4c61"
+    },
+    "Ring/ORACLE_NOT_MODEL.csv": {
+      "bytes": 576,
+      "sha256": "45e5339a523aabdbfb75ecfa76796dc8a0065cf79480ef985aa66c5a27a207eb"
+    },
+    "Ring/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 31984,
+      "sha256": "bf1586c4d0ecaa04f11060e1214b3805ec5eac326ca029a1b2a9ffd8790d8504"
+    },
+    "Ring/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 31889,
+      "sha256": "2b46ed9fb55ca62c83793b632f551c61c255c289dfadb8ef262a5d330b7151df"
+    },
+    "Ring/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 32031,
+      "sha256": "c9efd1cfbec6a70e5a7979f8e8288ed02f6c1bb282937447c16568c7431cbba3"
+    },
+    "Ring/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 9573,
+      "sha256": "5bf4d228334f02129fef9943454d22ae2c834b5a433f09be7cbf65deaf9bceb0"
+    },
+    "Ring/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1279,
+      "sha256": "46ae8e33be18dccfeba4192e6d1d9a3d33e92214a560bbcbff1885093f2f6c85"
+    },
+    "Ring/assets.json": {
+      "bytes": 7618,
+      "sha256": "5f950e8dc60efe60ac102d6b1294e0211e758458efddb32e3f88e05db2933ffb"
+    },
+    "Ring/cell_objects.csv": {
+      "bytes": 30276,
+      "sha256": "1cdeabab3ef88f5f19dfdadaf6cf6ec670cfdd852d5caf007897825d8223c229"
+    },
+    "Ring/cells.csv": {
+      "bytes": 160002,
+      "sha256": "592559f8ded5aa98df8f12dd18f9a32f0b02a83ecc649c2e2dc00d7a4ae50277"
+    },
+    "Ring/empty.csv": {
+      "bytes": 3067,
+      "sha256": "10cdee81c25033eeb09b44a53ccd0e13bfb5ae99d2e1aaa3efb24a260dc2190b"
+    },
+    "Ring/metrics.csv": {
+      "bytes": 6144,
+      "sha256": "c1a33289576eac72742c289d7dd96d94a3593efea5fa12e6b305a1477fbe8f0c"
+    },
+    "Ring/native.csv": {
+      "bytes": 2780,
+      "sha256": "fc4b7286d73bb0ae6162ee2ac43e8002da2aea11807b70539780cc0fa1faa054"
+    },
+    "Ring/objects.csv": {
+      "bytes": 29072,
+      "sha256": "97f2db77e6f919d594f09d62808ce4e80ba99303b34dff0e565f2353edeb2b2a"
+    },
+    "Ring/operating.csv": {
+      "bytes": 14750,
+      "sha256": "698ffd230d4b21b27b33f68dc8ab217e5bfd5c1d771175aaeeefa3f421795a1c"
+    },
+    "Ring/seal.json": {
+      "bytes": 2335,
+      "sha256": "eb091b4dee561ffc50a6528a144503a3657f123d64ff0ea12ac39d2ca1fb4d22"
+    },
+    "Ring/weights.npy": {
+      "bytes": 1400128,
+      "sha256": "69200b0c4731e99c164d0544fdc73561db89864704fb05f17086719245bd502d"
+    },
+    "Teapot/H0.npy": {
+      "bytes": 80136,
+      "sha256": "4527622108a7e95a1e54df10ab22d8939e473d6e8f0f9ac19464281f5fa8e5ef"
+    },
+    "Teapot/H1.npy": {
+      "bytes": 80136,
+      "sha256": "9236ee7e7acb07c8275c095aa8c5fc324e1bc841313a6d7852c8a3eefecfb5cf"
+    },
+    "Teapot/H2.npy": {
+      "bytes": 80136,
+      "sha256": "1d6ec422f267725b9c7eb2adf3d5e9a94f90517d43c2e623513bd295378576fc"
+    },
+    "Teapot/ORACLE_NOT_MODEL.csv": {
+      "bytes": 591,
+      "sha256": "f651d3bda1596313021ed60e225ff737dfb30579e5a628bf73a9f50bcd40383e"
+    },
+    "Teapot/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 23415,
+      "sha256": "9d1dae2e7183d431dd6cab943747f1ab05fc2a04b7ee0bedc6bd32d49e9ea51c"
+    },
+    "Teapot/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 23338,
+      "sha256": "c7a4b33ad53842ad05d8c27e01705152b75fd060e9158ef187e78128897c2f18"
+    },
+    "Teapot/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 23490,
+      "sha256": "2b113b5bdaed5ef5c13a308b69b423ebb5716f02513dbf0cc3b403fc50a01a36"
+    },
+    "Teapot/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 7603,
+      "sha256": "0eff3f6eb1270becc482b0b885400edc8dc9f4c16f0c477fb6f735629f903f20"
+    },
+    "Teapot/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1061,
+      "sha256": "4abd036fd99ef2c8a4e1a9e2c0e64cb17b495e2e5662a42dcccc17cf55138c83"
+    },
+    "Teapot/assets.json": {
+      "bytes": 7926,
+      "sha256": "9f3a7263401caf072338a6ea2e07e9b9762d944936883feddfd80bb0eb24990e"
+    },
+    "Teapot/cell_objects.csv": {
+      "bytes": 24165,
+      "sha256": "5d5443e9efea9cb5fb53f9a99a3ef58be37c07c614899369871d2befb7ec467c"
+    },
+    "Teapot/cells.csv": {
+      "bytes": 173043,
+      "sha256": "ca5e9296585fcf1de327f2542af896b2ef2244ddc485a4eb4a6cc12b7f42dd6f"
+    },
+    "Teapot/empty.csv": {
+      "bytes": 3115,
+      "sha256": "d63dd596f2831b60f4c2ba0ecfede91a229e15be1f10d7d89c0a2f83a0866042"
+    },
+    "Teapot/metrics.csv": {
+      "bytes": 6232,
+      "sha256": "18f019ef24fb980c155b9347861a3fc4d04c7f4e12882cc4ee38bf7aee0749e6"
+    },
+    "Teapot/native.csv": {
+      "bytes": 2787,
+      "sha256": "f93dd3f5ce9b15ee90085e4615634fc61936d367738a36504a1091e1a33844b1"
+    },
+    "Teapot/objects.csv": {
+      "bytes": 25732,
+      "sha256": "0d29e9bf8fad5ac787a3a962543fd58378f5f68bd94e68b9223ad6915999e4eb"
+    },
+    "Teapot/operating.csv": {
+      "bytes": 14469,
+      "sha256": "f6936532c2652c9fbc9f30fc56db5505b1dd7ca92e41dede9bcc9e29887bf819"
+    },
+    "Teapot/seal.json": {
+      "bytes": 2335,
+      "sha256": "1efd6e608b4df9101a3d809fc6bddbe0b2f45b10da6d36cdbbe18a9f65052cbc"
+    },
+    "Teapot/weights.npy": {
+      "bytes": 1400128,
+      "sha256": "6ef16ea2a55450a17eac696c3c354c5146c5a049e14a7156981986df9c394681"
+    },
+    "Tube/H0.npy": {
+      "bytes": 80136,
+      "sha256": "ecee6c4ff2d5f23b1507abd11f9f6469e6b1e532e817d477cad8b94149fea12f"
+    },
+    "Tube/H1.npy": {
+      "bytes": 80136,
+      "sha256": "583f27df8f9807d50af9ae6035c7011d7ffc586592a9ef1eb4b84302e8021209"
+    },
+    "Tube/H2.npy": {
+      "bytes": 80136,
+      "sha256": "0253e2c5769117057b8765d983b15bab054c9f71e2348eda5960e1ab30759f1d"
+    },
+    "Tube/ORACLE_NOT_MODEL.csv": {
+      "bytes": 589,
+      "sha256": "3a2e3a005998a6d8e25843fcefd8dda3ec67b3d3b16cfefaf9c83e06bc54d2f9"
+    },
+    "Tube/ORACLE_NOT_MODEL_O1bilinear.csv": {
+      "bytes": 51913,
+      "sha256": "b6cd1d1ead0ab15652a52e155dad609ba16eb205a68ddb4a8d8208558e081ede"
+    },
+    "Tube/ORACLE_NOT_MODEL_O1nearest.csv": {
+      "bytes": 51462,
+      "sha256": "304a68efef6835728606694aece85fdc566731362a3b6cda32a2ebde8aa15997"
+    },
+    "Tube/ORACLE_NOT_MODEL_O2bilinear.csv": {
+      "bytes": 51874,
+      "sha256": "36f4b15ff8bc9b6fcc36dc43e4f9897db372e0e91bf782b78dbfd15a8c043a75"
+    },
+    "Tube/ORACLE_NOT_MODEL_regions.csv": {
+      "bytes": 15603,
+      "sha256": "9b3ff1a1110aa1e69c554aae8179dd6bf7c45faf5546bcb9191cf5719c87e8d8"
+    },
+    "Tube/ORACLE_NOT_MODEL_sizes.csv": {
+      "bytes": 1269,
+      "sha256": "072b2f5eb7d35cfe01cb06eb004538a4eae0fca4e99e0b5323fb829b16de8b00"
+    },
+    "Tube/assets.json": {
+      "bytes": 7854,
+      "sha256": "6353c2efe7723cafbbbd6d7ba258bf0dd1970b868a2ce8b0e6e0d36093b3d297"
+    },
+    "Tube/cell_objects.csv": {
+      "bytes": 35657,
+      "sha256": "fdb4c04e47d875b906e1219408e6380df528c3b93653f25ea135af545657a1b7"
+    },
+    "Tube/cells.csv": {
+      "bytes": 425634,
+      "sha256": "efd62a5c70b3a13ed0d2e90d243770df0a5287e5653ab149fabea2707a140565"
+    },
+    "Tube/empty.csv": {
+      "bytes": 3050,
+      "sha256": "bed2bf16dc0e7cb74d1713d779400b622c273212a79c72ba29c27b295c2cc4e2"
+    },
+    "Tube/metrics.csv": {
+      "bytes": 6150,
+      "sha256": "6f113a66cd61634ae7f932ec9925b7ba9fa7b7b1a7b80ea55cd3032bc7d6a379"
+    },
+    "Tube/native.csv": {
+      "bytes": 2773,
+      "sha256": "ddf274d51e40ccf8ab5a09530cb9be26a67bf92876c60cfe8e6138066707ce4c"
+    },
+    "Tube/objects.csv": {
+      "bytes": 29352,
+      "sha256": "05efaeaf7b8d8f5cccb2bb52b9237769451b17295f3e2c0a41d3b8656aa20949"
+    },
+    "Tube/operating.csv": {
+      "bytes": 14883,
+      "sha256": "82fa416bbfea214d5f2cb9f01de4dda34d7d97acfed8b2fd30132fb572af46f8"
+    },
+    "Tube/seal.json": {
+      "bytes": 2336,
+      "sha256": "e3fd4ef790dcdc5929e7d6a72ce9b9f940b2669c2457d309ea0ee89995052eb5"
+    },
+    "Tube/weights.npy": {
+      "bytes": 1400128,
+      "sha256": "113178ac63bd3477c6997214bb501fca248f4537e5c00f83c4105ceb02afe690"
+    },
+    "start.json": {
+      "bytes": 462,
+      "sha256": "7363cfbcc1d648669f63916fb4c9cea8b4be171a0c5a47ae40dee8a0a81cb196"
+    }
+  }
+}
