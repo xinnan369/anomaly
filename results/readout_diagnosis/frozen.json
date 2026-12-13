@@ -1,0 +1,51 @@
+{
+  "parent": "d3b8fef022ed597bc374cdf1e0f4b7db54d6b102",
+  "issue": 37,
+  "seed": 420103,
+  "draws": 10000,
+  "models": [
+    "H0",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5"
+  ],
+  "primary": [
+    "H1",
+    "H2"
+  ],
+  "radii": [
+    7,
+    14,
+    28
+  ],
+  "percentiles": [
+    0.0125,
+    0.025,
+    0.975,
+    0.9875
+  ],
+  "min_classes": 7,
+  "gap_fraction": 0.5,
+  "limits": [
+    14400,
+    8,
+    20,
+    10
+  ],
+  "bindings": {
+    "results/raw_t2_baseline": "fc6cf3d17011517fc722e5bc4f7452571c8efa53",
+    "results/st_nrc_mechanism/calibration.json": "856156e1e24992abc4538587cbeadd22a282b0ec",
+    "results/st_nrc_real_defect": "ebea6ad12c46dfd946b886b58edd30fe585a214a",
+    "results/ap_diagnosis": "0904e9bd2d1f3161b5080c2c2cdd612d1979491f",
+    "results/generalization_audit": "d39c05cf0d7cb4c5496289dd8b7824b02c5737f2",
+    "results/real_defect_evaluation": "e083d4d62f377f270d24b5f4b6c92348886e834d",
+    "tools/attribution/raw_t2.py": "5aeb68fb12e47462b15a79543e23553e7032bfe5",
+    "tools/attribution/st_nrc_test_metrics.py": "8cd91dacc9484e659c3cda02436af906db3c014e",
+    "tools/attribution/p2_metrics.py": "c396b50fb8a218f9e32d1ac6b3d5757d572f9008",
+    "tools/attribution/p2_run.py": "41cfadfd772e9c22d12fefb70fcb72682ac9ea5a",
+    "tools/attribution/p2_reference.py": "d9204ccdac9e33911a8eeaf7c3aeb0b326e61368",
+    "tools/attribution/ap_diagnosis.py": "68cf53db2b367c0d2e980f12fd090213a7207935"
+  }
+}
