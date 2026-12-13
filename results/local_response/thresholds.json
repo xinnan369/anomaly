@@ -1,0 +1,922 @@
+{
+  "Bird": {
+    "L0": {
+      "category": "Bird",
+      "method": "R0",
+      "patch": 0.315187931060791,
+      "object": 0.3509502361218135,
+      "source": "new_raw",
+      "p99_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "object_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Bird",
+      "method": "L1",
+      "patch": 0.1590283140540123,
+      "object": 0.18612004102518162,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "object_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Bird",
+      "method": "L2",
+      "patch": 0.2692576810717583,
+      "object": 0.31672964946677284,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "object_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Bird",
+      "method": "L3",
+      "patch": 0.2734871852400651,
+      "object": 0.3210624166556277,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "object_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Bird",
+      "method": "L4",
+      "patch": 0.26987960338270783,
+      "object": 0.3169339309080487,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "object_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Bird",
+      "method": "R1",
+      "patch": 31.66952914675201,
+      "object": 33.41304568093543,
+      "source": "008C2",
+      "p99_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "object_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  },
+  "Car": {
+    "L0": {
+      "category": "Car",
+      "method": "R0",
+      "patch": 0.15629026293754578,
+      "object": 0.16906360598901907,
+      "source": "new_raw",
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Car",
+      "method": "L1",
+      "patch": 0.08364428207278252,
+      "object": 0.09583194957425197,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Car",
+      "method": "L2",
+      "patch": 0.11606645733118057,
+      "object": 0.13422820311194908,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Car",
+      "method": "L3",
+      "patch": 0.11597327468916774,
+      "object": 0.13358559661234418,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Car",
+      "method": "L4",
+      "patch": 0.11606645733118057,
+      "object": 0.13422820311194908,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Car",
+      "method": "R1",
+      "patch": 33.0098000712679,
+      "object": 31.69222270081269,
+      "source": "008C2",
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  },
+  "Cube": {
+    "L0": {
+      "category": "Cube",
+      "method": "R0",
+      "patch": 0.35212093591690063,
+      "object": 0.44225672880808514,
+      "source": "new_raw",
+      "p99_sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Cube",
+      "method": "L1",
+      "patch": 0.18025443702936172,
+      "object": 0.26379789349933463,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Cube",
+      "method": "L2",
+      "patch": 0.29804566204547883,
+      "object": 0.4182272223755718,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Cube",
+      "method": "L3",
+      "patch": 0.2942635230720043,
+      "object": 0.4232737355244656,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Cube",
+      "method": "L4",
+      "patch": 0.29804566204547883,
+      "object": 0.4182272223755718,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Cube",
+      "method": "R1",
+      "patch": 26.870552074131698,
+      "object": 28.473657057933043,
+      "source": "008C2",
+      "p99_sources": [
+        "f5a94e2d205e60f27b6d1770e434fc6871d7191a03fbc3e8f80bbdd3a42f45dc"
+      ],
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  },
+  "Dice": {
+    "L0": {
+      "category": "Dice",
+      "method": "R0",
+      "patch": 0.19586153328418732,
+      "object": 0.29235713680585224,
+      "source": "new_raw",
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Dice",
+      "method": "L1",
+      "patch": 0.15693345619365573,
+      "object": 0.244579718564637,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Dice",
+      "method": "L2",
+      "patch": 0.18279089033603668,
+      "object": 0.2780901856565227,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Dice",
+      "method": "L3",
+      "patch": 0.18280291557312012,
+      "object": 0.2814948866337848,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Dice",
+      "method": "L4",
+      "patch": 0.18279089033603668,
+      "object": 0.2780901856565227,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Dice",
+      "method": "R1",
+      "patch": 56.40185066353121,
+      "object": 87.85774879951096,
+      "source": "008C2",
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  },
+  "Doll": {
+    "L0": {
+      "category": "Doll",
+      "method": "R0",
+      "patch": 0.3901388645172119,
+      "object": 0.4554879317680995,
+      "source": "new_raw",
+      "p99_sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "object_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Doll",
+      "method": "L1",
+      "patch": 0.19945880770683289,
+      "object": 0.26007556232313317,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "object_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Doll",
+      "method": "L2",
+      "patch": 0.30980478748679163,
+      "object": 0.4003517617626737,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "object_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Doll",
+      "method": "L3",
+      "patch": 0.30495694279670715,
+      "object": 0.40031773162384826,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "object_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Doll",
+      "method": "L4",
+      "patch": 0.31013770202369917,
+      "object": 0.4008430422163129,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "object_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Doll",
+      "method": "R1",
+      "patch": 38.321028270137596,
+      "object": 45.679392642739565,
+      "source": "008C2",
+      "p99_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "object_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  },
+  "Holder": {
+    "L0": {
+      "category": "Holder",
+      "method": "R0",
+      "patch": 0.17476394772529602,
+      "object": 0.21751231886446476,
+      "source": "new_raw",
+      "p99_sources": [
+        "a354fa561becc7c7ba8b995ff4f7e9cd5933584be8564da48271a9225daca1da"
+      ],
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Holder",
+      "method": "L1",
+      "patch": 0.0918942391872406,
+      "object": 0.17007098579779267,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "a354fa561becc7c7ba8b995ff4f7e9cd5933584be8564da48271a9225daca1da"
+      ],
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Holder",
+      "method": "L2",
+      "patch": 0.11546897888183594,
+      "object": 0.20949128434682887,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Holder",
+      "method": "L3",
+      "patch": 0.1172376275062561,
+      "object": 0.21047855354845524,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Holder",
+      "method": "L4",
+      "patch": 0.11546897888183594,
+      "object": 0.20949128434682887,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Holder",
+      "method": "R1",
+      "patch": 41.73491443345251,
+      "object": 67.98481574593764,
+      "source": "008C2",
+      "p99_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  },
+  "Motor": {
+    "L0": {
+      "category": "Motor",
+      "method": "R0",
+      "patch": 0.5737630724906921,
+      "object": 0.25492055403689545,
+      "source": "new_raw",
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Motor",
+      "method": "L1",
+      "patch": 0.2935269773006439,
+      "object": 0.16387744418655834,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Motor",
+      "method": "L2",
+      "patch": 0.29598864912986755,
+      "object": 0.20234237927943466,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Motor",
+      "method": "L3",
+      "patch": 0.29598861932754517,
+      "object": 0.2048841160722077,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Motor",
+      "method": "L4",
+      "patch": 0.29598864912986755,
+      "object": 0.20234237927943466,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Motor",
+      "method": "R1",
+      "patch": 171.0286008092864,
+      "object": 82.38447303542661,
+      "source": "008C2",
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  },
+  "Ring": {
+    "L0": {
+      "category": "Ring",
+      "method": "R0",
+      "patch": 0.1876143366098404,
+      "object": 0.2979452696939309,
+      "source": "new_raw",
+      "p99_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "object_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Ring",
+      "method": "L1",
+      "patch": 0.12459935434162617,
+      "object": 0.2220927809830755,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "object_sources": [
+        "f5c73f36ef582ea9ed7e2725ea34ede72b609ffa39fe38fb7215cd45b8be4f89"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Ring",
+      "method": "L2",
+      "patch": 0.15482278764247895,
+      "object": 0.2600024810914571,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "object_sources": [
+        "f5c73f36ef582ea9ed7e2725ea34ede72b609ffa39fe38fb7215cd45b8be4f89"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Ring",
+      "method": "L3",
+      "patch": 0.15814242232590914,
+      "object": 0.2612272478096808,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "object_sources": [
+        "f5c73f36ef582ea9ed7e2725ea34ede72b609ffa39fe38fb7215cd45b8be4f89"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Ring",
+      "method": "L4",
+      "patch": 0.15482563825215845,
+      "object": 0.2600032682197149,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "object_sources": [
+        "f5c73f36ef582ea9ed7e2725ea34ede72b609ffa39fe38fb7215cd45b8be4f89"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Ring",
+      "method": "R1",
+      "patch": 42.73672277050497,
+      "object": 73.26708341025738,
+      "source": "008C2",
+      "p99_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "object_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  },
+  "Teapot": {
+    "L0": {
+      "category": "Teapot",
+      "method": "R0",
+      "patch": 0.11183569580316544,
+      "object": 0.16095159544299045,
+      "source": "new_raw",
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "object_sources": [
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Teapot",
+      "method": "L1",
+      "patch": 0.06234744191169739,
+      "object": 0.12753713969141245,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "object_sources": [
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Teapot",
+      "method": "L2",
+      "patch": 0.09012516885995865,
+      "object": 0.15339370706739525,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "object_sources": [
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Teapot",
+      "method": "L3",
+      "patch": 0.09207346476614475,
+      "object": 0.15426003164611757,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "object_sources": [
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Teapot",
+      "method": "L4",
+      "patch": 0.09012516885995865,
+      "object": 0.15339370706739525,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "object_sources": [
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Teapot",
+      "method": "R1",
+      "patch": 31.660386060805784,
+      "object": 49.718954182928485,
+      "source": "008C2",
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "object_sources": [
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  },
+  "Tube": {
+    "L0": {
+      "category": "Tube",
+      "method": "R0",
+      "patch": 0.17252901196479797,
+      "object": 0.29511680267751217,
+      "source": "new_raw",
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L1": {
+      "category": "Tube",
+      "method": "L1",
+      "patch": 0.0997314490377903,
+      "object": 0.23143181685979167,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L2": {
+      "category": "Tube",
+      "method": "L2",
+      "patch": 0.13206086456775665,
+      "object": 0.2612894114882996,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L3": {
+      "category": "Tube",
+      "method": "L3",
+      "patch": 0.12927233148366213,
+      "object": 0.25697521459854517,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L4": {
+      "category": "Tube",
+      "method": "L4",
+      "patch": 0.13206086456775665,
+      "object": 0.2612894114882996,
+      "source": "normal_calibration",
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    },
+    "L5": {
+      "category": "Tube",
+      "method": "R1",
+      "patch": 55.491320753833726,
+      "object": 101.87650972870289,
+      "source": "008C2",
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "equal_patch_count": 1,
+      "equal_object_count": 1
+    }
+  }
+}

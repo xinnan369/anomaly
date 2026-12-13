@@ -1,0 +1,33 @@
+{
+  "commit": "4b421defa40f26413d512e87247b0009416ef66c",
+  "python": "3.13.2",
+  "numpy": "2.3.5",
+  "tracked": {
+    "instructions/TASK-010A.md": "5b1906d0b0fe8120868e11b505180c2ae43dc7bebaddf8f5430e20aeddc209ab",
+    "tools/attribution/local_response.py": "da13b17ffd760db39715965a400725862f27c32b8ab7119d0a7af9174bf9db83",
+    "tools/attribution/local_statistics.py": "97cf940394c25049032583e60aad828e4deff2f6be16b8b75756f28f7d9255b5",
+    "tests/attribution/test_local_response.py": "bfbdc32a4d27e146a130328ca3b8a0a881edf11972a784312d25f3d74b180fec",
+    "results/local_response/calibration-audit.csv": "4876dd6e74957603a4d6b6caead2dc7e7d0b776b51c34cdb7fb0111da331a64d",
+    "results/local_response/calibration-distribution.csv": "dd85492604455ec6a0dd1673dfcb6dcac002543e8242bcd43000c5cde9bd035f",
+    "results/local_response/calibration-mse.csv": "3f9db3cd7b88bcc4cadfeb72348f61273e67fb17e20be1a547d71a9dd851d553",
+    "results/local_response/calibration-objects.csv": "bf3ce158ae0aa00c9c2f7a9b3919cdc4f9e328c5ad21a789d81ce33343a102c4",
+    "results/local_response/calibration-repair.json": "2d3b4bd44209fb847915d5f5ec7b0a5312d3afb1a69aa0c04fd7c201e7de358f",
+    "results/local_response/coefficients.csv": "8ad361f398d55b8fd0db627db59752d9c40a7f9cb17037a503d9ef71d329d588",
+    "results/local_response/fit-audit.csv": "5e473a825d32b3a48582e34b8415f28c78c2b2c0ae7bb46ccf381a9a692fd100",
+    "results/local_response/fit-distribution.csv": "79eab6b4bb6e2f07df3febb9cae8eb21dbd9264d646572b1a3e67c2562a74c7f",
+    "results/local_response/fit-mse.csv": "3895a864608a3624cdd572d009993262bc06e2487442d94ccd349a4754424eec",
+    "results/local_response/fit-seal.json": "7b89b895b1b4cfb60438d421e7d386f3ab47062509d2eb2224c3a928018e5184",
+    "results/local_response/frozen.json": "53c187f13e10396562c4556be69e1a65685079bc7e40011ee1ff6046efa3256e",
+    "results/local_response/structure.json": "f2512a115ce1f339786b723148b3b625ce54032938879eb239a5878fdf8ff71f",
+    "results/local_response/thresholds.json": "00a9486ddacc5687bb98904d91c646c5b3dc9437dee0d5bc843f28fbf8a8ff3a"
+  },
+  "external": {},
+  "resources": {
+    "seconds": 3.831207000068389,
+    "peak_bytes": 90005504,
+    "free_min": 343194992640,
+    "output_bytes": 5607622,
+    "checks": 263,
+    "system_peak": null
+  }
+}
