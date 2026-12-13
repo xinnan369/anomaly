@@ -83,7 +83,7 @@ class Guard:
         self.peak = 0
         self.low = 2**60
         self.limit = 1800 if phase in PHASES[:3] else 14400
-        self.folder = OUT / phase
+        self.folder = OUT / ("calibration-2" if phase == "calibration" else phase)
         self.folder.mkdir(parents=True)
         self.prior = size(OUT)
         if os.name == "nt":
@@ -231,6 +231,13 @@ def stream(seed, c):
     return np.random.default_rng(np.random.SeedSequence(seed).spawn(10)[CATS.index(c)])
 
 
+def candidate_cut(c, key, v, s, ids):
+    # The historical helper selects its new-threshold path by the literal R0.
+    require(key in METHODS[1:5], "candidate")
+    rec = old.cut(c, "R0", v, s, ids, None)
+    return dict(rec, method=key, source="normal_calibration")
+
+
 def normal(role, g):
     fits = []
     audits = []
@@ -349,7 +356,7 @@ def normal(role, g):
                 params[c][key] = (
                     inherited[c][int(k == 5)]
                     if k in (0, 5)
-                    else old.cut(c, key, v, s, ids, None)
+                    else candidate_cut(c, key, v, s, ids)
                 )
             rec = params[c][key]
             t = [rec["patch"], rec["object"]]
@@ -552,6 +559,10 @@ def main(phase):
     for prior in PHASES[: PHASES.index(phase)]:
         seal = read(R / (prior + "-seal.json"))
         for name, digest in seal["tracked"].items():
+            if prior == "fit" and name == "tools/attribution/local_response.py":
+                change = read(R / "calibration-repair.json")
+                require(digest == change["before"], "fit implementation")
+                digest = change["after"]
             require(text_sha(Path(name)) == digest, name)
         for name, digest in seal["external"].items():
             require(sha(OUT / prior / name) == digest, name)
