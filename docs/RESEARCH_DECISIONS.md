@@ -172,4 +172,8 @@ TASK-009A · [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pu
 
 ## 2026-12-13 · TASK-010A 逐灯局部背景校正
 
-STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。未进入真实缺陷评价，待独立验收。七类全部逐灯系数为 1，L4 与固定系数 L2 在这些类别完全相同，严格正向最多三类。保留 raw T2 主参照，未改系数、保护比例、阈值或正向类别要求。[报告](../reports/TASK-010A-LOCAL-RESPONSE-REPORT.md)
+STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。ACCEPTED_WITH_CLARIFICATIONS。同时保留 STOP_L4_STRUCTURAL_GATE。E3 NOT_RUN。七类全部逐灯系数为 1，L4 与固定系数 L2 在这些类别完全相同，严格正向最多三类。保留 raw T2 主参照，未改系数、保护比例、阈值或正向类别要求。[报告](../reports/TASK-010A-LOCAL-RESPONSE-REPORT.md)
+
+## 2026-12-13 · TASK-010B 空间读出
+
+MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到预设的 1.4232 点门槛，二者均有背景混杂。已见数据只读诊断，待独立验收。不据此选择灯位或插值方式，不推断真实高分辨率特征会提升。保留全部历史 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。[报告](../reports/TASK-010B-READOUT-DIAGNOSIS-REPORT.md)

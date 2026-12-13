@@ -1,0 +1,23 @@
+{
+  "start": {
+    "head": "7d698dcfd94a7288e29dcef90a6ccf43ebc66d3c",
+    "time": 1797162809.014958,
+    "config": "ea4e2e61e79b6ed56b1144b74d61cd9bd7a2eda6064aafeb9d0376a564e009fa",
+    "script": "463cbe965f7a211db914431daea3334508c25ad7c99e06c70fc69a3d61e198b5",
+    "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+    "torch": "2.2.2+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "numpy": "1.26.4",
+    "adeval": "1.1.0"
+  },
+  "resources": {
+    "seconds": 817.990666583,
+    "peak_bytes": 2398904320,
+    "free_min": 343123689472,
+    "written": 22795608,
+    "checks": 5162,
+    "torch_peak": 2159390720,
+    "system_peak": null
+  }
+}

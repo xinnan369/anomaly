@@ -35,7 +35,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 - TASK-009A · [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pullrequestreview-6309679121) ACCEPTED_WITH_CLARIFICATIONS，MIXED。ABC 数学损失主导，机制归因未定。[报告](reports/TASK-009A-AP-DIAGNOSIS-REPORT.md)
 - TASK-009B · [009B 验收](https://github.com/xinnan369/anomaly/pull/32#pullrequestreview-6309822644) ACCEPTED_PARTIAL / BLOCKED_C2_REGRESSION，维持 STOP_C6_STRUCTURAL_GATE。六类恒等于 raw，正向最多四类，H1/H2 未实测。[报告](reports/TASK-009B-SCORE-CALIBRATION-REPORT.md)
 - TASK-009B2 · [009B2 研究验收](https://github.com/xinnan369/anomaly/pull/34#pullrequestreview-6309961659) ACCEPTED_WITH_CLARIFICATIONS / BASELINE_READY。原生回归及两项风险检查通过。[报告](reports/TASK-009B2-RAW-BASELINE-REPORT.md)
-- TASK-010A · STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。未进入真实缺陷评价，待独立验收。[报告](reports/TASK-010A-LOCAL-RESPONSE-REPORT.md)
+- TASK-010A · STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。ACCEPTED_WITH_CLARIFICATIONS。同时保留 STOP_L4_STRUCTURAL_GATE。七类 L4 恒等 L2，最多三类严格正向，E3 NOT_RUN。[报告](reports/TASK-010A-LOCAL-RESPONSE-REPORT.md)
+- TASK-010B · MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到预设的 1.4232 点门槛，二者均有背景混杂。已见数据只读诊断，待独立验收。[报告](reports/TASK-010B-READOUT-DIAGNOSIS-REPORT.md)
 
 ## 项目文档
 
