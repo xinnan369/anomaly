@@ -176,4 +176,8 @@ STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，�
 
 ## 2026-12-13 · TASK-010B 空间读出
 
-MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到预设的 1.4232 点门槛，二者均有背景混杂。已见数据只读诊断，待独立验收。不据此选择灯位或插值方式，不推断真实高分辨率特征会提升。保留全部历史 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。[报告](../reports/TASK-010B-READOUT-DIAGNOSIS-REPORT.md)
+MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到预设的 1.4232 点门槛，二者均有背景混杂。研究验收 ACCEPTED_WITH_CLARIFICATIONS / MIXED。不据此选择灯位或插值方式，不推断真实高分辨率特征会提升。保留全部历史 STOP、BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。[报告](../reports/TASK-010B-READOUT-DIAGNOSIS-REPORT.md)
+
+## 2026-12-13 · TASK-010C 多层空间匹配
+
+STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风险差 95% 上界 +6.67 个百分点，超过 +5 的限额。待独立验收。采用普通三层等权均值作固定强基线。格风险通过不能替代物件护栏，不改选单层或尺度对照，不推断真实缺陷定位收益。[报告](../reports/TASK-010C-LAYER-MATCHING-REPORT.md)
