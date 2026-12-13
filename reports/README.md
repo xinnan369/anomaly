@@ -21,7 +21,8 @@
 | [TASK-008C3](../instructions/TASK-008C3.md) | [执行报告](TASK-008C3-ST-NRC-REAL-DEFECT-REPORT.md) | ACCEPTED_WITH_EXCEPTION，维持 STOP_FULL_ST_NRC。T2 仅作实用参照。[研究验收](https://github.com/xinnan369/anomaly/pull/28#pullrequestreview-6309341790)（COMMENT，非 GitHub APPROVE）。 |
 | [TASK-009A](../instructions/TASK-009A.md) | [报告](TASK-009A-AP-DIAGNOSIS-REPORT.md) | TASK-009A · [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pullrequestreview-6309679121) ACCEPTED_WITH_CLARIFICATIONS，MIXED。ABC 数学损失主导，机制归因未定。 |
 | [TASK-009B](../instructions/TASK-009B.md) | [报告](TASK-009B-SCORE-CALIBRATION-REPORT.md) | [009B 验收](https://github.com/xinnan369/anomaly/pull/32#pullrequestreview-6309822644) ACCEPTED_PARTIAL / BLOCKED_C2_REGRESSION，维持 STOP_C6_STRUCTURAL_GATE。六类恒等于 raw，正向最多四类，H1/H2 未实测。 |
-| [TASK-009B2](../instructions/TASK-009B2.md) | [报告](TASK-009B2-RAW-BASELINE-REPORT.md) | BASELINE_READY。原生回归与两项正常风险检查通过，待独立验收。 |
+| [TASK-009B2](../instructions/TASK-009B2.md) | [报告](TASK-009B2-RAW-BASELINE-REPORT.md) | [009B2 研究验收](https://github.com/xinnan369/anomaly/pull/34#pullrequestreview-6309961659) ACCEPTED_WITH_CLARIFICATIONS / BASELINE_READY。原生回归及两项风险检查通过。 |
+| [TASK-010A](../instructions/TASK-010A.md) | [报告](TASK-010A-LOCAL-RESPONSE-REPORT.md) | STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。未进入真实缺陷评价，待独立验收。 |
 
 ## 初始化执行记录
 

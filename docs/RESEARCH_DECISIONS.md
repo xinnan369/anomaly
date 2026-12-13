@@ -168,4 +168,8 @@ TASK-009A · [009A 研究验收](https://github.com/xinnan369/anomaly/pull/30#pu
 
 ## 2026-12-12 · TASK-009B2 原生尺度风险基线
 
-BASELINE_READY。原生回归与两项正常风险检查通过，待独立验收。只在各自原生单位严格比较。raw T2 为未来主要定位参照，旧 z T2 为次要参照。物件差异仅来自 Doll 一件，不能推断真实缺陷表现。保留全部历史停止和阻塞决定。[报告](../reports/TASK-009B2-RAW-BASELINE-REPORT.md)
+[009B2 研究验收](https://github.com/xinnan369/anomaly/pull/34#pullrequestreview-6309961659) ACCEPTED_WITH_CLARIFICATIONS / BASELINE_READY。原生回归及两项风险检查通过。只在各自原生单位严格比较。raw T2 为未来主要定位参照，旧 z T2 为次要参照。物件差异仅来自 Doll 一件，不能推断真实缺陷表现。保留全部历史停止和阻塞决定。[报告](../reports/TASK-009B2-RAW-BASELINE-REPORT.md)
+
+## 2026-12-13 · TASK-010A 逐灯局部背景校正
+
+STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。未进入真实缺陷评价，待独立验收。七类全部逐灯系数为 1，L4 与固定系数 L2 在这些类别完全相同，严格正向最多三类。保留 raw T2 主参照，未改系数、保护比例、阈值或正向类别要求。[报告](../reports/TASK-010A-LOCAL-RESPONSE-REPORT.md)
