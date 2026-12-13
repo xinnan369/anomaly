@@ -1,0 +1,12 @@
+{
+  "before": "407dcfc77766156d2a2749165c130c6320cbd64939ef21deb8bed8fb538a798f",
+  "after": "da13b17ffd760db39715965a400725862f27c32b8ab7119d0a7af9174bf9db83",
+  "failure": {
+    "error": "'NoneType' object is not subscriptable",
+    "phase": "calibration",
+    "head": "d69bafcf91a26b30495ebedb1ab3580365dc73a3"
+  },
+  "failure_sha": "35d4a48a91d1e52902c36d51339198df1019880ca6c02c12ea8a53a146c026d3",
+  "retry": "calibration-2",
+  "reason": "009B2 cut uses the literal R0 to compute new thresholds. Route L1-L4 through this branch and restore method and provenance. No fit or scoring changes."
+}

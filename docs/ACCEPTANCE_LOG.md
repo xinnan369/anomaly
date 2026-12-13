@@ -57,5 +57,7 @@
 | 2026-12-12 | TASK-009B | BLOCKED_C2_REGRESSION。Cube 严格超阈回归不一致，未封存校准阈值，未评价开发集。[报告](../reports/TASK-009B-SCORE-CALIBRATION-REPORT.md) | 待独立审查阻塞证据。 |
 | 2026-12-12 | TASK-009B 研究验收 | [009B 验收](https://github.com/xinnan369/anomaly/pull/32#pullrequestreview-6309822644) ACCEPTED_PARTIAL / BLOCKED_C2_REGRESSION，维持 STOP_C6_STRUCTURAL_GATE。六类恒等于 raw，正向最多四类，H1/H2 未实测。 | GitHub COMMENT，未合并。 |
 | 2026-12-12 | TASK-009B2 | BASELINE_READY。原生回归与两项正常风险检查通过，待独立验收。[报告](../reports/TASK-009B2-RAW-BASELINE-REPORT.md) | 等待独立验收。 |
+| 2026-12-13 | TASK-009B2 研究验收同步 | [009B2 研究验收](https://github.com/xinnan369/anomaly/pull/34#pullrequestreview-6309961659) ACCEPTED_WITH_CLARIFICATIONS / BASELINE_READY。原生回归及两项风险检查通过。 | GitHub COMMENT，未合并。 |
+| 2026-12-13 | TASK-010A | STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。未进入真实缺陷评价，待独立验收。[报告](../reports/TASK-010A-LOCAL-RESPONSE-REPORT.md) | 等待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

@@ -1,0 +1,37 @@
+{
+  "commit": "0ba3607ec0b2fe029585d9d17f0bf6d373a02e89",
+  "python": "3.13.2",
+  "numpy": "2.3.5",
+  "tracked": {
+    "instructions/TASK-010A.md": "5b1906d0b0fe8120868e11b505180c2ae43dc7bebaddf8f5430e20aeddc209ab",
+    "tools/attribution/local_response.py": "407dcfc77766156d2a2749165c130c6320cbd64939ef21deb8bed8fb538a798f",
+    "tools/attribution/local_statistics.py": "97cf940394c25049032583e60aad828e4deff2f6be16b8b75756f28f7d9255b5",
+    "tests/attribution/test_local_response.py": "bfbdc32a4d27e146a130328ca3b8a0a881edf11972a784312d25f3d74b180fec",
+    "results/local_response/coefficients.csv": "8ad361f398d55b8fd0db627db59752d9c40a7f9cb17037a503d9ef71d329d588",
+    "results/local_response/fit-audit.csv": "5e473a825d32b3a48582e34b8415f28c78c2b2c0ae7bb46ccf381a9a692fd100",
+    "results/local_response/fit-distribution.csv": "79eab6b4bb6e2f07df3febb9cae8eb21dbd9264d646572b1a3e67c2562a74c7f",
+    "results/local_response/fit-mse.csv": "3895a864608a3624cdd572d009993262bc06e2487442d94ccd349a4754424eec",
+    "results/local_response/frozen.json": "53c187f13e10396562c4556be69e1a65685079bc7e40011ee1ff6046efa3256e",
+    "results/local_response/structure.json": "f2512a115ce1f339786b723148b3b625ce54032938879eb239a5878fdf8ff71f"
+  },
+  "external": {
+    "Bird.npz": "adf6c7ff4785dc0a22ac5c6f9cbe746ac18398bf998f4b67ac7d2c82f7d00d48",
+    "Car.npz": "37413c064b9ba600291d7682d4834eaab4654a1ac33c7fbcbc777b8c7247f47b",
+    "Cube.npz": "c8c634f8bc7064288de3a7da271b7b561f9fb35338b8afe4feec50957805663b",
+    "Dice.npz": "4fd7b2379ad1ae920caf8a62763f61d9ef1c8aae0699709a3eea1a970fb14066",
+    "Doll.npz": "613c197f7c433507d82c1d4d828351ba1fef958ce086108c7b64058ec9c1006c",
+    "Holder.npz": "796de126809565aba6751242b20a953cdfe8871bf6c9f16ccebf43e0a5cc4efc",
+    "Motor.npz": "55438988255c9e1c537aaaa4f8c659d1e67437b700f198c33275ab154e6b0810",
+    "Ring.npz": "37a1755e6e10f8ebccc32134db05aea3771444b946320dd718f12c5eb29f2998",
+    "Teapot.npz": "049d8799d429e1c0c23b052add194d9dbc83585e79d3f84cf23a5ed79d9c2dc8",
+    "Tube.npz": "a244ce918e34b3d67e208213ebf081f35403267dea12d27bc7b6463fa217c7c1"
+  },
+  "resources": {
+    "seconds": 12.70349600003101,
+    "peak_bytes": 188342272,
+    "free_min": 343195779072,
+    "output_bytes": 5466775,
+    "checks": 263,
+    "system_peak": null
+  }
+}
