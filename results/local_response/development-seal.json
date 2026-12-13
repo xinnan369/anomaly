@@ -1,0 +1,51 @@
+{
+  "commit": "36b9df03c656780537cf1adeb61564d5c89651c3",
+  "python": "3.13.2",
+  "numpy": "2.3.5",
+  "tracked": {
+    "instructions/TASK-010A.md": "5b1906d0b0fe8120868e11b505180c2ae43dc7bebaddf8f5430e20aeddc209ab",
+    "tools/attribution/local_response.py": "da13b17ffd760db39715965a400725862f27c32b8ab7119d0a7af9174bf9db83",
+    "tools/attribution/local_statistics.py": "97cf940394c25049032583e60aad828e4deff2f6be16b8b75756f28f7d9255b5",
+    "tests/attribution/test_local_response.py": "bfbdc32a4d27e146a130328ca3b8a0a881edf11972a784312d25f3d74b180fec",
+    "results/local_response/calibration-audit.csv": "4876dd6e74957603a4d6b6caead2dc7e7d0b776b51c34cdb7fb0111da331a64d",
+    "results/local_response/calibration-distribution.csv": "dd85492604455ec6a0dd1673dfcb6dcac002543e8242bcd43000c5cde9bd035f",
+    "results/local_response/calibration-mse.csv": "3f9db3cd7b88bcc4cadfeb72348f61273e67fb17e20be1a547d71a9dd851d553",
+    "results/local_response/calibration-objects.csv": "bf3ce158ae0aa00c9c2f7a9b3919cdc4f9e328c5ad21a789d81ce33343a102c4",
+    "results/local_response/calibration-repair.json": "2d3b4bd44209fb847915d5f5ec7b0a5312d3afb1a69aa0c04fd7c201e7de358f",
+    "results/local_response/calibration-seal.json": "c07e5092b43e41204f73fbee5886b57f44fc297ec7323c4d3e9f48027c3d488b",
+    "results/local_response/coefficients.csv": "8ad361f398d55b8fd0db627db59752d9c40a7f9cb17037a503d9ef71d329d588",
+    "results/local_response/development-audit.csv": "f157960c460a111a1efbc2333b190d2c06f3270880450c75eee223241789007b",
+    "results/local_response/development-distribution.csv": "31c10828944cd8aadfdec18f8dd700e59ec6477aa6510406288ad8842d1d14a0",
+    "results/local_response/development-mse.csv": "c8c90afb66da37f447ec6a5c3153e85f33f56e1cde0fe109e846995c18bc8155",
+    "results/local_response/development-objects.csv": "21494a083e646f4f0d8ec538fc205b0bec2c941fd336208acadc8803184b7408",
+    "results/local_response/fit-audit.csv": "5e473a825d32b3a48582e34b8415f28c78c2b2c0ae7bb46ccf381a9a692fd100",
+    "results/local_response/fit-distribution.csv": "79eab6b4bb6e2f07df3febb9cae8eb21dbd9264d646572b1a3e67c2562a74c7f",
+    "results/local_response/fit-mse.csv": "3895a864608a3624cdd572d009993262bc06e2487442d94ccd349a4754424eec",
+    "results/local_response/fit-seal.json": "7b89b895b1b4cfb60438d421e7d386f3ab47062509d2eb2224c3a928018e5184",
+    "results/local_response/frozen.json": "53c187f13e10396562c4556be69e1a65685079bc7e40011ee1ff6046efa3256e",
+    "results/local_response/gate.json": "4b8a73f70b28107f638a1071d619fcaf3a28fd6072c4ae044a6dd3a03514042c",
+    "results/local_response/normal-risk.csv": "dd9c960b9a274bdcbd85361daddf658be9618288948a5d23a3267d163c725bf2",
+    "results/local_response/structure.json": "f2512a115ce1f339786b723148b3b625ce54032938879eb239a5878fdf8ff71f",
+    "results/local_response/thresholds.json": "00a9486ddacc5687bb98904d91c646c5b3dc9437dee0d5bc843f28fbf8a8ff3a"
+  },
+  "external": {
+    "Bird-weights.npy": "ce5d6504a2b3149b86ae1a0efc1c0ca09ed51e6b8b37d7b8f25926e9723a1512",
+    "Car-weights.npy": "5f77013c08286363befcf2db1069be24a22cc62afd44033d97bdf817c9168c20",
+    "Cube-weights.npy": "01a41b1f99efa76c924d7e56fe28496f041d43c81386d728951a2e608d6487d0",
+    "Dice-weights.npy": "226a4ab5a6883292a5ac97dfc5f61c590c2efe8e9547d00370647b91e4786cbb",
+    "Doll-weights.npy": "b5368e937750f87cabd696c19189065e3b19a1d2a38f93b116dc11b69b1554af",
+    "Holder-weights.npy": "5cbfb0b6b74779fc911bc3c37f336622ec72abdf217ebc7fd5b53632b67dcddf",
+    "Motor-weights.npy": "09cc7f44a0d4cabd1f011bd583c0ebac51604b8ed9209e17d43e395c8f43fe3f",
+    "Ring-weights.npy": "b495332a0f4a1cc6373cae414f3043d7f5568ddd408978b046361c6fea7eb859",
+    "Teapot-weights.npy": "f21efd15373216f87082c7ceec4d3b7b106936f8537a327fe7bc70e843a90c3b",
+    "Tube-weights.npy": "10953030f85acd0046ebc93d295994a5bd455ac734ce153ea6cce1d4d0b9b2fb"
+  },
+  "resources": {
+    "seconds": 4.336067499942146,
+    "peak_bytes": 101416960,
+    "free_min": 343192109056,
+    "output_bytes": 6910316,
+    "checks": 685,
+    "system_peak": null
+  }
+}
