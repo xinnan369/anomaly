@@ -1,0 +1,772 @@
+{
+  "Bird": {
+    "M12": {
+      "category": "Bird",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.4957285523414612,
+      "object_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "p99_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "patch": 0.4495657980442047,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Bird",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.25558292617400485,
+      "object_sources": [
+        "eda9f243adaabddf0eb5a4432726b586bc681792d52c99f72b59518c9d7838fc"
+      ],
+      "p99_sources": [
+        "eda9f243adaabddf0eb5a4432726b586bc681792d52c99f72b59518c9d7838fc"
+      ],
+      "patch": 0.2081836760044098,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Bird",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.3509502361218135,
+      "object_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "p99_sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "patch": 0.315187931060791,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Bird",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.33379619133969146,
+      "object_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "p99_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "patch": 0.30088744560877484,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Bird",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.3290799753151706,
+      "object_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "p99_sources": [
+        "d9c030e63f3aebe039011553e78be7ffab00e45410b160c3ff9bd6b51179b6f8"
+      ],
+      "patch": 0.29719207789399704,
+      "source": "new_raw"
+    }
+  },
+  "Car": {
+    "M12": {
+      "category": "Car",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.24075138941407204,
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "patch": 0.197914257645607,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Car",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.12045228698601325,
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "patch": 0.10883166640996933,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Car",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.16906360598901907,
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "patch": 0.15629026293754578,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Car",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.1471361860425936,
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "patch": 0.13615147272745767,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Car",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.15777687955525194,
+      "object_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "p99_sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "patch": 0.1443852008816372,
+      "source": "new_raw"
+    }
+  },
+  "Cube": {
+    "M12": {
+      "category": "Cube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.5110746175050735,
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "p99_sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "patch": 0.37477630376815796,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Cube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.23986194903651872,
+      "object_sources": [
+        "f5a94e2d205e60f27b6d1770e434fc6871d7191a03fbc3e8f80bbdd3a42f45dc"
+      ],
+      "p99_sources": [
+        "f5a94e2d205e60f27b6d1770e434fc6871d7191a03fbc3e8f80bbdd3a42f45dc"
+      ],
+      "patch": 0.20314812660217285,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Cube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.44225672880808514,
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "p99_sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "patch": 0.35212093591690063,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Cube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.3601376451551914,
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "p99_sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "patch": 0.2732911954323451,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Cube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.40395113687457523,
+      "object_sources": [
+        "415efa288e33534d61714a1278367cdfefd45ec43a44e2a1a2e6bcabdb094226"
+      ],
+      "p99_sources": [
+        "f5a94e2d205e60f27b6d1770e434fc6871d7191a03fbc3e8f80bbdd3a42f45dc"
+      ],
+      "patch": 0.3423537084326859,
+      "source": "new_raw"
+    }
+  },
+  "Dice": {
+    "M12": {
+      "category": "Dice",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.5177054007848104,
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "patch": 0.3999248445034027,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Dice",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.0874671076113979,
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "patch": 0.0757068544626236,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Dice",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.29235713680585224,
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "patch": 0.19586153328418732,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Dice",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.28007059885809815,
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "patch": 0.227090485394001,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Dice",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.2467531472611022,
+      "object_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "p99_sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "patch": 0.1844131120179548,
+      "source": "new_raw"
+    }
+  },
+  "Doll": {
+    "M12": {
+      "category": "Doll",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.6552355239788691,
+      "object_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "p99_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "patch": 0.5500465035438538,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Doll",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.32597898691892624,
+      "object_sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "p99_sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "patch": 0.26364806294441223,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Doll",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.4554879317680995,
+      "object_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "p99_sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "patch": 0.3901388645172119,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Doll",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.42623025510046214,
+      "object_sources": [
+        "e6cc1e886c644560a6e13474562e69cee7cea31b1a590caa3da5debe251b50f3"
+      ],
+      "p99_sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "patch": 0.37433432539304096,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Doll",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.43364523481319667,
+      "object_sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "p99_sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "patch": 0.39033426442486696,
+      "source": "new_raw"
+    }
+  },
+  "Holder": {
+    "M12": {
+      "category": "Holder",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.26456959297259647,
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "p99_sources": [
+        "a354fa561becc7c7ba8b995ff4f7e9cd5933584be8564da48271a9225daca1da"
+      ],
+      "patch": 0.17445984482765198,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Holder",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.08645818227281173,
+      "object_sources": [
+        "ddb2d6611ff434a70f4740261c949e0b6807ae8ffd73101a517af0073d05dbce"
+      ],
+      "p99_sources": [
+        "a354fa561becc7c7ba8b995ff4f7e9cd5933584be8564da48271a9225daca1da"
+      ],
+      "patch": 0.13042767345905304,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Holder",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.21751231886446476,
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "p99_sources": [
+        "a354fa561becc7c7ba8b995ff4f7e9cd5933584be8564da48271a9225daca1da"
+      ],
+      "patch": 0.17476394772529602,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Holder",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.17405821677918235,
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "p99_sources": [
+        "a354fa561becc7c7ba8b995ff4f7e9cd5933584be8564da48271a9225daca1da"
+      ],
+      "patch": 0.15443860491116843,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Holder",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.16520108363907107,
+      "object_sources": [
+        "18bdada7bd366c6985db516a919b71f03f6f00450ed7c006cbc2f595c0fd5ea8"
+      ],
+      "p99_sources": [
+        "a354fa561becc7c7ba8b995ff4f7e9cd5933584be8564da48271a9225daca1da"
+      ],
+      "patch": 0.18764635480622183,
+      "source": "new_raw"
+    }
+  },
+  "Motor": {
+    "M12": {
+      "category": "Motor",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.3513905418415864,
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "patch": 0.5129919648170471,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Motor",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.17562487162649632,
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "patch": 0.31544142961502075,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Motor",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.25492055403689545,
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "patch": 0.5737630724906921,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Motor",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.23336870533724627,
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "patch": 0.46200934797525406,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Motor",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.22255369491966034,
+      "object_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "p99_sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "patch": 0.49252904887056587,
+      "source": "new_raw"
+    }
+  },
+  "Ring": {
+    "M12": {
+      "category": "Ring",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.37727618341644603,
+      "object_sources": [
+        "f5c73f36ef582ea9ed7e2725ea34ede72b609ffa39fe38fb7215cd45b8be4f89"
+      ],
+      "p99_sources": [
+        "3cf5206cd990912f610bdadd999eb9bc56315477a9cc967c4ec1e4c888b60c98"
+      ],
+      "patch": 0.21960921585559845,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Ring",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.09832160609463851,
+      "object_sources": [
+        "e74058e406b9a32de8ae2aa0edab992740ee22dba8507e1ee0555a4213ae8c03"
+      ],
+      "p99_sources": [
+        "e74058e406b9a32de8ae2aa0edab992740ee22dba8507e1ee0555a4213ae8c03"
+      ],
+      "patch": 0.07178761065006256,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Ring",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.2979452696939309,
+      "object_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "p99_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "patch": 0.1876143366098404,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Ring",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.23502317588362429,
+      "object_sources": [
+        "f5c73f36ef582ea9ed7e2725ea34ede72b609ffa39fe38fb7215cd45b8be4f89"
+      ],
+      "p99_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "patch": 0.14509363720814386,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Ring",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.22565071410226054,
+      "object_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "p99_sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "patch": 0.14208470549384516,
+      "source": "new_raw"
+    }
+  },
+  "Teapot": {
+    "M12": {
+      "category": "Teapot",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.24090729281306267,
+      "object_sources": [
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526"
+      ],
+      "p99_sources": [
+        "512aee2d0ec616bbead4564cc39fddccf535b738a47e1f7bd26b6f24933df638"
+      ],
+      "patch": 0.14132799208164215,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Teapot",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.08994910152008136,
+      "object_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "patch": 0.0780019611120224,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Teapot",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.16095159544299045,
+      "object_sources": [
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526"
+      ],
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "patch": 0.11183569580316544,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Teapot",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.13962539016372624,
+      "object_sources": [
+        "fa2facb85ffee72ad9a2059dd68198c21b480af01af3ee1a608e01be35c7c526"
+      ],
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "patch": 0.09978553652763367,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Teapot",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.12283570062832816,
+      "object_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "p99_sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "patch": 0.11025471058482263,
+      "source": "new_raw"
+    }
+  },
+  "Tube": {
+    "M12": {
+      "category": "Tube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M12",
+      "object": 0.399739367266496,
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "patch": 0.1728399693965912,
+      "source": "new_raw"
+    },
+    "M4": {
+      "category": "Tube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M4",
+      "object": 0.09443261288106441,
+      "object_sources": [
+        "ec6feca02620613d0b2e4501f063072b88727519e6e6e56c2554b8daa1f8df15"
+      ],
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "patch": 0.10366261005401611,
+      "source": "new_raw"
+    },
+    "M8": {
+      "category": "Tube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "M8",
+      "object": 0.29511680267751217,
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "patch": 0.17252901196479797,
+      "source": "009B2"
+    },
+    "Mavg": {
+      "category": "Tube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mavg",
+      "object": 0.2511777175693876,
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "patch": 0.12878856559594473,
+      "source": "new_raw"
+    },
+    "Mscale": {
+      "category": "Tube",
+      "equal_object_count": 1,
+      "equal_patch_count": 1,
+      "method": "Mscale",
+      "object": 0.22545966700373246,
+      "object_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "p99_sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "patch": 0.14788393968850552,
+      "source": "new_raw"
+    }
+  }
+}
