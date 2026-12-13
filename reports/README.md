@@ -23,7 +23,8 @@
 | [TASK-009B](../instructions/TASK-009B.md) | [报告](TASK-009B-SCORE-CALIBRATION-REPORT.md) | [009B 验收](https://github.com/xinnan369/anomaly/pull/32#pullrequestreview-6309822644) ACCEPTED_PARTIAL / BLOCKED_C2_REGRESSION，维持 STOP_C6_STRUCTURAL_GATE。六类恒等于 raw，正向最多四类，H1/H2 未实测。 |
 | [TASK-009B2](../instructions/TASK-009B2.md) | [报告](TASK-009B2-RAW-BASELINE-REPORT.md) | [009B2 研究验收](https://github.com/xinnan369/anomaly/pull/34#pullrequestreview-6309961659) ACCEPTED_WITH_CLARIFICATIONS / BASELINE_READY。原生回归及两项风险检查通过。 |
 | [TASK-010A](../instructions/TASK-010A.md) | [报告](TASK-010A-LOCAL-RESPONSE-REPORT.md) | STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。ACCEPTED_WITH_CLARIFICATIONS。同时保留 STOP_L4_STRUCTURAL_GATE。七类 L4 恒等 L2，最多三类严格正向，E3 NOT_RUN。 |
-| [TASK-010B](../instructions/TASK-010B.md) | [报告](TASK-010B-READOUT-DIAGNOSIS-REPORT.md) | MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到预设的 1.4232 点门槛，二者均有背景混杂。已见数据只读诊断，待独立验收。 |
+| [TASK-010B](../instructions/TASK-010B.md) | [报告](TASK-010B-READOUT-DIAGNOSIS-REPORT.md) | MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到预设的 1.4232 点门槛，二者均有背景混杂。研究验收 ACCEPTED_WITH_CLARIFICATIONS / MIXED。 |
+| [TASK-010C](../instructions/TASK-010C.md) | [报告](TASK-010C-LAYER-MATCHING-REPORT.md) | STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风险差 95% 上界 +6.67 个百分点，超过 +5 的限额。待独立验收。 |
 
 ## 初始化执行记录
 

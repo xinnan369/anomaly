@@ -1,0 +1,9 @@
+{
+  "E3": "NOT_RUN",
+  "decision": "STOP_NORMAL_RISK",
+  "error": 0.0,
+  "intervals": 22,
+  "normal_files": 130,
+  "normal_objects": 299,
+  "status": "PASS"
+}
