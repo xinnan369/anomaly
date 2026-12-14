@@ -63,5 +63,7 @@
 | 2026-12-13 | TASK-010B | MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到半 G，二者均有背景混杂。已见数据只读诊断，待独立验收。[报告](../reports/TASK-010B-READOUT-DIAGNOSIS-REPORT.md) | 等待独立验收。 |
 | 2026-12-13 | TASK-010B [研究验收](https://github.com/xinnan369/anomaly/pull/38#pullrequestreview-6319707460) | 研究验收 ACCEPTED_WITH_CLARIFICATIONS / MIXED。保留低 FPR 定位护栏。 | GitHub COMMENT，未合并。 |
 | 2026-12-13 | TASK-010C | STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风险差 95% 上界 +6.67 个百分点，超过 +5 的限额。待独立验收。[报告](../reports/TASK-010C-LAYER-MATCHING-REPORT.md) | 等待独立验收。 |
+| 2026-12-14 | TASK-010C [研究验收](https://github.com/xinnan369/anomaly/pull/40#pullrequestreview-6320496915) | ACCEPTED_WITH_CLARIFICATIONS / STOP_NORMAL_RISK，E3 NOT_RUN。 | GitHub COMMENT，未合并。 |
+| 2026-12-14 | TASK-011A | RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间复现，校准删件敏感范围均跨零。保留原停止决定，待独立验收。[报告](../reports/TASK-011A-RISK-IDENTIFIABILITY-REPORT.md) | 等待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

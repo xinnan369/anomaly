@@ -180,4 +180,8 @@ MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 
 
 ## 2026-12-13 · TASK-010C 多层空间匹配
 
-STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风险差 95% 上界 +6.67 个百分点，超过 +5 的限额。待独立验收。采用普通三层等权均值作固定强基线。格风险通过不能替代物件护栏，不改选单层或尺度对照，不推断真实缺陷定位收益。[报告](../reports/TASK-010C-LAYER-MATCHING-REPORT.md)
+STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风险差 95% 上界 +6.67 个百分点，超过 +5 的限额。研究验收 ACCEPTED_WITH_CLARIFICATIONS。采用普通三层等权均值作固定强基线。格风险通过不能替代物件护栏，不改选单层或尺度对照，不推断真实缺陷定位收益。[报告](../reports/TASK-010C-LAYER-MATCHING-REPORT.md)
+
+## 2026-12-14 · TASK-011A 风险门槛可辨识性
+
+RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间复现，校准删件敏感范围均跨零。保留原停止决定，待独立验收。小样本最大值阈值下，正常物件风险未证不等于真实定位假设已被证伪。联合端点与固定 raw 判定分支两种未来方案仅供负责人决定。[报告](../reports/TASK-011A-RISK-IDENTIFIABILITY-REPORT.md)
