@@ -37,7 +37,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 - TASK-009B2 · [009B2 研究验收](https://github.com/xinnan369/anomaly/pull/34#pullrequestreview-6309961659) ACCEPTED_WITH_CLARIFICATIONS / BASELINE_READY。原生回归及两项风险检查通过。[报告](reports/TASK-009B2-RAW-BASELINE-REPORT.md)
 - TASK-010A · STOP_NORMAL_RISK。L4 物件超阈率差的 95% 上界为 +6.67 个百分点，超过 +5 的限额。ACCEPTED_WITH_CLARIFICATIONS。同时保留 STOP_L4_STRUCTURAL_GATE。七类 L4 恒等 L2，最多三类严格正向，E3 NOT_RUN。[报告](reports/TASK-010A-LOCAL-RESPONSE-REPORT.md)
 - TASK-010B · MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到预设的 1.4232 点门槛，二者均有背景混杂。研究验收 ACCEPTED_WITH_CLARIFICATIONS / MIXED。[报告](reports/TASK-010B-READOUT-DIAGNOSIS-REPORT.md)
-- TASK-010C · STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风险差 95% 上界 +6.67 个百分点，超过 +5 的限额。待独立验收。[报告](reports/TASK-010C-LAYER-MATCHING-REPORT.md)
+- TASK-010C · STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风险差 95% 上界 +6.67 个百分点，超过 +5 的限额。研究验收 ACCEPTED_WITH_CLARIFICATIONS。[报告](reports/TASK-010C-LAYER-MATCHING-REPORT.md)
+- TASK-011A · RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间复现，校准删件敏感范围均跨零。保留原停止决定，待独立验收。[报告](reports/TASK-011A-RISK-IDENTIFIABILITY-REPORT.md)
 
 ## 项目文档
 

@@ -1,0 +1,40 @@
+{
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "head": "c99bc63dd5cea09b4e272595a99903a38425c046",
+  "E0": {
+    "seconds": 0.12118260003626347,
+    "calls": 8,
+    "minimum_free": 293936287744,
+    "peak": 39321600,
+    "size": 97907
+  },
+  "E1": {
+    "seconds": 0.23848820000421256,
+    "calls": 62,
+    "minimum_free": 293936238592,
+    "peak": 47398912,
+    "size": 139003
+  },
+  "E2": {
+    "seconds": 61.297775299986824,
+    "calls": 5762,
+    "minimum_free": 293935706112,
+    "peak": 53899264,
+    "size": 143995
+  },
+  "status": "RISK_GATE_AUDITED",
+  "diagnosis": "THRESHOLD_SENSITIVE",
+  "external_files": [],
+  "hashes": {
+    "bounds.csv": "f2f2ad5d748a5f004ef87c677038edf3ec8b4d381e14c427369a4cf2d6441f9d",
+    "design.csv": "77cf1b61917ab3a38fd0cd27f007502943dbd9990eeee4a327e37db49cfd857f",
+    "intervals.csv": "92274005daa62332b965f346bb43fa1383903e166a33b715765b8b839a5e6a9d",
+    "leave_one.csv": "493ef4fdefce9b667ea9abf42770e16f13567ed95c92c0b850a86782c772b009",
+    "margins.csv": "0aa7ec2248660ae3c3ffce48857c95446bca233db1e1a971890870e99a326268",
+    "paired.csv": "9c6e5cca139bc87dba035261b220c82baa20eabc9fece4034b7bb8e7a81a0519",
+    "ranges.csv": "fd35de946f2b4b9ea872244712f7a955195a5f1c121fe791cf760ca301c93178",
+    "sizes.csv": "2087a87b9bbe6fd892e4bf0d0ff649a68a738305fe70494ca9de7d30fb031ff0",
+    "weights.csv": "d60173934a544d01be472bc4b74a0a8aded6cfd7a5ef3b82ed0718f919ee5166"
+  }
+}

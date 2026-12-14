@@ -1,0 +1,82 @@
+{
+  "results/mechanism_audit/frozen-splits.json": {
+    "bytes": 24501,
+    "sha256": "8fb709aa679174433c26c88767de72908daf169ad9fd96a88e068d111e69cb9e"
+  },
+  "results/raw_t2_baseline/development-checks.csv": {
+    "bytes": 3085,
+    "sha256": "f2be0f7213d91f6a8befb8f1dc6237175ad4e3edf8748716621962cc7a09c5c1"
+  },
+  "results/raw_t2_baseline/risk.csv": {
+    "bytes": 1994,
+    "sha256": "0ae2cb19e5f5c7bcdd2a3e0e3e90a903cb5f070aedb8d61af884130f81280c88"
+  },
+  "results/raw_t2_baseline/thresholds.json": {
+    "bytes": 9196,
+    "sha256": "dba728cd58b4effed8e5b6b1154b90d3579433a60943cda0f251913c30d680db"
+  },
+  "results/raw_t2_baseline/calibration-objects.csv": {
+    "bytes": 11920,
+    "sha256": "847923d755a0f3cb0e1e15ae7200f3965917a2f65ae29e9071c737ff83b94ccd"
+  },
+  "results/raw_t2_baseline/development-objects.csv": {
+    "bytes": 11810,
+    "sha256": "f566bee5fa8e83bd4e7d73d8d8540dc409a6dcdd845ea4e2c8847819bb73cc79"
+  },
+  "results/raw_t2_baseline/calibration-seal.json": {
+    "bytes": 1718,
+    "sha256": "148a7bde8d9358cea6c027a8a4138c454806611f09af26cc93e295033826deb3"
+  },
+  "results/raw_t2_baseline/development-seal.json": {
+    "bytes": 2545,
+    "sha256": "9a88f7ade55d293e5aa23d1be8a3eac48693cf601c0a68ef2cf2ea36671bd3c6"
+  },
+  "results/local_response/normal-risk.csv": {
+    "bytes": 9520,
+    "sha256": "bfa6f9cb51a63027a215459efeec0cde74c7c0662acf3b64b223b52a19927c9c"
+  },
+  "results/local_response/thresholds.json": {
+    "bytes": 28105,
+    "sha256": "6ffe63b43d6e73f20b1de86c4e66bc5def02e56c078e8da54d697a0df4f85e61"
+  },
+  "results/local_response/calibration-objects.csv": {
+    "bytes": 78655,
+    "sha256": "a86a58c5a14327ebb23be8f3c61d10db702e602b49f299a6c5a5c392eb9522ef"
+  },
+  "results/local_response/development-objects.csv": {
+    "bytes": 77727,
+    "sha256": "91e69145ab4e0fadcd7d673080c705f7edd49af8ccda0547405bf966aa9931fe"
+  },
+  "results/local_response/calibration-seal.json": {
+    "bytes": 2312,
+    "sha256": "8dfbd15a5c9235955274442e52c1fc36c3ba0fb16f134f2f45216e913e7bf9f8"
+  },
+  "results/local_response/development-seal.json": {
+    "bytes": 4086,
+    "sha256": "e5af1c7fed6ce181c0b57011a511238e1dbc95262ab7a4ab5f69ce80947bba98"
+  },
+  "results/layer_matching/intervals.csv": {
+    "bytes": 1340,
+    "sha256": "be9cdda9dc32b6ef30a1096769d8658bed9d7badfa9ecc3ae9d2b2ed5c54be89"
+  },
+  "results/layer_matching/thresholds.json": {
+    "bytes": 23242,
+    "sha256": "b47afdfcc99a7d8091acc33736b1e0df409f5e397aeb98965bb5167835293fe8"
+  },
+  "results/layer_matching/calibration-objects.csv": {
+    "bytes": 44429,
+    "sha256": "877e05a7ee73a88237d972e100923a6320d58be816e8267f21a01caa45800d40"
+  },
+  "results/layer_matching/development-objects.csv": {
+    "bytes": 44036,
+    "sha256": "98b9cd01d4724cc1f3f67451d853fdd49154fe8855877478a557cff766f313e6"
+  },
+  "results/layer_matching/calibration-seal.json": {
+    "bytes": 4998,
+    "sha256": "690934113b6820b01734eeb091867092e54299e20c6ff01d8090df6a36a409d4"
+  },
+  "results/layer_matching/development-seal.json": {
+    "bytes": 5944,
+    "sha256": "c9702a7a801149a0d4a886aa35bcd56fa406651d6dcce3783b24b582bfee2a7e"
+  }
+}
