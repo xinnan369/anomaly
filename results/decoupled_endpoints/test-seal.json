@@ -1,0 +1,124 @@
+{
+  "counts": {
+    "n": 699,
+    "normal": 200,
+    "abnormal": 499,
+    "views": 8388,
+    "pixels": 420876288,
+    "positive": 88383,
+    "regions": 5681,
+    "nonempty": 3260,
+    "disagreement": 1820,
+    "empty_abnormal": 68
+  },
+  "inputs": 350,
+  "decision": "DECOUPLED_BASELINE_READY",
+  "coverage": "GATE_COVERAGE_LIMITED",
+  "phase": "test",
+  "attempt": "t1",
+  "head": "15ba96f9a98a69b49c13605d4ce5d05347dda50e",
+  "code": "3c79b53b4a8bbe7fa1f2c04466a1a453212b3cd03e1ecee9bbf848660b901b6a",
+  "config": "d0106af3c12e259a9ca1e293c16fb87438131a3a8a21730a8a1fbe2ad5b12064",
+  "external": {
+    "Bird-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "fe95773319638e3ff7db2882d3780e788ac485afd5f6d3e067388aa2f2ca0b00"
+    },
+    "Bird-weights.npy": {
+      "bytes": 1400128,
+      "sha256": "ff5a8bb1e65a1b16c8fe1d6fbf4d2fe42832aaf8029b0c74c91fc555e619051b"
+    },
+    "Car-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "180ca61bef2ff4bf465566fc5c88907d424ea0fe5def42528888f55f7458669f"
+    },
+    "Car-weights.npy": {
+      "bytes": 1400128,
+      "sha256": "ea2fe14f4bf069fe08927865b1fd6cba6fb79a130e3a1cfeec6ef6f98af6839c"
+    },
+    "Cube-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "bec091ea2930f46c3b6a0df362ddefb46d3fc797f570cc9fe0278e40c223ef52"
+    },
+    "Cube-weights.npy": {
+      "bytes": 1400128,
+      "sha256": "0ae031254e460665e19133712f6c30f922cb313f4a6a17c2b27d9c82f3e8addb"
+    },
+    "Dice-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "7be5c943f9ace84df207e00e48a085e8e9acd0d5a0a37234b5777bf31ebb138d"
+    },
+    "Dice-weights.npy": {
+      "bytes": 1400128,
+      "sha256": "e11a6f19026cf160de242b4325c9a8bf4172c9127d1a7426d16110df92dad854"
+    },
+    "Doll-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "386d58b0e220758dec32b8ecd8934972a03eac4728f69eac8a83550b5b1f676c"
+    },
+    "Doll-weights.npy": {
+      "bytes": 1400128,
+      "sha256": "3cdf7c4238af0358c065a8cea8d5d8956fdaf12257ae183abcd929ad84f98993"
+    },
+    "Holder-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "665d69ec414f97dd3364e28c7281faa9aaf2b93e9233ebc3d7169a949188d1e6"
+    },
+    "Holder-weights.npy": {
+      "bytes": 1380128,
+      "sha256": "a5e386cdd71b45bc487ed89dcc733fea6ceefb826fc08448ff4bddc1b06d264b"
+    },
+    "Motor-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "2174d14426150c7eb8b77b5ac3689493f8790cb0db597325ff3f3df90d807d23"
+    },
+    "Motor-weights.npy": {
+      "bytes": 1400128,
+      "sha256": "2f6f3c350103f9038d5639184e2035172e8ff10a8c8395fc8f6eb75a568f3296"
+    },
+    "Ring-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "8db4b30867442d605c9e772d75dd477e73f012b88bcca2e808342d14bfa0968d"
+    },
+    "Ring-weights.npy": {
+      "bytes": 1400128,
+      "sha256": "259749611dd7bb1763d73c58ea2f8c4bc7f0275d554b5c2989ac3205714acaf9"
+    },
+    "Teapot-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "60b207e576b74cc3e6190cd59dfbb68c77181908eb53e6d8bc26f41e321f8c3f"
+    },
+    "Teapot-weights.npy": {
+      "bytes": 1400128,
+      "sha256": "829fb1d93380f1233b9a26738f8a2c0f27cca16f348cffa2a6cb04dda604b4b1"
+    },
+    "Tube-draws.npz": {
+      "bytes": 2164968,
+      "sha256": "e41ea610b803774ff7bcd462d6bdf547da495437680fa10ee8f309e737fbb7d9"
+    },
+    "Tube-weights.npy": {
+      "bytes": 1400128,
+      "sha256": "2c8db271016532dc0f3cfa324e69f2924890e0a47c223182e565c962f722dbcb"
+    }
+  },
+  "outputs": {
+    "coverage.csv": "f553235bf687ec103707da9ed5a91b63935605e8b91be92ea2abc5594c873279",
+    "population.csv": "5b03ccab74145f65add7a75e08437409013725d4e9a776030fba7045e20b64d8",
+    "paired.csv": "e25f8dce4ac2b4d58a6cc5743c1f8f68ec667b772e6565c259cd029ad29840b0",
+    "maps.csv": "0eb997b25965f5681cd1bc50a48353d34dc843a023415f82f557632458a30058",
+    "operating.csv": "230cece1104eee091510467cad8f41edb86cbbd4287050e64932ae51881f4c34",
+    "objects.csv": "fa949a2bd7fa694d3c455cc38214c95c563412ff0b3be05ecfc0d9320d032108"
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "device": "NVIDIA GeForce RTX 3090",
+  "resources": {
+    "seconds": 311.576467057,
+    "calls": 15872,
+    "peak": 2087202816,
+    "allocated": 1401505280,
+    "minimum_free": 342953558016,
+    "external_bytes": 35630960
+  }
+}

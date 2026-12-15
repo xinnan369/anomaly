@@ -184,4 +184,8 @@ STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风�
 
 ## 2026-12-14 · TASK-011A 风险门槛可辨识性
 
-RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间复现，校准删件敏感范围均跨零。保留原停止决定，待独立验收。小样本最大值阈值下，正常物件风险未证不等于真实定位假设已被证伪。联合端点与固定 raw 判定分支两种未来方案仅供负责人决定。[报告](../reports/TASK-011A-RISK-IDENTIFIABILITY-REPORT.md)
+RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间复现，校准删件敏感范围均跨零。保留原停止决定，研究验收 ACCEPTED_WITH_CLARIFICATIONS。小样本最大值阈值下，正常物件风险未证不等于真实定位假设已被证伪。联合端点与固定 raw 判定分支两种未来方案仅供负责人决定。[报告](../reports/TASK-011A-RISK-IDENTIFIABILITY-REPORT.md)
+
+## 2026-12-15 · TASK-011B 冻结物件判定和全样本定位
+
+DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类宏物件召回 81.20%，宏区域覆盖 89.36%。待独立验收。未来主定位比较保留全样本分母，门控覆盖与拒绝式 AP 分列。物件判定恒等不代表风险改善，当前没有门控部署保证。[报告](../reports/TASK-011B-DECOUPLED-ENDPOINTS-REPORT.md)

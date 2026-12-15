@@ -1,0 +1,49 @@
+{
+  "parent": "48f9792483906e407775160f4f812f8c0f51167e",
+  "issue": 43,
+  "seed": 420113,
+  "draws": 10000,
+  "batch": 128,
+  "branch": "R0 raw index 2 strict >",
+  "maps": [
+    "H5",
+    "H0"
+  ],
+  "budget": [
+    0.001,
+    0.01,
+    0.05
+  ],
+  "denominators": [
+    "normal",
+    "background"
+  ],
+  "limits": [
+    7200,
+    8,
+    8,
+    5,
+    10
+  ],
+  "macro": 0.9,
+  "category": 0.75,
+  "bindings": {
+    "results/raw_t2_baseline": "fc6cf3d17011517fc722e5bc4f7452571c8efa53",
+    "results/generalization_audit": "d39c05cf0d7cb4c5496289dd8b7824b02c5737f2",
+    "results/mechanism_audit/frozen-splits.json": "ea29aaca9aeb06a6e48200b78616aa26094ce04b",
+    "results/st_nrc_real_defect": "ebea6ad12c46dfd946b886b58edd30fe585a214a",
+    "results/ap_diagnosis/tables/assets.json": "d57d5bce9b42966101369501f0a1f8644a27e3c9",
+    "results/real_defect_evaluation": "e083d4d62f377f270d24b5f4b6c92348886e834d",
+    "results/readout_diagnosis/assets.json": "29a2e9a939519823f4ecc20c732db4ab22e8954e",
+    "results/readout_diagnosis/metrics.csv": "a7c5f4b5f40eed6440ebbb44710e2cab81eb8197",
+    "tools/attribution/ap_diagnosis.py": "68cf53db2b367c0d2e980f12fd090213a7207935",
+    "tools/attribution/readout.py": "22b4822e28ebba62fe1a1bf3d8b51ae0a30f1a24",
+    "tools/attribution/p2_run.py": "41cfadfd772e9c22d12fefb70fcb72682ac9ea5a",
+    "tools/attribution/p2_metrics.py": "c396b50fb8a218f9e32d1ac6b3d5757d572f9008",
+    "tools/attribution/p2_reference.py": "d9204ccdac9e33911a8eeaf7c3aeb0b326e61368",
+    "tools/attribution/st_nrc_test_metrics.py": "8cd91dacc9484e659c3cda02436af906db3c014e",
+    "tools/attribution/decoupled.py": "d60898eab285329469247a09f7cb3bbc94cfe387",
+    "tests/attribution/test_decoupled.py": "9a42ad00adbfd769558ee367255e94b41d19eaf4",
+    "instructions/TASK-011B.md": "7495f04edeb1a9ecad1dcbe223e577968d5f3eef"
+  }
+}
