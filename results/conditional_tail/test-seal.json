@@ -1,0 +1,113 @@
+{
+  "head": "a6c4d4731e928f658233d00078b35cc583ac5920",
+  "config": "ea645c5e624154e79818faa26ab25d0ca3ebefca7a8d28a9cb4aa5cf9ae1f961",
+  "stage": "test",
+  "attempt": "test1",
+  "status": "STOP_CTLE",
+  "outputs": {
+    "test-scores.csv": "c27e04f857954d4a2f9955ab779e4e8bba952de9028c739c29fbf209205c04a5",
+    "test-fp.csv": "957adab4a83914dbeb1c526a0fd9dee40d8dbcc8d70c538ee2a1955e7ddf3991",
+    "test-inputs.csv": "c85693066fa821232ad355c52bd205942fc8687a74cac4c72d8df7fd028c7878",
+    "test-ranks.csv": "40799b676644f7c9eb72fb0bda8b04dfd5807b96565f37dcc886fbab76e14512",
+    "test-population.csv": "a2e0ab2e6f134d92d3800f759808fa8463285ed50048680c61633f9e12e67522",
+    "test-effects.csv": "528650216ab2503b5b9eb04a84634ea8b407070768052b3c824b5f8afeed5ed0",
+    "test-objects.csv": "4fe5607152326f9df64992073b6a3a591a2a72f7319492c0f2624d784d726ce4",
+    "test-diagnostics.csv": "13a72c4928dbb39f6e67ce39ccabe208d6cc4a6e981ca8b2a509535754086825",
+    "test-operating.csv": "ba9d1db6fe83a2b51742c39dc2df380d2d4b9a8dc5e52b929ceecaf687b5f003",
+    "test-regions.csv": "2c91a26a3ef36b6aab1f559abdb02a409d03728307c576eac4e61cccff1f6bef"
+  },
+  "external": {
+    "Bird-weights.npy": {
+      "sha256": "10667e5f980830c14faaa5f63ea2bd4921a28bb95ff5f5afe9e8dcbf0e941fda",
+      "bytes": 1400128
+    },
+    "Bird-draws.npy": {
+      "sha256": "10bbd2cadfc1d629ca8a5962eb9b0e68ec6413b9fbf37326166cc5f8e7bde399",
+      "bytes": 2400368
+    },
+    "Car-weights.npy": {
+      "sha256": "6917a24664053b0ab0e7b98b940ec5fb817a6a892d9dbb362dd960327c4baf66",
+      "bytes": 1400128
+    },
+    "Car-draws.npy": {
+      "sha256": "aa5c65b2e3d1f67b734a14bd264bfdc176515faf042c59208bf70503c25d1f39",
+      "bytes": 2400368
+    },
+    "Cube-weights.npy": {
+      "sha256": "a65cbe9467661ee8a0a2b0fb7afd49b40bbd62a71944261dc7a70d9839a5b1b6",
+      "bytes": 1400128
+    },
+    "Cube-draws.npy": {
+      "sha256": "747ce297d6e72840bb432fc03c94c08371e5f3bcae7ba471caeb0bfcec89b8fa",
+      "bytes": 2400368
+    },
+    "Dice-weights.npy": {
+      "sha256": "f106ac6d9d259ac2afc37358feab90d250f40b6098bd8b43c3411b10befd0864",
+      "bytes": 1400128
+    },
+    "Dice-draws.npy": {
+      "sha256": "421e48e810e0bd7af09f8d14a5f2a8db331e2c46da51e75645d36d613f0415bb",
+      "bytes": 2400368
+    },
+    "Doll-weights.npy": {
+      "sha256": "76b8a0d36d0b1becb7ba893ade76833949c4b4636bad32c28240b4b8e1cdf4c2",
+      "bytes": 1400128
+    },
+    "Doll-draws.npy": {
+      "sha256": "bfd47d705191c4bb959de3c3de054ecd7d168fe8a9bee6eaf2dcb3445521e39f",
+      "bytes": 2400368
+    },
+    "Holder-weights.npy": {
+      "sha256": "36d37c20ce65ec5bec04c1ccc02610243576bb47fbd41001fc5dcb5c41923b98",
+      "bytes": 1380128
+    },
+    "Holder-draws.npy": {
+      "sha256": "45d4862d8517250b07a54a125195e33bedf034a8ad43391865fa808a8b67aea3",
+      "bytes": 2400368
+    },
+    "Motor-weights.npy": {
+      "sha256": "06544ae88a4a1f8da2f32966feeb82a2ea80c36a31bd2b622bd69710a1dffc71",
+      "bytes": 1400128
+    },
+    "Motor-draws.npy": {
+      "sha256": "b4d678a55a216b1aebf7b99825ecbb6e7bc0fb085855604c03d32b882d88ac37",
+      "bytes": 2400368
+    },
+    "Ring-weights.npy": {
+      "sha256": "cdb4600bc21a0024271c05eb7ae31f0b38e58a9a5a3e5eafc8d8db9643a2cd44",
+      "bytes": 1400128
+    },
+    "Ring-draws.npy": {
+      "sha256": "8a4e0214df3ef387518a4fe23a47e9ffeac0e42dc3ffdaa0e33d02d8917ef559",
+      "bytes": 2400368
+    },
+    "Teapot-weights.npy": {
+      "sha256": "95bbb83283d541e2b662cfead43033cdef9920a63b87e4f537e107dd42b78617",
+      "bytes": 1400128
+    },
+    "Teapot-draws.npy": {
+      "sha256": "cc71c6b6181e853b8fba97fa4e933f23cb199734c06620d4efe623db3cbd28ec",
+      "bytes": 2400368
+    },
+    "Tube-weights.npy": {
+      "sha256": "8e5759b2b86ac60a6528af5f0730dab36af7d87854914ec3644a0851ca4307e3",
+      "bytes": 1400128
+    },
+    "Tube-draws.npy": {
+      "sha256": "cb9f423d5612768419212e9bb868591c16988a42ec2d44cee8decad2b1c22fbe",
+      "bytes": 2400368
+    }
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "resources": {
+    "seconds": 260.749787912,
+    "checks": 16162,
+    "peak": 2230669312,
+    "allocated": 1651470336,
+    "free": 342863118336,
+    "external_bytes": 82814320
+  }
+}
