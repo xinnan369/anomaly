@@ -1,0 +1,67 @@
+{
+  "head": "b095f343be483b32c44706f1ee14fd73ac360a85",
+  "config": "ea645c5e624154e79818faa26ab25d0ca3ebefca7a8d28a9cb4aa5cf9ae1f961",
+  "stage": "fit",
+  "attempt": "fit1",
+  "status": "PASS",
+  "outputs": {
+    "assets.json": "6db694292298f23ee15bead1b4cbe08e1378c2d77a06a25f292416ea6b5ffec7",
+    "fit-ranks.csv": "58261110c279568ea34b4a18686813245f5b31a4f39c59789084a9dff49c48f5",
+    "fit-inputs.csv": "50178cf9b33021932f1794e59b86df14291d0356f595112b00e0a7edb68f165c",
+    "fit-scores.csv": "bba8cdb0732401e12c061a395b057f7d07c029b57dabdc28a483cfde9a31b576"
+  },
+  "external": {
+    "Bird.npy": {
+      "sha256": "85f462e590474ab2c1195875461caf278f0454cb32cc9e1ae4911f6e0d6ede58",
+      "bytes": 4423808
+    },
+    "Car.npy": {
+      "sha256": "bccd6ed8a9dc31d1e80872db1ad9244c3c92cd36fb3dbe47e7466a6eea6a53d4",
+      "bytes": 4423808
+    },
+    "Cube.npy": {
+      "sha256": "4f0a2cd8f348dec3ceb7422fd823a984f6dc3ecb5d98f08b4eff5d752025887e",
+      "bytes": 4423808
+    },
+    "Dice.npy": {
+      "sha256": "cca55bb85c740e571989298ef21fd51dcaab633a53d2d1dd43be6b96cc55a566",
+      "bytes": 4423808
+    },
+    "Doll.npy": {
+      "sha256": "08023f5672fa85481092d2d11cd3138c31fac235e199566588790895a22e7b2c",
+      "bytes": 4423808
+    },
+    "Holder.npy": {
+      "sha256": "664e3a959e94eb5b07d51d5be7ed4692c77d1b1bd61a8bab59f989ec9b5fb485",
+      "bytes": 4423808
+    },
+    "Motor.npy": {
+      "sha256": "e01cf8b264307d76f6c918521afb2ce31a4724f4a80bb3e30c7b12af2a7f2a47",
+      "bytes": 4423808
+    },
+    "Ring.npy": {
+      "sha256": "df7a35bb107f56e1499d0c5dd418e92c0da33a23a75c49e59b2f0d02f3e0db59",
+      "bytes": 4423808
+    },
+    "Teapot.npy": {
+      "sha256": "fb84421c750044e7ee5a273731e9ebbbc06a83e6728f89ce7d2e5038d7529cdf",
+      "bytes": 4423808
+    },
+    "Tube.npy": {
+      "sha256": "183ef35f9829ff8f58abcedf68b719890e80e4ea0386068a0c6f9aff8a08c627",
+      "bytes": 4423808
+    }
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "resources": {
+    "seconds": 18.81132846,
+    "checks": 282,
+    "peak": 897003520,
+    "allocated": 25923584,
+    "free": 342908469248,
+    "external_bytes": 44238080
+  }
+}
