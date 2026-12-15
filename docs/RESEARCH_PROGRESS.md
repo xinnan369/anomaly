@@ -26,6 +26,7 @@
 | TASK-010B | MIXED。十类均值块和最大值块粗化分别使宏 Pixel AP 下降 1.3118 和 3.1371 个百分点。前者未达到预设的 1.4232 点门槛，二者均有背景混杂。研究验收 ACCEPTED_WITH_CLARIFICATIONS / MIXED。 | [报告](../reports/TASK-010B-READOUT-DIAGNOSIS-REPORT.md) |
 | TASK-010C | STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风险差 95% 上界 +6.67 个百分点，超过 +5 的限额。研究验收 ACCEPTED_WITH_CLARIFICATIONS。 | [报告](../reports/TASK-010C-LAYER-MATCHING-REPORT.md) |
 | TASK-011A | RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间复现，校准删件敏感范围均跨零。保留原停止决定，研究验收 ACCEPTED_WITH_CLARIFICATIONS。 | [报告](../reports/TASK-011A-RISK-IDENTIFIABILITY-REPORT.md) |
-| TASK-011B | DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类宏物件召回 81.20%，宏区域覆盖 89.36%。待独立验收。 | [报告](../reports/TASK-011B-DECOUPLED-ENDPOINTS-REPORT.md) |
+| TASK-011B | DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类宏物件召回 81.20%，宏区域覆盖 89.36%。[ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/44#pullrequestreview-6350357194)。 | [报告](../reports/TASK-011B-DECOUPLED-ENDPOINTS-REPORT.md) |
+| TASK-012A | STOP_CTLE。全样本 Pixel AP 从 6.08013% 到 6.08746%，四项主比较均未达标，三项护栏通过。 待独立验收。 | [报告](../reports/TASK-012A-CONDITIONAL-TAIL-REPORT.md) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。
