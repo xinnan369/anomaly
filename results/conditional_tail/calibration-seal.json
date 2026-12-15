@@ -1,0 +1,28 @@
+{
+  "head": "d4f7d0a8b4fe78d399fc6446c38cc43ff6e4de31",
+  "config": "ea645c5e624154e79818faa26ab25d0ca3ebefca7a8d28a9cb4aa5cf9ae1f961",
+  "stage": "calibration",
+  "attempt": "calibration1",
+  "status": "PASS",
+  "outputs": {
+    "thresholds.json": "d32209941c24e462906ac900b24a75548d8fda5527e1fa34bfdcc5b01eff5e4c",
+    "calibration-scores.csv": "d2a8d5ff19a3a957a3756ecf4f65174ddfa1d26b653abd5cbac1ab4319bd3b40",
+    "calibration-objects.csv": "eb16e18b2debddcfe4f09d035670c2b367ac85d451e47efb8fc36c07f713adfd",
+    "calibration-inputs.csv": "5e2f78dc6dcf32b38b6b2277693208dce207dd1f2acd483960630caf897a6f5a",
+    "calibration-risk.csv": "dd85e993cc01bdb247754ee0253dc00f802eb0c534d8a14391b8884fb52a11a7",
+    "calibration-ranks.csv": "50bd3a8d1529687cbf8ef3479df42319c7f9e9e83c56055bc0186b2bc2b1b461"
+  },
+  "external": {},
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "resources": {
+    "seconds": 6.726292251000004,
+    "checks": 382,
+    "peak": 898777088,
+    "allocated": 24049152,
+    "free": 342908207104,
+    "external_bytes": 44238080
+  }
+}
