@@ -65,5 +65,7 @@
 | 2026-12-13 | TASK-010C | STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈，物件风险差 95% 上界 +6.67 个百分点，超过 +5 的限额。待独立验收。[报告](../reports/TASK-010C-LAYER-MATCHING-REPORT.md) | 等待独立验收。 |
 | 2026-12-14 | TASK-010C [研究验收](https://github.com/xinnan369/anomaly/pull/40#pullrequestreview-6320496915) | ACCEPTED_WITH_CLARIFICATIONS / STOP_NORMAL_RISK，E3 NOT_RUN。 | GitHub COMMENT，未合并。 |
 | 2026-12-14 | TASK-011A | RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间复现，校准删件敏感范围均跨零。保留原停止决定，待独立验收。[报告](../reports/TASK-011A-RISK-IDENTIFIABILITY-REPORT.md) | 等待独立验收。 |
+| 2026-12-15 | TASK-011A [研究验收](https://github.com/xinnan369/anomaly/pull/42#pullrequestreview-6348427290) | ACCEPTED_WITH_CLARIFICATIONS / RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。 | GitHub COMMENT，保留草稿。 |
+| 2026-12-15 | TASK-011B | DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类宏物件召回 81.20%，宏区域覆盖 89.36%。待独立验收。[报告](../reports/TASK-011B-DECOUPLED-ENDPOINTS-REPORT.md) | 等待独立验收。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
