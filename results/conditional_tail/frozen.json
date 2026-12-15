@@ -1,0 +1,69 @@
+{
+  "parent": "0a64390affe7108ec23d258ad92b50258a97e5d5",
+  "branch": "codex/task-012a-conditional-tail-localization",
+  "issue": 45,
+  "bindings": {
+    "results/mechanism_audit/frozen-splits.json": "ea29aaca9aeb06a6e48200b78616aa26094ce04b",
+    "results/st_nrc_mechanism/external-hashes.json": "ab914732bcaebc7010bd5a15dfc31857e676ac98",
+    "results/raw_t2_baseline": "fc6cf3d17011517fc722e5bc4f7452571c8efa53",
+    "results/st_nrc_real_defect/external-hashes.json": "82dd8156a220d1548fe63c4677e1b55fa10d7bec",
+    "results/st_nrc_real_defect/assets.json": "15c5571033cd6418e4ce187fca5cfcc6e1425918",
+    "results/decoupled_endpoints": "76a5f61a15d54849b3dce0b1d1a0985ab956bb03",
+    "results/readout_diagnosis/metrics.csv": "a7c5f4b5f40eed6440ebbb44710e2cab81eb8197",
+    "results/real_defect_evaluation/historical.csv": "490dc74c5788f27bef7fc3bb3cd815afca03abcb",
+    "tools/attribution/decoupled.py": "d60898eab285329469247a09f7cb3bbc94cfe387",
+    "tools/attribution/readout.py": "22b4822e28ebba62fe1a1bf3d8b51ae0a30f1a24",
+    "tools/attribution/ap_diagnosis.py": "68cf53db2b367c0d2e980f12fd090213a7207935",
+    "tools/attribution/p2_metrics.py": "c396b50fb8a218f9e32d1ac6b3d5757d572f9008",
+    "tools/attribution/st_nrc_test_metrics.py": "8cd91dacc9484e659c3cda02436af906db3c014e",
+    "tools/attribution/p2_run.py": "41cfadfd772e9c22d12fefb70fcb72682ac9ea5a",
+    "tools/attribution/p2_reference.py": "d9204ccdac9e33911a8eeaf7c3aeb0b326e61368",
+    "tools/comprehensive/offline.py": "e20823935ac343aa5e3355f6353cd32128a7493c",
+    "tools/attribution/ctle.py": "8b5158dce0fb7f4e001830ab206d50ff922cbd9e",
+    "tests/attribution/test_ctle.py": "32dbfffc4b19fb662afa6cd423a5edd8ef9b04db",
+    "instructions/TASK-012A.md": "a3fd0e473b0538065c2e89b182a9350a8f9db8f8"
+  },
+  "methods": [
+    "raw",
+    "dense10",
+    "sparse1",
+    "shifted",
+    "CTLE"
+  ],
+  "primary": "C4",
+  "k": [
+    1,
+    2,
+    5,
+    10
+  ],
+  "radius": 1,
+  "split": [
+    9,
+    9
+  ],
+  "raw_floor": 0.5,
+  "threshold": "strict > max calibration higher P99",
+  "normal_bootstrap": 420120,
+  "test_bootstrap": 420121,
+  "draws": 10000,
+  "dev_upper": 0.01,
+  "ap_min": [
+    0.005,
+    0.002,
+    0.002,
+    0.002
+  ],
+  "min_positive": 7,
+  "ap_lower_quantile": 0.00625,
+  "pro_lower": -0.01,
+  "normal_pixel_upper": 0.01,
+  "resource_limits": {
+    "normal_hours": 2,
+    "test_hours": 6,
+    "cpu_gpu_each_GiB": 8,
+    "external_GiB": 10,
+    "free_GiB": 10
+  },
+  "decision": "All four superiority tests and three guardrails required, otherwise STOP_CTLE. No fallback."
+}
