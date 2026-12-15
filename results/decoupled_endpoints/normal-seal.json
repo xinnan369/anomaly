@@ -1,0 +1,24 @@
+{
+  "decision": "NORMAL_PASS",
+  "phase": "normal",
+  "attempt": "n1",
+  "head": "85162815a25b2a2d646cf5db0b6562a25fae166c",
+  "code": "3c79b53b4a8bbe7fa1f2c04466a1a453212b3cd03e1ecee9bbf848660b901b6a",
+  "config": "d0106af3c12e259a9ca1e293c16fb87438131a3a8a21730a8a1fbe2ad5b12064",
+  "external": {},
+  "outputs": {
+    "normal.csv": "610aab39168fe257e3aa57a89766ec7c89cb10557fd42fda86b6e8f8097ebe68"
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "device": "NVIDIA GeForce RTX 3090",
+  "resources": {
+    "seconds": 0.6800231140000008,
+    "calls": 42,
+    "peak": 579960832,
+    "allocated": 0,
+    "minimum_free": 342993141760,
+    "external_bytes": 0
+  }
+}
