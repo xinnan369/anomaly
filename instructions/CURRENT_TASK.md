@@ -46,4 +46,6 @@ TASK-010C。 STOP_NORMAL_RISK，E3 NOT_RUN。Mavg 在 Holder 新增两件超阈�
 
 TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间复现，校准删件敏感范围均跨零。保留原停止决定，研究验收 ACCEPTED_WITH_CLARIFICATIONS。[协议](TASK-011A.md) · [报告](../reports/TASK-011A-RISK-IDENTIFIABILITY-REPORT.md) 不重跑历史候选，不修改阈值，不启动后续阶段。保留 BLOCKED_ALIGNMENT 和 BLOCKED_INDEPENDENT_CONFIRMATION。
 
-**当前任务为 TASK-011B。** DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类宏物件召回 81.20%，宏区域覆盖 89.36%。待独立验收。[协议](TASK-011B.md) · [报告](../reports/TASK-011B-DECOUPLED-ENDPOINTS-REPORT.md) 保留原 STOP 和独立确认阻塞。不修改门控、不启动后续任务。
+**TASK-011B。** DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类宏物件召回 81.20%，宏区域覆盖 89.36%。[ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/44#pullrequestreview-6350357194)。[协议](TASK-011B.md) · [报告](../reports/TASK-011B-DECOUPLED-ENDPOINTS-REPORT.md) 保留原 STOP 和独立确认阻塞。不修改门控、不启动后续任务。
+
+**当前任务为 TASK-012A。** STOP_CTLE。全样本 Pixel AP 从 6.08013% 到 6.08746%，四项主比较均未达标，三项护栏通过。 [协议](TASK-012A.md) · [报告](../reports/TASK-012A-CONDITIONAL-TAIL-REPORT.md) 等待独立验收，不合并、不启动后续。
