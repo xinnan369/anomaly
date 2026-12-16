@@ -193,3 +193,7 @@ DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类
 ## 2026-12-15 TASK-012A · 条件尾秩
 
 全样本定位独立于物件判定。先按正常开发格风险放行，再按四项配对 AP、三项护栏联合判断。STOP_CTLE。全样本 Pixel AP 从 6.08013% 到 6.08746%，四项主比较均未达标，三项护栏通过。 不后验改选对照，已见集不得作为独立确认。[报告](../reports/TASK-012A-CONDITIONAL-TAIL-REPORT.md)
+
+## 2026-12-16 TASK-012B · 空间信息对照
+
+全样本定位独立于物件判定。先按正常开发格风险放行，再按两项配对 AP、三项护栏联合判断。STOP_INPUT_INFORMATION_CLAIM/REVISE。已见十类 Pixel AP 为 R0 6.08013%、R1 13.27137%、R2 13.57390%。R2 对 R1 的校正区间跨零，无法确认额外输入细节的贡献。 保留等网格对照，不把全部提升归因于高频信息，已见集不得作为独立确认。[报告](../reports/TASK-012B-RESOLUTION-INFORMATION-REPORT.md)

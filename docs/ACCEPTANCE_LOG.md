@@ -69,5 +69,7 @@
 | 2026-12-15 | TASK-011B | DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类宏物件召回 81.20%，宏区域覆盖 89.36%。待独立验收。[报告](../reports/TASK-011B-DECOUPLED-ENDPOINTS-REPORT.md) | 等待独立验收。 |
 | 2026-12-15 | TASK-011B | [PR #44 复核](https://github.com/xinnan369/anomaly/pull/44#pullrequestreview-6350357194)，保留门控覆盖限制 | ACCEPTED_WITH_CLARIFICATIONS |
 | 2026-12-15 | TASK-012A | STOP_CTLE。全样本 Pixel AP 从 6.08013% 到 6.08746%，四项主比较均未达标，三项护栏通过。 [报告](../reports/TASK-012A-CONDITIONAL-TAIL-REPORT.md) | 等待独立验收 |
+| 2026-12-16 | TASK-012A | [PR #46 复核](https://github.com/xinnan369/anomaly/pull/46#pullrequestreview-6363281782)，保留 STOP_CTLE | ACCEPTED_WITH_CLARIFICATIONS |
+| 2026-12-16 | TASK-012B | STOP_INPUT_INFORMATION_CLAIM/REVISE。已见十类 Pixel AP 为 R0 6.08013%、R1 13.27137%、R2 13.57390%。R2 对 R1 的校正区间跨零，无法确认额外输入细节的贡献。 [报告](../reports/TASK-012B-RESOLUTION-INFORMATION-REPORT.md) | 等待独立验收 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
