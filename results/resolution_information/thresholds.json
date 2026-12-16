@@ -1,0 +1,232 @@
+{
+  "Car": {
+    "R0": {
+      "patch": 0.15629026293754578,
+      "sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.14796583354473114,
+      "sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.15235215425491333,
+      "sources": [
+        "68c9c817af05498cd4dd9d95cefa29e8ba69e411261e3d547067fad8e0bd39a6"
+      ],
+      "equal": 1
+    }
+  },
+  "Cube": {
+    "R0": {
+      "patch": 0.35212093591690063,
+      "sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.35520222783088684,
+      "sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.3591448962688446,
+      "sources": [
+        "31e7438968d334c5c4f657aa7c6c62de8363b03ca601e1bc9e9b27cafe773cca"
+      ],
+      "equal": 1
+    }
+  },
+  "Doll": {
+    "R0": {
+      "patch": 0.3901388645172119,
+      "sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.3805897533893585,
+      "sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.3710536062717438,
+      "sources": [
+        "d1edcdff84dd75658bdd452a7adec4c6e9a0a46403c330a071c8df363007407f"
+      ],
+      "equal": 1
+    }
+  },
+  "Ring": {
+    "R0": {
+      "patch": 0.1876143366098404,
+      "sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.18646061420440674,
+      "sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.18328694999217987,
+      "sources": [
+        "39cc2573a94b95ae07e90d854c75c9437f12c57951f1815078aa488670b75549"
+      ],
+      "equal": 1
+    }
+  },
+  "Bird": {
+    "R0": {
+      "patch": 0.315187931060791,
+      "sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.3181529939174652,
+      "sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.31357964873313904,
+      "sources": [
+        "ad71e042b06a0cc511f040a2d813e29790ad85c4a46806062fb6dc8e49c676dd"
+      ],
+      "equal": 1
+    }
+  },
+  "Motor": {
+    "R0": {
+      "patch": 0.5737630724906921,
+      "sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.5270410776138306,
+      "sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.5331363677978516,
+      "sources": [
+        "1ef6e013a173a3c6e4a2abff9c28c694e9e8706dade6f69caef936817c979b02"
+      ],
+      "equal": 1
+    }
+  },
+  "Teapot": {
+    "R0": {
+      "patch": 0.11183569580316544,
+      "sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.11788193136453629,
+      "sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.11973966658115387,
+      "sources": [
+        "c04e9f1ce6cc0920d9b60de607c86444bb90f23e393034467c23e34b031451d3"
+      ],
+      "equal": 1
+    }
+  },
+  "Tube": {
+    "R0": {
+      "patch": 0.17252901196479797,
+      "sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.11595308780670166,
+      "sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.1405649334192276,
+      "sources": [
+        "fce9aa9cc13ce2419e223288bfb4bc4d96515e632682db0002141fbd89ea480c"
+      ],
+      "equal": 1
+    }
+  },
+  "Dice": {
+    "R0": {
+      "patch": 0.19586153328418732,
+      "sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.2051859349012375,
+      "sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.20032401382923126,
+      "sources": [
+        "b1ab003e7fb46aeca1360a94acb88f6e5126ad18c5df43f1d923fbc7bbaee8aa"
+      ],
+      "equal": 1
+    }
+  },
+  "Holder": {
+    "R0": {
+      "patch": 0.17476394772529602,
+      "sources": [
+        "a354fa561becc7c7ba8b995ff4f7e9cd5933584be8564da48271a9225daca1da"
+      ],
+      "equal": 1
+    },
+    "R1": {
+      "patch": 0.14225324988365173,
+      "sources": [
+        "ba363877cce46f34ca63208ed4742158fc4a0373bc97b77cb3db44df92818d7b"
+      ],
+      "equal": 1
+    },
+    "R2": {
+      "patch": 0.1317460983991623,
+      "sources": [
+        "ba363877cce46f34ca63208ed4742158fc4a0373bc97b77cb3db44df92818d7b"
+      ],
+      "equal": 1
+    }
+  }
+}
