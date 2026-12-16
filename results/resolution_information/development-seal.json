@@ -1,0 +1,107 @@
+{
+  "head": "473ea375ec03cd886bfa0ff66fe6b10c33678b7b",
+  "config": "e10726aa6dda005d80037f3d9f10bd5ff0b8159a69f8d74505a5b59731b582ff",
+  "stage": "development",
+  "attempt": "development1",
+  "status": "PASS",
+  "outputs": {
+    "development-objects.csv": "baf2f56aa155dd7e1bd163dc4cedc31b199902d6fbe060b53f62c5dd2108fe35",
+    "development-risk.csv": "68cc29b7c8d9ab4d1444fe9a3e9d625ca0d5a2725f4e7c4b298f7b55ebe0ced5",
+    "development-views.csv": "bf0b234140cf3f220756949955b46d968fc6f03cb929749a81cbace09a3df566",
+    "development-inputs.csv": "f2c60e918e57c9caa429b8c6d532ea5e14c67e05073e74426104c988f0b52a6e"
+  },
+  "external": {
+    "Bird-scores.npy": {
+      "sha256": "db00ebc00df5a01c1196b80cc581fa11095879005c0351cb36d8b23ae40e1287",
+      "bytes": 1179776
+    },
+    "Car-scores.npy": {
+      "sha256": "657d7dc42f8ec0b509256153bfc53be59acffddd04304641c628a1fcd83f60c1",
+      "bytes": 1179776
+    },
+    "Cube-scores.npy": {
+      "sha256": "69a7c5bfa2eec327a55de5ec73e2086e69fbf367a325ae2ab640e4bf824ffb71",
+      "bytes": 1179776
+    },
+    "Dice-scores.npy": {
+      "sha256": "f4cd2081d18a84f6e54c9b328cfecdf80dcf1bd0a5e1827796029c1df5a5b190",
+      "bytes": 983168
+    },
+    "Doll-scores.npy": {
+      "sha256": "20a24fea64196603a6901815f3ec6b82e25b7f124292b2a0d160979c6ccdebdb",
+      "bytes": 1179776
+    },
+    "Holder-scores.npy": {
+      "sha256": "9c0cacc16dc8a6c1f2b4af7af551977a4a481c06cc139194f93a67094071a588",
+      "bytes": 1179776
+    },
+    "Motor-scores.npy": {
+      "sha256": "3c08aeb590040b796d749cdd7d5de449c75e12b959d5368646e2c79ce4102e23",
+      "bytes": 1179776
+    },
+    "Ring-scores.npy": {
+      "sha256": "7787bec74db8cd782b0f9380256f01972589b71dd8d2c597ad35f4d2b27e8e58",
+      "bytes": 1179776
+    },
+    "Teapot-scores.npy": {
+      "sha256": "32e18713c17102417b679769f80e63ff63424ed64c304a8f60d53e7a52588d54",
+      "bytes": 1179776
+    },
+    "Tube-scores.npy": {
+      "sha256": "7ea3ef85bbdf8431eba1671cc563a37d5b169ee0d35927bb6d9b5711f4cf611e",
+      "bytes": 1179776
+    },
+    "Bird-weights.npy": {
+      "sha256": "afff84f7676f6ff4dec5581630b9779c5c607b4b20e181a3de5d03605e5ccf03",
+      "bytes": 60128
+    },
+    "Car-weights.npy": {
+      "sha256": "08ecd382c7e536696fff44ef69e5d771d0516126cd6bec5e6a31e129672ec5a4",
+      "bytes": 60128
+    },
+    "Cube-weights.npy": {
+      "sha256": "a29ce36595dc1036f65c35842c257e4577a5224d9b58c0e0d93fdb1f28291533",
+      "bytes": 60128
+    },
+    "Dice-weights.npy": {
+      "sha256": "251d5f93e740aded785cd7e89d0f1913e46a57ee87225be4f6f17e2bd3b653eb",
+      "bytes": 50128
+    },
+    "Doll-weights.npy": {
+      "sha256": "cc571852e93762621452cfdb2ab1bdd74b08f7c8a180365afb85dd8720ec543c",
+      "bytes": 60128
+    },
+    "Holder-weights.npy": {
+      "sha256": "ba4a59c49d992d506b633e37ad6343d48051f3ac04b5e0321717d6ab62e80131",
+      "bytes": 60128
+    },
+    "Motor-weights.npy": {
+      "sha256": "209995b90f5f327a162bfc0de1025ccffbf9da1e512ace399abca42a350049b0",
+      "bytes": 60128
+    },
+    "Ring-weights.npy": {
+      "sha256": "992c8f682cb5482eea7a90da58a6aede79824508f30b85d99f49a72eb6ed354c",
+      "bytes": 60128
+    },
+    "Teapot-weights.npy": {
+      "sha256": "09503c38b5e058f495af67d1381d52c99b8afab33cf0359ed92ed44f45dd378e",
+      "bytes": 60128
+    },
+    "Tube-weights.npy": {
+      "sha256": "3a6247e14f2d82f128ceb423b618a5fcd254a084e51c6da6d2d584e1c845f3c6",
+      "bytes": 60128
+    }
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "resources": {
+    "seconds": 5168.920909783003,
+    "checks": 3362,
+    "peak": 2004418560,
+    "allocated": 2974168064,
+    "free": 274764660736,
+    "external_bytes": 68022136838
+  }
+}
