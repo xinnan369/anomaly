@@ -1,0 +1,10 @@
+{
+  "per_view_pair": 0.9022090721999974,
+  "projected_seconds": {
+    "fit": 9739.748774930986,
+    "calibration": 2774.385797975997,
+    "development": 2758.146034676397,
+    "test": 14951.594546420367
+  },
+  "external_estimate": 69217681408
+}
