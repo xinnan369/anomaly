@@ -1,0 +1,68 @@
+{
+  "head": "750e823ffb05743a0ef2263a9aea876392281fef",
+  "config": "e10726aa6dda005d80037f3d9f10bd5ff0b8159a69f8d74505a5b59731b582ff",
+  "stage": "calibration",
+  "attempt": "calibration1",
+  "status": "PASS",
+  "outputs": {
+    "thresholds.json": "df243f91113a4787991920be0d019cd769b693ab49a60e16600068040df0afa4",
+    "calibration-objects.csv": "f4475fb12153c846ddd2ac496ff58219333991f8cd8bb85e578748435cdf0779",
+    "calibration-risk.csv": "58147ccf42e2cb30f69ceb67e0bd1997f699196f834ba45e284699b9015f7733",
+    "calibration-views.csv": "d9adfa121892ad75dd44e6dd2efa1b0fad1b8827569c3c6c987cb81d88bc3b91",
+    "calibration-inputs.csv": "160314f31da0ff231e15d1410d9e8d528b7853b17fd7876a7defaa0891df989d"
+  },
+  "external": {
+    "Bird-scores.npy": {
+      "sha256": "fad21c7338a90eb577ba9834383a5474ba85c2bcd6bf8cc519ebb6465f5d2f54",
+      "bytes": 1179776
+    },
+    "Car-scores.npy": {
+      "sha256": "2b5becd3ad487210dd023fbb663c421fd39518a323567d5658caf73d3194ec83",
+      "bytes": 1179776
+    },
+    "Cube-scores.npy": {
+      "sha256": "727e14fec0ef64c1d37719abe22c00e385aab17282e463668261ed0a462b0262",
+      "bytes": 1179776
+    },
+    "Dice-scores.npy": {
+      "sha256": "8b9940530a2cb0c48a5e0521494f263ae62337cc34ba1e9e35c32618d10b9e9a",
+      "bytes": 1179776
+    },
+    "Doll-scores.npy": {
+      "sha256": "c200bae54c0213d547b46db4985e432abf379a10d8d2332b0bf1ff5611af2177",
+      "bytes": 1179776
+    },
+    "Holder-scores.npy": {
+      "sha256": "1a95f7f9960511ec9de16ff7928184d33db750945fc08d47bef3621b77c66d82",
+      "bytes": 1179776
+    },
+    "Motor-scores.npy": {
+      "sha256": "7216399744ca1697d2acd38692435f3decd1917b4bb4e455d35507b39c4499e1",
+      "bytes": 1179776
+    },
+    "Ring-scores.npy": {
+      "sha256": "a017227ea760775731019bec97abdba5926b3f2691113f3a127c80d30e727adf",
+      "bytes": 1179776
+    },
+    "Teapot-scores.npy": {
+      "sha256": "562becf458fb8ce43fda3be5e6eecec6bfc94863fcba11cd9649cc1d2c0874b6",
+      "bytes": 1179776
+    },
+    "Tube-scores.npy": {
+      "sha256": "99881ff64b2c03837dbe9774cdd2c2c8633c37d5d1919731846eabf479c14010",
+      "bytes": 1179776
+    }
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "resources": {
+    "seconds": 5182.048974519001,
+    "checks": 1782,
+    "peak": 1927487488,
+    "allocated": 2974168064,
+    "free": 274780389376,
+    "external_bytes": 68009941068
+  }
+}

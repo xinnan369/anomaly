@@ -1,0 +1,153 @@
+{
+  "head": "2c8d46b68e1c973c09b99322d6beaf7fdf30a926",
+  "config": "e10726aa6dda005d80037f3d9f10bd5ff0b8159a69f8d74505a5b59731b582ff",
+  "stage": "test",
+  "attempt": "test1",
+  "status": "STOP_INPUT_INFORMATION_CLAIM/REVISE",
+  "outputs": {
+    "test-inputs.csv": "2815c46c07bd79b851a9d5957c58e8deccaad55fe7852560abf6412efedd16bb",
+    "test-objects.csv": "c3c0c616eacb3785cc54fe9194b997a990b94634c1584d8073d834c72667bf5d",
+    "test-diagnostics.csv": "4a516c74b6c223698f8b26e40fb08ebb75ed2e7b500c4a5e6f8b7cc82e64638d",
+    "test-regions.csv": "08e8891a772a6e7e8679c0faef349be22c46aa5fc8aaacb38d2402b53c903ac3",
+    "test-operating.csv": "f360138f05a88d83d1600596f1f735fded2d1fe12b1c302ef4223920eaa6f158",
+    "test-population.csv": "a2e0ab2e6f134d92d3800f759808fa8463285ed50048680c61633f9e12e67522",
+    "test-geometry.csv": "f416eb69108de396cb7ff9cd0b73ee184fbb51235d9f490d5fb214d64c28472e",
+    "test-effects.csv": "bdb3e06c56dae7289c52adf0979b0ffbbc373d97ed4c85877b5689c3cba31330",
+    "test-fp.csv": "fab64e73b1762510fdc6728c2ec0befa82e88d405c9996efe366275d6dfbe387",
+    "test-views.csv": "2601570116f164b44b04dc93bc17bea25a15f0332cb0dc3e41e581ad9ce0a8fa"
+  },
+  "external": {
+    "Bird-scores.npy": {
+      "sha256": "a33958288f130bf654054cfd0f03a6160b3b482e4713513c9987c081a4c8dae3",
+      "bytes": 13762688
+    },
+    "Bird-weights.npy": {
+      "sha256": "b91da6d846cddf9e4f6ca96497260b0e65e3bf5d74cf60684cfbc1e4cb36990a",
+      "bytes": 1400128
+    },
+    "Bird-draws.npy": {
+      "sha256": "659c574f60d0a296680b4b36dcd2f8b28772cf929a1674faa71bc7d402e9677f",
+      "bytes": 1440272
+    },
+    "Car-scores.npy": {
+      "sha256": "96e96a5b70614f9255f70b8de755228c09a18fd2268628e0828af994d254a581",
+      "bytes": 13762688
+    },
+    "Car-weights.npy": {
+      "sha256": "0079bd3eabaff6c45f6669e6a57f09dd7c991a4b43a12e1f537bcda72a26e0ad",
+      "bytes": 1400128
+    },
+    "Car-draws.npy": {
+      "sha256": "5b8389310d041e536311e6da11f1b01f814d5d72f210b82220de1d169b30a916",
+      "bytes": 1440272
+    },
+    "Cube-scores.npy": {
+      "sha256": "4fcf2ac90dd711600193938d7793664d24bdd7d93b4c4278cae88c53ea197f1c",
+      "bytes": 13762688
+    },
+    "Cube-weights.npy": {
+      "sha256": "fd209ff739852f0fb6a6a32e2ddfede4401d731d24927975ffb161359eb3a3f2",
+      "bytes": 1400128
+    },
+    "Cube-draws.npy": {
+      "sha256": "4746a94abc4b890739292809f6c7cf2d6fda94cb440495323853346002dfc2f4",
+      "bytes": 1440272
+    },
+    "Dice-scores.npy": {
+      "sha256": "29dbff2d5144eb453de96309f1d17b1306f5ce7f8830208f83bf67e982cb006c",
+      "bytes": 13762688
+    },
+    "Dice-weights.npy": {
+      "sha256": "3b31f6046d06911da10ccf93bc19a5db2128a3e86cbc0ad8d35f43af408b12d0",
+      "bytes": 1400128
+    },
+    "Dice-draws.npy": {
+      "sha256": "a441abc358c68f7d7be5ad0e3e5f413ddf1aa4ce092c6a13d921b490741e62fd",
+      "bytes": 1440272
+    },
+    "Doll-scores.npy": {
+      "sha256": "f81b42ccf923ec71606d5fe1cd21b6869c79d61026d9cd938486d46270e6617b",
+      "bytes": 13762688
+    },
+    "Doll-weights.npy": {
+      "sha256": "d8aafe66a94ce06624cefd325749695acb961ba9521edbb6a824ce01972a5533",
+      "bytes": 1400128
+    },
+    "Doll-draws.npy": {
+      "sha256": "061a9edfe1e50e1a8fefeb6b75d74d7b5ab1504e2d853c0b22282f1b9181ea6f",
+      "bytes": 1440272
+    },
+    "Holder-scores.npy": {
+      "sha256": "cd1500783fee6f7de0183b9a6de9b471f191e5bdb5c76c5327d096e8e4427521",
+      "bytes": 13566080
+    },
+    "Holder-weights.npy": {
+      "sha256": "1e9452f0dc4491655b59123fbf87e810161fb507b7527093dfdcd193cbb8d394",
+      "bytes": 1380128
+    },
+    "Holder-draws.npy": {
+      "sha256": "588fac90db877ca01c3ae9683624ce004d88fa6b892b97f4894dff265a9efdb1",
+      "bytes": 1440272
+    },
+    "Motor-scores.npy": {
+      "sha256": "035fef7f7325263513d3299a3af0de7a72d530f7ca420e81f3dcec5e1efcbba2",
+      "bytes": 13762688
+    },
+    "Motor-weights.npy": {
+      "sha256": "fc784bebb4f821352f7b5ed39d0cc101df6b7c9b6bccc3f67feabf59ace9aafd",
+      "bytes": 1400128
+    },
+    "Motor-draws.npy": {
+      "sha256": "cb4e83451b9fd3e7cb1d54663e2ba1856fcffe882342c132437a2cffdb4e3046",
+      "bytes": 1440272
+    },
+    "Ring-scores.npy": {
+      "sha256": "5d32c06b19df5dde7da1b70199f8331d82a370c9101550ea27a7116e51d624f1",
+      "bytes": 13762688
+    },
+    "Ring-weights.npy": {
+      "sha256": "80d1d990fc8e1bac70448f39a33477e17b3d8ffed157971fe780044768e78290",
+      "bytes": 1400128
+    },
+    "Ring-draws.npy": {
+      "sha256": "b8e1cb64f3041361225be43cfb14a2bf10577fc7dd1b75fdecc674d83e657939",
+      "bytes": 1440272
+    },
+    "Teapot-scores.npy": {
+      "sha256": "c956f390128ec27627876d4347e4220c429f3ae7f669dc0a65b35286500172a2",
+      "bytes": 13762688
+    },
+    "Teapot-weights.npy": {
+      "sha256": "4936bb20e1447cc16ef476f065383abae5daf199e1f65301e7b4f693dab7bd63",
+      "bytes": 1400128
+    },
+    "Teapot-draws.npy": {
+      "sha256": "6b10dcd9c6e9b41591d205eeba5ff96e1b58b7434ed98b3d71e8b829b712aae1",
+      "bytes": 1440272
+    },
+    "Tube-scores.npy": {
+      "sha256": "03bd681473b2d80a56434a983ea29df44e3f8a14b2808e0c98dd2334439db3bd",
+      "bytes": 13762688
+    },
+    "Tube-weights.npy": {
+      "sha256": "3f4c58f3c17134d4c48abd657e71c00a42cf652d1a3e589cba2f911dca009708",
+      "bytes": 1400128
+    },
+    "Tube-draws.npy": {
+      "sha256": "6220511c6050d38b5cada82e0c7ab70189d583499d67fb401e711aea42772dd9",
+      "bytes": 1440272
+    }
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "resources": {
+    "seconds": 12179.884222907,
+    "checks": 22762,
+    "peak": 2923646976,
+    "allocated": 7532422144,
+    "free": 274594267136,
+    "external_bytes": 68187954169
+  }
+}

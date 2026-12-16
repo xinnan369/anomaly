@@ -1,0 +1,122 @@
+{
+  "files": {
+    "Bird": {
+      "size": 1496553,
+      "sha256": "ae9fd906dc3d1b175d84a7f06236997c8c89eaa4a6d97d57ff4294ef069e3ccd",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 12000
+    },
+    "Car": {
+      "size": 1484640,
+      "sha256": "a4d5b507200a2e890a6af7554a8679c79da9cdd05e34cbfaa67b348241dab7b3",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 12000
+    },
+    "Cube": {
+      "size": 1496640,
+      "sha256": "64ebddf7ed12745800af909c8b5c8b1789d9266036c13d9755d3d782c3d575ae",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 12000
+    },
+    "Dice": {
+      "size": 1482240,
+      "sha256": "a31afe9bd51391b01e2ab3ce117a0a0a5a9263ea26905672975e1ea31c24fd95",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 11880
+    },
+    "Doll": {
+      "size": 1500000,
+      "sha256": "7225be0dcceebd7a2d54b091b12ed7c981a0e1c221fa81ab40f5cff5c53418f7",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 12000
+    },
+    "Holder": {
+      "size": 1504920,
+      "sha256": "373e9c468f72d1cb383c922a9985148d0985e5d2975f4d4e6583e64cdf095a1f",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 11880
+    },
+    "Motor": {
+      "size": 1502072,
+      "sha256": "e57401603ada96851c29915ee320cc4c57c22dfdbca33bbb2f078f19d33301cd",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 12000
+    },
+    "Ring": {
+      "size": 1489200,
+      "sha256": "2f31ffafe9e201d360433a9068acad1b5e77bc9883c30500c3bd7d23c6238de4",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 12000
+    },
+    "Teapot": {
+      "size": 1509600,
+      "sha256": "3d8805c42e56194d325ab254967e84419656c62f98613bf2776c798a9dcfd7bc",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 12000
+    },
+    "Tube": {
+      "size": 1496640,
+      "sha256": "3151b43e3e06e67846ec1d529c874786141157c12c05230970623c0a9cca05c1",
+      "dimensions": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "n": 12000
+    }
+  },
+  "seconds": 4437.895707699994,
+  "peak": 184528896,
+  "parent": "735ea3b51d0fe629eb72e417a75b388a34981389",
+  "source_sha256": "1ed1887b73e03834871b585edd72dff3ca4796beb152f923f8255b98e2036f93",
+  "first_failure": {
+    "error": "OSError('RSS')",
+    "seconds": 0.2484301999793388
+  }
+}

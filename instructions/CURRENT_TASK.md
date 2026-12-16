@@ -48,4 +48,6 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 
 **TASK-011B。** DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类宏物件召回 81.20%，宏区域覆盖 89.36%。[ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/44#pullrequestreview-6350357194)。[协议](TASK-011B.md) · [报告](../reports/TASK-011B-DECOUPLED-ENDPOINTS-REPORT.md) 保留原 STOP 和独立确认阻塞。不修改门控、不启动后续任务。
 
-**当前任务为 TASK-012A。** STOP_CTLE。全样本 Pixel AP 从 6.08013% 到 6.08746%，四项主比较均未达标，三项护栏通过。 [协议](TASK-012A.md) · [报告](../reports/TASK-012A-CONDITIONAL-TAIL-REPORT.md) 等待独立验收，不合并、不启动后续。
+**TASK-012A。** STOP_CTLE。全样本 Pixel AP 从 6.08013% 到 6.08746%，四项主比较均未达标，三项护栏通过。 [协议](TASK-012A.md) · [报告](../reports/TASK-012A-CONDITIONAL-TAIL-REPORT.md) [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/46#pullrequestreview-6363281782)。
+
+**当前任务为 TASK-012B。** STOP_INPUT_INFORMATION_CLAIM/REVISE。已见十类 Pixel AP 为 R0 6.08013%、R1 13.27137%、R2 13.57390%。R2 对 R1 的校正区间跨零，无法确认额外输入细节的贡献。 [协议](TASK-012B.md) · [报告](../reports/TASK-012B-RESOLUTION-INFORMATION-REPORT.md) 等待独立验收，不合并、不启动后续。
