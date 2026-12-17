@@ -130,3 +130,10 @@ class Sampling(unittest.TestCase):
             out = run.subset_run(None, x, banks, [0.01] * 4, group)
             self.assertEqual(out.shape, (1, 1, 224, 224))
             self.assertLess(abs(out).max(), 1e-5)
+
+    def test_stream_geometry(self):
+        from unittest.mock import patch
+
+        with patch.object(run, "images") as mock:
+            run.stream_images(None, "Bird", [], 0, 42)
+            mock.assert_called_once_with(None, "Bird", [], 0, 588)

@@ -1,0 +1,22 @@
+{
+  "parent": "fd6c57c4dd79a260c1192ac7d310c3acf7f4e6cc",
+  "bindings": {
+    "tools/attribution/miispr.py": "6f1f60ec8e5a04e862c83b2e3d1c55c65199e6fe",
+    "tests/attribution/test_miispr.py": "708db6c87ea8dcb50d83a4136bea739f762029d0"
+  },
+  "failure": {
+    "head": "fd6c57c4dd79a260c1192ac7d310c3acf7f4e6cc",
+    "stage": "fit",
+    "error": "RuntimeError(\"shape '[-1, 10, 42, 42, 768]' is invalid for input of size 1244160\")",
+    "resources": {
+      "start": 112.19383745299999,
+      "limit": 28800,
+      "calls": 8,
+      "low": 274589810688,
+      "size": 7223,
+      "peak": 3576647680,
+      "gpu": 3068539904,
+      "seconds": 215.53341130100003
+    }
+  }
+}

@@ -52,11 +52,21 @@ def gate(stage):
         "branch or dirty",
     )
     check(
-        git("rev-parse", f"HEAD~{1 + STAGES.index(stage)}") == cfg["initial_freeze"]
+        git("rev-parse", f"HEAD~{2 + STAGES.index(stage)}") == cfg["initial_freeze"]
         and git("rev-parse", cfg["initial_freeze"] + "^") == cfg["parent"],
         "commit chain",
     )
-    for p, h in cfg["bindings"].items():
+    patch = read(R / "fit-binding.json")
+    check(
+        git("rev-parse", f"HEAD~{STAGES.index(stage)}") == patch["parent"]
+        and git("rev-parse", "HEAD:" + str(R / "fit-binding.json"))
+        == git(
+            "rev-parse",
+            f"HEAD~{STAGES.index(stage) - 1}:" + str(R / "fit-binding.json"),
+        ),
+        "fit binding",
+    )
+    for p, h in (cfg["bindings"] | patch["bindings"]).items():
         check(git("rev-parse", "HEAD:" + p) == h, p)
     check(
         git("rev-parse", "HEAD:" + str(R / "frozen.json"))
@@ -68,7 +78,8 @@ def gate(stage):
         seal = read(p)
         check(
             git("rev-parse", "HEAD:" + str(p)) == git("hash-object", str(p))
-            and seal["head"] == git("rev-parse", f"HEAD~{STAGES.index(stage) - i}")
+            and seal["head"]
+            == git("rev-parse", f"HEAD~{STAGES.index(stage) - i + int(i == 0)}")
             and seal["status"] == "PASS"
             and seal["config"] == textsha(R / "frozen.json"),
             "stage " + prev,
@@ -87,7 +98,7 @@ class Guard:
             probe=28800, fit=28800, calibration=14400, development=14400, test=72000
         )[stage]
         if stage == "fit":
-            self.start -= read(R / "probe-seal.json")["resources"]["seconds"]
+            self.start -= 120 + read(R / "probe-seal.json")["resources"]["seconds"]
         if stage == "probe":
             self.start -= 120  # conservative allowance for failed timing probe
         self.calls = 0
@@ -207,10 +218,15 @@ def penalty(x):
     return old.gamma(x.flatten(2, 3))
 
 
+def stream_images(pool, c, items, j, side):
+    check(side in (38, 40, 42), "token width")
+    return images(pool, c, items, j, side * 14)
+
+
 def stream(net, pool, c, j, refs, queries, side, stage, recipe, g, logs):
     fit = stage == "fit"
     t = time.monotonic()
-    refimgs = images(pool, c, refs, j, side)
+    refimgs = stream_images(pool, c, refs, j, side)
     banks = []
     records = []
     for s in range(5):
@@ -265,7 +281,7 @@ def stream(net, pool, c, j, refs, queries, side, stage, recipe, g, logs):
     for a in range(0, len(queries), 18 if fit else 2):
         g.check()
         if not fit:
-            imgs = images(pool, c, queries[a : a + 2], j, side)
+            imgs = stream_images(pool, c, queries[a : a + 2], j, side)
         for s, bank in enumerate(banks):
             b = unit(bank.cuda())
             if fit:
