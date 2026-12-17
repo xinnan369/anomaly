@@ -52,25 +52,36 @@ def gate(stage):
         "branch or dirty",
     )
     check(
-        git("rev-parse", f"HEAD~{2 + STAGES.index(stage)}") == cfg["initial_freeze"]
+        git("rev-parse", f"HEAD~{3 + STAGES.index(stage)}") == cfg["initial_freeze"]
         and git("rev-parse", cfg["initial_freeze"] + "^") == cfg["parent"],
         "commit chain",
     )
     patch = read(R / "fit-binding.json")
     check(
-        git("rev-parse", f"HEAD~{STAGES.index(stage)}") == patch["parent"]
+        git("rev-parse", f"HEAD~{1 + STAGES.index(stage)}") == patch["parent"]
         and git("rev-parse", "HEAD:" + str(R / "fit-binding.json"))
         == git(
             "rev-parse",
-            f"HEAD~{STAGES.index(stage) - 1}:" + str(R / "fit-binding.json"),
+            f"HEAD~{STAGES.index(stage)}:" + str(R / "fit-binding.json"),
         ),
         "fit binding",
     )
-    for p, h in (cfg["bindings"] | patch["bindings"]).items():
+    repair = read(R / "recovery.json")
+    check(
+        git("rev-parse", f"HEAD~{STAGES.index(stage) - 2}") == repair["parent"]
+        and git("rev-parse", "HEAD:" + str(R / "recovery.json"))
+        == git(
+            "rev-parse", f"HEAD~{STAGES.index(stage) - 3}:" + str(R / "recovery.json")
+        ),
+        "recovery",
+    )
+    for p, h in (cfg["bindings"] | patch["bindings"] | repair["bindings"]).items():
         check(git("rev-parse", "HEAD:" + p) == h, p)
     check(
         git("rev-parse", "HEAD:" + str(R / "frozen.json"))
-        == git("rev-parse", f"HEAD~{STAGES.index(stage)}:" + str(R / "frozen.json")),
+        == git(
+            "rev-parse", f"HEAD~{1 + STAGES.index(stage)}:" + str(R / "frozen.json")
+        ),
         "changed config",
     )
     for i, prev in enumerate(STAGES[: STAGES.index(stage)]):
@@ -79,7 +90,10 @@ def gate(stage):
         check(
             git("rev-parse", "HEAD:" + str(p)) == git("hash-object", str(p))
             and seal["head"]
-            == git("rev-parse", f"HEAD~{STAGES.index(stage) - i + int(i == 0)}")
+            == git(
+                "rev-parse",
+                f"HEAD~{STAGES.index(stage) - i + int(i == 0) + int(i < 3)}",
+            )
             and seal["status"] == "PASS"
             and seal["config"] == textsha(R / "frozen.json"),
             "stage " + prev,
@@ -101,6 +115,8 @@ class Guard:
             self.start -= 120 + read(R / "probe-seal.json")["resources"]["seconds"]
         if stage == "probe":
             self.start -= 120  # conservative allowance for failed timing probe
+        if stage == "development":
+            self.start -= 9200  # includes failed attempt and USB stalls
         self.calls = 0
         self.low = 2**60
         self.check(True)
@@ -226,6 +242,27 @@ def stream_images(pool, c, items, j, side):
 def stream(net, pool, c, j, refs, queries, side, stage, recipe, g, logs):
     fit = stage == "fit"
     t = time.monotonic()
+    if stage == "development" and c in ("Bird", "Car", "Cube", "Dice", "Doll"):
+        path = ROOT / "development3" / f"{c}-{j}-lights.npz"
+        check(
+            sha(path) == read(R / "recovery.json")["sealed"][path.name], "partial hash"
+        )
+        with np.load(path) as f:
+            lamps = [f[str(k)] for k in range(5)]
+        return [
+            (
+                x,
+                torch.from_numpy(x)
+                .cuda()
+                .permute(1, 2, 3, 0)
+                .contiguous()
+                .mean(0)
+                .permute(2, 0, 1)
+                .cpu()
+                .numpy(),
+            )
+            for x in lamps
+        ]
     refimgs = stream_images(pool, c, refs, j, side)
     banks = []
     records = []
@@ -234,7 +271,11 @@ def stream(net, pool, c, j, refs, queries, side, stage, recipe, g, logs):
 
         def build():
             if s == 0:
-                return cache(c, j)
+                return (
+                    encode(net, refimgs[0], 0)
+                    if stage in ("development", "test")
+                    else cache(c, j)
+                )
             if s == 4:
                 return encode(net, refimgs[1], 0, side)
             return encode(net, refimgs[0], s)
@@ -1125,6 +1166,21 @@ def main(stage, attempt):
                     planes = [np.stack(a, 1) for a in zip(*views)]
                     check(all(np.isfinite(a).all() for a in planes), "nonfinite")
                     np.savez(folder / (c + "-native.npz"), **dict(zip(KEYS, planes)))
+                    if stage == "development" and c in (
+                        "Bird",
+                        "Car",
+                        "Cube",
+                        "Dice",
+                        "Doll",
+                    ):
+                        path = ROOT / "development3" / (c + "-native.npz")
+                        check(
+                            sha(path) == read(R / "recovery.json")["sealed"][path.name],
+                            "prior",
+                        )
+                        with np.load(path) as partial:
+                            for k, a in zip(KEYS, planes):
+                                check(np.array_equal(a, partial[k]), "recovery " + k)
                     if stage == "test":
                         data[c] = evaluation(
                             c, ids, planes, obj, target, cuts, folder, g, logs, i
