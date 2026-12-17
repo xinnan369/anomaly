@@ -80,8 +80,8 @@
     "tools/attribution/verify_resolution.py": "46f21f2dde6a1103dcecc8f6a1987054eefd6695",
     "tools/attribution/vicr_inventory.py": "ea6844dc9ad313396fdef3a45142aaee0940cd8e",
     "instructions/TASK-013.md": "a1507df6ea1ddb40eca45796e9ba2b673bca9c97",
-    "tests/attribution/test_miispr.py": "f6319ce6a26af0ddf092b00757de30e835e83e89",
-    "tools/attribution/miispr.py": "deaf7834f4d0c8dc3bba0a15171da6827fac64bf",
+    "tests/attribution/test_miispr.py": "5a1fab0af8cbb6c561f9affe5f5589c5b7647b88",
+    "tools/attribution/miispr.py": "a07035769a5087ddecd84234cde94c093273b2e9",
     "tools/attribution/miispr_math.py": "297e1ec2a12726280a14fa5378e2815475324850"
   },
   "methods": [
@@ -125,5 +125,6 @@
   ],
   "storage": 100,
   "free": 30,
-  "memory": 8
+  "memory": 8,
+  "initial_freeze": "579a300dc2f7cab070523bfb2956d4075bc708df"
 }

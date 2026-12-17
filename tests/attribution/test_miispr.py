@@ -112,3 +112,21 @@ class Sampling(unittest.TestCase):
                 run.normal_summary({"A": data}, "development", {}, run.Path(tmp)),
                 "STOP_MIISPR_NORMAL_RISK",
             )
+
+    def test_subset(self):
+        from unittest.mock import patch
+
+        x = torch.ones(10, 3, 448, 448)
+        group = m.groups(np.arange(10))
+        banks = [torch.ones(1, 10, 32, 32, 768)] + [
+            torch.ones(1, len(r), 32 - m.PHASES[s][1], 32 - m.PHASES[s][0], 768)
+            for s, r in enumerate(group, 1)
+        ]
+
+        def fake(net, x):
+            return torch.ones(len(x), 1024, 768)
+
+        with patch.object(run.old, "encode", fake):
+            out = run.subset_run(None, x, banks, [0.01] * 4, group)
+            self.assertEqual(out.shape, (1, 1, 224, 224))
+            self.assertLess(abs(out).max(), 1e-5)

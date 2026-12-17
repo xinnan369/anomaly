@@ -52,7 +52,8 @@ def gate(stage):
         "branch or dirty",
     )
     check(
-        git("rev-parse", f"HEAD~{1 + STAGES.index(stage)}") == cfg["parent"],
+        git("rev-parse", f"HEAD~{1 + STAGES.index(stage)}") == cfg["initial_freeze"]
+        and git("rev-parse", cfg["initial_freeze"] + "^") == cfg["parent"],
         "commit chain",
     )
     for p, h in cfg["bindings"].items():
@@ -87,6 +88,8 @@ class Guard:
         )[stage]
         if stage == "fit":
             self.start -= read(R / "probe-seal.json")["resources"]["seconds"]
+        if stage == "probe":
+            self.start -= 120  # conservative allowance for failed timing probe
         self.calls = 0
         self.low = 2**60
         self.check(True)
@@ -295,7 +298,7 @@ def stream(net, pool, c, j, refs, queries, side, stage, recipe, g, logs):
 
 
 def subset_run(net, x, bank, pen, group):
-    base, avg = match(unit(encode(net, x, 0)), unit(bank[0]))
+    base, avg = match(unit(encode(net, x, 0)), unit(bank[0]), pen[0])
     out = mm.lift(avg)
     pred = mm.lift(base)
     for s, r in enumerate(group, 1):
