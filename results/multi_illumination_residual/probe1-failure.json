@@ -1,0 +1,15 @@
+{
+  "head": "579a300dc2f7cab070523bfb2956d4075bc708df",
+  "stage": "probe",
+  "error": "TypeError(\"match() missing 1 required positional argument: 'pen'\")",
+  "resources": {
+    "start": 117.990238492,
+    "limit": 28800,
+    "calls": 1,
+    "low": 274592169984,
+    "size": 2067,
+    "peak": 456343552,
+    "gpu": 0,
+    "seconds": 0.040898241999997254
+  }
+}

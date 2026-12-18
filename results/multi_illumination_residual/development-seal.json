@@ -1,0 +1,2040 @@
+{
+  "head": "4b726fa35b98cf9f43cd7ee10bf374a48c56a494",
+  "attempt": "development4",
+  "config": "8cf885a2dfc695fb4eb7b87c887f857dd8a8501b243f9cb1f29a57ec36ea3f67",
+  "stage": "development",
+  "status": "PASS",
+  "outputs": {
+    "development-binding.csv": "e6221b5c4eb28136640e69b35c6b09e3fd7091f5a300b6809185182275ddf6a5",
+    "development-lamp-Tube.csv": "f523c1cc85d20b2da35f3d2979582c88f1096eb9ce6b6f697f30fe4ade54e744",
+    "development-lamp-Doll.csv": "734e0af125018492d8b4bf76b8e88999e3c1965625a5cca8151e77f5c6507dd9",
+    "development-lamp-Cube.csv": "761f39070858044eb2c4792612d30514121bba808fdd427d7a78e7e5650ebb69",
+    "development-lamp-Motor.csv": "3ff1a46ee274cd98120dd1711a246263722ebfd0a9d8bc490307982126930749",
+    "development-lamp-Teapot.csv": "39f4fe4667063e3ac2b3befd2e5adba5f20e5f3a11c75db339fe77d03c084ccb",
+    "development-lamp-Holder.csv": "b0f19704905d1fd0bb99de270bc469df4e0f4a7c3d2b699e4ec06c00107f0773",
+    "development-lamp-Bird.csv": "45e3bb7288f554c72a12845797be445f30a8959560212a8fa73639207fb06276",
+    "development-lamp-Car.csv": "b9c897ab467aa07f84d5889c328c678d4e9d6172bf76a8bc25d2c209f472feba",
+    "development-objects.csv": "68af1c32e64b5d36bbd84c846ff70c309fbaf2b3093d08b7218c3771adf6037c",
+    "development-lamp-Ring.csv": "29e1d966a2b983e48b55d49c7d6865e5784e534040546b8f089a0bc4d2429854",
+    "development-risk.csv": "a274fd14d70dcc65de232d6985986b759a8952ca548434505194684d0f528cf5",
+    "development-cost.csv": "aeb2d0e36225fef0b887f658cc8af5e7a384cc538d3f96e0c70788ed3c536f29",
+    "development-lamp-Dice.csv": "da9e18f96cedef73eee7e51a5da45d857fe3a8f911e0498b8bf115471369cbbd",
+    "development-variance.csv": "f5722af7618103d58cadad0d9ef61641511167ca3695dda90545f909e46f0aae",
+    "development-sparse.csv": "5bb715605df2a7078c09a4db6781d30a798f657d73d20addaacc93f88b691d62",
+    "development-var-objects.csv": "af3264cddd9df774c0abdf3b94f19455f51b12e94ee3ab75f6d8cc302610aa35"
+  },
+  "external": {
+    "Bird-0-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "6f39e9f3998d64afd4bee2dbf2f0dae33dce676fb736bf4814890b8826daad07"
+    },
+    "Bird-0-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "9150f2e1607f8b393c69138bd9ef93af266596a021d80c6b124ab188666b3f33"
+    },
+    "Bird-0-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "d239c6e27b69b5868a76d4dcee37d1db2ab0661acddb9c93e063e04242486791"
+    },
+    "Bird-0-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "dd2ef91251fceb2e73be6be8e6b1f214982db38b92a83938587adc80c7613c3c"
+    },
+    "Bird-1-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "8f811b674a24bac4ba8c9c55b52e558921b8cbf3f57baaf0e6f8eaa0c6b5f3b0"
+    },
+    "Bird-1-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "163838bd9fefd873111e14a20829d014acd167a549c3bbae85e947ea6549f027"
+    },
+    "Bird-1-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "74aab5d4055a7b58bf3f1557966067185a5102ce2239d065ddde3d09feca1638"
+    },
+    "Bird-1-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "72f1536623a7c3535af153d8290cdbc9879c41b163e34101a330a4650cab440b"
+    },
+    "Bird-2-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "e518a9e218a3f4e213932797f58184073b63c5113fa80304ac0b7e3348c46ce8"
+    },
+    "Bird-2-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "c778319f4e13346154df6b723ef4a6752be5ceef7c43869a2b507b8435e7600b"
+    },
+    "Bird-2-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "a8d33ef079a4430dedf6f234824f7f0804786400fa6d18bff2b4c97fdc3873dc"
+    },
+    "Bird-2-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "5894bc2c43bc127e85ed3246dcfff700eaed41abde0937dd723cf096984761d1"
+    },
+    "Bird-3-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "a03b8d374a6f1e11f0ddb2b94ffae58c3a4077e7205a1eefd71ab583fcb7eb8a"
+    },
+    "Bird-3-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "924af207767b849bf8f96abc8f9ece90ec1181c3b2e99ffc4fb6d92484f2170b"
+    },
+    "Bird-3-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "8836be3f337a6d3d813ec76a2e1c8931ff4e125655835f886197da726de4d8a2"
+    },
+    "Bird-3-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "735c62096359b3e0026bea0ee13d5c2edd5c1fbc2b4052ab15480908907d3273"
+    },
+    "Bird-4-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "6dd10d84d33ce86dcfe2aadf5a734057518f47ba794f0cb37550a0018444f4b2"
+    },
+    "Bird-4-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "80f492754a1e5feaa09a709c576ecaf5093beb864a51e208ec4fb2e0ea5ce96c"
+    },
+    "Bird-4-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "928cfd0b93902fc10893207f44fc09f6b8a642bf0da366986494ec13417e6c8a"
+    },
+    "Bird-4-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "5a1d41a0d68aa9433a9334a6d45ed4ee4aeb4285fa9aba3d321e4937c0f3aff2"
+    },
+    "Bird-5-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "4fa0a6711be1664fc609a4680148d05fdd2a4433a9baec6ef39ef69e028245b7"
+    },
+    "Bird-5-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "6d37cb452be9fe235a2cd17410ac0d374d15acd89d414c0969a1ffa9842659df"
+    },
+    "Bird-5-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "f26ea97a9967b421e980e861e1732392d319417c514983c741ed088fa7bc34b8"
+    },
+    "Bird-5-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "1da3e6b5abbaae01a076aef5dad9403206299fb43c53db1d3d70945c9a8f7ab2"
+    },
+    "Bird-6-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "0bacdc7596e98bef3951a46d2f624db78a5b7cb73f1489afa6219ff4b9bf87a0"
+    },
+    "Bird-6-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "6b49d822e67ec4c170cadd00946300e6f9a0d1e955c3749d6e2c4709e02da1ba"
+    },
+    "Bird-6-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "bcff241b89008e702b27e76721f85233f4450aa090a6916b60fa503d0ecf82c3"
+    },
+    "Bird-6-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "052f92290ff24f6eea86e89f29c419ae70db68910459d7bba849b6143ff9f162"
+    },
+    "Bird-7-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "f0e74e925e3c5480e1690581c7169e3753bace05a00dc360f0117a9effb31646"
+    },
+    "Bird-7-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "128830dbd47150c9895f266f0b0177c74b967a25a2b50a81adfb80f7627326f8"
+    },
+    "Bird-7-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "aaef1ce376fccfcbd259bedcc192a92cc63f5d813681d2baaa4f8c1d30e734e1"
+    },
+    "Bird-7-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "7ce1998e5167ffe0d7eba25d927dd019aab6fcae46b2e08aad084972b83db2cb"
+    },
+    "Bird-8-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "f794df02c4a99131e5c7952532a70b40aed7c027525320c81d13b6b8d4b123ce"
+    },
+    "Bird-8-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "33dfd835c4e5f8efa50934054cc54b0ac61a86e14b97f4aff3dd1c25acc85352"
+    },
+    "Bird-8-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "0919f420511b1e34905dd693a78436f0fc80272dfef482ee7175789bf6b4f873"
+    },
+    "Bird-8-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "049ab8c8a44ebef771d7471204b85e80748b479e621c1ece22e18695276eb149"
+    },
+    "Bird-9-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "998a30f104674837a0c83b5873e893d6710803a5c19ee926e4f9d898ba3ded40"
+    },
+    "Bird-9-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "5926681ec5c59ed3c3e0f81d9f6384a8a93bf8466553950abe1f503bf442b418"
+    },
+    "Bird-9-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "394da70777da978b22857288ef3ca83a25a36c243061722f06759f6f5233c262"
+    },
+    "Bird-9-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "44af560b1b55e78bb016d2088308949ef1761bab8149582e0a32241629e52c0c"
+    },
+    "Bird-10-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "e19f85b383bab3c66a2445dc7786ab25b0484d64a590b4f5407a87f171f262ce"
+    },
+    "Bird-10-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "7950c0360f1cb6d4b3bb749feb90fdb1eb376faf055a51d237b199fb8c5bda22"
+    },
+    "Bird-10-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "ea612c70ff7e9ff5ed61a3dace52f78cb44c56c3605cb1af2109e12dd1f6f331"
+    },
+    "Bird-10-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "f2c2b908139f58394eeae88b47c8916cf431314001c8ce50091daee7d2e8dec9"
+    },
+    "Bird-11-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "a8e7d987f6554ace7eac1791badaa389cf5c8b740109cc2edd18ef823b83858f"
+    },
+    "Bird-11-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "45e60b96c45da8b0e6192724054ccb6db2503e58b0c704775be3eb104a819292"
+    },
+    "Bird-11-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "687de27e855ea8ad3a6b84a9aafcd00cb9fc1c84548ed0b6832b3e0346704014"
+    },
+    "Bird-11-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "9b9c2fb580bff452103353693c813988bb617005136e94a3247c40e083c8cd15"
+    },
+    "Bird-native.npz": {
+      "bytes": 6519976,
+      "sha256": "e330efc910d9c5a64d29dd4874918eef97ba4466890aa2853632bb527cbafc38"
+    },
+    "Car-0-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "53acb9f417fa1c6fb05fcaedf7840267d273a3ae48723ee57983808b81be95ae"
+    },
+    "Car-0-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "db15616720eabec6fb0b2bbb06765776b7efeaedae8b75798743b3f831aa1482"
+    },
+    "Car-0-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "8b5d100cf0b8070dad2e152f30e21f0e15d67891986fd2923b6d1df9d3d59a33"
+    },
+    "Car-0-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "1a5f45190c67b8a2dc995c6351d973305f7a9dbf24801edcc9753ac1e3e2fcc8"
+    },
+    "Car-1-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "62728b1fe0f72706fa2bb3b19d33a9d19be807513851fc7e5f83b1d4d20ee336"
+    },
+    "Car-1-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "ba4b1bb7a38b9d7e10e37741f99439be8042804552b78c93b8001ea5ee482a8c"
+    },
+    "Car-1-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "ccea9ca95f202e413117ed005a345d457c4c8a4517f0d8cca558c3dfba444d0a"
+    },
+    "Car-1-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "a572e8590f08a4542c93151b83f6b7110e65577e5b0d8e614da074a02ef6c416"
+    },
+    "Car-2-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "115b18ddeff3c0855a7d26d7125e7fa836bcfcba66b2e28c33abc505dbe4bda7"
+    },
+    "Car-2-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "94ddbad5c301aff9dde2376031d6aee7c855117d8220352430b9fa7da02c2db1"
+    },
+    "Car-2-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "c89903a85cf6e4776ba55ae5d428c35d32570942da9f795f59b7eebef8eb0cf8"
+    },
+    "Car-2-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "fbfc7df08cd3fe31eb5a24a4601cbf155e7f4c35f0c0ab0d84980ba97fe0f78b"
+    },
+    "Car-3-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "99d3c8cd88640c797aad5defcc6719e024a3bdec2753c3bab1141bb553f58835"
+    },
+    "Car-3-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "7a3e4e1f710e02ffd0a83b860dcaa96e6dab89c438e582b0b297312ffe6c52d9"
+    },
+    "Car-3-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "25fb293b842752c8681a68688f95cfdca4c87936b3118aa3579b536a455f9ea0"
+    },
+    "Car-3-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "19452ad7dab24572019e2cce3d5e32927aa7c6b23f332491348b138acb78b856"
+    },
+    "Car-4-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "e2d6bb5e4aefcda44538626b10f546c0d3254f4bbb82aa3090a133080841d5d1"
+    },
+    "Car-4-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "e57050e1c82277e625d83150c93df8bebaee563d94f9daeaa5af31d908ffb409"
+    },
+    "Car-4-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "653ea9e0c25e58a2be43ba1caac75e96b42b6e7831bf15975923cae06a25156d"
+    },
+    "Car-4-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "b887e2729b1b7fa3c93a7dff1e5fec45247be528274fb833774c5708ef39152a"
+    },
+    "Car-5-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "ae2527bd41ebd0d10363e272299e2e7089867d6be6d33d3a333825aea7c5b520"
+    },
+    "Car-5-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "32ed171495995e241d4919b6911db34163388c49cabf7d1076e8c28898332178"
+    },
+    "Car-5-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "242288fd8e4be9cea2d646623bb2ab559d67d162af0f839266bd5c070d6aa015"
+    },
+    "Car-5-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "cc062527e4785fc27be511986a10bcf28944b81210d27b254ca9c5c5cf513f27"
+    },
+    "Car-6-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "b0c73adb141cc5294048c29c6a49d445626d6222c59c528ef275b08b3223f853"
+    },
+    "Car-6-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "da08cec5b8ba386a6f298dbf01df5b4018ff2c858135cc8cfa713b69817689a8"
+    },
+    "Car-6-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "2b0999c018d4e0aa136bcdd4ce41fefe6b3000d0330100d76cbf55eacf3f68ed"
+    },
+    "Car-6-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "1133f00421aa8b88f3a6c184636c273e060a0a69bbdaf194edec789530db3467"
+    },
+    "Car-7-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "5bf1c406869120ad88b2e7d8ea554dbc58be402d23bf4de225cd2f6642a95ec6"
+    },
+    "Car-7-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "57128b17acffaa7f57f790e394e4d50f64c015e38f3fb0b45d98112c14687bd3"
+    },
+    "Car-7-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "ecc5133579af1ea58893c4197b0371bb4fcd95bc7ec1028a2fff63f50e4b5303"
+    },
+    "Car-7-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "34b73a2f01f934a0f54e1460e3fedf9be9c1b9dab9b4af9a5d7ee3cc2f025e79"
+    },
+    "Car-8-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "baeb5e7712f55c3c4712a96e7c371730b8c4c647b86d66c2769c4f8e20fd3c32"
+    },
+    "Car-8-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "2f530b5b977f193f1fe9e00865b0b94d21f8e1095ed4302d5b8b0954f892ba94"
+    },
+    "Car-8-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "bc955aa4c9ff889f4defc7ced223949529a5a076275f97a2488268bc103e97ac"
+    },
+    "Car-8-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "ed13b39699554cd463b3bc0094c58e92235e2f707f206ff6d2432878e476cc99"
+    },
+    "Car-9-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "de50bfbb2e36acb6b1dba875d4d204a538ed9c2e475cb694c2aeccdb7ecd2838"
+    },
+    "Car-9-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "c2977f797d00fe9fbe8c91c5e16e0c60ddd87f9ed5fce5c10ae82e84e08a1117"
+    },
+    "Car-9-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "0a56fe6b1e8c031f61e250746dd6c7c040dc05cfcb565b6eadbd3ea257b92203"
+    },
+    "Car-9-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "3188e39b31795008d6e3095ab0d3eed2ed99cf15629239c813b85216ddfdf000"
+    },
+    "Car-10-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "5e45d37dc78e9f16e671b79d1fd86d8c71d8107b600fe25cfa71ade7ebd7db87"
+    },
+    "Car-10-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "60e7548334e0ec12f5e882982dc98c35a7c9d563c776dade0c58e8c0ff45ed70"
+    },
+    "Car-10-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "8ebeb02df4edf160bb35fe175534479470fe8a86845d3461b40563394bc1b7a0"
+    },
+    "Car-10-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "2e39feef463ca2b5ce4400e7b4119cce21d03782468efe30c150c65e2c05623f"
+    },
+    "Car-11-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "d526f89403588f946f565da4bc837bc1ff89f593261bae76fe04189c078d15ea"
+    },
+    "Car-11-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "0479fd26846f1b70475a2c6a69250a12480b01afcf1269a78f1e1fde241b9b37"
+    },
+    "Car-11-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "2360ac236a443a66890b3dd3fb3320d26552dd6de2013a634789dca0311cc754"
+    },
+    "Car-11-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "0994c1d2c4838dc0c3e82d7b99ac22ec4674623981c425f33e96d5389ac40d7c"
+    },
+    "Car-native.npz": {
+      "bytes": 6519976,
+      "sha256": "a778429fcb7ffefd89dd4bb84b565ad63b7487a8c1511a53ec88a4fadb2220af"
+    },
+    "Cube-0-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "a1b22de567c50222b54d5d2588f7051ca29c7f89d4e89473afc0dd7ccfba9c1c"
+    },
+    "Cube-0-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "40490d5b53b1086a22a60360e031304606367e071a74ad2d0765dadbf0676503"
+    },
+    "Cube-0-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "7738145a3db6a03187d492785cc27a968c14b6bc38f49fbc9af7146e0cb6e1b9"
+    },
+    "Cube-0-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "1a3fbde095213533f39919f07532ecbeb9e9c13b43096b1f1e9013c0db79e4f6"
+    },
+    "Cube-1-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "787c5018b4672cea624e9a2ce84fba9490b0389fe35ae978a3b032860779f2ba"
+    },
+    "Cube-1-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "5c3e00de629c0963788ab71a1f0ae53a4a2369d9d94d6a755e9192c15c35afe0"
+    },
+    "Cube-1-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "58c9b81a8e4a141561c391c63ec753da27ac768c24eeddadb04fb5555154fefd"
+    },
+    "Cube-1-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "1c1132180de5fba29cb3eb287899331f1469acd1e1d22b8dcdfc8cf52672ee05"
+    },
+    "Cube-2-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "51c441156949a27cd58f45048f2f5ab05d9b9887343f61f2758e85c13b9c03c4"
+    },
+    "Cube-2-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "4b528ad92e765b1f3dc36b848f0fc2a26d842d4b54a39281ee2b8be4660d9021"
+    },
+    "Cube-2-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "d1f183d8b2d2f8c067ce1f1cf4be66969ad62b926b148a9238575eb5f1c09648"
+    },
+    "Cube-2-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "d3c08c6eb6ec34d623ef88706ccdfa3781ad86dc309c30544e0c1e781c446518"
+    },
+    "Cube-3-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "0c672106eef2ed555ae7923ae83abc228887bf9b49be3d73f918ac850fd5c182"
+    },
+    "Cube-3-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "eadfe137bd3ab0fc81f3aa251d6bccdb317f85de7e637d2d9c1c843809a4170f"
+    },
+    "Cube-3-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "82062421bc306057e3ec67485ba19040aa239055dbec7686663dc6494994e204"
+    },
+    "Cube-3-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "22d945e60c48a2473b57c72c066a004364b928a7fd4bad193ec3d6a9313760fb"
+    },
+    "Cube-4-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "42b9d836cb5720c11299616bf8503b2432a438e51e51a74d0f7544c855b32b84"
+    },
+    "Cube-4-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "1bfbcc0bce3a852bf9b1116edaa8d3080fc1fbe6d072b86cef5e3eb8ee9a5c70"
+    },
+    "Cube-4-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "9205355e73fb5414ce0ed96935043116d93c7e41c1b6b21e0dcc5432ec2a111f"
+    },
+    "Cube-4-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "5b33c6ce966704bbc564e36d730f1f9ce9c702140e6634e425744c054468411f"
+    },
+    "Cube-5-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "5a49bd828c5b99c9f72f470c1af8475afc421b4187347c81add527c8cedab083"
+    },
+    "Cube-5-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "1a82526c1fcae70d1201623d43d0dcc57e4a1aa1e492333a3105b509b3e4b9f0"
+    },
+    "Cube-5-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "e4d15670cda316d27f880ca0637718df1e858ec72226f0d9238336f56a904e04"
+    },
+    "Cube-5-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "ce893b6c450173c60b0173b434ba97e10a42c6f6febea0794ea8e4ba62602ac7"
+    },
+    "Cube-6-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "88f22f49f12f321c1e7de50d877410266cb6917016804cb06e5ceaf8bb21168a"
+    },
+    "Cube-6-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "eaa1193d06aea8c77795bcaf705b1cce1f631a1c939e4832e712503d43963437"
+    },
+    "Cube-6-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "80ffdd43a1414e4cd753983475cb69b55823d0c26c8e8ac4902afffd4cca8234"
+    },
+    "Cube-6-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "ed7c661c5682a228324528aa9730255de47fef72714c32ed589d614546664894"
+    },
+    "Cube-7-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "ed04753dad959b00df320987eefd45e58349c4d8dbd0fc6ddc3d4380137e26b7"
+    },
+    "Cube-7-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "80e0c4e29d2177a3c315e752e13b5f7b80c66f4c859c0bfbd027eec63e459824"
+    },
+    "Cube-7-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "c229e1b73163a70ae8ceb08ae4c09c8e30f9d3ae6bbc3d5df34c405a059c809e"
+    },
+    "Cube-7-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "2d65dede4f8375412fbe6e838e748b1b1e2ffb2b8961d2f949b93e2b033dca3d"
+    },
+    "Cube-8-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "bc539f1b7f54db962c3008841ae7fc9c4703d79c3f6e048dc8facd3557cb0597"
+    },
+    "Cube-8-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "67fa3fd5a81f498182dfcf1322263b18ca13412abd808bd048a730c79d9160c3"
+    },
+    "Cube-8-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "f010faadeb3e079c8fe6f22dabca555f082a89c21659ad699660264584cb8b4a"
+    },
+    "Cube-8-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "4d6a8ea0ddd54baac831f8ed763ffb6e96da177617575b2abb07007e7a9da8e4"
+    },
+    "Cube-9-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "5384d75a3c909ef7eb4aee5ab6a259a55c27756e3d54b6f105d4453f48d350f4"
+    },
+    "Cube-9-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "f813d9200436954fec55b960965d82e351f873097969233d081783cfec4b1d54"
+    },
+    "Cube-9-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "421cf66468437c7e7f7488b2dddce135e40e1eedf5b0fd82aa42b0d75ae27d41"
+    },
+    "Cube-9-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "75ac5176687ee80d51908f56ebd6e4f32cb744b88e14e23efcec45e3849e8678"
+    },
+    "Cube-10-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "63bc70b383eb65cf26f400a2ad746012d959c0898b7dbe207d89b0027f59e303"
+    },
+    "Cube-10-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "f7b620f1db87c18308f7d6bf7a0ca0f07453dd709d40eb53735d08b10261ea8b"
+    },
+    "Cube-10-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "80ec95d7ef7af136daaeefcc7cc3942ee51fa9ae9c3736003169727e3d3858b4"
+    },
+    "Cube-10-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "230b7e01464e0ebc314b38ca5540e16ea34dd3172181648fa1d42105898d5f09"
+    },
+    "Cube-11-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "8da274fd686916e41470ddc1390c4bd70947a2be22da1942f67c9923bd4c3ba4"
+    },
+    "Cube-11-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "9e6ba88b3e8f494922dd2bb8bda5ef60cf6b365e0c9500c504c38a40892a7a28"
+    },
+    "Cube-11-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "a9d28cefb671d816a87683155fdbab27ef2df19dafd9b1062cf66c9e4c200cae"
+    },
+    "Cube-11-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "bb5c08b0d0251d75d83c8a13108b0185458fe3621fcd111be63d88385114396c"
+    },
+    "Cube-native.npz": {
+      "bytes": 6519976,
+      "sha256": "5d1e2097b4fd9bf471fa758dc2eab0d4e189a024f270e58756559e3dd61751a3"
+    },
+    "Dice-0-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "1bf68eee67ff357b48e01e4602a2fcf29441270f0ac7f3baed397e2168e10361"
+    },
+    "Dice-0-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "83697c08e176caccde26f301e53f0dd351ffc459b160af4d82d80518bb8a18f6"
+    },
+    "Dice-0-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "8915bde669ba69f483e57c7756bf27e4b995723e89636a454375b266d4241ccb"
+    },
+    "Dice-0-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "2023f1325ac1bce77d570e9c4823d14a701d4453669d082162b4ce8b7b4c6e72"
+    },
+    "Dice-1-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "f48842555f676620c64e750cb2f08bbca8d638c4c89d9b8593c326712a77bd5e"
+    },
+    "Dice-1-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "8c3d668d9b5ff76872c6ea511c3b001945f8e8e209718be5fe074e6fa3c55d85"
+    },
+    "Dice-1-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "fb142acf9df70c5195e9a5a95aca25d9cf905f1b6b82ee7bddb52ee2bd7df166"
+    },
+    "Dice-1-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "10b3d1411af64499d196ddccb0b7af9495b18a57c3c97f1d79cd9f42b9a841e1"
+    },
+    "Dice-2-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "810cb2de2e7754652cdadbfd48227aca544c2e4348d61b42ce3a21d6471eaaa2"
+    },
+    "Dice-2-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "935bc6e64bd492c8c3e0b536075719c6e04b857b1316c78df318025a2f0ca5b2"
+    },
+    "Dice-2-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "7632c8a1d9a2e3a9c05e63ae06c1b970837e148287c6211fd549a17dc04a2b53"
+    },
+    "Dice-2-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "f467ce7bd9d9f42edfc8c231f4244711f66bf6e83cfb3a7ef776099b3deb44e0"
+    },
+    "Dice-3-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "f15b47d032ee3079deb492c250b02ea8a176ec108b5cbb5bbf9ddee54c2ecb5c"
+    },
+    "Dice-3-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "aa93242d2c9a006b04d931488f576714bdec3febaa069e666bdf9d4f9f29bd88"
+    },
+    "Dice-3-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "71871c197fb537916128ff1bdd36b160cb636b597e519be70862d56a10c2e1bd"
+    },
+    "Dice-3-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "e4eb5a5ae7467d1d5f501fae1bce7fe5196832ab154ea0eb3a6cac85bdb00b83"
+    },
+    "Dice-4-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "ca584ca7892932f6aa0fba56d286d0e6485357503e71c831124efbc71ba99e59"
+    },
+    "Dice-4-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "bbd8bdfb6e2e722edd2e035895fc103c6d48ffab92dae0da1a7f6b3027271da6"
+    },
+    "Dice-4-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "c1a144c8713a919c84cc4c6710b4dca5b7850403aab23b98913fd2ac3b405412"
+    },
+    "Dice-4-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "b671f941c2c58fa01e65de1a1abb91e1fae33739f1081f2fe56247cd60a3a835"
+    },
+    "Dice-5-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "b41c634026f48d54edfbdfa353e5a043cff03cbc583e6f37c502c604eec05728"
+    },
+    "Dice-5-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "867c8336d5a30c8267eb3404c670de9ad1517abbf7a6c956be6e8b8377993c7a"
+    },
+    "Dice-5-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "bf2b41e6d5b5967defc989c2d1188849c6a753a62aa8b09d7834d690b11c7859"
+    },
+    "Dice-5-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "91ed84f1cefdcc42d8c619a42850d7e222d523c3866417b63b5aafd408dc3c8d"
+    },
+    "Dice-6-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "c6e89334bbeee3432aae9ec88315cc49e8784f1fe2f96164a88e32bf68e1a359"
+    },
+    "Dice-6-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "51870f65f77b4e4eccac385ffa9d2fdd074ab51aa68cccc70c92a23e38b4c26a"
+    },
+    "Dice-6-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "22a0eada3e85378b69419076fe6946346c90ce830cae7343eee0db36712a2ffc"
+    },
+    "Dice-6-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "72eb37d17076a237bbcfe8ae8cd22a1bad5e4321d08b2473d3e5a0e9237ed405"
+    },
+    "Dice-7-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "9cf7204f864a7bde6cf32be667ad24d8ca1561c8563640a2ddd5a329a213e52c"
+    },
+    "Dice-7-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "09d8fb2d41bce3af6c4723e45e84bcab3b975331e27f69802b7ac02b28fcd37c"
+    },
+    "Dice-7-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "b4acfd8a2c57bf7cdfa2c0ba1b6bf2d403d02c971c9775a4b9ae2ebbf8771e06"
+    },
+    "Dice-7-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "c179637968466a68e64ba2261170d8620f75438fe7e10a36567d9e833cc47f10"
+    },
+    "Dice-8-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "65f17a34cb4a9b60d3d994b2f00e0aee54c88064d7ee0980543343134ebad3ac"
+    },
+    "Dice-8-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "d1baa413b3f4a8189b08e380fc4d43186fdb4960cb300a2c38947579e9dc8b5a"
+    },
+    "Dice-8-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "b57c8eb77a7613d207440ccdd7b85cfd0487af6c77e910da6210ebd7d0af1270"
+    },
+    "Dice-8-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "dab24bfbc1da74851a5c00f956b339f84571d1c5b418d6330788128b86698326"
+    },
+    "Dice-9-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "b3d2d4ea4d55b6f4a88bcd6ee1f5d694e0a49bd66dbaa70a74cf9e2d3822eb30"
+    },
+    "Dice-9-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "69cc3e8886143d8545c95c7e1b3a75a28d4b50cbb34a05230e8231dd65157bc3"
+    },
+    "Dice-9-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "d498901cd0e7afb36314b0e5f5ced5bf0b71c1a3d2a1926bc38cf4c2211eefa0"
+    },
+    "Dice-9-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "fd91eda758902f6d205f5fcc0dbf0c97098f7245549a28a70277c445378790b3"
+    },
+    "Dice-10-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "a3bdb83705f1b00a8002ce76996a05d3087d76b499a9b4e4970e6437305fe4a2"
+    },
+    "Dice-10-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "fafa904488ba7d0f237df394cc86c1340d5cad641b005a449d49aaa1e94ba143"
+    },
+    "Dice-10-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "e5570f31ee2db03ab81dd6ec25a2026f550a206f472cb8626fc0c74a3ef2f646"
+    },
+    "Dice-10-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "ca28c19aedecf340482336a97789747a62d318c932ac945cddd5be60c5b75d84"
+    },
+    "Dice-11-lights.npz": {
+      "bytes": 1147792,
+      "sha256": "98cd3314f902de2e624c1b3d8cd4420e6472d5816c689a6e8cbbf69063cc7c04"
+    },
+    "Dice-11-1-node.npy": {
+      "bytes": 218368,
+      "sha256": "2deb9c222f6290a40d695bb42c4c441db8bdf8628021b8901ca262f4a7984218"
+    },
+    "Dice-11-2-node.npy": {
+      "bytes": 218368,
+      "sha256": "b177f4bacc81d89423050e49f05612eed08c82601892ace969b05f97d0999416"
+    },
+    "Dice-11-3-node.npy": {
+      "bytes": 211548,
+      "sha256": "2219c01c9882db3e2bb5d9b7f8b2d59d8fe22b74962e20acfa080b405cc133de"
+    },
+    "Dice-native.npz": {
+      "bytes": 5433592,
+      "sha256": "f63207eda58cdb850d4f651e67508aaee0b68e650afa19dadddcfd8ed6e509c7"
+    },
+    "Doll-0-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "0dd1c12efcc83acca0965774feb46909e6bd89b7a8a3205cbb4375f3a67fcaa6"
+    },
+    "Doll-0-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "97c3cdf20fa05f613101f683cbc7988fde2b76533193d5e41a0d16d0ba4669ab"
+    },
+    "Doll-0-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "5f234e4aa438207615718095e1fd0c81760ef2828c5bcdf7fc602c61c0858b8d"
+    },
+    "Doll-0-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "06c278fff9d5bb9707030e92a52c5d5bf9ffdd24893c6083ec634b6f68d02482"
+    },
+    "Doll-1-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "2d73c859cfd0d84b9e79ad921f3c220d89cc07352bc9fa24b781a565041e7ef8"
+    },
+    "Doll-1-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "adaad7fb5ec7d537cb67617a7b034d8cd5c07e5fbaef48503821b1c670fe712e"
+    },
+    "Doll-1-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "23ecc52ff77159e25afde946e6f055b38e287ea8de1f7fc22441b892977ba3d9"
+    },
+    "Doll-1-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "304af76560cf5203438fa58ef60f2f596ac7bf6aa282a643300ebda18c090fe7"
+    },
+    "Doll-2-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "aedc54a9f8140386c37e90121b0d766315428118970effaeeee14cd48d5e1958"
+    },
+    "Doll-2-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "d6fa8a308cd0704c13d5aebd940aed18b3286460f4727cc429e03b49e07aa6c3"
+    },
+    "Doll-2-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "e546a37adac7da3dad2e8063e0788552f1c7c7df467709dba0f75cd369a7b8bb"
+    },
+    "Doll-2-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "faf7741cbd1ada7001d23d6d0aa72e220d695e3edfa020bc02f7f93008b677a1"
+    },
+    "Doll-3-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "b9998f9acc1516f52ae254ac2860a2c3c7adc55edbc8908edea9ff23d868069c"
+    },
+    "Doll-3-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "11110513d9dae73a48873e8d39939cf01da28271e44d6c5268c41a7ee72a9e67"
+    },
+    "Doll-3-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "adc2217b09001c46e851d334690b5b7e4e1c1c4368a2b67a780f7c240ca1e344"
+    },
+    "Doll-3-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "92ea6d8fc48645570e9e65ccdb458741c3ec572865320067974eec8b83e60cbe"
+    },
+    "Doll-4-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "37d8c5e3ffa529a6be424cffbe8454302e28f5d05fde3fda259161e5aada4568"
+    },
+    "Doll-4-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "5f62bd798380b64a3d44d7cbd4a1f62e4d660aadd46ee836076c4a41b32c8351"
+    },
+    "Doll-4-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "8d08cb1884e127d5f3eb1175396b69611aecf7b238f1b51f343dce83b9a73576"
+    },
+    "Doll-4-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "516a9e3d5d4f41c1f3d1ea89dac6fe2f8fe1db79391f5d06abe4d7979d89b6a3"
+    },
+    "Doll-5-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "934dcb64352e82ff9e3cdd375247d1be78356e48578bd92261e89be384d0bbcc"
+    },
+    "Doll-5-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "9413f1ba20bec87230336e4c06c330a72c5a2c781cd53daa18e11378dba6790e"
+    },
+    "Doll-5-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "193a39da92e0b303d061bdfdb46c3b5a33f2394253f44a4e8451c73680a243de"
+    },
+    "Doll-5-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "08eb737cbecc7383724d2a3d038166460cd9f692408f26e5ba68fab76c2c9c29"
+    },
+    "Doll-6-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "e012fc2fd722c4871b8f7fde8f957ae759eed4bf3738059346dad4ecc5750d8d"
+    },
+    "Doll-6-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "9b35966c0e48d21a296d36b2c29a41b9aede622a40c87364093a0e2a0f80dbec"
+    },
+    "Doll-6-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "f7f152ab2c61861795bad320e8d48119d35ceca6ec1abc9df496dd22b3bfd960"
+    },
+    "Doll-6-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "53ca37fa505f8ba3749a76fec9d682aca3df01b2ee97b92fd88fcd417ecf8363"
+    },
+    "Doll-7-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "c529cdf2061c2030150114b415b701f6250a1a821163e35c2cf236f3eceb2728"
+    },
+    "Doll-7-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "c02b514e48b200f8c41fc3e50e47e358dcaf8caff468f178ecd8e3ea4bd6f2c1"
+    },
+    "Doll-7-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "76ced6075e4ec70ce68d54b507d8a0a24eaf12d7943ad1b7f241cd67a907692c"
+    },
+    "Doll-7-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "6013a0dafdeed372167f172f4c2192b34eec3bddcbec26c82890d6fe9c74e94a"
+    },
+    "Doll-8-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "b139f8cc3413a2776a05b281b5744c6215a8fb4b97d88aa67a475eb41fc525ec"
+    },
+    "Doll-8-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "a8a622c3c6eee79b59721bdb273ad36de62a8aacd77e35ba78e3bf4b2f1b7b66"
+    },
+    "Doll-8-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "3e51c086af7c9414214bb6b899f8744fa80a0ab87b3d217764aa140324346069"
+    },
+    "Doll-8-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "b576dad2f5825b964e759d3a27638a6b2e13a80fd28e6e34d513006099efe78a"
+    },
+    "Doll-9-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "760bc82cc8fe2c6e242f5d2b6f44e07bdbe09032461f47c20ce14142a0fb8e21"
+    },
+    "Doll-9-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "5bd7bf02e7c75ab9f51e2eb070765c0649a63e2de3a8c02b52dce3fbc781cb6a"
+    },
+    "Doll-9-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "1c72b96e0c412972211cdabee1b570e561cccc416c15a8603907b35623d233a9"
+    },
+    "Doll-9-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "42cbcc04c5900893e6706c446971282c00a51c9029ea04f439587d58e9f795d1"
+    },
+    "Doll-10-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "91bab6c2dd96b802a56f8afe8e6d303770e68c40012e42a5cfb7f712c652852f"
+    },
+    "Doll-10-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "a4752ec6047a4a3ca8fc0eb3d2dbca833682bca6e33f64d9fe675e011e80c716"
+    },
+    "Doll-10-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "1d50b665ce93ca37e62fd46af253fdd713182ef761b6666fa0714ba0ed96aa30"
+    },
+    "Doll-10-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "b4de56e58499ffbc3267a6834e3402dbc2f944c1c3b1133d124b84d44466919c"
+    },
+    "Doll-11-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "92e4b74be63e57a8522a302f7ab6c489e42b4072714ed57b943539c214819192"
+    },
+    "Doll-11-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "d948228a0f279b163cbc17fd914c39e0239757a3d9dba3b8f5dd9d965516602b"
+    },
+    "Doll-11-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "601d2661cac59db4d820b0ad27251a7f67b7a9876621e1f5a2fad0a43ffbf84a"
+    },
+    "Doll-11-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "f0ca5cda35e10de9f24db9234e3b7612d2811e38a58f7b250113efc948c65737"
+    },
+    "Doll-native.npz": {
+      "bytes": 6519976,
+      "sha256": "f0e37f089d7d4b40af776c59aa3c94f365de3fe42bfaa2acbfc08a50c29b32b9"
+    },
+    "Holder-0-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "b29682d9ca68034230acba7b894c6301c8169163455a8534379bd1ca8152d759"
+    },
+    "Holder-0-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "a003e0b7eee17aa42ec868de34b059baa22c65116977a218fde50d0f39a62f0c"
+    },
+    "Holder-0-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "b2255265fb8e553bac3a3ac3ed96fd67febe878f89506deb21e88b838d599cf5"
+    },
+    "Holder-0-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "251257d9acaea5c37a17cb0140490df29d2099effe10086e070bfc06549cb1cc"
+    },
+    "Holder-1-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "1f260e6ff9f7611c8cc381fb51766046c68b7437a24cc8ae4273e1c52be61bab"
+    },
+    "Holder-1-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "00c3c46e4b972b39b4a19a2abbd13cfb969c6b183153d2c3a529a3a1ed7736d6"
+    },
+    "Holder-1-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "7040404a5d77b21e68cbd15f4fb4678dc2f19498c0d32563e7e4945e50d9635d"
+    },
+    "Holder-1-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "7ae7a9c3877a0b61d3b242d63fb2c6febafa2ebe7cf5534d475df6364fcb9eb4"
+    },
+    "Holder-2-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "d285f758c3f9dbd0e69ffaa09b0f0e4336f358d4c320bb097e75d61ab82adf4e"
+    },
+    "Holder-2-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "6716f26f42c1f715de69df956b9814e38b3fdbff14b965f3bb666609e96fc31d"
+    },
+    "Holder-2-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "f17132510f6c26ea2de6a87b10ebe5fb09426d82f8dfa65b9115621bbed7463c"
+    },
+    "Holder-2-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "583201729539eb218e51f8e9a356d662cf8dffda14050af825106018bfee1f5b"
+    },
+    "Holder-3-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "aadf6afc22f9b079f0a93e1162c15e4fd889e915f3abda49b71d766ecce96596"
+    },
+    "Holder-3-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "844322a64e7dd4e43fde225c4e954b49e8bd5210223cfac5980371f00841499c"
+    },
+    "Holder-3-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "9bbe4ce476eb3a42b8cdee9e6e534dbdde6a5944b4feb7c7e41e345cab811c93"
+    },
+    "Holder-3-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "8b5f31e97f5de8fa06a552493a6f1ae4891432c372d1372e22b6ada931689cb0"
+    },
+    "Holder-4-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "3b8066dfaac9a2a84cca13f4ea105cf8900c17b5564bb5f45d76b50bd6b99e73"
+    },
+    "Holder-4-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "297d536bb87aa2a9f7b64bddd2ba45f02127f37d6c4ec155adc45bd6e503add2"
+    },
+    "Holder-4-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "7bedb2c3fdaec70b2b4c40ef32fd80b3eab8e6a5875b3d2fd132f3aa92707e95"
+    },
+    "Holder-4-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "01a8d38a64cb741397e2feb0e86e5dcb34c20f196e66b85907a47d726f2f75cb"
+    },
+    "Holder-5-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "b9e7340b2f3d2aed56ad7daea03d1723e6eb8b31bce88301cb15d465b35c8da0"
+    },
+    "Holder-5-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "ec50e4e12573298b560861b20711ecef2d7f2b484ee34f7e0e43994a1f9642f2"
+    },
+    "Holder-5-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "ca30135780e11a96d047d4d25a4df4c7cbaf6b176bd37c475b14ff2aea5b9566"
+    },
+    "Holder-5-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "166dd85f6fb28edc9449dfdbd5ae948b07b7fb86a36f896d143ea8969fc9a7ef"
+    },
+    "Holder-6-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "1b916b121f816604bf8169179ddb5a33c9c1a9111c1e327f3d5de27f2ecf3c45"
+    },
+    "Holder-6-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "3c559469267fd14714bad68cde2ea2cad0578a7ea66f2cc2f4d67b32e71225e1"
+    },
+    "Holder-6-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "5fd7fda938a4c835445eb08984bf1852d263858f57240a865fe9a506b879687c"
+    },
+    "Holder-6-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "8cfc978ecdcb349fa188b90b07227ea4ae6c139e83df6293f75b78fb9c78b2c6"
+    },
+    "Holder-7-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "aed005df67760c98d22dffc98c12aafcf1935a5495ded3cd392d0a9fd1ac739f"
+    },
+    "Holder-7-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "54fcd13100b47fb328033c0ad52f26358f827f1a30469ce2d087a31f2d7b280d"
+    },
+    "Holder-7-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "3e90cda9dcc4bae26506d4a9088b331b60a3356b919ac97ec4dd006556718ed0"
+    },
+    "Holder-7-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "d00b1cb4fe83841321acff5cf273c089559130d3f82b3da9309991b80ef8f366"
+    },
+    "Holder-8-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "fc26d81f874ec3e273e67c70103f7c29e25a70fa4dab49aeb987840587d5917d"
+    },
+    "Holder-8-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "0fafa06eb03aeb7ea051d997db700852853e7473cf4fc29a08a113f67a276312"
+    },
+    "Holder-8-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "a9da174f0a878a8b042cb50c11d8aa06498dfbbfd21ccf90825bd0918f5d0ab9"
+    },
+    "Holder-8-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "174c522a6242093710b420cbc819757967f9ed1a389e3049a19793300b77c032"
+    },
+    "Holder-9-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "a0bb421fdbb3db434a9e6640eb09fbea1de098464018d80207ee219fc08dd8cd"
+    },
+    "Holder-9-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "200f64f9b33eed52bae3a6e6ef4669f81d6fea17586aba4be24afe3bc29a92a9"
+    },
+    "Holder-9-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "256638cef9ee564883029fa225230d9013e463f8eb597c00e64c084b5e7a389c"
+    },
+    "Holder-9-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "b7142eb504a6b2736674f2be7a8acf36de5db801b32de6edb07acbc0589bdbdd"
+    },
+    "Holder-10-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "18d6fbdf6b905bcbc283a59f4226a74af4f4852a35542ab1065dd244db135c09"
+    },
+    "Holder-10-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "f81ecc4700c3789eceb482de205e680d2f2deb705903e53df8227885a72aa791"
+    },
+    "Holder-10-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "ae2e4a18f6123c3514a5ada1016fed61a711c3fd76e60fef933cc52648f47ad2"
+    },
+    "Holder-10-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "e1827d714f587c937fd90faa683904edce1695e6ddb6698cb0b3506fe49c0fe4"
+    },
+    "Holder-11-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "d810a3a0efd0b56016cb75e8e3e47a6ebf1fffb33ecc2e0cf248713423258a05"
+    },
+    "Holder-11-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "cb7685258385ceffda5dab390ec0c2015b34f4dc95e82a43958ac8a55fabaa1f"
+    },
+    "Holder-11-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "e1f4719f5f9f9112b6e9bf35a601700f3d81575cecbd9eac5904645fbfe11e91"
+    },
+    "Holder-11-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "e842fcacf402c8ac28ef2e1a98f161787f3708b5770cf7ad87c5d3d3a4b49fc0"
+    },
+    "Holder-native.npz": {
+      "bytes": 6519976,
+      "sha256": "e5fdc5b7b490a54d42d652742759edcd3268079d0abb34c0023da3e35d668d1b"
+    },
+    "Motor-0-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "860fb45896546c7cc1961507be8410840a0b6a16500e09a50a15d632ee45ff5f"
+    },
+    "Motor-0-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "17c038101fd5aaa00141c1a75035dfb4f1081c7f6dcd2b67a9cf4856e39ce9c7"
+    },
+    "Motor-0-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "7d0d6e90ff9dd373f6b38ff0b9d770f314642ad82de91cd1eb75ac5b0fe853de"
+    },
+    "Motor-0-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "a57754d701c4ae27af815abca6fdb029d89bdfdd11e3d6cc0b9892176338a91f"
+    },
+    "Motor-1-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "2b3d459422ddb6d726f097781924c65625c1bdab605488f319503368c54cc1fa"
+    },
+    "Motor-1-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "f374bab71c78624e60f483042c3153c5cb0c3fd3844c69e3806d098474ca1da2"
+    },
+    "Motor-1-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "fe509e6d4e7ba08376b33a5ebd94af6e6c786dee67a6e0c7caf975322291f774"
+    },
+    "Motor-1-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "c8b03cc80069c7744a32e69d1f753bf05718983914a391ee005083de6f65224a"
+    },
+    "Motor-2-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "cac6d68c62acc22b07ca6087227396fd0c2dbe07aaf3f4d2b6fe50419104cb5f"
+    },
+    "Motor-2-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "690551a7482b25be65c09dc120a162175b94ae6537de1d916d5a564916303fc5"
+    },
+    "Motor-2-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "de13717e9f59282d402899d86cf700e286bacbca7963f310e01e04a2de974244"
+    },
+    "Motor-2-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "2527fd312c0822f8ae7d9b6ad9fe40f3560ca57d978a77ee04d8fea36386db4d"
+    },
+    "Motor-3-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "5969ddfc6532724bf106136eae64019f84fe20f564930304c89ea446cd3f5fc1"
+    },
+    "Motor-3-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "bc8f4b6b1d729d0ac1622b58644d1cc3269365cf262dc4e64c35985cf1a79a9f"
+    },
+    "Motor-3-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "ca8ac0c894036002d7675f9b867a17683f872705a19f79215980fb742c130b6e"
+    },
+    "Motor-3-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "f0d317454c3971b731db0d5678b3a36de22a6054afa3dc0abad61c8de0de2827"
+    },
+    "Motor-4-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "311789125bca9109ff7e9552fef76863218f92b522fec82cfdae43b2d6b6ad21"
+    },
+    "Motor-4-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "1b6ec5a1774f12bf02259c14c2b779c7c8de3090e5793e83cdebb13205b1bf3d"
+    },
+    "Motor-4-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "45ae37f9cbfa1ae4219a2b989d9f4b865bb0bb09024da7a4b8608113a1699649"
+    },
+    "Motor-4-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "553ce214ffd03da5aaff743734ec0ecd97b61e5590455e1c2815be923cddc187"
+    },
+    "Motor-5-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "de076c659b536300912a3dd6701759261b3e64704a515b854709bc4b4c1d28b2"
+    },
+    "Motor-5-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "e856d74f3201b14b57b857ea3b39c0dcba879e2395b631b89a982ca5c41be113"
+    },
+    "Motor-5-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "80469ba784153058cc9302333c91bcf043d771b1d1637dc687f0923432c11f26"
+    },
+    "Motor-5-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "d2bd1a0f4c639581a4515aac40d9956d69c844ebece4c8f378434d515f6d4005"
+    },
+    "Motor-6-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "d7d31ec3022f17912a7532ab22a23a7e5e686e82c83782d86490a79cf1e90fe3"
+    },
+    "Motor-6-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "1919eb966dd9c35f90aa0f6f7381668357c1fd355e0e16d1c5af3cbc32af1f9d"
+    },
+    "Motor-6-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "43bf0d88e7f517faa31048779012af469698fb96c7771e16008aa6a7f29d46a3"
+    },
+    "Motor-6-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "8cf90f9dd56f14627dc3d649be6f331f5bb34e3e922700262dd6016be683f31c"
+    },
+    "Motor-7-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "e2360053c592c3cbe833f5c9af1234f9bab44cc14083c3ec77a67f8de29f2594"
+    },
+    "Motor-7-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "f5a2f597623004aced0a0164de2aa5218a5f2f497ae616d8f9b72a1429df2614"
+    },
+    "Motor-7-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "53f05edd62152280d5806609f57ecff4d25fde2583e394e3d9689bd9ca0627c7"
+    },
+    "Motor-7-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "18c8cdfeb934cb9bb295850839d179f3d45b6a68063c9cf967f89b02ad7c58e9"
+    },
+    "Motor-8-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "946deca7db7d813c152e3f8eaebf7305230e6b653c7425bbfde572c97ac4853d"
+    },
+    "Motor-8-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "a38a7845785085e60963c6c0d45764f1cc6ae20adafe887f627bac1c231470aa"
+    },
+    "Motor-8-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "82e4da81e70226a7427a3a4820d8e1e90903e5ab72867b8c6cff9af1ab9cae8b"
+    },
+    "Motor-8-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "187842bd322a9a8b12a47708e90334df08af352bb68341b8a986c2f0c58a5558"
+    },
+    "Motor-9-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "0763a209e2ca012e54f1f8cdec8086cad62499bbed8e79af2f1211e7bdc01680"
+    },
+    "Motor-9-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "c37511b6145bbb5178eb97838eef8000bb004c87780bf8395489d0ef74130085"
+    },
+    "Motor-9-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "c2320f49f7d6dbf34fd3d20f4bd6f66feaf633ac25e9450f8071689e4a654d08"
+    },
+    "Motor-9-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "8b30fa1c632ed8ef7ce40eb2efd095063364ddb65eed5d2c903c7840fb7da4fc"
+    },
+    "Motor-10-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "303c39ce3f63bba859036a2030259adf5165f267a28dc8fd90a8becff7ede7a6"
+    },
+    "Motor-10-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "b345355cabe37a973afb204cf85705906db257c488aff023d98c2d9ee7400f43"
+    },
+    "Motor-10-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "f924670c928143d7edc6c352241ea25eb4722bf5bfd405489fd90b56e6fe7de5"
+    },
+    "Motor-10-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "1f0f2ba0e8d3389eb583a27b135fa05f3f7868e5a97d7dc01ac408fefafa9585"
+    },
+    "Motor-11-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "f31cb96a4e3cb25faded78bb85c05f6bcce46c5af1102d83c6ef54233c4eec20"
+    },
+    "Motor-11-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "02ec81f4c12e57018b924aff135f49f93f81f6088db3571a00cb39791b30ff65"
+    },
+    "Motor-11-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "1163d927f756a08487f196afd12b78de9d487e4de18b4ff46b072db588df8538"
+    },
+    "Motor-11-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "c6a475ee9ba175a34cf15739ec8a0ad20839f5b166d94f9383dcb5d972bb3c66"
+    },
+    "Motor-native.npz": {
+      "bytes": 6519976,
+      "sha256": "17ec809e37e2da9db2b4c11922a20d9a5d2744882a10ef5a621f6f1db593e60f"
+    },
+    "Ring-0-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "93dd9c1e3003a83a170fc6b3e913300a1a6f3351513eb0b8cb705c9f011a1f20"
+    },
+    "Ring-0-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "0a723207ec365bc559f30466dadca4d2bc3c8c4c6a7c9e087fd199420bc2abc9"
+    },
+    "Ring-0-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "6286dc5c7291adbf6ab479b9594bb9fc6176f974313ae72b90a4231bde30fa55"
+    },
+    "Ring-0-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "723365dfd70fb9afaf1b41e580b26a0cac28878fa2b50e3d81faf1393134cc44"
+    },
+    "Ring-1-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "bf2be1270a555b1c60351118577f0ad9b2c850b1c52ab40d45f559347f591371"
+    },
+    "Ring-1-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "3b7b1a6d1e37d33ab849a23f13bfe7e7a04848c1f40336ded69a08ace4c717f8"
+    },
+    "Ring-1-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "12d028399af90aee74a8b691c1b556c00f669fdb8105e47e756fa236a9895e07"
+    },
+    "Ring-1-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "8f65ad08c2bd096789581be75c3c92c8a3c38abb047f5e60a5244b830af7a4a4"
+    },
+    "Ring-2-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "b75bc920b8cb29331f3f78e0d9db0f077c124b077e24623a67d2df7f7f4fe8df"
+    },
+    "Ring-2-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "78a88548e02519652b281f6fd2572ad7aeea7a212c0775c6a6fc99701733a862"
+    },
+    "Ring-2-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "bafa7db739669fbf24e34a575d55f765277cbbb0d891b762f8e43d6d21ac8a81"
+    },
+    "Ring-2-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "a141a4c849b2d274754eb0fbaf3a5c4f4ae26bcba9d89e9fd5ea3bc0a1437869"
+    },
+    "Ring-3-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "6c100c0ef044365af0859cf3ed621fcf2c400857092c76d1a0e7d984ba1011b3"
+    },
+    "Ring-3-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "0fcd933d4fc2970ddabafe5ce92a3d89628ac87f6c4215e61ac695c9f4336428"
+    },
+    "Ring-3-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "75aa43a5941dfff4d7091dd794f9192856e63d75529254a51a3390382d78c3b0"
+    },
+    "Ring-3-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "e81de6606237ddc0b31541a964e4e8117ec29be3df67e6edb6f5b0adf159d5c9"
+    },
+    "Ring-4-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "2769818cb7d24ba9d3e2c87ea8eb7960edffd27f9a57000099f696085f504be0"
+    },
+    "Ring-4-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "5c76b6193e1c33d60a9899e02829469a0d96600b42731ff521e708841f61a0a0"
+    },
+    "Ring-4-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "735a0dd481297e49379c59b32131ecf17aae0a413cba02ba203ecb5f2f2da8cb"
+    },
+    "Ring-4-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "3afe2aed9e16e90f75060076697f138ae054da2b4def742051238b8e1a22daa6"
+    },
+    "Ring-5-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "1ec7be27bf3b8b825b80bbbd58767976a967c3877ef1df8deef825c6b2c887ae"
+    },
+    "Ring-5-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "534f73ef46c31a37d5e6b35d70641e4ada8304836e2bc165f6f45af1764ae501"
+    },
+    "Ring-5-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "fd425d41df6c9188fabee919f9e0d34095f46156687323713ba11a059ce782b4"
+    },
+    "Ring-5-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "bc24ec28e2818a375eab1678142a3f75acd9fcb369bc1e9475c4bd22aa71ddc6"
+    },
+    "Ring-6-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "6b9d5b73f7b87c56ff8cfe87e41dcaff00ea743303dbdfb93197ad5b2591c6b5"
+    },
+    "Ring-6-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "5a3be49c5329ea421aeac8176a41c5c71287fa8c94370a99e07729420fcd73e2"
+    },
+    "Ring-6-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "e9787c12533b7457f0cf07fa8def138a0ea3cb90c46b84b3745e73e3a48f0be5"
+    },
+    "Ring-6-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "17fd513b54a8ebcfaa20b853b560be9f1efe99c9cffe17e890d57933c801d8d2"
+    },
+    "Ring-7-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "d6d6f3f036c0ca49ff9e82c19ea894f615649c83ba6b45783cee34e98b26c5bf"
+    },
+    "Ring-7-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "9d5a255ac735a35156ea57de2362710f61ff055ce4bae949241e12644abbc9a9"
+    },
+    "Ring-7-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "27597daa486d5513fc431e6b18c101679180f11db6be9f4039dd4d74ae200468"
+    },
+    "Ring-7-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "ab5fccdee7ee2b701ed9e60d67492fd75b6975582a010e5f082a41c42380334f"
+    },
+    "Ring-8-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "fb72b85a9e1795b88ef5058ee2e188417f9a9e013c863f20f6e553533caa8c81"
+    },
+    "Ring-8-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "7ac62c1373d2d2731359462238e02599894415c6242b9211a96b7f7235db2ed8"
+    },
+    "Ring-8-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "0bd1fbd30273aa0be7589587194ba8c2de4a4cc673225a894477414c4a131d88"
+    },
+    "Ring-8-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "8094ea989f8e4896cd8d8b4dd52c457bf8c03dcabc008e81bf2b3e6cb5ef2ace"
+    },
+    "Ring-9-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "fd818a02d05aedb24c2b1f4cfd3d913890cc9a0066fb55cfc6db7a8ec00532d2"
+    },
+    "Ring-9-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "f9007cd817c0a9a4cf2436a87e2a40b842172c01755e2b9a58413eb20a0c276d"
+    },
+    "Ring-9-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "19c30b21ef0d8a4ce6dc1c85475f3029f14248195bc14fc7b02fbb0fb22d6991"
+    },
+    "Ring-9-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "1333e044e83743887035b7b4383c1963b4b0a63f494c032970aceba8a7707ac9"
+    },
+    "Ring-10-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "42678a098e7754cda44a9977c117f6c3fddc81fe9de5df95cae8505a057b0161"
+    },
+    "Ring-10-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "a5f2c683b770524d8903222defb92f7c6abfbf743784c47a1b1fd64bdfef5fe7"
+    },
+    "Ring-10-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "87e411beb37712ab90baa5dbd11d388ef6fe567090f427b8f77fe363e9612ff3"
+    },
+    "Ring-10-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "bce211625891a386d0c87940263e6f1bb19e43a033eec29210bc564ea2f4d9b5"
+    },
+    "Ring-11-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "fab495671361467f836e05911a05fc539b8473b747f3dd8d9738a04739efa619"
+    },
+    "Ring-11-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "522eddb39e9964f16a6d30a533348c27948c13b01038762e2da85b28db6ddfbc"
+    },
+    "Ring-11-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "4fe3051ad70aac43f05eb1e815ab55040b35d96afdce58a18f3d5dae8f6bf660"
+    },
+    "Ring-11-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "71ebd4020bde2b9f9943444d525b6f851a1ae9188121290784185e15190ff1fa"
+    },
+    "Ring-native.npz": {
+      "bytes": 6519976,
+      "sha256": "4c20af4c363138838c7d5562da62322732251b1506982cc95a75f5ebd5ac306a"
+    },
+    "Teapot-0-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "93d6273e07817b6db5481a86dbeeeafda76d7cc9726d937d6cd7e86cef4f5b7c"
+    },
+    "Teapot-0-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "0c322ba7cc89c3907be2fcad0c3bada82fac1dc1982b05d506a7940f112f26f2"
+    },
+    "Teapot-0-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "4fdc52703f3dbd6e53d118de74aff7f9ef407b0d0352f30708fda03e838a3b65"
+    },
+    "Teapot-0-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "0f286a5d4e0102e8c7e5b2449c5fd66d20918f7c78f81140e67d8fe686756b9a"
+    },
+    "Teapot-1-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "bda896c3b5e8c80648562a8d474045ccf57652e2855cd0d2e069846d379a8c1b"
+    },
+    "Teapot-1-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "1a96ed6a4fd6152f161b5872a2e8be8dce42480b7d922fe98b39f72b4e087cbe"
+    },
+    "Teapot-1-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "a3265198f65a328fc2bde38102dcd0ab9c261cae65c9585ca4cd0fb668e4badd"
+    },
+    "Teapot-1-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "59c18047f8001d49a07a923e7aad6f5681e72e4ecf9acbd3548046e49ff83aaf"
+    },
+    "Teapot-2-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "d134925a4c4c2f158b3e5b873840b006a10fd76b8627e28b840b4ff50a43d42f"
+    },
+    "Teapot-2-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "0c6f88bba7afde4dd862d909df2c57a543c31e926331d94fe629da57a7cbbb67"
+    },
+    "Teapot-2-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "7aceef8025b44862861f1bbc17c89b03eda5ff7782f62d87bd77c16faf5edec9"
+    },
+    "Teapot-2-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "946ed000ca19b890f43406ad6e167df3c2486b3c336e9d380437a6635f4b77cd"
+    },
+    "Teapot-3-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "e9e95e8a54f243beb1e751434750f24a9cddb5ead603408c3fb154816f632cbf"
+    },
+    "Teapot-3-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "da76b193554ad296e0374f997177a9928918d3f3f6cd571ed260e5bdf57cf781"
+    },
+    "Teapot-3-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "f7eb7a9b57cb7abc573c0fe299618bb7335e134af3fac251b8b69914507774a8"
+    },
+    "Teapot-3-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "ac826da18c0c3927ebbdc17b82f2f04cd24bb955e3f619dccb15fc771b1b9742"
+    },
+    "Teapot-4-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "bbfbf27e9c3ac1efd0db2d8ae25e0d7ec2bcb08c5c7d20795a03d14d7390673c"
+    },
+    "Teapot-4-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "94ddff9877178ce93953081d2bb36cde7a5e2fd7eaf252487369c5d4ee5d8835"
+    },
+    "Teapot-4-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "a73676f201d35fd7173f2455989471d3905d3871f1506aa7fb1fbe30fb92f96a"
+    },
+    "Teapot-4-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "c782cb705369c5b75aa34914f33b1309cde6baf26d1c134497f624e406121ec2"
+    },
+    "Teapot-5-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "f65bd7ea1fbe32156eab608d0ec3f611ab9c2ea84177061ea572b71da76a9769"
+    },
+    "Teapot-5-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "bde3b6723edb8d02a99155da0dd7257fdabab1a060cf3c3b5a625d0591dd528f"
+    },
+    "Teapot-5-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "aa28e816e035d7181110f261688e058ea7ff2fab66240dacb63daa0881f17e7f"
+    },
+    "Teapot-5-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "03d8fb289ed63ab0ad1408c72707048e039b8fcc71297a6c492f9d45960049cf"
+    },
+    "Teapot-6-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "9ea755fa1dfd911f1a0c7ad52deb8b6625063297f5127e63e9a0f9bc751c9abf"
+    },
+    "Teapot-6-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "e35f765c1d9743a4fc06062e3b7d705daffde560974b038c0182e8d1dda7fb99"
+    },
+    "Teapot-6-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "d6134f163ba2b2355f52e00722945d1139c4394cf6111ec3f9bf840a544eca4a"
+    },
+    "Teapot-6-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "4cea4eddd51bce45d2f070228d8ac88a8b749fb2a192b979d1b2c6f6925d203a"
+    },
+    "Teapot-7-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "ae7a8768211399f2cdbd8a1eb2e86d53794c9f98b5bcc102309f3dff609ddf4d"
+    },
+    "Teapot-7-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "b1e5592d556748dd6f3e2cd7a512f31230585a4ab0510907b07460346feac5b6"
+    },
+    "Teapot-7-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "7841af2dee703e1ba9d02ef078c264c1e2b6cb9e19e78563e4e32456f9bbc74f"
+    },
+    "Teapot-7-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "9f1b430f5e0d2faa62a77be431a00b5a02010a3ca9921e30d4e9a5db8d232f02"
+    },
+    "Teapot-8-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "463a8c112a9f5fa3c7c61bdf6e6310a59753e3312d80b5a014197022dfecdaef"
+    },
+    "Teapot-8-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "2d7df833b7e10430323e38264516012ca53bedabb4ae4b59dd9b45d70c292772"
+    },
+    "Teapot-8-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "b310f285fd50469f1f6a48003e866b1b444c5f3b7509f67451edc2871f347f4a"
+    },
+    "Teapot-8-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "7037699f8b9f14f92cf0c10856b200f8c53589cbc281c91e0d9b09b856cb9707"
+    },
+    "Teapot-9-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "a4ff042e3c235aa2c54fc48f97174370c8cd5ff419d600e44cdca69a7162391f"
+    },
+    "Teapot-9-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "7c768ab0270cb40f4effe581e03fea4d21df818bb9c988c3d279c2e9e87a0099"
+    },
+    "Teapot-9-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "085387470bf4994102bc6400f41176344656a6ed4f16c5207f972cc0ad2ed0c6"
+    },
+    "Teapot-9-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "bcf298049fa8d5ac51b128c63cc5c9cfb8d975d8fe6423f4310f8537cb040e50"
+    },
+    "Teapot-10-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "269bd29a55392a8bafc961c45cbd94be5ec35c1cca844bd05bfe2f88cc387d5f"
+    },
+    "Teapot-10-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "a81962635173c37beec9f09f863c3b01600f7277f2df3a8c6218a78e5c226253"
+    },
+    "Teapot-10-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "9f91dd2c858af6551f8d02b67354529761791ec91983ceb18ee5da6c61d2abea"
+    },
+    "Teapot-10-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "a7c0b5a5ae17b34ecf02795b81c259766b66b34de10e325f10421aa85c5bb1dc"
+    },
+    "Teapot-11-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "410700deee3ba14d2ad6c1670f2b551ac172e2205f4c5871280bf02f8a71fb99"
+    },
+    "Teapot-11-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "327b5a0bf47e324d1d9c5b81f494dda8928a8551182e4832906e0f3cecf14455"
+    },
+    "Teapot-11-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "8587a902ad22f1b66b952fb8961a80af2d0fa692322fd34cdf6984f9d24d6f94"
+    },
+    "Teapot-11-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "7670fbbf7b1378dab69803e3e931028f92d95f4b37a46cd9233085c561ce4104"
+    },
+    "Teapot-native.npz": {
+      "bytes": 6519976,
+      "sha256": "d04e7313e9ba6ce97f2d9ad288bedac3205bc37fbffc00537e3369e1a13e0734"
+    },
+    "Tube-0-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "1f0a514476f3a263fd615369aee60df02594b0229dbb727fb194c2b69d78364e"
+    },
+    "Tube-0-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "9bf4e76539ed8a1293fdce6f5fbe3596c74d858af462e183717df4cf4e2d701a"
+    },
+    "Tube-0-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "381ea9e480d2c232bc5ad9fe755ddbacea5bd0673ffa58da7d257fb6f6931d68"
+    },
+    "Tube-0-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "b5f52fea880684abf3853ccf23bfde1ec11f3fe6580a6ca2c5c30ab45b32e8fa"
+    },
+    "Tube-1-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "10f77456191254b2645c01866403ea1e0fab0466f5b5fe7a8a4064c1d9d106f2"
+    },
+    "Tube-1-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "096ef8ff479f340d16aedcdc5a8576646dce0c10d3e4749ca8bdb1bfab1ebe47"
+    },
+    "Tube-1-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "9c089afb8aa6dc9d39f6283493b4859bad7eab129b5b7c46c702ec661c613351"
+    },
+    "Tube-1-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "7721314010925183dd5b5290f975de8d2d2d7a877fc1a9ad1de9a167ad682dd5"
+    },
+    "Tube-2-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "c7131005f8eca7cbbe0f74340c41a7052c5b426ca2c1012a187c232a4b21523b"
+    },
+    "Tube-2-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "7e836655b58286f281dae343e77608d7e44fc882d994c2633b63a3f3ff0b27a7"
+    },
+    "Tube-2-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "217b9d3319b010b0135bb22d10f8aa5d45af44c9a41b0f05f4303ac8364d7799"
+    },
+    "Tube-2-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "c2409a63aab66bd3c771f1462dd2fc3cfb4ee80c960490e49a7a8b1279069d93"
+    },
+    "Tube-3-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "8011dc27c72e6b332688f8c12a386edbb474048ec73c326029942bb44ebccc73"
+    },
+    "Tube-3-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "b61d8202d78bbb9eaeda4bd2adb2a3177890b74678a17a7d66218cab8d7d4448"
+    },
+    "Tube-3-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "96ac420bb37e456dc49c58eedf2456d86578a659d8cec5abc75857239df507bb"
+    },
+    "Tube-3-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "079e2cd4c089248d6c23dbbfeb7000f12e0815128630d30c00656f00b636acc0"
+    },
+    "Tube-4-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "9bb681216903e12b550754ba8bbde7b559f86d0621372794e56bac809d2499fb"
+    },
+    "Tube-4-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "d95f35ba4c6a9d683472c0b49029cf52d0420b90f281d28153bf75634e344b35"
+    },
+    "Tube-4-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "c5c881626912880bca0e1c7d935ce4166bb588089c12c58f20f42a659d3d08b4"
+    },
+    "Tube-4-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "52caa48b1f1027fcc0b616044423c74dd578a3f3226ce424cb8979e6585c3811"
+    },
+    "Tube-5-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "0c0d5d2f64c336b8e82100d5e4009b9522cfbf52aac3d991e603de8312d6606b"
+    },
+    "Tube-5-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "ee0d604816da9d104954c853aea861b351a31eddb5020c8c9d19b7bcaf756260"
+    },
+    "Tube-5-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "25810c27abee19197043f5b93ceca848525c14c2b96645a30c6665b9980917f3"
+    },
+    "Tube-5-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "9db574a818608556688322e523b832a85a4bb9b1ebc18662f9a1c5aa22b218e4"
+    },
+    "Tube-6-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "8444ec732981072f022fb70b170d1ba6bda53c60dc53e0fffe6b7d000487a551"
+    },
+    "Tube-6-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "6ca0e283f2862e1936d044d53e0cb63758d737b8a18925c148f7e02522cf8a38"
+    },
+    "Tube-6-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "7c045694bb19663ff52974a274824db023404d50d634186d9ac9e21e6ec4e4fd"
+    },
+    "Tube-6-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "a5dd796fbcde6b2bee78fbda18801c1da1675e100e587d9e7863ed0964b1be0d"
+    },
+    "Tube-7-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "70c59609f61e316d89e6e41646f5a4d2244a31b44f8fc5f5048aaa1df9bda464"
+    },
+    "Tube-7-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "88dda138862576ccacfc87dd54df69a5abac1d6a0de807d62b17e8471f2acd65"
+    },
+    "Tube-7-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "b98f11a8532bb5d2c693fa6b3b20ad2d1d8de69d94c6dc1f7c5f4c13b8529c58"
+    },
+    "Tube-7-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "3da7f9e3b200ff15fcb2b7864016aa4f7ce00eac89abcac66f6c42c69663c967"
+    },
+    "Tube-8-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "50bc4ccd0af05e8a98a8c11e5d6d08e9d14dfa03ef2cb12daaf481538c9c4ab8"
+    },
+    "Tube-8-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "8e43af1b1c093822b023d1d38ad0e7c89e5c00f530c71a4adb90fcf019842b7a"
+    },
+    "Tube-8-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "f6a92dced747e79b79eb0e1127536af386123438f641e69cf757ecf243f01b7a"
+    },
+    "Tube-8-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "a05705955cd5265e7613fc4d48ba2f8bbe76739fbf7cfc934a145039ea98df4d"
+    },
+    "Tube-9-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "0201c767ff791913e3f5f47c06a4a9590c2fd1f1c878f117dd695f2044e25144"
+    },
+    "Tube-9-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "3216f356a9b5689f50443a22d40231e306f1f5e335b7756ddae0bd22ed012ae4"
+    },
+    "Tube-9-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "b57b47d66bce7ee0dcb857396ca059829a2c6e0eab0bce8df6da4f74ed54ca86"
+    },
+    "Tube-9-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "73164d841a1cf6749d545acf5ad68dc703d7897dcd5af6b67e43a619e4568496"
+    },
+    "Tube-10-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "7f021bffa52d53e7057be26e1dfc1f39092554d4f0cdaac7201475553d6ae6d4"
+    },
+    "Tube-10-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "9b8d7898cfb617d3f124ad95e361717a4605a83f102156cc0da8258aa1dba47a"
+    },
+    "Tube-10-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "5e85b2807041cdd94bd765f71ff91199ae2f811ce4e7f0d4ecb05d51de556641"
+    },
+    "Tube-10-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "c270a0ce40b6efdb6e6d06652676a181d8b6a81845fe500cc00dd92124911ae9"
+    },
+    "Tube-11-lights.npz": {
+      "bytes": 1377112,
+      "sha256": "c8908c6766165eebc06f33a29c4506ecfce5322d182d1115572c9e212e387cc3"
+    },
+    "Tube-11-1-node.npy": {
+      "bytes": 262016,
+      "sha256": "fa35a0b597c39862d7d04f5c1ecb3fa8f33461e3b322a9cdb5e6a00a0de469c0"
+    },
+    "Tube-11-2-node.npy": {
+      "bytes": 262016,
+      "sha256": "f8c65924c250480d5f3f33ae4ac56b34a36b920264e0943f2408b6b1f29308da"
+    },
+    "Tube-11-3-node.npy": {
+      "bytes": 253832,
+      "sha256": "fec4444e44c491bf371193ca5dd81a4db480d509ad1bb7f3b5eeef4d170638a8"
+    },
+    "Tube-native.npz": {
+      "bytes": 6519976,
+      "sha256": "0b9d8d4e10049a02e12ac584da512be93fa5b53baf0dcbae2c34b7791ad15a96"
+    },
+    "Bird-weights.npy": {
+      "bytes": 480128,
+      "sha256": "f60119bae7917037e1bc09704c4ee5a38e3bfcfe62ee16851859607c79a7a100"
+    },
+    "Car-weights.npy": {
+      "bytes": 480128,
+      "sha256": "6443b11db019c08f733fc78ae850f8fcbca095e61ec7b1c4723ba3753848c7c4"
+    },
+    "Cube-weights.npy": {
+      "bytes": 480128,
+      "sha256": "91343a0dd75cbd63987ec04f96f80405d71180b8e6b1018a01035f88151da0d1"
+    },
+    "Dice-weights.npy": {
+      "bytes": 400128,
+      "sha256": "86eec0de3e987d2543be73e9f0a537c09a967d3792fa2aa46a6cff654575f4ca"
+    },
+    "Doll-weights.npy": {
+      "bytes": 480128,
+      "sha256": "6af81f600e7fecd5d78606b5dc82946b7dd3aad8850367acffb751659f5f78f1"
+    },
+    "Holder-weights.npy": {
+      "bytes": 480128,
+      "sha256": "d2b6eabe6935c0155b1789665f964bf851f856e65ab4c628ed781bfce52197b9"
+    },
+    "Motor-weights.npy": {
+      "bytes": 480128,
+      "sha256": "1e766c37902067c0a994677b7295513e5ae91fc3d8af585f0ffe2f1017fbc353"
+    },
+    "Ring-weights.npy": {
+      "bytes": 480128,
+      "sha256": "6d23a0f5ea7934b39d4be20e84da89d8e1bbe3ba791eb436e74be387d8ac1b35"
+    },
+    "Teapot-weights.npy": {
+      "bytes": 480128,
+      "sha256": "8c0b237b355b02231c4c24457fa8222d95871a80b106e9c001d77ab17043cbb7"
+    },
+    "Tube-weights.npy": {
+      "bytes": 480128,
+      "sha256": "31bad5263b14255a8973e16e468d6a3736a171974351df87fb2c8f9c028094f8"
+    }
+  },
+  "resources": {
+    "seconds": 13758.727480664002,
+    "checks": 1782,
+    "peak": 6235193344,
+    "allocated": 3383178240,
+    "free": 272733569024,
+    "external_bytes": 1774499526
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "torch": "2.2.2+cu121",
+  "numpy": "1.26.4"
+}
