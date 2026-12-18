@@ -197,3 +197,7 @@ DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类
 ## 2026-12-16 TASK-012B · 空间信息对照
 
 全样本定位独立于物件判定。先按正常开发格风险放行，再按两项配对 AP、三项护栏联合判断。STOP_INPUT_INFORMATION_CLAIM/REVISE。已见十类 Pixel AP 为 R0 6.08013%、R1 13.27137%、R2 13.57390%。R2 对 R1 的校正区间跨零，无法确认额外输入细节的贡献。 保留等网格对照，不把全部提升归因于高频信息，已见集不得作为独立确认。[报告](../reports/TASK-012B-RESOLUTION-INFORMATION-REPORT.md)
+
+## 2026-12-18 TASK-013 · 多光照交错采样
+
+[012B 复核](https://github.com/xinnan369/anomaly/pull/48#pullrequestreview-6383104563) ACCEPTED_WITH_CLARIFICATIONS。STOP_MIISPR_AP。M5 的设计方差低于直接抽样，已见十类 Pixel AP 为 14.10944%，低于同预算 M2 的 15.59786%。 M5 对 M0 校正区间跨零，停止候选，不事后改选 M2。[报告](../reports/TASK-013-MIISPR-REPORT.md)
