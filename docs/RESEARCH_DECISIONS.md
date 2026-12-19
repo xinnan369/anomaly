@@ -201,3 +201,7 @@ DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类
 ## 2026-12-18 TASK-013 · 多光照交错采样
 
 [012B 复核](https://github.com/xinnan369/anomaly/pull/48#pullrequestreview-6383104563) ACCEPTED_WITH_CLARIFICATIONS。STOP_MIISPR_AP。M5 的设计方差低于直接抽样，已见十类 Pixel AP 为 14.10944%，低于同预算 M2 的 15.59786%。 M5 对 M0 校正区间跨零，停止候选，不事后改选 M2。[报告](../reports/TASK-013-MIISPR-REPORT.md)
+
+## 2026-12-19 TASK-014 · 固定报警面积的空间排序
+
+[013 复核](https://github.com/xinnan369/anomaly/pull/51#pullrequestreview-6411244754) ACCEPTED_WITH_CLARIFICATIONS。冻结 P=T(A,B)，按物件联合重排 12 个视角，保留原阈值与独立 R0 判定。GO_FIXED_AREA_EXPLORATORY。已见十类 P 的 Pixel AP 为 15.76569%，逐件报警面积与 A 恒等。相对简单阈值校准的实用优势未确立。 P−A 提高 2.19178 个百分点，P−B 仅通过非劣检验，P−V 区间跨零。不得据此推断部署性能或独立泛化。[报告](../reports/TASK-014-FIXED-AREA-REPORT.md)

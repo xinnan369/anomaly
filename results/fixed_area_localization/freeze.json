@@ -1,0 +1,61 @@
+{
+  "parent": "8f99a52f3a8279fb3cf076529fc07b9f796e8baa",
+  "branch": "codex/task-014-fixed-area-localization",
+  "binding": {
+    "results/mechanism_audit/frozen-splits.json": "b1ec0b579a581f96bc9ef1d15d6bb689ae54b35686a0260b3144ded723350e4a",
+    "results/conditional_tail/assets.json": "6db694292298f23ee15bead1b4cbe08e1378c2d77a06a25f292416ea6b5ffec7",
+    "results/raw_t2_baseline/thresholds.json": "0b4c4b7424618976979ad498c0d815d005eb0f17b8ebc3e1f0ce7e99e54ac707",
+    "results/st_nrc_real_defect/assets.json": "b4f6e39264d3373fd3c321c0606e222733a16b5c9bae57af417f9d202328e35f",
+    "instructions/TASK-014.md": "472055e06e6bfab7767f4140dc5da98932fd1f72c1e22c964685bd7f5a4c8e8d",
+    "tools/attribution/fixed_area.py": "592ec772190a3a60a270ee4cb88aa477f30f4ea89d1a097f7e2032b927373f06",
+    "tools/attribution/fixed_area_math.py": "da2220c5bbf93ac526cfac919c72979bd3e03f38bd515342d610e09d96a9c10d",
+    "tests/attribution/test_fixed_area.py": "ac99a95668b0f2ddc3e41f76000e98596691abfa32376d4ca72d0f98ec54c8cb",
+    "results/multi_illumination_residual/assignments.csv": "c52049e2a493f66ed312c544a1ffa47718bc4cf29a100d7f6f189cabecbf1647",
+    "results/multi_illumination_residual/budget.json": "3c6ca1014e2af95155e9f4cff29950f00379f7615e381fb6aab62a575045f826",
+    "results/multi_illumination_residual/frozen.json": "8cf885a2dfc695fb4eb7b87c887f857dd8a8501b243f9cb1f29a57ec36ea3f67",
+    "results/multi_illumination_residual/probe-seal.json": "a5c102c168c9795c0091bbe9dcf89f408c9f7a1725d7e4da38fa5b00487b7adc",
+    "results/multi_illumination_residual/fit-seal.json": "dcd3968e0aa14427b4bccf0ac8b8c263fcd3f41648d4b0b79eeee2c2519d0bc6",
+    "results/multi_illumination_residual/calibration-seal.json": "f43514165620d587c6e834675a7d4ca663f9ea5f4c5c7576bea795d2e4ac15f0",
+    "results/multi_illumination_residual/development-seal.json": "c17fe80b63f8f0632f2e6ae90cebad28b1cda681a335b7b1cb26412ae546e044",
+    "results/multi_illumination_residual/test-seal.json": "61efff47725aa86d19e4775dd05e1078e0250fb1517555dd773a138dbacc5596"
+  },
+  "hours": [
+    4,
+    4,
+    2,
+    2,
+    12
+  ],
+  "GiB": {
+    "rss": 8,
+    "gpu": 8,
+    "output": 20,
+    "free": 30
+  },
+  "primary": "P",
+  "methods": [
+    "A",
+    "B",
+    "P",
+    "Q",
+    "V",
+    "U",
+    "S",
+    "Bbal",
+    "B40",
+    "M1",
+    "M4",
+    "M5"
+  ],
+  "draws": 10000,
+  "seeds": [
+    420122,
+    420123
+  ],
+  "quantiles": [
+    0.0125,
+    0.025,
+    0.975,
+    0.9875
+  ]
+}

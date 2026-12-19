@@ -73,5 +73,7 @@
 | 2026-12-16 | TASK-012B | STOP_INPUT_INFORMATION_CLAIM/REVISE。已见十类 Pixel AP 为 R0 6.08013%、R1 13.27137%、R2 13.57390%。R2 对 R1 的校正区间跨零，无法确认额外输入细节的贡献。 [报告](../reports/TASK-012B-RESOLUTION-INFORMATION-REPORT.md) | 等待独立验收 |
 | 2026-12-17 | TASK-012B | [PR #48 复核](https://github.com/xinnan369/anomaly/pull/48#pullrequestreview-6383104563)，保留 STOP_INPUT_INFORMATION_CLAIM/REVISE | ACCEPTED_WITH_CLARIFICATIONS |
 | 2026-12-18 | TASK-013 | STOP_MIISPR_AP。M5 的设计方差低于直接抽样，已见十类 Pixel AP 为 14.10944%，低于同预算 M2 的 15.59786%。 [报告](../reports/TASK-013-MIISPR-REPORT.md) | 等待独立验收 |
+| 2026-12-19 | TASK-013 | [PR #51 复核](https://github.com/xinnan369/anomaly/pull/51#pullrequestreview-6411244754)，保留 STOP_MIISPR_AP、013D BLOCKED_EXTERNAL_ASSET、013E NOT_RUN | ACCEPTED_WITH_CLARIFICATIONS |
+| 2026-12-19 | TASK-014 | GO_FIXED_AREA_EXPLORATORY。已见十类 P 的 Pixel AP 为 15.76569%，逐件报警面积与 A 恒等。相对简单阈值校准的实用优势未确立。 [报告](../reports/TASK-014-FIXED-AREA-REPORT.md) | 等待独立验收 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
