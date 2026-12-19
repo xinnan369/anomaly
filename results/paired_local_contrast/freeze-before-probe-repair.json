@@ -1,0 +1,85 @@
+{
+  "parent": "c885a034cbace9c9db2ca4a5980874ce2fb98741",
+  "branch": "codex/task-016-paired-local-contrast",
+  "binding": {
+    "AGENTS.md": "2151f9745970d1369fc0f472f2ecff4406bc63a98723e0eb4b9516752610ae5a",
+    "instructions/TASK-016.md": "a809d65a22a31630ecb35fb3a23ff367284b0ab6ef1c41719a5e6c28b6c5391b",
+    "results/bounded_area/calibration-seal.json": "cb09a39c93dd0950185f1799c3abab5f3994e6af8e11360af46dec04155bec3c",
+    "results/bounded_area/development-seal.json": "b79749b4d8c51668b4b73786ff4922b7e2c0f1e63e4bc00c7b382de9e53fedfe",
+    "results/bounded_area/fit-seal.json": "ee627dcb696a95b08a1a20b2a52346f054423421d8ab72e9bdbab8b61a7e38a2",
+    "results/bounded_area/freeze.json": "4aa842b2e001c9caeba0c740baa87db99db8589fb1f2a39364c4f855b6970aab",
+    "results/bounded_area/probe-seal.json": "698172debf6ae7c58c0fe583764a84d589cee8dde774ab547212245872919dfc",
+    "results/bounded_area/test-seal.json": "a5ea59ad5734347ba2915b204b26764eb649426cf5e6c01142f02f5e5b6d51f4",
+    "results/conditional_tail/assets.json": "6db694292298f23ee15bead1b4cbe08e1378c2d77a06a25f292416ea6b5ffec7",
+    "results/decoupled_endpoints/objects.csv": "fa949a2bd7fa694d3c455cc38214c95c563412ff0b3be05ecfc0d9320d032108",
+    "results/decoupled_endpoints/population.csv": "5b03ccab74145f65add7a75e08437409013725d4e9a776030fba7045e20b64d8",
+    "results/fixed_area_localization/calibration-seal.json": "757d1e0ea0ea1d4c3e87037262d99d843c0bc43c880156937fe5c436fbb0c636",
+    "results/fixed_area_localization/derived.json": "b7d20e9575324f743803427fa44a36a63c5b35a88bab174f69d31fccfb5a4465",
+    "results/fixed_area_localization/development-seal.json": "9bbd2a9a5f2a0e938995a6dcd1a507eb24e5551c1566381946696bcd440a71a0",
+    "results/fixed_area_localization/fit-seal.json": "3dd1e41957087157988a8e1174ea7b44bb7a58dce016ab700f8a2779207ec624",
+    "results/fixed_area_localization/freeze.json": "cac59e0683bb47a08ec64f952c01759695a82fb0dc07f311662e57c9b7655888",
+    "results/fixed_area_localization/probe-seal.json": "2769698c3c6e3ab860b2b7b6247c9380997169cbc18bd22b0780d63285c44248",
+    "results/fixed_area_localization/test-seal.json": "5d0317a532bacd997a057a04430ff15d76b099128e3a067c1d7386474a41b472",
+    "results/fixed_area_localization/thresholds.json": "283c8b62bf0a2501ead0ef19e18097b0ca72620607b8cdb42eecc5bb7669bb20",
+    "results/mechanism_audit/frozen-splits.json": "b1ec0b579a581f96bc9ef1d15d6bb689ae54b35686a0260b3144ded723350e4a",
+    "results/multi_illumination_residual/Bird-design.json": "09c82d3247fbb4272e37b88e5dfb082ec4049e4305eafb3294c91fb0966bf04b",
+    "results/multi_illumination_residual/Car-design.json": "12569a304abc7d87af911c823ca5f5a9ff9ea7c57076e785834c13b0a843a810",
+    "results/multi_illumination_residual/Cube-design.json": "e72bc20066fb6b3ef584c4b600edff7718169abb971a868b438fc67e25b29172",
+    "results/multi_illumination_residual/Dice-design.json": "d8dbee585a3d46c335f6bdd61100ed9aa9541837463fc8ddb091b0348a3a65e7",
+    "results/multi_illumination_residual/Doll-design.json": "4477ee41decc0629030075f0ca7c7cd0ff59d79e0f791e2a1d5c3af06a39c770",
+    "results/multi_illumination_residual/Holder-design.json": "8051dd00855d24741e80a0e3c8e122a1447bc179479e4a8b18d451bc58ba3303",
+    "results/multi_illumination_residual/Motor-design.json": "3e742424e1c02162cb31e2925da911de9149fd6a4893c988c63ff9cdcfba30df",
+    "results/multi_illumination_residual/Ring-design.json": "04d42ab48788a385d8010ab071b333b9fb972b3f1d7bb5414df66c7bb8b6e110",
+    "results/multi_illumination_residual/Teapot-design.json": "c2cd2bb12dee55312789988d1b2e90ee61e9ccb00475a58a0b9f1c38525c484d",
+    "results/multi_illumination_residual/Tube-design.json": "e8230bc70a621bcfab2971ab1083c948912da6c66c9789ba07025ccb343007a4",
+    "results/multi_illumination_residual/assignments.csv": "c52049e2a493f66ed312c544a1ffa47718bc4cf29a100d7f6f189cabecbf1647",
+    "results/multi_illumination_residual/calibration-binding.csv": "900447b560a78ed206a20550e9ebdaab9121eed4025d1ebc3d6cc997480d495c",
+    "results/multi_illumination_residual/calibration-seal.json": "f43514165620d587c6e834675a7d4ca663f9ea5f4c5c7576bea795d2e4ac15f0",
+    "results/multi_illumination_residual/development-binding.csv": "e6221b5c4eb28136640e69b35c6b09e3fd7091f5a300b6809185182275ddf6a5",
+    "results/multi_illumination_residual/development-seal.json": "c17fe80b63f8f0632f2e6ae90cebad28b1cda681a335b7b1cb26412ae546e044",
+    "results/multi_illumination_residual/fit-binding.csv": "f83a58bc7ad801094d3ab335e7a86ad4822e77f5f84ee4aa8d01760f248f1584",
+    "results/multi_illumination_residual/fit-seal.json": "dcd3968e0aa14427b4bccf0ac8b8c263fcd3f41648d4b0b79eeee2c2519d0bc6",
+    "results/multi_illumination_residual/frozen.json": "8cf885a2dfc695fb4eb7b87c887f857dd8a8501b243f9cb1f29a57ec36ea3f67",
+    "results/multi_illumination_residual/probe-seal.json": "a5c102c168c9795c0091bbe9dcf89f408c9f7a1725d7e4da38fa5b00487b7adc",
+    "results/multi_illumination_residual/test-binding.csv": "5f507dd916928c7588058006b6001385dd7af519d08ba205d6ddd03bb1e42723",
+    "results/multi_illumination_residual/test-seal.json": "61efff47725aa86d19e4775dd05e1078e0250fb1517555dd773a138dbacc5596",
+    "results/multi_illumination_residual/thresholds.json": "2986e9989ab1ee4c91529c5a6eb924839e516301a008b4fbdfe6fb2b8ba3471d",
+    "results/raw_t2_baseline/thresholds.json": "0b4c4b7424618976979ad498c0d815d005eb0f17b8ebc3e1f0ce7e99e54ac707",
+    "tests/attribution/test_paired_local.py": "3977d8eebb50982297fb5b6556ef7d9733258173e9826b98f0ec693ac3f4ac00",
+    "tools/attribution/paired_local.py": "1bab421995cd84985abcfc7f6b7ad12513a1dfb103f9cb40c701650c0158513c",
+    "tools/attribution/paired_local_math.py": "90d09e27ea0ef0caad1f5e85cb2e4ec78aba7c312b8986044ab623899a8e8409",
+    "tools/attribution/paired_local_verify.py": "7ca71a2336dbcd5ff327d9fcb3f7f1d6b6521db21c79a6ca7b50380677c5e40e"
+  },
+  "primary": "J",
+  "score_coefficient": 1,
+  "neighbor": 7,
+  "n": 602112,
+  "draws": 10000,
+  "seeds": [
+    420122,
+    420123
+  ],
+  "stats": {
+    "adjusted": [
+      0.008333333333333333,
+      0.9916666666666667
+    ],
+    "other": [
+      0.025,
+      0.975
+    ]
+  },
+  "caps": {
+    "hours": [
+      4,
+      4,
+      2,
+      2,
+      12
+    ],
+    "rss_gib": 8,
+    "gpu_gib": 8,
+    "new_gib": 20,
+    "free_gib": 30
+  }
+}

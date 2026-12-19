@@ -16,6 +16,7 @@ from .fixed_area_math import require, equation
 from .resolution import E, B, P, read, rows, save, textsha, sha, table, git, rng, flags
 
 PARENT = "c885a034cbace9c9db2ca4a5980874ce2fb98741"
+E0_FIRST = "473308a84bf5c8da05a739eac94d6224bd10bb05"
 BRANCH = "codex/task-016-paired-local-contrast"
 ROOT = E / "task-016"
 R = Path("results/paired_local_contrast")
@@ -37,7 +38,7 @@ EDGE[7:-7,7:-7]=False
 def binding():
     paths=[Path("AGENTS.md"),Path("instructions/TASK-016.md"),Path("tests/attribution/test_paired_local.py"),
            *Path("tools/attribution").glob("paired_local*.py"),
-           ba.FOLDS,ba.FILES,B/"thresholds.json",P/"objects.csv",P/"population.csv",
+           R/"freeze-before-probe-repair.json",R/"probe1-failure.json",ba.FOLDS,ba.FILES,B/"thresholds.json",P/"objects.csv",P/"population.csv",
            H/"frozen.json",H/"thresholds.json",H/"assignments.csv",
            F/"freeze.json",F/"thresholds.json",F/"derived.json",
            L/"freeze.json",*H.glob("*-design.json"),
@@ -61,7 +62,7 @@ def gate(s):
     require(git("branch","--show-current")==BRANCH and not git("status","--porcelain"),"dirty or branch conflict")
     n=STAGES.index(s)
     head=git("rev-parse","HEAD")
-    require(git("rev-parse",f"HEAD~{n+1}")==PARENT,ASSET)
+    require(git("rev-parse",f"HEAD~{n+2}")==PARENT and git("rev-parse",f"HEAD~{n+1}")==E0_FIRST,ASSET)
     f=R/"freeze.json"
     require(read(f)["binding"]==binding(),ASSET)
     for j,t in enumerate(STAGES[:n]):
@@ -437,27 +438,18 @@ def probe(g):
     x=gen.uniform(size=(10,32,32)).astype(np.float32)
     arrays=[gen.uniform(size=(10,h,w)).astype(np.float32) for h,w in ((32,31),(31,32),(31,31))]
     X,Y=q.paired_readout(x,arrays,groups)
-    _=q.reward(q.contrast(X),q.contrast(Y),groups)
-    A=X.mean(0)[None,None]
-    b=Y.mean(0)
-    v=torch.as_tensor(A,device="cuda")
-    m=np.zeros_like(A,bool)
-    m[0,0,110:113,110:113]=True
-    gp=torch.ones_like(v,dtype=torch.uint8)
-    gp[torch.as_tensor(m,device="cuda")]=0
-    key,hh,pp,tt=rr.count_tables(v,gp)
-    _=de.aps(pp,tt,np.ones((3,1)),np.ones(1,bool),g)
-    p2.region_histograms(A,m,"cuda")
-    torch.cuda.synchronize()
-    g.check(True)
-    return dict(**g.cost,fixture_pixels=A.size)
-
+    rewards=q.reward(q.contrast(X),q.contrast(Y),groups)
+    va=X.mean(0);vb=Y.mean(0)
+    q.view_rank(va,vb,va,rewards[0])
+    # Use the pinned TASK-015 GPU scorer fixture, covering all 12 views.
+    # The earlier one-view fixture did not satisfy ADEval integral parity.
+    return dict(**ba.probe(g),fixture_pixels=va.size)
 
 @torch.inference_mode()
 def main(stage):
     start=perf_counter()
     head=gate(stage)
-    folder=ROOT/stage
+    folder=ROOT/("probe2" if stage=="probe" else stage)
     folder.mkdir(parents=True,exist_ok=False)
     logs=defaultdict(list)
     first=set(R.iterdir())
@@ -524,8 +516,9 @@ def main(stage):
 
 
 def freeze():
-    require(git("rev-parse","HEAD")==PARENT and git("branch","--show-current")==BRANCH,ASSET)
-    require(not ROOT.exists() and not (R/"freeze.json").exists(),ASSET+" output conflict")
+    require(git("rev-parse","HEAD")==E0_FIRST and git("branch","--show-current")==BRANCH,ASSET)
+    require(set(p.name for p in ROOT.iterdir())=={"probe"} and not (R/"freeze.json").exists(),ASSET+" output conflict")
+    require(textsha(R/"probe1-failure.json")==textsha(ROOT/"probe"/"failure.json"),ASSET)
     historical()
     save(R/"freeze.json",dict(parent=PARENT,branch=BRANCH,binding=binding(),primary="J",
         score_coefficient=1,neighbor=7,n=602112,draws=10000,seeds=[420122,420123],
