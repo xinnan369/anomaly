@@ -7,7 +7,8 @@ from .paired_local import decide, R, STAGES, EXTRAS, read, rows, textsha, rng, p
 def main(s):
     for prev in STAGES[:STAGES.index(s)+1]:
         z=read(R/(prev+"-seal.json"))
-        require(z["config"]==textsha(R/"freeze.json"))
+        cfg="freeze-before-fit-import-repair.json" if prev=="probe" else "freeze.json"
+        require(z["config"]==textsha(R/cfg))
         for k,h in z["outputs"].items():
             require(textsha(R/k)==h,k)
     if s not in ("development","test"):

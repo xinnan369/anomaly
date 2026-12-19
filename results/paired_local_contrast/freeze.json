@@ -44,13 +44,15 @@
     "results/multi_illumination_residual/test-binding.csv": "5f507dd916928c7588058006b6001385dd7af519d08ba205d6ddd03bb1e42723",
     "results/multi_illumination_residual/test-seal.json": "61efff47725aa86d19e4775dd05e1078e0250fb1517555dd773a138dbacc5596",
     "results/multi_illumination_residual/thresholds.json": "2986e9989ab1ee4c91529c5a6eb924839e516301a008b4fbdfe6fb2b8ba3471d",
+    "results/paired_local_contrast/fit1-failure.json": "02556276283f03f07cf76694b129c2e6a49e1c839edbc79a72bf772d70cb6c40",
+    "results/paired_local_contrast/freeze-before-fit-import-repair.json": "6eac8538b326e096dcc5a206fb57c34ab4a22c769e4ad8895e1e95e0a6806f0d",
     "results/paired_local_contrast/freeze-before-probe-repair.json": "7e80df3fe8b13dddfbd83bed3bca0e7de003fd4ba384ab524f230e5accf2a573",
     "results/paired_local_contrast/probe1-failure.json": "c3f4ea4b18e614eed5aa1cfb3d097f50e2c3916040413bfc5608f1fc0b39d86c",
     "results/raw_t2_baseline/thresholds.json": "0b4c4b7424618976979ad498c0d815d005eb0f17b8ebc3e1f0ce7e99e54ac707",
     "tests/attribution/test_paired_local.py": "3977d8eebb50982297fb5b6556ef7d9733258173e9826b98f0ec693ac3f4ac00",
-    "tools/attribution/paired_local.py": "ec36112d93c208be0c43be0455fda92a3551fc8f205e39cf69e45ad0624e0980",
+    "tools/attribution/paired_local.py": "4a59c50aa71ceb74e5ce34b1bd601b15ff84674d172edb70a1869fca04421f50",
     "tools/attribution/paired_local_math.py": "90d09e27ea0ef0caad1f5e85cb2e4ec78aba7c312b8986044ab623899a8e8409",
-    "tools/attribution/paired_local_verify.py": "7ca71a2336dbcd5ff327d9fcb3f7f1d6b6521db21c79a6ca7b50380677c5e40e"
+    "tools/attribution/paired_local_verify.py": "79b576651960d6807d4fe1b980080e6fd9df4ef678dbee43f89f0e8a91712e4a"
   },
   "primary": "J",
   "score_coefficient": 1,

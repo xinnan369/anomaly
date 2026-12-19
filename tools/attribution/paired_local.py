@@ -12,7 +12,7 @@ from scipy import ndimage
 from . import bounded_area as ba, paired_local_math as q
 from . import fixed_area as fa, miispr_math as mm, readout as rr
 from . import ap_diagnosis as ap, decoupled as de, p2_metrics as p2
-from .fixed_area_math import require, equation
+from .fixed_area_math import require, equation, average
 from .resolution import E, B, P, read, rows, save, textsha, sha, table, git, rng, flags
 
 PARENT = "c885a034cbace9c9db2ca4a5980874ce2fb98741"
@@ -38,7 +38,7 @@ EDGE[7:-7,7:-7]=False
 def binding():
     paths=[Path("AGENTS.md"),Path("instructions/TASK-016.md"),Path("tests/attribution/test_paired_local.py"),
            *Path("tools/attribution").glob("paired_local*.py"),
-           R/"freeze-before-probe-repair.json",R/"probe1-failure.json",ba.FOLDS,ba.FILES,B/"thresholds.json",P/"objects.csv",P/"population.csv",
+           R/"freeze-before-probe-repair.json",R/"probe1-failure.json",R/"freeze-before-fit-import-repair.json",R/"fit1-failure.json",ba.FOLDS,ba.FILES,B/"thresholds.json",P/"objects.csv",P/"population.csv",
            H/"frozen.json",H/"thresholds.json",H/"assignments.csv",
            F/"freeze.json",F/"thresholds.json",F/"derived.json",
            L/"freeze.json",*H.glob("*-design.json"),
@@ -62,12 +62,14 @@ def gate(s):
     require(git("branch","--show-current")==BRANCH and not git("status","--porcelain"),"dirty or branch conflict")
     n=STAGES.index(s)
     head=git("rev-parse","HEAD")
-    require(git("rev-parse",f"HEAD~{n+2}")==PARENT and git("rev-parse",f"HEAD~{n+1}")==E0_FIRST,ASSET)
+    require(git("rev-parse",f"HEAD~{n+3}")==PARENT and git("rev-parse",f"HEAD~{n+2}")==E0_FIRST,ASSET)
     f=R/"freeze.json"
     require(read(f)["binding"]==binding(),ASSET)
     for j,t in enumerate(STAGES[:n]):
         z=read(R/(t+"-seal.json"))
-        require(z["head"]==git("rev-parse",f"HEAD~{n-j}") and z["status"]=="PASS" and z["config"]==textsha(f),ASSET)
+        old_probe=t=="probe"
+        conf=R/"freeze-before-fit-import-repair.json" if old_probe else f
+        require(z["head"]==git("rev-parse",f"HEAD~{n-j+int(old_probe)}") and z["status"]=="PASS" and z["config"]==textsha(conf),ASSET)
         for k,d in z["outputs"].items():
             require(textsha(R/k)==d, ASSET+" "+k)
     return head
@@ -101,7 +103,7 @@ def lights(c,stage,seal,raw,logs,data,assigned,g):
         avg=raw["A"][:,v].reshape(n,32,32)
         anative=float(np.max(abs(x.mean(1)-avg)))
         require(anative<=2e-6,REG+" native mean")
-        src=fa.average(avg,(yh,yv,yd),groups)
+        src=average(avg,(yh,yv,yd),groups)
         bnative=float(np.max(abs(src.reshape(n,-1)-raw["B"][:,v])))
         require(bnative<=2e-6,REG+" native shifted mean")
         times["archive"]+=perf_counter()-t
@@ -449,7 +451,7 @@ def probe(g):
 def main(stage):
     start=perf_counter()
     head=gate(stage)
-    folder=ROOT/("probe2" if stage=="probe" else stage)
+    folder=ROOT/("fit2" if stage=="fit" else stage)
     folder.mkdir(parents=True,exist_ok=False)
     logs=defaultdict(list)
     first=set(R.iterdir())
@@ -516,9 +518,10 @@ def main(stage):
 
 
 def freeze():
-    require(git("rev-parse","HEAD")==E0_FIRST and git("branch","--show-current")==BRANCH,ASSET)
-    require(set(p.name for p in ROOT.iterdir())=={"probe"} and not (R/"freeze.json").exists(),ASSET+" output conflict")
+    require(git("rev-parse","HEAD")=="f2000473a1e25352c9944ab8f9ead33097c45d2c" and git("branch","--show-current")==BRANCH,ASSET)
+    require(set(p.name for p in ROOT.iterdir())=={"probe","probe2","fit"} and not (R/"freeze.json").exists(),ASSET+" output conflict")
     require(textsha(R/"probe1-failure.json")==textsha(ROOT/"probe"/"failure.json"),ASSET)
+    require(textsha(R/"fit1-failure.json")==textsha(ROOT/"fit"/"failure.json"),ASSET)
     historical()
     save(R/"freeze.json",dict(parent=PARENT,branch=BRANCH,binding=binding(),primary="J",
         score_coefficient=1,neighbor=7,n=602112,draws=10000,seeds=[420122,420123],

@@ -6,7 +6,7 @@ PY=/home/xinnan/.local/venvs/vicad-task-002-stage2/bin/python
 GIT="/mnt/c/Program Files/Git/cmd/git.exe"
 r=results/paired_local_contrast
 case "${1:-}" in
-  pretest) stages=(probe fit calibration development);;
+  resume-fit) stages=(fit calibration development);;
   test) stages=(test);;
   *) exit 3;;
 esac
