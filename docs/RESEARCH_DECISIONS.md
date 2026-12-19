@@ -221,3 +221,7 @@ TASK-015 [ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://gith
 ### 2026-12-19 · 补充授权后的第二次尝试
 
 [补充协议](../instructions/TASK-017-RECOVERY.md)仅允许一次完整恢复。统一阈值字典，保留冻结算法及统计判据。远区 FP 净增量上限为 40,041，实测 35,010。STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 R 对 J 的校正区间跨零，等面积 Q 的 AP 高于 R，碎片减少尚不足以支持连通重建的定位优势。已见集限制不变，不再重试。
+
+## 2026-12-19 TASK-018 跨光照邻域条件匹配
+
+[验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807) 接受 TASK-017 的停止结论。P 的 19,247 个漏检正像素中，9,742 个属于 0–3 盏高响应灯组，R 在该组净少检出 71 个。由此提出在最近邻归约前检验其他灯的外围邻域能否约束偶然匹配。分组含选择效应。BLOCKED_BASELINE_REGRESSION。Bird 首视角同特征回归未通过，已停止，未进入私有测试。保留 P，待独立验收。 [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md)
