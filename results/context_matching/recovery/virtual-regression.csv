@@ -1,0 +1,9 @@
+phase,role,original_lamps,finite,nonfinite,n,over,mean,p50,p99,maximum,shape,diagonal_equal,choice_changes,comparison_bound
+0,fit,1 2 3 4 5 6 7 8 9 10,True,0,184320,0,0.0,0.0,0.0,0.0,"(18, 10, 32, 32)",True,0,True
+0,pair+tail,1 2 3 4 5 6 7 8 9 10,True,0,30720,0,0.0,0.0,0.0,0.0,"(3, 10, 32, 32)",True,0,True
+1,fit,7 4 8,True,0,53568,0,0.0,0.0,0.0,0.0,"(18, 3, 32, 31)",True,0,True
+1,pair+tail,7 4 8,True,0,8928,0,0.0,0.0,0.0,0.0,"(3, 3, 32, 31)",True,0,True
+2,fit,3 6 1,True,0,53568,0,0.0,0.0,0.0,0.0,"(18, 3, 31, 32)",True,0,True
+2,pair+tail,3 6 1,True,0,8928,0,0.0,0.0,0.0,0.0,"(3, 3, 31, 32)",True,0,True
+3,fit,9 2 5 10,True,0,69192,0,0.0,0.0,0.0,0.0,"(18, 4, 31, 31)",True,0,True
+3,pair+tail,9 2 5 10,True,0,11532,0,0.0,0.0,0.0,0.0,"(3, 4, 31, 31)",True,0,True

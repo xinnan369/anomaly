@@ -1,0 +1,9 @@
+phase,role,n,diagonal_equal,choice_changes
+0,fit,184320,True,0
+0,pair+tail,30720,True,0
+1,fit,53568,True,0
+1,pair+tail,8928,True,0
+2,fit,53568,True,0
+2,pair+tail,8928,True,0
+3,fit,69192,True,0
+3,pair+tail,11532,True,0
