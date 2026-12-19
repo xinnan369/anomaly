@@ -205,3 +205,7 @@ DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类
 ## 2026-12-19 TASK-014 · 固定报警面积的空间排序
 
 [013 复核](https://github.com/xinnan369/anomaly/pull/51#pullrequestreview-6411244754) ACCEPTED_WITH_CLARIFICATIONS。冻结 P=T(A,B)，按物件联合重排 12 个视角，保留原阈值与独立 R0 判定。GO_FIXED_AREA_EXPLORATORY。已见十类 P 的 Pixel AP 为 15.76569%，逐件报警面积与 A 恒等。相对简单阈值校准的实用优势未确立。 P−A 提高 2.19178 个百分点，P−B 仅通过非劣检验，P−V 区间跨零。不得据此推断部署性能或独立泛化。[报告](../reports/TASK-014-FIXED-AREA-REPORT.md)
+
+## 2026-12-19 TASK-015 · 逐件报警面积上限
+
+TASK-014 [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/53#pullrequestreview-6420871293)，其探索性决定保留。TASK-015 STOP_BOUNDED_AREA_PRIMARY。C 对 Bcal 的宏召回 +0.66507 个百分点；C 对 P 的 Pixel AP 差 −0.14650，校正下界 −0.23980，未过 −0.20 非劣界。仅为已见集，待独立验收。 逐件面积约束有效，但新增召回集中于 Motor；不替换候选、不扩展实验。 [报告](../reports/TASK-015-BOUNDED-AREA-REPORT.md)

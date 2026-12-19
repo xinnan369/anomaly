@@ -1,0 +1,59 @@
+{
+  "parent": "42177cacddfaa246cb5d45393f2bdb662ca0be69",
+  "branch": "codex/task-015-bounded-area",
+  "binding": {
+    "AGENTS.md": "2151f9745970d1369fc0f472f2ecff4406bc63a98723e0eb4b9516752610ae5a",
+    "instructions/TASK-015.md": "0ead617a8bdc0849154f61d3990a3e9901093b2352ac34382c7186cb916b8959",
+    "tests/attribution/test_bounded_area.py": "b09e6e5d9fc36696d817087513fcbb56c7646679c6363735c46a60d5ae374ff8",
+    "tools/attribution/bounded_area.py": "b5c7f3938277c344e1bcac8415bea62c3e56ae158994610af13ebbdf34567b9c",
+    "tools/attribution/bounded_area_math.py": "2b57e3d7d66bb3773f7eb360a9550851685e70eb1abb1a5c2dc0c1d97c31218d",
+    "tools/attribution/verify_bounded_area.py": "c0237efe5971cac18f55e25d0ed3fae1a8f63af766c65fe0a6b551657593da51",
+    "results/mechanism_audit/frozen-splits.json": "b1ec0b579a581f96bc9ef1d15d6bb689ae54b35686a0260b3144ded723350e4a",
+    "results/conditional_tail/assets.json": "6db694292298f23ee15bead1b4cbe08e1378c2d77a06a25f292416ea6b5ffec7",
+    "results/st_nrc_real_defect/assets.json": "b4f6e39264d3373fd3c321c0606e222733a16b5c9bae57af417f9d202328e35f",
+    "results/raw_t2_baseline/thresholds.json": "0b4c4b7424618976979ad498c0d815d005eb0f17b8ebc3e1f0ce7e99e54ac707",
+    "results/decoupled_endpoints/objects.csv": "fa949a2bd7fa694d3c455cc38214c95c563412ff0b3be05ecfc0d9320d032108",
+    "results/decoupled_endpoints/population.csv": "5b03ccab74145f65add7a75e08437409013725d4e9a776030fba7045e20b64d8",
+    "results/multi_illumination_residual/frozen.json": "8cf885a2dfc695fb4eb7b87c887f857dd8a8501b243f9cb1f29a57ec36ea3f67",
+    "results/multi_illumination_residual/thresholds.json": "2986e9989ab1ee4c91529c5a6eb924839e516301a008b4fbdfe6fb2b8ba3471d",
+    "results/fixed_area_localization/freeze.json": "cac59e0683bb47a08ec64f952c01759695a82fb0dc07f311662e57c9b7655888",
+    "results/fixed_area_localization/thresholds.json": "283c8b62bf0a2501ead0ef19e18097b0ca72620607b8cdb42eecc5bb7669bb20",
+    "results/fixed_area_localization/derived.json": "b7d20e9575324f743803427fa44a36a63c5b35a88bab174f69d31fccfb5a4465",
+    "results/fixed_area_localization/test-effects-macro.csv": "c689cdf15ab1323b556641d0bde4ba968c2f7baf38e4af632c7cabe8c143e4ee",
+    "results/multi_illumination_residual/probe-seal.json": "a5c102c168c9795c0091bbe9dcf89f408c9f7a1725d7e4da38fa5b00487b7adc",
+    "results/fixed_area_localization/probe-seal.json": "2769698c3c6e3ab860b2b7b6247c9380997169cbc18bd22b0780d63285c44248",
+    "results/multi_illumination_residual/fit-seal.json": "dcd3968e0aa14427b4bccf0ac8b8c263fcd3f41648d4b0b79eeee2c2519d0bc6",
+    "results/fixed_area_localization/fit-seal.json": "3dd1e41957087157988a8e1174ea7b44bb7a58dce016ab700f8a2779207ec624",
+    "results/multi_illumination_residual/calibration-seal.json": "f43514165620d587c6e834675a7d4ca663f9ea5f4c5c7576bea795d2e4ac15f0",
+    "results/fixed_area_localization/calibration-seal.json": "757d1e0ea0ea1d4c3e87037262d99d843c0bc43c880156937fe5c436fbb0c636",
+    "results/multi_illumination_residual/development-seal.json": "c17fe80b63f8f0632f2e6ae90cebad28b1cda681a335b7b1cb26412ae546e044",
+    "results/fixed_area_localization/development-seal.json": "9bbd2a9a5f2a0e938995a6dcd1a507eb24e5551c1566381946696bcd440a71a0",
+    "results/multi_illumination_residual/test-seal.json": "61efff47725aa86d19e4775dd05e1078e0250fb1517555dd773a138dbacc5596",
+    "results/fixed_area_localization/test-seal.json": "5d0317a532bacd997a057a04430ff15d76b099128e3a067c1d7386474a41b472",
+    "results/multi_illumination_residual/fit-binding.csv": "f83a58bc7ad801094d3ab335e7a86ad4822e77f5f84ee4aa8d01760f248f1584",
+    "results/multi_illumination_residual/calibration-binding.csv": "900447b560a78ed206a20550e9ebdaab9121eed4025d1ebc3d6cc997480d495c",
+    "results/multi_illumination_residual/development-binding.csv": "e6221b5c4eb28136640e69b35c6b09e3fd7091f5a300b6809185182275ddf6a5",
+    "results/multi_illumination_residual/test-binding.csv": "5f507dd916928c7588058006b6001385dd7af519d08ba205d6ddd03bb1e42723"
+  },
+  "primary": "C",
+  "d": 602,
+  "N": 602112,
+  "draws": 10000,
+  "seeds": [
+    420122,
+    420123
+  ],
+  "hours": [
+    4,
+    4,
+    2,
+    2,
+    12
+  ],
+  "GiB": {
+    "rss": 8,
+    "gpu": 8,
+    "output": 20,
+    "free": 30
+  }
+}

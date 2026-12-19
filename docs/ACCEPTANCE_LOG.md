@@ -75,5 +75,7 @@
 | 2026-12-18 | TASK-013 | STOP_MIISPR_AP。M5 的设计方差低于直接抽样，已见十类 Pixel AP 为 14.10944%，低于同预算 M2 的 15.59786%。 [报告](../reports/TASK-013-MIISPR-REPORT.md) | 等待独立验收 |
 | 2026-12-19 | TASK-013 | [PR #51 复核](https://github.com/xinnan369/anomaly/pull/51#pullrequestreview-6411244754)，保留 STOP_MIISPR_AP、013D BLOCKED_EXTERNAL_ASSET、013E NOT_RUN | ACCEPTED_WITH_CLARIFICATIONS |
 | 2026-12-19 | TASK-014 | GO_FIXED_AREA_EXPLORATORY。已见十类 P 的 Pixel AP 为 15.76569%，逐件报警面积与 A 恒等。相对简单阈值校准的实用优势未确立。 [报告](../reports/TASK-014-FIXED-AREA-REPORT.md) | 等待独立验收 |
+| 2026-12-19 | TASK-014 | [PR #53 项目负责人评论](https://github.com/xinnan369/anomaly/pull/53#pullrequestreview-6420871293)，保留 GO_FIXED_AREA_EXPLORATORY；非正式批准或合并 | ACCEPTED_WITH_CLARIFICATIONS |
+| 2026-12-19 | TASK-015 | STOP_BOUNDED_AREA_PRIMARY。C 对 Bcal 的宏召回 +0.66507 个百分点；C 对 P 的 Pixel AP 差 −0.14650，校正下界 −0.23980，未过 −0.20 非劣界。仅为已见集，待独立验收。 [报告](../reports/TASK-015-BOUNDED-AREA-REPORT.md) | 等待独立验收 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
