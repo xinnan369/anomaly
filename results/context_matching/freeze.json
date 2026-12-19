@@ -1,0 +1,139 @@
+{
+  "parent": "c1a785377a2ceee47d6f9c8f97ed7f5fd9b20f35",
+  "issue": 60,
+  "branch": "research/task-018-context-matching",
+  "prior": {
+    "TP_J": 69226,
+    "loss_bound": 366,
+    "TP_M": 68716,
+    "unseeded_views": 56,
+    "unseeded_area": 102
+  },
+  "positive": {
+    "P_weak": [
+      1092,
+      10834
+    ],
+    "P_strong": [
+      68044,
+      77549
+    ],
+    "R_weak": [
+      1021,
+      10834
+    ],
+    "R_strong": [
+      68087,
+      77549
+    ]
+  },
+  "binding": {
+    "instructions/TASK-018.md": "2768904a9ee5e73a4a55cd834e12ed14093a620d646ae9dbdb2fe7714bf469e9",
+    "results/connected_reconstruction/recovery/test-seal.json": "b57cc3f7464b3e6c54c2463c941a221fc1c7bb5ac14500e3a767618b29443c26",
+    "results/fixed_area_localization/thresholds.json": "283c8b62bf0a2501ead0ef19e18097b0ca72620607b8cdb42eecc5bb7669bb20",
+    "results/mechanism_audit/frozen-splits.json": "b1ec0b579a581f96bc9ef1d15d6bb689ae54b35686a0260b3144ded723350e4a",
+    "results/multi_illumination_residual/calibration-seal.json": "f43514165620d587c6e834675a7d4ca663f9ea5f4c5c7576bea795d2e4ac15f0",
+    "results/multi_illumination_residual/development-seal.json": "c17fe80b63f8f0632f2e6ae90cebad28b1cda681a335b7b1cb26412ae546e044",
+    "results/multi_illumination_residual/fit-seal.json": "dcd3968e0aa14427b4bccf0ac8b8c263fcd3f41648d4b0b79eeee2c2519d0bc6",
+    "results/multi_illumination_residual/frozen.json": "8cf885a2dfc695fb4eb7b87c887f857dd8a8501b243f9cb1f29a57ec36ea3f67",
+    "results/multi_illumination_residual/test-seal.json": "61efff47725aa86d19e4775dd05e1078e0250fb1517555dd773a138dbacc5596",
+    "results/resolution_information/calibration-seal.json": "666fd600211499bcf3e781f719487813224871e0952d40bd0a77ecdf23c6f2d7",
+    "results/resolution_information/development-seal.json": "bba6a92e5ba4e1564a8f46f4b8f54790605ecd7e29d17dcf0a92a9887d7253ef",
+    "results/resolution_information/fit-seal.json": "ca78685ec2508156a378f89e053253938814be04c4e18476d912b65ce77c1d05",
+    "results/resolution_information/frozen.json": "e10726aa6dda005d80037f3d9f10bd5ff0b8159a69f8d74505a5b59731b582ff",
+    "results/resolution_information/inventory.json": "dfc71130368698d546eab468253b8c64b049b8dd300c976bb98c9eabb06f253d",
+    "results/resolution_information/test-seal.json": "d00b840a176a144119cb5749897a04b50b913808873fc83a6d2f509a4e8e82bb",
+    "tests/attribution/test_context_matching.py": "84cfbaa70fb87b164c6ea8ea1b88bc4fb01ee8520b634ab5c4708c50546545c9",
+    "tools/attribution/context_engine.py": "3380f56ec7255288e94ce29d03adddd4d36b5f5b818f7718d8bf10a2ecc1b430",
+    "tools/attribution/context_evaluation.py": "eba87240d2db8df4432f2e0f54227cec76a5e6eb7308b558eae4a3301fd47ecb",
+    "tools/attribution/context_matching.py": "18ce9c810e16833f1e055516771795c1c012f38e1cf37c15342e83ce7531f65f",
+    "tools/attribution/context_math.py": "8911db3fcc3d5a7a3d2678ff64d2e5e76d930d228b8b6cce217f710110f593ef",
+    "tools/attribution/context_stats.py": "17d4e59ba15ab8b0d0381bd773e04f799f8ce26d24baa8b665631e64754a11f6"
+  },
+  "methods": [
+    "A",
+    "B",
+    "P",
+    "An",
+    "Bn",
+    "Pn",
+    "X",
+    "L",
+    "Z",
+    "U",
+    "H",
+    "F"
+  ],
+  "contrasts": [
+    "X-P",
+    "X-Pn",
+    "F-Bn",
+    "X-L",
+    "X-Z",
+    "X-U",
+    "X-H",
+    "An-A",
+    "Bn-B",
+    "Pn-P"
+  ],
+  "seed": [
+    420180,
+    420122,
+    420123
+  ],
+  "draws": 10000,
+  "roles": [
+    "cache",
+    "inventory",
+    "upstream",
+    "weights",
+    "meta",
+    "targets",
+    "history",
+    "main_rgb",
+    "bird_rgb",
+    "other_rgb",
+    "output"
+  ],
+  "phase_groups": [
+    10,
+    3,
+    3,
+    4
+  ],
+  "neighbors": 8,
+  "exclude_center": true,
+  "radius": 2,
+  "phases": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "epsilon": 1e-08,
+  "batch": 2,
+  "hours": [
+    8,
+    4,
+    4,
+    20
+  ],
+  "GiB": [
+    8,
+    8,
+    100,
+    30
+  ]
+}
