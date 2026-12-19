@@ -81,5 +81,6 @@
 | 2026-12-19 | TASK-016 | STOP_LOCAL_RANK。已见十类 J 相对 P 的 Pixel AP 增 +0.30607 个百分点（校正区间 [+0.07857,+0.49388]，8 类提升），未达 +0.50 点差门槛。逐视角面积恒等。 [报告](../reports/TASK-016-PAIRED-LOCAL-CONTRAST-REPORT.md) | 等待独立验收 |
 | 2026-12-19 | TASK-016 | [PR #57 项目负责人评论](https://github.com/xinnan369/anomaly/pull/57#pullrequestreview-6422111649)，保留 STOP_LOCAL_RANK 和冻结 P；同一 P 的 50% 切点与各方法独自 50% 的结论分开。非正式批准或合并。 | ACCEPTED_WITH_CLARIFICATIONS |
 | 2026-12-19 | TASK-017 | BLOCKED_IMPLEMENTATION。正常开发集 J→R 连通域 1,530→1,236，开发通过；唯一 E3 因阈值键映射错误中止，无测试封印或科学裁决，不补跑。 [报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md) | 等待验收 |
+| 2026-12-19 | TASK-017 恢复 | [首次验收](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6422758853)接受 E0–E2。STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 预检 c8aa6db，唯一启动 f69a3a7，封印 ce5e781。[报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md) | 待独立验收 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

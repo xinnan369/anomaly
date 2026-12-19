@@ -60,4 +60,4 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 
 **TASK-016。** STOP_LOCAL_RANK。已见十类 J 相对 P 的 Pixel AP 增 +0.30607 个百分点（校正区间 [+0.07857,+0.49388]，8 类提升），未达 +0.50 点差门槛。逐视角面积恒等。 [协议](TASK-016.md) · [报告](../reports/TASK-016-PAIRED-LOCAL-CONTRAST-REPORT.md) 已验收，未合并。 [PR #57 项目负责人评论](https://github.com/xinnan369/anomaly/pull/57#pullrequestreview-6422111649)。
 
-**当前任务为 TASK-017。** BLOCKED_IMPLEMENTATION。正常开发集 J→R 连通域 1,530→1,236，开发通过；唯一 E3 因阈值键映射错误中止，无测试封印或科学裁决，不补跑。 [协议](TASK-017.md) · [报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md)。待验收，不合并，不启动后续。
+**当前任务为 TASK-017。** STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 [恢复登记](TASK-017-RECOVERY.md) · [协议](TASK-017.md) · [报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md)。待验收，不合并，不启动后续。
