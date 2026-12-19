@@ -1,0 +1,13 @@
+{
+  "head": "473308a84bf5c8da05a739eac94d6224bd10bb05",
+  "stage": "probe",
+  "status": "BLOCKED_IMPLEMENTATION",
+  "error": "ADEval curve integral mismatch",
+  "cost": {
+    "seconds": 0.8594725609999969,
+    "rss": 1046892544,
+    "gpu": 8777216,
+    "free": 268672696320,
+    "bytes": 0
+  }
+}

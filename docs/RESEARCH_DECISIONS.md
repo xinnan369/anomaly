@@ -209,3 +209,7 @@ DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类
 ## 2026-12-19 TASK-015 · 逐件报警面积上限
 
 TASK-014 [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/53#pullrequestreview-6420871293)，其探索性决定保留。TASK-015 STOP_BOUNDED_AREA_PRIMARY。C 对 Bcal 的宏召回 +0.66507 个百分点；C 对 P 的 Pixel AP 差 −0.14650，校正下界 −0.23980，未过 −0.20 非劣界。仅为已见集，待独立验收。 逐件面积约束有效，但新增召回集中于 Motor；不替换候选、不扩展实验。 [报告](../reports/TASK-015-BOUNDED-AREA-REPORT.md)
+
+## 2026-12-19 TASK-016 · 固定逐视角报警面积的同灯配对
+
+TASK-015 [ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://github.com/xinnan369/anomaly/pull/55#pullrequestreview-6421715567)，保留 LIMITED_SINGLE_CATEGORY，引用 #55 的 50% 召回勘误（不合并多档）。TASK-016 STOP_LOCAL_RANK。已见十类 J 相对 P 的 Pixel AP 增 +0.30607 个百分点（校正区间 [+0.07857,+0.49388]，8 类提升），未达 +0.50 点差门槛。逐视角面积恒等。 J 对组内置换有小幅增益，不换候选、不扩展实验。 [报告](../reports/TASK-016-PAIRED-LOCAL-CONTRAST-REPORT.md)

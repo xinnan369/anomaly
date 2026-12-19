@@ -56,4 +56,6 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 
 **TASK-014。** GO_FIXED_AREA_EXPLORATORY。已见十类 P 的 Pixel AP 为 15.76569%，逐件报警面积与 A 恒等。相对简单阈值校准的实用优势未确立。 [协议](TASK-014.md) · [报告](../reports/TASK-014-FIXED-AREA-REPORT.md) [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/53#pullrequestreview-6420871293)（项目负责人评论，未合并）。
 
-**当前任务为 TASK-015。** STOP_BOUNDED_AREA_PRIMARY。C 对 Bcal 的宏召回 +0.66507 个百分点；C 对 P 的 Pixel AP 差 −0.14650，校正下界 −0.23980，未过 −0.20 非劣界。仅为已见集，待独立验收。 [协议](TASK-015.md) · [报告](../reports/TASK-015-BOUNDED-AREA-REPORT.md) 不合并、不启动后续。
+**TASK-015。** STOP_BOUNDED_AREA_PRIMARY。C 对 Bcal 的宏召回 +0.66507 个百分点；C 对 P 的 Pixel AP 差 −0.14650，校正下界 −0.23980，未过 −0.20 非劣界。仅为已见集。[ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://github.com/xinnan369/anomaly/pull/55#pullrequestreview-6421715567)（含 50% 召回近邻背景勘误）。 [协议](TASK-015.md) · [报告](../reports/TASK-015-BOUNDED-AREA-REPORT.md) 不合并、不启动后续。
+
+**当前任务为 TASK-016。** STOP_LOCAL_RANK。已见十类 J 相对 P 的 Pixel AP 增 +0.30607 个百分点（校正区间 [+0.07857,+0.49388]，8 类提升），未达 +0.50 点差门槛。逐视角面积恒等。 [协议](TASK-016.md) · [报告](../reports/TASK-016-PAIRED-LOCAL-CONTRAST-REPORT.md) 待独立验收，不合并、不启动后续。

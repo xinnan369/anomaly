@@ -1,0 +1,24 @@
+{
+  "head": "6658ff78b39e4ba5d9e1ad1523a1f3571d2be0f4",
+  "stage": "fit",
+  "config": "bff68597a6e208e98dd5902f4c9206bfe97a9b84c88ddc48891eb9232df35619",
+  "outputs": {
+    "fit-cost.csv": "36c13aee8babbc088c30ba277a02f0672dbaef57265317808f8779c7791945ca",
+    "fit-inputs.csv": "52bb959d35634e0b2e6905ac91e8e2ee9896c73da11d804fec7292c70b6baad4",
+    "fit-replay.csv": "119dc4c0aa3b74606526198a98e09a1feba45fa3fd2fdc93e05cd5f99df647f6"
+  },
+  "external": {},
+  "status": "PASS",
+  "cost": {
+    "seconds": 226.17703467399997,
+    "rss": 1050685440,
+    "gpu": 0,
+    "free": 268671385600,
+    "bytes": 618
+  },
+  "episode_seconds": 226.66934107299997,
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090"
+}

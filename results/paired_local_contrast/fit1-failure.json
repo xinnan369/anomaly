@@ -1,0 +1,13 @@
+{
+  "head": "f2000473a1e25352c9944ab8f9ead33097c45d2c",
+  "stage": "fit",
+  "status": "BLOCKED_IMPLEMENTATION",
+  "error": "module 'tools.attribution.fixed_area' has no attribute 'average'",
+  "cost": {
+    "seconds": 4.812957539999999,
+    "rss": 874795008,
+    "gpu": 0,
+    "free": 268671909888,
+    "bytes": 296
+  }
+}
