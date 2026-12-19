@@ -224,4 +224,6 @@ TASK-015 [ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://gith
 
 ## 2026-12-19 TASK-018 跨光照邻域条件匹配
 
-[验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807) 接受 TASK-017 的停止结论。P 的 19,247 个漏检正像素中，9,742 个属于 0–3 盏高响应灯组，R 在该组净少检出 71 个。由此提出在最近邻归约前检验其他灯的外围邻域能否约束偶然匹配。分组含选择效应。BLOCKED_BASELINE_REGRESSION。Bird 首视角同特征回归未通过，已停止，未进入私有测试。保留 P，待独立验收。 [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md)
+[验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807) 接受 TASK-017 的停止结论。P 的 19,247 个漏检正像素中，9,742 个属于 0–3 盏高响应灯组，R 在该组净少检出 71 个。由此提出在最近邻归约前检验其他灯的外围邻域能否约束偶然匹配。分组含选择效应。首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P，待独立验收。 [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md)
+
+等报警面积仅保证整件面积相等。X 将报警分散至更多视角，超过域数护栏。停止于正常开发集，不用其他对照替换 X。
