@@ -1,0 +1,29 @@
+{
+  "head": "f0e790241c1dfe2d9150926db342236e3320bd83",
+  "config": "cac59e0683bb47a08ec64f952c01759695a82fb0dc07f311662e57c9b7655888",
+  "status": "PASS",
+  "stage": "calibration",
+  "cost": {
+    "seconds": 47.91813860300002,
+    "rss": 755773440,
+    "gpu": 0,
+    "free": 268840992768,
+    "bytes": 0
+  },
+  "external": {},
+  "outputs": {
+    "calibration-area.csv": "104bca2e055badb92664a2228c31e1f31ae3d2c528a85c17777e37e51d205f2d",
+    "calibration-budget.csv": "ca627d69d076944f70640a7a181b6ff9b33ff8308e1f3f06ab9b1da41091951f",
+    "calibration-components.csv": "523a216e54045d83641c2b58353f1e0d5421082dc72892f53c246708fc8db819",
+    "calibration-cost.csv": "5110deecf3772afc80d050571aa2a4aab3511250021ed1689dcd17e8025bf1d5",
+    "calibration-inputs.csv": "9b045e587f0416c6a56625ead85454536f7602b17c4473408d40d7a50c425fdc",
+    "calibration-replay.csv": "bdb5ec6a633b74b5dd49442a8778932883a672eb07dcf0adad57197067613c2d",
+    "calibration-source.csv": "cef44e02e0f2b4d8a8de42dfd1093932dce49254cfe33be1bec513b5fae4cd45",
+    "calibration-ties.csv": "7c9cdf2c4f181a74079e00ebb24765f2996cfbed099deef66915c7222025e25f",
+    "thresholds.json": "283c8b62bf0a2501ead0ef19e18097b0ca72620607b8cdb42eecc5bb7669bb20"
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090"
+}
