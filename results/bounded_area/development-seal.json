@@ -1,0 +1,78 @@
+{
+  "head": "7bae272ddc93d477c7f0600fa2d027a1238a9293",
+  "config": "4aa842b2e001c9caeba0c740baa87db99db8589fb1f2a39364c4f855b6970aab",
+  "status": "PASS",
+  "stage": "development",
+  "cost": {
+    "seconds": 127.65731315,
+    "rss": 936595456,
+    "gpu": 0,
+    "free": 268755271680,
+    "bytes": 16052060
+  },
+  "external": {
+    "Bird-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "dbb6826ad46ac1f0b31e284e0493932e5199e71fb641ede931a572e052bb041f"
+    },
+    "Car-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "68ddd2c35937dbeba18a1a19bafb6ba203aec77f6642b4054e03066eed6d2b67"
+    },
+    "Cube-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "774a757a117b330d504ba14cfdbb89f67c729f3e1caafdf4706800e8e62cf04f"
+    },
+    "Dice-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "d369a2491e8aff6f6952966801ead7e17989e83be6c4660ae836951a42236d40"
+    },
+    "Doll-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "9669337d40d8377e4bed7445e8e9d0b9289af70a9ac1bcd720f8aee8f13aaf9c"
+    },
+    "Holder-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "c2092d736d71048bb43035a91c36b4d13e8e7e0f8c41d6ce8d388d6b06380822"
+    },
+    "Motor-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "821e58560e608c06c729dec5f8c29a6393174f7fc8c8cc08dae930ad84a918c1"
+    },
+    "Ring-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "55fa1e9734324fe7539059127403b6845e3de1cb4c2deae7835b998699d02e55"
+    },
+    "Teapot-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "b21d1f6fccfd85c9856d0d6e1ddf9dfc4769269a431a27944b42d85b21edbe5d"
+    },
+    "Tube-draws.npz": {
+      "bytes": 1605206,
+      "sha256": "829c466cc30e7f91e2dd8207390a871507966806a0b44ecde4effde1d927fba1"
+    }
+  },
+  "outputs": {
+    "development-area.csv": "8ffe6129625e52669deef2e2d26d516ea158ce4dfa49fe3d87a4b72d9854c8f6",
+    "development-cost.csv": "ebc008eb37689cb6bfbbb99ea8bfabaeb72c8ade3077eb2e57e585b0da6203fe",
+    "development-decision.csv": "1fa70d029d9eddd923c4ff08736039256a942dcc6a461d2d0aab6c027feb322a",
+    "development-effects-Bird.csv": "80dcad2a76336813ae7d64a8f50b357822b831ddad33dc7e7d1749d7ce093286",
+    "development-effects-Car.csv": "0e2964c25deaf94958a4bca4f6afb92bb163df2270d6fa2347ba9e0df378ad42",
+    "development-effects-Cube.csv": "ce3f7e28fc0ffc10e51ba3b81b3df25c92850082fd5041e0c4c32f369fe2fcab",
+    "development-effects-Dice.csv": "da35971ceba1a6cad6c05551629f0ee23d805f41756e905bae9cdf35a31bb1f0",
+    "development-effects-Doll.csv": "7f048da97a496c8079aca725fa076cae33df4b36c7a55ba35f2e410e6d94c935",
+    "development-effects-Holder.csv": "a177dfa949352a476672264bfe652e79c350bcdd68c882fa4d8070a6da783d2b",
+    "development-effects-Motor.csv": "4907cd9923eaba6344ffed6140efbf6d47158a96ef9773e819f8615b51255725",
+    "development-effects-Ring.csv": "1d5b436bcc08120c59fca313ba01ac08004e9b490e66f8a316e92d66a157245c",
+    "development-effects-Teapot.csv": "65193d1d1d5c26268ad3608ee6138ab274924164bb2f763c9b9aac884dcb659f",
+    "development-effects-Tube.csv": "ff93f020e8adf4fae33170450c55c41ddaeb37ef08e93ccb8bb536dbda326391",
+    "development-effects-macro.csv": "008d4a5132e5dedff67c19a7fa1a3f447e5f0b8abbe70d53a0a9af12a273abe6",
+    "development-inputs.csv": "12a63a7896c27c083d53923f14e4efaa546404fee984ef33d117f2e6e38b9e8f",
+    "development-sensitivity-range.csv": "55b6f2e4ff818fe0fc2a4e87899a43e95e890e88d1ab19f83da70e09918a724c",
+    "development-sensitivity.csv": "7eee66a4a3fe3034805aa30f6c4e08243a7c08a65a075d8916e253ae754d423c"
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090"
+}
