@@ -29,7 +29,8 @@
 | [TASK-011B](../instructions/TASK-011B.md) | [报告](TASK-011B-DECOUPLED-ENDPOINTS-REPORT.md) | DECOUPLED_BASELINE_READY / GATE_COVERAGE_LIMITED。R0 漏检 94/499 件，十类宏物件召回 81.20%，宏区域覆盖 89.36%。[ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/44#pullrequestreview-6350357194)。 |
 | [TASK-012A](../instructions/TASK-012A.md) | [报告](TASK-012A-CONDITIONAL-TAIL-REPORT.md) | STOP_CTLE。全样本 Pixel AP 从 6.08013% 到 6.08746%，四项主比较均未达标，三项护栏通过。 [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/46#pullrequestreview-6363281782)。 |
 | [TASK-012B](../instructions/TASK-012B.md) | [报告](TASK-012B-RESOLUTION-INFORMATION-REPORT.md) | STOP_INPUT_INFORMATION_CLAIM/REVISE。已见十类 Pixel AP 为 R0 6.08013%、R1 13.27137%、R2 13.57390%。R2 对 R1 的校正区间跨零，无法确认额外输入细节的贡献。 [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/48#pullrequestreview-6383104563)。 |
-| [TASK-013](../instructions/TASK-013.md) | [报告](TASK-013-MIISPR-REPORT.md) | STOP_MIISPR_AP。M5 的设计方差低于直接抽样，已见十类 Pixel AP 为 14.10944%，低于同预算 M2 的 15.59786%。 待独立验收。 |
+| [TASK-013](../instructions/TASK-013.md) | [报告](TASK-013-MIISPR-REPORT.md) | STOP_MIISPR_AP。M5 的设计方差低于直接抽样，已见十类 Pixel AP 为 14.10944%，低于同预算 M2 的 15.59786%。 [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/51#pullrequestreview-6411244754)。 |
+| [TASK-014](../instructions/TASK-014.md) | [报告](TASK-014-FIXED-AREA-REPORT.md) | GO_FIXED_AREA_EXPLORATORY。已见十类 P 的 Pixel AP 为 15.76569%，逐件报警面积与 A 恒等。相对简单阈值校准的实用优势未确立。 待独立验收。 |
 
 ## 初始化执行记录
 
