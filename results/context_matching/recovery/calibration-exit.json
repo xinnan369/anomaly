@@ -1,0 +1,45 @@
+{
+  "exit": 0,
+  "seal": "5054e5a3336475ab0eea8620aa34d0252b31ebb818704c834179040438e7c2ec",
+  "utc": "2026-12-19T14:35:21.728970+00:00",
+  "test_access": false,
+  "completed": [
+    "Bird",
+    "Car",
+    "Cube",
+    "Dice",
+    "Doll",
+    "Holder",
+    "Motor",
+    "Ring",
+    "Teapot",
+    "Tube"
+  ],
+  "category": "Tube",
+  "view": 11,
+  "phase": 3,
+  "view_cost": {
+    "png_s": 14.515727588000118,
+    "reference_s": 11.137041146999763,
+    "ref_images": 720.0,
+    "ref_calls": 36.0,
+    "replay_s": 0.15303547200028333,
+    "calls": 7.0,
+    "images": 120.0,
+    "encoding_s": 1.6384215469997798,
+    "match_s": 0.3561665579995861,
+    "independent_match_s": 0.3686410950008394,
+    "context_s": 0.15175696200003586,
+    "readout_s": 0.030187435999778245
+  },
+  "phase_cost": {
+    "replay_s": 0.15303547200028333,
+    "calls": 7.0,
+    "images": 120.0,
+    "encoding_s": 1.6384215469997798,
+    "match_s": 0.3561665579995861,
+    "independent_match_s": 0.3686410950008394,
+    "context_s": 0.15175696200003586,
+    "readout_s": 0.030187435999778245
+  }
+}
