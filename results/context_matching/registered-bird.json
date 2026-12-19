@@ -1,0 +1,40 @@
+{
+  "source": "Public manifests only. Expected digests, not new measurements.",
+  "inventory": {
+    "size": 1496553,
+    "sha256": "ae9fd906dc3d1b175d84a7f06236997c8c89eaa4a6d97d57ff4294ef069e3ccd",
+    "dimensions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "n": 12000
+  },
+  "lights": {
+    "bytes": 4128952,
+    "sha256": "076debff0941c72b62a20b0d43d8fef77017c01c1201aedb52b35d153d6ce548"
+  },
+  "cache": {
+    "sha256": "8613e89b33afd74ab02235500e50f22eac88b37df70e3ccf5c396030bb145f1b",
+    "bytes": 283115648
+  },
+  "plan": [
+    {
+      "sha256": "aecb7394803e84cf59199568f5d96d9f079f582f26a49de23640fef928e9358e",
+      "gamma": 0.0062170147895812995
+    },
+    {
+      "sha256": "445f81008e968b549946d4eec60af5bafacf30ad0a47648bc8b46cff7893cc1f",
+      "gamma": 0.00643472969532013
+    },
+    {
+      "sha256": "07c506168a284342284361c7837c7b56382d5d5a9bfd5513dfce5cb162aef035",
+      "gamma": 0.006507363915443421
+    },
+    {
+      "sha256": "3497bdccfd39c1647757c4355dbdc0619ea873ce0486a51a664a312a7b297414",
+      "gamma": 0.006687918305397034
+    }
+  ]
+}

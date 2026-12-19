@@ -1,0 +1,32 @@
+{
+  "start": "9925e11da2ca3483d87b05a816944d327e669444",
+  "chain": [
+    "9925e11da2ca3483d87b05a816944d327e669444",
+    "e7aa570df76d1ee4bf0dc4045d4ad30b9cb75c40",
+    "a4de11de5d77fcfeac84275fd1be9dd3595a27f4",
+    "c1a785377a2ceee47d6f9c8f97ed7f5fd9b20f35"
+  ],
+  "binding": {
+    "instructions/TASK-018-RECOVERY.md": "21d628a0a7d2ed3f4551e124b6d144c8c03b0c9dbdc6ecbe1bd24a63ae1fc2e2",
+    "tools/attribution/recover018.py": "546037ad4be73bb645084d807b444e79285cd058945073c7e837edcedb0a671e",
+    "tests/attribution/test_recover018.py": "fc293433d4ec46203820f06d69fb39f39ea455af1f4524311b537988ad088446",
+    "results/context_matching/recovery/virtual-batch.csv": "27dbfd0256bbece72f58ee7d62a17e65d379e14eaed96e6185e4a0f74cc5c58a",
+    "results/context_matching/recovery/virtual-diagonal.csv": "370ea9cdea3d337807367916cb50c022a0e29a5d45e02eee5b058f77f239faa7",
+    "results/context_matching/recovery/virtual-events.jsonl": "0a535d85cc2724a42dfaae9e8353f27651f4717f070a110a4339edaee2a2c829",
+    "results/context_matching/recovery/virtual-regression.csv": "5a82bc68164402d0640261db988b7dce1f2f8dd0b03ca720d286ed8550a12bc5",
+    "results/context_matching/recovery/virtual-result.json": "3dc329df07268038653eaa260ce4fa1433e24be0b134bb4d070ce55b79bca55e"
+  },
+  "attempt": 2,
+  "original": "684ed8a4e9045657780b07c97610cfd4420a28827f2d4b1805e8c6b5caf2d973",
+  "hours": [
+    8,
+    4,
+    4,
+    20
+  ],
+  "charged_seconds": 3340.2,
+  "batch_fit": 18,
+  "batch_other": 2,
+  "threshold": 2e-06,
+  "seed": 420180
+}

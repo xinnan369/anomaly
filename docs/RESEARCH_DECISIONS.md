@@ -221,3 +221,15 @@ TASK-015 [ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://gith
 ### 2026-12-19 · 补充授权后的第二次尝试
 
 [补充协议](../instructions/TASK-017-RECOVERY.md)仅允许一次完整恢复。统一阈值字典，保留冻结算法及统计判据。远区 FP 净增量上限为 40,041，实测 35,010。STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 R 对 J 的校正区间跨零，等面积 Q 的 AP 高于 R，碎片减少尚不足以支持连通重建的定位优势。已见集限制不变，不再重试。
+
+## 2026-12-19 TASK-018 跨光照邻域条件匹配
+
+[验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807) 接受 TASK-017 的停止结论。P 的 19,247 个漏检正像素中，9,742 个属于 0–3 盏高响应灯组，R 在该组净少检出 71 个。由此提出在最近邻归约前检验其他灯的外围邻域能否约束偶然匹配。分组含选择效应。首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P，待独立验收。 [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md)
+
+等报警面积仅保证整件面积相等。X 将报警分散至更多视角，超过域数护栏。停止于正常开发集，不用其他对照替换 X。
+
+## 2026-12-20 TASK-018 核心算法证据复核
+
+保留 P 作为研究基准。以同灯正常近邻作局部评分，用真实平移后的重新编码改善排序，再按排序分配 A 的原分数。P 对仅插值的 U 在十类均提高，平均 Pixel AP 增加 1.619 个百分点。逐视角重排 V 相对 A 已增加 2.132 点。P 对 V 和直接平移平均 B 的增量区间均跨零，逐件面积恒等是 P 能给出的额外保证。18 件产品的逐件 AP 提高却在固定阈值下命中更少，故须分报两项结果。
+
+原型和跨光照预测残差在早期 Synergy 消融中互补，稳定性加权的边际增量有限。本次不改变冻结算法、阈值、候选和停止结论。X 在正常开发集增加的 209 个连通域中，169 个来自两种方法原本均会报警的视角。没有 X 的测试集性能证据。[核验报告](../reports/TASK-018-CORE-VALIDATION.md) · [数据与复算](../results/core_validation/README.md)

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "seed": 420180,
+  "device": "RTX 3090",
+  "original": {
+    "tests": 6,
+    "seconds": 33.291,
+    "grids": 300,
+    "maximum": 3.3306690738754696e-16
+  },
+  "development_note": "Duplicate lamps key in initial synthetic fixture raised TypeError before real access. Fixed virtual tag name.",
+  "recovery": {
+    "tests": 3,
+    "seconds": 42.129,
+    "channels": 768,
+    "virtual_dev": "PASS",
+    "virtual_test": "STOP_CONTEXT_AP",
+    "effects": 2442,
+    "injected": [
+      "nonfinite",
+      "threshold",
+      "identity",
+      "lamp",
+      "digest",
+      "duplicate",
+      "missing seal"
+    ]
+  },
+  "original_bindings": 21,
+  "receipts": 4,
+  "bytes": 746
+}

@@ -1,0 +1,3 @@
+role,name,bytes,sha256
+backbone,dinov2_vitb14_reg4_pretrain.pth,346393545,73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71
+manifest,meta_unsupervised.json,43547055,7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "synthetic and public summaries only",
+  "tests": 6,
+  "seconds": 1200,
+  "accounting": "Conservative 20 minute E0 budget charge including implementation and preflight. Measured final suite seconds below.",
+  "suite_seconds": 32.092,
+  "seed": 420180,
+  "grids": 300,
+  "maximum": 3.3306690738754696e-16,
+  "interpolation": 8.717179300621325e-8,
+  "linear": 1.30385160446167e-7,
+  "virtual": {
+    "classes": 10,
+    "development": "PASS",
+    "test": "STOP_CONTEXT_AP",
+    "test_effects": 2442
+  },
+  "command": "TASK018_CUDA=1 $PY -B -m unittest discover -s tests/attribution -p test_context_matching.py -v"
+}
