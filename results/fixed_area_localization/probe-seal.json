@@ -1,0 +1,21 @@
+{
+  "head": "2af77a86fdc6ba63d46b0cbc3de45a274d249765",
+  "config": "cac59e0683bb47a08ec64f952c01759695a82fb0dc07f311662e57c9b7655888",
+  "status": "PASS",
+  "stage": "probe",
+  "cost": {
+    "seconds": 2.371588828,
+    "rss": 941113344,
+    "gpu": 21680128,
+    "free": 268841517056,
+    "bytes": 0
+  },
+  "external": {},
+  "outputs": {
+    "probe-probe.csv": "92593c1a52eea23b9886e5f90cae4fd804f2f679101dd16f6b2f2412044f6d91"
+  },
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090"
+}
