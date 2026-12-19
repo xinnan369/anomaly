@@ -33,6 +33,7 @@
 | [TASK-014](../instructions/TASK-014.md) | [报告](TASK-014-FIXED-AREA-REPORT.md) | GO_FIXED_AREA_EXPLORATORY。已见十类 P 的 Pixel AP 为 15.76569%，逐件报警面积与 A 恒等。相对简单阈值校准的实用优势未确立。 [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/53#pullrequestreview-6420871293)。 |
 | [TASK-015](../instructions/TASK-015.md) | [报告](TASK-015-BOUNDED-AREA-REPORT.md) · [结果索引](../results/bounded_area/README.md) | STOP_BOUNDED_AREA_PRIMARY。C 对 Bcal 的宏召回 +0.66507 个百分点；C 对 P 的 Pixel AP 差 −0.14650，校正下界 −0.23980，未过 −0.20 非劣界。仅为已见集，[ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://github.com/xinnan369/anomaly/pull/55#pullrequestreview-6421715567)。 |
 | [TASK-016](../instructions/TASK-016.md) | [报告](TASK-016-PAIRED-LOCAL-CONTRAST-REPORT.md) · [结果索引](../results/paired_local_contrast/README.md) | STOP_LOCAL_RANK。已见十类 J 相对 P 的 Pixel AP 增 +0.30607 个百分点（校正区间 [+0.07857,+0.49388]，8 类提升），未达 +0.50 点差门槛。逐视角面积恒等。 待独立验收。 |
+| [TASK-017](../instructions/TASK-017.md) | [报告](TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md) · [结果索引](../results/connected_reconstruction/README.md) | STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。待独立验收。 |
 
 ## 初始化执行记录
 

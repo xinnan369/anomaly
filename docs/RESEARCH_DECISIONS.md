@@ -213,3 +213,11 @@ TASK-014 [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pul
 ## 2026-12-19 TASK-016 · 固定逐视角报警面积的同灯配对
 
 TASK-015 [ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://github.com/xinnan369/anomaly/pull/55#pullrequestreview-6421715567)，保留 LIMITED_SINGLE_CATEGORY，引用 #55 的 50% 召回勘误（不合并多档）。TASK-016 STOP_LOCAL_RANK。已见十类 J 相对 P 的 Pixel AP 增 +0.30607 个百分点（校正区间 [+0.07857,+0.49388]，8 类提升），未达 +0.50 点差门槛。逐视角面积恒等。 J 对组内置换有小幅增益，不换候选、不扩展实验。 [报告](../reports/TASK-016-PAIRED-LOCAL-CONTRAST-REPORT.md)
+
+## 2026-12-19 TASK-017 · 连通重建
+
+[PR #57 项目负责人评论](https://github.com/xinnan369/anomaly/pull/57#pullrequestreview-6422111649)为 ACCEPTED_WITH_CLARIFICATIONS，保留 STOP_LOCAL_RANK、014 的 P 基线及前序 STOP。BLOCKED_IMPLEMENTATION。正常开发集 J→R 连通域 1,530→1,236，开发通过；唯一 E3 因阈值键映射错误中止，无测试封印或科学裁决，不补跑。 缺陷保留与空间收益都未验证。只归档完成的 E0–E2 及失败日志；不改父版，不合并，不启动新任务。[报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md)
+
+### 2026-12-19 · 补充授权后的第二次尝试
+
+[补充协议](../instructions/TASK-017-RECOVERY.md)仅允许一次完整恢复。统一阈值字典，保留冻结算法及统计判据。远区 FP 净增量上限为 40,041，实测 35,010。STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 R 对 J 的校正区间跨零，等面积 Q 的 AP 高于 R，碎片减少尚不足以支持连通重建的定位优势。已见集限制不变，不再重试。

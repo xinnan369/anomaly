@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "device": "cuda:0",
+  "torch": "2.2.2+cu121",
+  "numpy": "1.26.4",
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "original": {
+    "chain": [
+      "0ef5f014fb283d3820270b087a9de74e79101b97",
+      "fa149214bd3dfc6fa0a45a9c7fd74f85d8b391da",
+      "823e7056276222dd7837a7d1ccfe794c4b81077b",
+      "4b652b76f2c0026c20657963a269f71ea3350591",
+      "42d552fd9e6947bb0dce5293a01dde4a5bd5c298",
+      "0fbfadd8d03b9d72a530e442e496430569c616fa",
+      "1a7a1ef3e67f1cb0edbb4325d1facd638b031d6f"
+    ],
+    "freeze": "ffec7b99f2f1726a956c377060558bb8e10395066cf74b5a77a992747c18be60",
+    "failure": "0523a38784946a45e1c4898f1140c4287da3654b8b4581552f01bac5d008e77f",
+    "bindings": 70,
+    "outputs": 82,
+    "seals": {
+      "probe": "d9b4e02629b41f297830d3e5a1d34c6948a3e1def75a7b21e9ad96d684d62835",
+      "fit": "9aacbb82cdb00b6b2b4bca9dd80c0fd4362e34a93cf16a407a2e983c94aef709",
+      "calibration": "459d222fccda399e11103c661a072da25f55c4c8ce8a8acb12648adabf1e8616",
+      "development": "56edca39f173240bf521668e41ac1a45770ad26f9660dc50e9dcaef14b3e0488"
+    },
+    "logs": {
+      "stdout": {
+        "relative": "task017-test.stdout.log",
+        "bytes": 570,
+        "sha256": "fe908c641d9a37c9725eda60144a0cd86651ab04b09afe91fe801ab743bb03e7"
+      },
+      "stderr": {
+        "relative": "task017-test.stderr.log",
+        "bytes": 1777,
+        "sha256": "408657a3f2b76eab4bb7ddd581ee480769a11cc581a67b77f663598c6e79c1a8"
+      }
+    },
+    "stats": "97f54c3c964240370098d1b0dd9f440f5180e6d579e4ece0aa00939236ca1c91"
+  },
+  "tests": [
+    {
+      "args": [
+        "unittest",
+        "-v",
+        "tests.attribution.test_connected_reconstruction",
+        "tests.attribution.test_recover017"
+      ],
+      "exit": 0,
+      "output": [
+        "test_fixtures (tests.attribution.test_connected_reconstruction.ReconstructionTests.test_fixtures) ... ok",
+        "test_registered_random (tests.attribution.test_connected_reconstruction.ReconstructionTests.test_registered_random) ... ok",
+        "test_samples (tests.attribution.test_connected_reconstruction.ReconstructionTests.test_samples) ... ok",
+        "test_backend (tests.attribution.test_recover017.Recovery.test_backend) ... ok",
+        "test_bands (tests.attribution.test_recover017.Recovery.test_bands) ... ok",
+        "test_boundary (tests.attribution.test_recover017.Recovery.test_boundary) ... ok",
+        "test_failure (tests.attribution.test_recover017.Recovery.test_failure) ... receipt unavailable OSError",
+        "receipt unavailable OSError",
+        "ok",
+        "test_inference (tests.attribution.test_recover017.Recovery.test_inference) ... test virtual view 0 Berr 1.3709068302780736e-07",
+        "test virtual view 1 Berr 1.3709068302780736e-07",
+        "test virtual view 2 Berr 1.3709068302780736e-07",
+        "test virtual view 3 Berr 1.3709068302780736e-07",
+        "test virtual view 4 Berr 1.3709068302780736e-07",
+        "test virtual view 5 Berr 1.3709068302780736e-07",
+        "test virtual view 6 Berr 1.3709068302780736e-07",
+        "test virtual view 7 Berr 1.3709068302780736e-07",
+        "test virtual view 8 Berr 1.3709068302780736e-07",
+        "test virtual view 9 Berr 1.3709068302780736e-07",
+        "test virtual view 10 Berr 1.3709068302780736e-07",
+        "test virtual view 11 Berr 1.3709068302780736e-07",
+        "ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 8 tests in 13.669s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "args": [
+        "tools.attribution.connected_reconstruction_verify",
+        "development"
+      ],
+      "exit": 0,
+      "output": [
+        "verified development 10 classes; PASS"
+      ]
+    }
+  ],
+  "threshold_checks": 5400,
+  "band_rows": 2700,
+  "dev_draw_files": 10
+}

@@ -1,0 +1,42 @@
+{
+  "stage": "test",
+  "attempt": 1,
+  "start_utc": "2026-12-19T07:57:16Z",
+  "last_stderr_write_utc": "2026-12-19T07:58:52Z",
+  "input_head": "0fbfadd8d03b9d72a530e442e496430569c616fa",
+  "status": "BLOCKED_IMPLEMENTATION",
+  "primary": {
+    "type": "KeyError",
+    "message": "'J'",
+    "location": "tools/attribution/connected_reconstruction.py:342",
+    "function": "mechanisms",
+    "cause": "test_score passes the inherited threshold dict, and the test-only mechanism readout looks up J without mapping it to A."
+  },
+  "secondary": {
+    "type": "NameError",
+    "message": "name 'traceback' is not defined",
+    "location": "tools/attribution/connected_reconstruction.py:584",
+    "cause": "Error logger referenced an unimported module before writing the failure receipt."
+  },
+  "labels_read": true,
+  "completed_classes": 0,
+  "test_seal": false,
+  "automatic_failure_receipt": false,
+  "test_statistics_published": false,
+  "peak_rss_bytes": null,
+  "peak_cuda_allocated_bytes": null,
+  "retried": false,
+  "logs": {
+    "stdout": {
+      "relative": "task017-test.stdout.log",
+      "bytes": 570,
+      "sha256": "fe908c641d9a37c9725eda60144a0cd86651ab04b09afe91fe801ab743bb03e7"
+    },
+    "stderr": {
+      "relative": "task017-test.stderr.log",
+      "bytes": 1777,
+      "sha256": "408657a3f2b76eab4bb7ddd581ee480769a11cc581a67b77f663598c6e79c1a8"
+    }
+  },
+  "classification_basis": "Manually archived from run logs plus read-only inspection of the stage output folder; not a test seal."
+}
