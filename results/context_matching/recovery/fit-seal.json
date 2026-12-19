@@ -1,0 +1,59 @@
+{
+  "head": "75177779acbac54a3768ce72421b18d1f1b93127",
+  "stage": "fit",
+  "config": "b5e441f7ca355725a1b3bcba042505f26e4a98028a5610dfdd86b46eb674b67e",
+  "utc": "2026-12-19T12:22:40.309209+00:00",
+  "permit": "e50ce787bc1446c6ad5c6b984e407f0d",
+  "outputs": {
+    "fit-assets.csv": "25946f279988cf5ace086fb9ae0f39aaa1179c8f47868ac4aab95814c514c3a5",
+    "fit-bank.csv": "5fb826a74165ce1a7ddd20803a6c44e9b94653565558f07e0d7f4c7f65e5e6ee",
+    "fit-cost.csv": "f0d6749dee7785ff14ee9a0aa3a542471d6d08e7263fe042df30a6747590b197",
+    "fit-error.csv": "b99250e808a63f25994f069f29e2e5a4f2faedaa41627a7af034a6e43f1371d5",
+    "fit-inputs.csv": "1d86e3d4627347850450edc28f1587544bd6c86958c381f06acc56b2765ded48",
+    "fit-objects.csv": "3ba94333face0458710f0d7c52ec64dc0e278ad2b3b2598f2734fb0ab28f2f0a",
+    "fit-probe.csv": "8ebec0d9cadd3601977f2b352c7eb56f90d0643b5825f8abaf3c1064fadb28bf",
+    "fit-regression.csv": "cb39051839bee2a75865fc5db86a7b0401d7d0c9da66e63137a65c0d23c5673d",
+    "fit-replay.csv": "22137fd3fa2c31cf883146351cdf191aab895b0ad01b8f76a52053b6ed6d846a",
+    "fit-summary.csv": "9b0710a9912af6c8b61bcbc691afbcd5229451cc888a9d1cc61ee2bdc129289a",
+    "fit-support-Bird.csv": "637e6ca13f338297d20ca7dd293a533972b81ad6d53757fddc83e720d872823d",
+    "fit-support-Car.csv": "dd81a1ea95664e3c4883fce5f37bec6726ed71a2c28130cb965ca6ca45fe226e",
+    "fit-support-Cube.csv": "a82c50887ad93583b1a0105dc75c9991e85c88665eef9ca6c4ffe0beed779339",
+    "fit-support-Dice.csv": "cf4a95b62f873d67bb919288e325cb1eed0970355bc80aee64d32e9f1d837892",
+    "fit-support-Doll.csv": "11dce3321c11eeba26ec365513bdfcb32de01d496da5d9a83324817fc03f647d",
+    "fit-support-Holder.csv": "613684c5776b2a81c7efe8b350f91ae5eafcb2a6e042d42507631193604c92d5",
+    "fit-support-Motor.csv": "c83e3bf5a84e234fcd55e3ba537f1c1b8f70f7ad111bb2414123417ca5478f12",
+    "fit-support-Ring.csv": "5dfbb1fdf8d4bb7aaff082e833f6cef1f9b168aa88a39294b6de1f11a282c89c",
+    "fit-support-Teapot.csv": "5bbc974a8cf106545f7d4c7fd2affd28a16294241af461ab2c934951e16296f2",
+    "fit-support-Tube.csv": "a4e3b577582c02c4a7ad8a5cfeebfc907d9786e24b1389e147c05cb19df031a4",
+    "fit-timing.csv": "b41be6ee2df27caf61663cc2af3267fd3dab5258450c989abaaea92792f8fbee",
+    "fit-transfer.csv": "89e062e11540615410c686db4a9c5e33f48c85d3918eef0432a99c60e6d8b077"
+  },
+  "external": {
+    "attempt.json": {
+      "bytes": 248,
+      "sha256": "bfffdcaf1bbc41c0ff0a410128dfcff065b9fa39a12d79874debf3592dd3c3ae"
+    },
+    "events.jsonl": {
+      "bytes": 798900,
+      "sha256": "895e21d451ee562a852d91139c3999a2b8b765b60c030593f90e4bbf5b264987"
+    },
+    "probe.json": {
+      "bytes": 18367,
+      "sha256": "804c71fcd8861de9bd44155e378522f542b5ec416e21b5f8e27e09fe10f4b465"
+    }
+  },
+  "status": "PASS",
+  "cost": {
+    "seconds": 4153.390106161,
+    "rss": 3634413568,
+    "gpu": 3517110784,
+    "free": 268323782656,
+    "bytes": 817515
+  },
+  "summary": {},
+  "max_g": 0.9798281408018537,
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0]",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "gpu": "NVIDIA GeForce RTX 3090"
+}
