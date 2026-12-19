@@ -1,0 +1,15 @@
+check,passed
+defined,1
+normal_pixel,1
+normal_footprint,1
+primary_recall,1
+primary_AP,0
+recall,1
+tiny,1
+pro30,1
+pro05,1
+M_recall,1
+M_pixel,1
+F_recall,1
+relaxation,1
+distributed,0
