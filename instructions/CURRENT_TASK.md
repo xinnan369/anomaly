@@ -54,4 +54,6 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 
 **TASK-013。** STOP_MIISPR_AP。M5 的设计方差低于直接抽样，已见十类 Pixel AP 为 14.10944%，低于同预算 M2 的 15.59786%。 [协议](TASK-013.md) · [报告](../reports/TASK-013-MIISPR-REPORT.md) [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/51#pullrequestreview-6411244754)。
 
-**当前任务为 TASK-014。** GO_FIXED_AREA_EXPLORATORY。已见十类 P 的 Pixel AP 为 15.76569%，逐件报警面积与 A 恒等。相对简单阈值校准的实用优势未确立。 [协议](TASK-014.md) · [报告](../reports/TASK-014-FIXED-AREA-REPORT.md) 等待独立验收，不合并、不启动后续。
+**TASK-014。** GO_FIXED_AREA_EXPLORATORY。已见十类 P 的 Pixel AP 为 15.76569%，逐件报警面积与 A 恒等。相对简单阈值校准的实用优势未确立。 [协议](TASK-014.md) · [报告](../reports/TASK-014-FIXED-AREA-REPORT.md) [ACCEPTED_WITH_CLARIFICATIONS](https://github.com/xinnan369/anomaly/pull/53#pullrequestreview-6420871293)（项目负责人评论，未合并）。
+
+**当前任务为 TASK-015。** STOP_BOUNDED_AREA_PRIMARY。C 对 Bcal 的宏召回 +0.66507 个百分点；C 对 P 的 Pixel AP 差 −0.14650，校正下界 −0.23980，未过 −0.20 非劣界。仅为已见集，待独立验收。 [协议](TASK-015.md) · [报告](../reports/TASK-015-BOUNDED-AREA-REPORT.md) 不合并、不启动后续。
