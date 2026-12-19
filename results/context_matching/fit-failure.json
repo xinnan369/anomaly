@@ -1,0 +1,45 @@
+{
+  "head": "a4de11de5d77fcfeac84275fd1be9dd3595a27f4",
+  "stage": "fit",
+  "config": "684ed8a4e9045657780b07c97610cfd4420a28827f2d4b1805e8c6b5caf2d973",
+  "utc": "2026-12-19T11:28:29.946088+00:00",
+  "permit": "e7e7bc9cf04444dcb284bd54ee131296",
+  "status": "BLOCKED_BASELINE_REGRESSION",
+  "error": "BLOCKED_BASELINE_REGRESSION same features",
+  "kind": "ValueError",
+  "frames": [
+    [
+      "run",
+      298
+    ],
+    [
+      "execute",
+      218
+    ],
+    [
+      "infer",
+      415
+    ],
+    [
+      "process",
+      345
+    ],
+    [
+      "require",
+      9
+    ]
+  ],
+  "cost": {
+    "seconds": 40.197260080000035,
+    "rss": 2398883840,
+    "gpu": 3516216320,
+    "free": 268326666240,
+    "bytes": 248
+  },
+  "external": {
+    "attempt.json": "322d29b542b2d771a74fac726018a78bc26bd8f24d1fe66bb6cbc5c9ce9df7fa",
+    "exit.json": "3469d98f5196a57506fab2c9c7c51313312ab86677fdd6442d9393247d6cb802",
+    "fit-assets.csv": "7c8cc549a18ea852162f1c7a36a95f45e675a2e3b37557a389474402006a12f5",
+    "fit-inputs.csv": "f92ce03b004c1a24622f5d1f4c7fd7c5efcdbaf902bdf122501446659232bd39"
+  }
+}
