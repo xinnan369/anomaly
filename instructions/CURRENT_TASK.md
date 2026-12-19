@@ -62,6 +62,6 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 
 **TASK-017。** STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 [恢复登记](TASK-017-RECOVERY.md) · [协议](TASK-017.md) · [报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md)。ACCEPTED · [验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807)，不合并，不启动后续。
 
-**当前任务为 TASK-018。** 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P，待独立验收。 [协议](TASK-018.md) · [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) 未经另外授权不得恢复或启动后续任务。
+**当前任务为 TASK-018。** 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P。恢复技术归档获 ACCEPTED_WITH_CLARIFICATIONS，核心算法补充待复核。 [协议](TASK-018.md) · [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [核心算法验证](../reports/TASK-018-CORE-VALIDATION.md) 未经另外授权不得恢复或启动后续任务。
 
-[一次恢复授权](TASK-018-RECOVERY.md)已用尽。等待原 PR #61 独立验收。
+[一次恢复授权](TASK-018-RECOVERY.md)已用尽。[PR #61 的独立复核记录](https://github.com/xinnan369/anomaly/pull/61)对应 4b1bd39。补充分析仅复算历史小表、运行 CPU 合成检验。等待该补充独立复核，不重跑、不解封、不改选对照、不合并、不启动 TASK-019。

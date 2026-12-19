@@ -2,7 +2,11 @@
 
 ## 第 2 次 fit 恢复和最终判决
 
-**STOP_DEV_FRAGMENTATION，等待独立验收。** [恢复授权](https://github.com/xinnan369/anomaly/issues/60#issuecomment-7866721324)只允许一次新尝试。[原 PR #61](https://github.com/xinnan369/anomaly/pull/61) 保持草稿。首次阻塞记录见下文。
+**恢复技术归档获 ACCEPTED_WITH_CLARIFICATIONS。** [PR #61 的独立复核说明](https://github.com/xinnan369/anomaly/pull/61)对应提交 4b1bd39，未改变科学停止判决。阶段标志只说明 E3 未开启，共用索引含测试条目，不能证明文件级隔离。首次故障根因未确认，虚拟回归只覆盖部分路径。
+
+[核心算法验证补充](TASK-018-CORE-VALIDATION.md)另列已见数据的固定面积定位证据和 CPU 合成反例。该补充待独立复核。
+
+**STOP_DEV_FRAGMENTATION，E3 NOT_RUN。** [恢复授权](https://github.com/xinnan369/anomaly/issues/60#issuecomment-7866721324)只允许一次新尝试。[原 PR #61](https://github.com/xinnan369/anomaly/pull/61) 保持草稿。首次阻塞记录见下文。
 
 在 59 件正常开发物件上，X 与 P 的报警总面积均为 117,830 像素。X 有 1,478 个八连通域，P 和 P′ 均为 1,269 个。实测增加 209 个（16.47%），超过预登记 10% 上限。整数判据为 14,780 > 13,959。最大冲突 g 为 0.782732。报警件数相同，但 X 涉及的视角多 32 个，边缘报警像素少 71 个。固定面积下报警分布更加分散。单灯邻域对照 L 的总域数也为 1,478，凭此无法将碎片增加归因于跨灯设计。
 

@@ -84,5 +84,7 @@
 | 2026-12-19 | TASK-017 恢复 | [首次验收](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6422758853)接受 E0–E2。STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 预检 c8aa6db，唯一启动 f69a3a7，封印 ce5e781。[报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md) | ACCEPTED · [验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807) |
 | 2026-12-19 | TASK-018 | E0 六项通过，fit 唯一尝试退出 1。[报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) | BLOCKED_BASELINE_REGRESSION。Bird 首视角同特征回归未通过，已停止，未进入私有测试。保留 P，[首次阻塞归档已接受](https://github.com/xinnan369/anomaly/pull/61#pullrequestreview-6423366562)。 |
 | 2026-12-19 | TASK-018 恢复 | [阶段封印](../results/context_matching/recovery/README.md) · 原六项及新增三项通过。 | 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P，待独立验收。 |
+| 2026-12-20 | TASK-018 恢复归档复核 | [PR #61 独立复核记录](https://github.com/xinnan369/anomaly/pull/61) · [4b1bd39](https://github.com/xinnan369/anomaly/commit/4b1bd3934df687d4b572c901d9ca4737b1d7765a) | ACCEPTED_WITH_CLARIFICATIONS，仅技术归档。未获 GitHub 正式批准。保留 STOP_DEV_FRAGMENTATION，E3 NOT_RUN。 |
+| 2026-12-20 | TASK-018 核心算法补充 | [验证报告](../reports/TASK-018-CORE-VALIDATION.md) · [63 项 CPU 测试与两套环境回执](../results/core_validation/checks.txt) | 已见数据复算与合成检验完成，补充待独立复核。未改变原实验。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。

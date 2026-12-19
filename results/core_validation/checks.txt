@@ -1,0 +1,115 @@
+WSL2 Ubuntu 22.04, offline CPU run. CUDA_VISIBLE_DEVICES empty.
+Versions in order: Python / NumPy / PyTorch / SciPy / scikit-learn.
+The historical BLOCKED and STOP statuses are expected outputs of archive checks.
+
+Verified 291 input digests, 10 receipts
+test_coverage_and_object_disagreement (test_verify_core.CoreValidation.test_coverage_and_object_disagreement) ... ok
+test_every_budget_and_ties (test_verify_core.CoreValidation.test_every_budget_and_ties) ... ok
+test_light_local_match (test_verify_core.CoreValidation.test_light_local_match) ... ok
+test_only_same_lamp_and_legal_offset (test_verify_core.CoreValidation.test_only_same_lamp_and_legal_offset) ... ok
+test_paired_estimate_mismatch (test_verify_core.CoreValidation.test_paired_estimate_mismatch) ... ok
+test_pairing_guards (test_verify_core.CoreValidation.test_pairing_guards) ... ok
+test_prototypes_and_residuals (test_verify_core.CoreValidation.test_prototypes_and_residuals) ... ok
+test_rank_can_help_or_hurt (test_verify_core.CoreValidation.test_rank_can_help_or_hurt) ... ok
+test_shared_defect_and_heldout_target (test_verify_core.CoreValidation.test_shared_defect_and_heldout_target) ... ok
+test_twenty_image_geometry (test_verify_core.CoreValidation.test_twenty_image_geometry) ... ok
+test_direct (test_resolution.Resolution.test_direct) ... ok
+test_distinct (test_resolution.Resolution.test_distinct) ... ok
+test_gamma (test_resolution.Resolution.test_gamma) ... ok
+test_gate (test_resolution.Resolution.test_gate) ... ok
+test_input (test_resolution.Resolution.test_input) ... ok
+test_legacy (test_resolution.Resolution.test_legacy) ... ok
+test_offset (test_resolution.Resolution.test_offset) ... ok
+test_resize (test_resolution.Resolution.test_resize) ... ok
+test_strict (test_resolution.Resolution.test_strict) ... ok
+test_centers (test_miispr.Geometry.test_centers) ... ok
+test_distinct (test_miispr.Geometry.test_distinct) ... ok
+test_images (test_miispr.Geometry.test_images) ... ok
+test_null (test_miispr.Geometry.test_null) ... ok
+test_ordinary (test_miispr.Geometry.test_ordinary) ... ok
+test_corrupt (test_miispr.Sampling.test_corrupt) ... ok
+test_lamps (test_miispr.Sampling.test_lamps) ... ok
+test_loo (test_miispr.Sampling.test_loo) ... ok
+test_probabilities (test_miispr.Sampling.test_probabilities) ... ok
+test_r2 (test_miispr.Sampling.test_r2) ... ok
+test_risk (test_miispr.Sampling.test_risk) ... ok
+test_stream_geometry (test_miispr.Sampling.test_stream_geometry) ... ok
+test_subset (test_miispr.Sampling.test_subset) ... ok
+test_budget (test_fixed_area.TestFixedArea.test_budget) ... ok
+test_constant (test_fixed_area.TestFixedArea.test_constant) ... ok
+test_counterexample (test_fixed_area.TestFixedArea.test_counterexample) ... ok
+test_equation (test_fixed_area.TestFixedArea.test_equation) ... ok
+test_identity (test_fixed_area.TestFixedArea.test_identity) ... ok
+test_index (test_fixed_area.TestFixedArea.test_index) ... ok
+test_inverse (test_fixed_area.TestFixedArea.test_inverse) ... ok
+test_isolated (test_fixed_area.TestFixedArea.test_isolated) ... ok
+test_nan (test_fixed_area.TestFixedArea.test_nan) ... ok
+test_optimum (test_fixed_area.TestFixedArea.test_optimum) ... ok
+test_peak_move (test_fixed_area.TestFixedArea.test_peak_move) ... ok
+test_pseudo (test_fixed_area.TestFixedArea.test_pseudo) ... ok
+test_ties (test_fixed_area.TestFixedArea.test_ties) ... ok
+test_weights (test_fixed_area.TestFixedArea.test_weights) ... ok
+test_budget (test_bounded_area.TestBound.test_budget) ... ok
+test_exhaustive (test_bounded_area.TestBound.test_exhaustive) ... ok
+test_nonfinite_scale (test_bounded_area.TestBound.test_nonfinite_scale) ... ok
+test_ranking_can_decline (test_bounded_area.TestBound.test_ranking_can_decline) ... ok
+test_subset_and_isolation (test_bounded_area.TestBound.test_subset_and_isolation) ... ok
+test_contrast (test_paired_local.PairingTests.test_contrast) ... ok
+test_exact_permutation (test_paired_local.PairingTests.test_exact_permutation) ... ok
+test_geometry (test_paired_local.PairingTests.test_geometry) ... ok
+test_stable_and_swapped_peaks (test_paired_local.PairingTests.test_stable_and_swapped_peaks) ... ok
+test_view_budget_and_counterexample (test_paired_local.PairingTests.test_view_budget_and_counterexample) ... ok
+test_fixtures (test_connected_reconstruction.ReconstructionTests.test_fixtures) ... ok
+test_registered_random (test_connected_reconstruction.ReconstructionTests.test_registered_random) ... ok
+test_samples (test_connected_reconstruction.ReconstructionTests.test_samples) ... ok
+test_oracle (test_context_matching.Checks.test_oracle) ... ok
+test_properties (test_context_matching.Checks.test_properties) ... ok
+test_binding (test_context_matching.Checks.test_binding) ... ok
+test_mapping (test_context_matching.Checks.test_mapping) ... ok
+
+----------------------------------------------------------------------
+Ran 63 tests in 12.325s
+
+OK
+synthetic center, K, AP and TP (A,U,P) 146 29 [0.00031887755102040814, 0.00031887755102040814, 0.9963235294117647] [0, 0, 16]
+synthetic center, K, AP and TP (A,U,P) 38 29 [0.8775640194651084, 0.8775640194651084, 0.06678154342853979] [16, 16, 0]
+300 grids max error 3.3306690738754696e-16
+3.11.11 1.26.4 2.2.2+cu121 1.13.0 1.5.2
+BLOCKED_BASELINE_REGRESSION {'P_weak': [1092, 10834], 'P_strong': [68044, 77549], 'R_weak': [1021, 10834], 'R_strong': [68087, 77549]} [9742, 9505] 5.7996770734828476e-05
+calibration A 56 585 103456 2144 281 3258
+calibration B 55 547 134592 1663 263 3549
+calibration P 56 515 103456 1360 253 3224
+calibration An 56 585 103456 2144 281 3258
+calibration Pn 56 515 103456 1360 253 3224
+calibration X 56 536 103456 1565 257 3277
+calibration L 56 533 103456 1557 256 3253
+calibration Z 56 524 103456 1458 241 3298
+calibration U 56 423 103456 1159 81 5851
+calibration H 56 575 103456 2259 616 5435
+development STOP_DEV_FRAGMENTATION 590 object rows 396 effect rows
+development A 54 567 117830 1948 691 5867
+development B 53 533 150756 1479 565 6410
+development P 54 496 117830 1269 544 5943
+development An 54 567 117830 1948 691 5867
+development Pn 54 496 117830 1269 544 5943
+development X 54 528 117830 1478 473 5305
+development L 54 531 117830 1478 494 5322
+development Z 54 499 117830 1325 494 5312
+development U 54 404 117830 1061 199 3518
+development H 54 561 117830 2126 841 5121
+Bird 133 133 151
+Car 90 90 90
+Cube 140 140 171
+Dice 78 78 103
+Doll 197 197 236
+Holder 204 204 228
+Motor 1 1 2
+Ring 125 125 125
+Teapot 169 169 205
+Tube 132 132 167
+Pn 5.294437488 5.33037770150014 5.3567155509999225
+X 5.402353572999999 5.421212206499888 5.441512850999999
+
+Windows CPU cross-check. Python / NumPy / Pillow, followed by the same table audit.
+3.13.2 2.3.5 12.2.0
+Verified 291 input digests, 10 receipts

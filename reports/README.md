@@ -34,7 +34,7 @@
 | [TASK-015](../instructions/TASK-015.md) | [报告](TASK-015-BOUNDED-AREA-REPORT.md) · [结果索引](../results/bounded_area/README.md) | STOP_BOUNDED_AREA_PRIMARY。C 对 Bcal 的宏召回 +0.66507 个百分点；C 对 P 的 Pixel AP 差 −0.14650，校正下界 −0.23980，未过 −0.20 非劣界。仅为已见集，[ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://github.com/xinnan369/anomaly/pull/55#pullrequestreview-6421715567)。 |
 | [TASK-016](../instructions/TASK-016.md) | [报告](TASK-016-PAIRED-LOCAL-CONTRAST-REPORT.md) · [结果索引](../results/paired_local_contrast/README.md) | STOP_LOCAL_RANK。已见十类 J 相对 P 的 Pixel AP 增 +0.30607 个百分点（校正区间 [+0.07857,+0.49388]，8 类提升），未达 +0.50 点差门槛。逐视角面积恒等。 待独立验收。 |
 | [TASK-017](../instructions/TASK-017.md) | [报告](TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md) · [结果索引](../results/connected_reconstruction/README.md) | STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。ACCEPTED · [验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807)。 |
-| [TASK-018](../instructions/TASK-018.md) | [报告](TASK-018-CONTEXT-MATCHING-REPORT.md) · [首次证据](../results/context_matching/README.md) · [恢复证据](../results/context_matching/recovery/README.md) | 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P，待独立验收。 |
+| [TASK-018](../instructions/TASK-018.md) | [报告](TASK-018-CONTEXT-MATCHING-REPORT.md) · [核心算法验证](TASK-018-CORE-VALIDATION.md) · [首次证据](../results/context_matching/README.md) · [恢复证据](../results/context_matching/recovery/README.md) | 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P。恢复技术归档获 ACCEPTED_WITH_CLARIFICATIONS，核心算法补充待复核。 |
 
 ## 初始化执行记录
 
