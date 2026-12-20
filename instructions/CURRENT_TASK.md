@@ -1,6 +1,6 @@
 # 当前任务
 
-**当前任务为 TASK-019（#62），仅合成 E0。** [第二轮整改](TASK-019-E0-AUDIT.md)后完成[官方八组复验](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7882675967)。28 项回归通过，revision 0/8 通过，BLOCKED_IMPLEMENTATION。保留 P，release_authorized=false，真实阶段全部 NOT_RUN。[报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)待草稿 PR #63 独立验收。
+**当前任务为 TASK-019（#62），仅合成 E0。** [接口 v4](TASK-019-E0-INTERFACE.md) 复验 BLOCKED_IMPLEMENTATION，33/33 回归通过，官方修订路径 4/8 通过。release_authorized=false，保留 P，真实阶段全部 NOT_RUN。停止同配置重跑，[报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)等待草稿 PR #63 独立验收。
 
 [TASK-001](TASK-001.md) 已完成并验收通过（ACCEPTED）。
 

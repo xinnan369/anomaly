@@ -247,3 +247,7 @@ TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态�
 ## 2026-12-20 · TASK-019 官方库复验
 
 [新明细](../results/complementary_phases/e0-official-v3/metrics.json)显示修订 CUDA strong 的官方 .30 有限，但 52 项直方图不符合冻结的 51 项约束。保留完整数组和 ramp NaN，禁止裁剪或替换。CPU 设备冲突与 CUDA 积分兼容性须分别解决，需另行授权。保持 P 和原评价定义，真实阶段继续关闭。
+
+## 2026-12-20 · TASK-019 E0 接口 v4
+
+[实测](../results/complementary_phases/e0-interface-v4/metrics.json)支持按 50 箱加双端点保留 52 项，CPU 显式使用官方 iterative。224 strong 的 CPU/CUDA 差异超过容差，不能互换。CUDA 历史值原样保留。零高度段的几何积分为零，官方 NaN 仍阻断。候选未获正式采用，等待独立裁决，保留 P。

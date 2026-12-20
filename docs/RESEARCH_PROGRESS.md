@@ -47,3 +47,5 @@ E0 整改：24/24 合成与工程检查通过，八格真实库复验未运行�
 第二轮 E0 已修复两个审计反例，28/28 项合成与工程检查通过。[官方库八格](../results/complementary_phases/e0-audit/metrics.json)全部 UNAVAILABLE。未测得 C20 的真实表现，等待独立验收。
 
 2026-12-20 · 本机[官方库八组复验](../results/complementary_phases/e0-official-v3/metrics.json)覆盖 CPU 与 RTX 3090。原始通过 2/8，修订通过 0/8，BLOCKED_IMPLEMENTATION。修订 CPU 设备混用，CUDA 直方图长度不符。未进入真实阶段。
+
+2026-12-20 · [接口 v4](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md) 实跑八格，原始 2/8，修订 4/8 通过。四组 strong 完成封印、评分和重抽。四组 ramp 在官方 .30 一致性检查停止。几何候选 8/8 仅属合成诊断。

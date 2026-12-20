@@ -2,6 +2,76 @@
 
 [Issue #62](https://github.com/xinnan369/anomaly/issues/62) · [冻结协议](../instructions/TASK-019.md) · [结果索引](../results/complementary_phases/README.md) · [预查回执](../results/complementary_phases/preflight.json)
 
+## E0 评价接口 v4（2026-12-20）
+
+[本轮授权](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7883423546) · [第三次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6429024444) · [协议](../instructions/TASK-019-E0-INTERFACE.md) · [草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63)
+
+**BLOCKED_IMPLEMENTATION，等待独立验收。** 三条路径各实跑 8 格，未运行均为 0。original 通过 2、失败 6。revision 从 v3 的 0 格通过增至 4 格通过、4 格失败。独立几何候选通过 8、失败 0。官方 ramp 仍返回 NaN，不能放行。
+
+以 `1871da9d0daf3b8e5953483f26e48d0702267868` 为起点，独立工作树固定在 [生产提交 aba93c7](https://github.com/xinnan369/anomaly/commit/aba93c7e6d63ac225fcea7a091d605f279ffd505)。[冻结配置](../results/complementary_phases/e0-interface-v4/freeze-v4.json) LF SHA-256 为 `e0099862e9da6717207dc7a72e2bf8ac374329ed22c522d5f255a8502d376e55`。旧版回执及其源码由历史提交复核，未覆盖。真实 fit、calibration、development、E3 均 NOT_RUN，保留 P，`release_authorized=false`。本轮未读取私有实验数据、真实尝试目录、测试标签或图像，未安装、下载、训练或运行模型。
+
+### 八格实测
+
+[逐件直方图、环境和逐格首错](../results/complementary_phases/e0-interface-v4/metrics.json) · [回执](../results/complementary_phases/e0-interface-v4/receipt.json) · [独立核对](../results/complementary_phases/e0-interface-v4/audit.json)
+
+| 边长 | 输入 | 设备 | original .30 | revision .30 | 候选 .30 / .05 |
+|---|---|---|---|---|---|
+| 16 | ramp | CPU | 缺值 FAIL | NaN FAIL | 0 / 0 |
+| 16 | ramp | CUDA | NaN FAIL | NaN FAIL | 0 / 0 |
+| 16 | strong | CPU | 缺值 FAIL | 1 PASS | 1 / 1 |
+| 16 | strong | CUDA | 1 PASS | 1 PASS | 1 / 1 |
+| 224 | ramp | CPU | 缺值 FAIL | NaN FAIL | 0 / 0 |
+| 224 | ramp | CUDA | NaN FAIL | NaN FAIL | 0 / 0 |
+| 224 | strong | CPU | 缺值 FAIL | 0.9964505073287376 PASS | 0.996450507328738 / 0.978703043972427 |
+| 224 | strong | CUDA | 0.9964465590610277 PASS | 0.9964465590610277 PASS | 0.996446559061028 / 0.978679354366168 |
+
+原始、修订列均列官方 .30。缺值代表返回前抛错，NaN 保留原库非有限值。候选列在修订路径的同一逐件直方图上独立复算 .30 和 .05，与历史规则核对。它只检验面积，不代替官方结果，也不能作为正式评价。原始 CPU 仍在 torch.histogram 因 float 输入与 double 输出不匹配失败。各格误差及有限性见 metrics.json，未定义误差为 null。
+
+### 三处接口诊断
+
+1. **52 项与端点。** ADEval 1.1.0 的 CUDA `_histogram_bins` 使用 [1,50] 存放 50 个 torch.histc 箱，索引 0 记低于下界，51 记大于等于上界。官方先正向累计至 0…50，再从含全部 52 项的总量减去前缀。逆向等价表示从 51 起累计到 1，得到 51 个顶点和 50 段。0 参与分母，51 决定首点。两套独立校验和向量积分均拒绝未知长度。未把首点连回原点，未裁尾、重分箱或改变分母。
+
+   v3 的 16 条数组先按历史 p2_metrics 和独立实现交叉复算。16 strong 两档均约 1，224 strong 分别为 0.996446559061028 和 0.978679354366168，两组 ramp 均为零。每格最大值唯一，上界加 1e-9 后转 float32 等于最大值。CUDA histc 右端包含最大值，额外的 greater_equal 也命中它。ramp 最大值在背景，使背景总量从 6,114 / 1,204,194 各增加 1。strong 最大值在 30 像素连通域内，末项多计一个 float32 的 1/30，合计约 1.03333339。CPU 的 np.histogram 用扩展边界将右端分到一个箱。保留库间差异，不用 CPU 数值替换 CUDA 历史。
+2. **CPU 设备。** v3 的最小复现见 `v3_cpu_probe`。iterative_cuda 构造时将统计缓冲区固定在 cuda:0。CPU float64 分数、uint8 掩码和 float32 权重生成 CPU double 临时直方图，首次混用发生在 `self.pos_stat.add_(hist_pos)`。修订入口显式调用官方 adeval.iterative.EvalAccumulator 的 NumPy 路径，CUDA 继续使用 iterative_cuda。逐件与全量缓冲、临时数组及源码模块摘要见回执。新增 CPU 子进程设置 CUDA_VISIBLE_DEVICES 为空，并检查 CUDA 未初始化。
+3. **零面积。** 当 .30 两侧 PRO 均为零时，横向插值分母仍为正，但官方 `_trapezoid_intep` 的 `rect_ratio = y1 / (y1 + 0.5*(y2-y1))` 首次出现 0/0。正确区分这三种情况需要保留原 NaN。候选在分母质量均正且段宽 w>0 时，用 d=clip(L−x₀,0,w) 积分，每段贡献 d·[y₀+(y₁−y₀)d/(2w)]，求和除以 L。零高度段合法贡献 0，零宽段跳过，缺任一类质量则未定义，审计拒绝。没有通用 NaN 替换。
+
+以下四格的左右高度和矩形比例分母均为 0。横轴两端为官方 weighted_roc 的 FPR，宽度均为正。四格均有正负质量。
+
+| ramp | 左端 | 右端 | 宽度 |
+|---|---:|---:|---:|
+| 16 CPU | 0.281485116 | 0.301439320 | 0.019954203 |
+| 16 CUDA | 0.281602617 | 0.301553557 | 0.019950940 |
+| 224 CPU | 0.280007208 | 0.300007308 | 0.020000100 |
+| 224 CUDA | 0.280007806 | 0.300007889 | 0.020000083 |
+
+### 评分链路与限制
+
+修订路径 4 个 strong 格完成预测文件双 SHA-256 封印核对、evaluate_class、官方累计、两档截断、重抽和汇总。各自与该后端官方 .30 的最大绝对差为 3.33e-16。每格十个方法槽位共用同一合成图，每个正常与异常层各一件，原样和一次配对重抽均为 [1,1]。审计重建输入、掩码、封印、AP 和两档积分，逐槽位核对。这里只验证接口，不能推断抽样方差或方法效果。4 个 ramp 格均在 official_parity 停止，未进入封印、evaluate_class、重抽或汇总。
+
+CUDA 四格的 16 条数组和官方原值与 v3 逐项相同。224 strong 的官方 .30 在 CPU 比 CUDA 高约 3.9483e-6，超过 1e-10，单后端一致不代表跨后端等价。建议保留历史 CUDA 口径，CPU 仅作对照。是否允许零面积分段候选须另行裁决。未更改正式评价定义，不再重复运行相同配置。
+
+### 复核
+
+[命令、测试与资源](../results/complementary_phases/e0-interface-v4/validation.json) · [外层进程](../results/complementary_phases/e0-interface-v4/execution.json)
+
+WSL2 Ubuntu 22.04，RTX 3090，Python 3.11.11、PyTorch 2.2.2+cu121、CUDA 12.1、ADEval 1.1.0、NumPy 1.26.4、SciPy 1.13.0。使用 Windows Git 读取历史，E 盘工作树所有权例外仅限本次命令。配置种子 420190，合成输入确定，OMP、OpenBLAS 单线程。UTC 08:42:07 开始，耗时 227.59 秒，峰值子进程 RSS 776,421,376 字节，CUDA allocated 5,425,664 字节，余盘约 250.36 GiB。三个原生 JSON 共 87,170 字节。
+
+历史 35/23/27 项和本轮 32 项绑定一致。原 28 项保留测试逻辑并适配夹具形状与 CPU 类型，新增 5 项，33/33 通过。开发自测最初有两项把 NumPy 标量传给 JSON 审计器，改用列表后通过，未放宽校验。29 项 unittest、4 项数学测试、历史复核、官方矩阵退出码 0/0/0/1，采集退出 1，归档审计退出 0。另用内存副本篡改 NaN、汇总、直方图长度、双封印、插值分母与候选面积，均被拒绝。
+
+在包含完整 Git 历史和 NumPy 的归档工作树根目录，只读复核命令如下。退出 0 表示证据自洽。历史版本的脚本须在各自的归档提交使用。
+
+```sh
+python -B -m tools.attribution.phase_revision audit
+```
+
+本轮采集命令如下，仅供审查。运行时已在冻结生产提交检查清洁状态，E0_OUTPUT 指向全新仓外目录，TMPDIR 也在仓外。当前按停止条件不重复采集。
+
+```sh
+python -B -m tools.attribution.phase_collect --output "$E0_OUTPUT"
+```
+
+以下历史记录保留原结论。
+
 ## E0 官方 ADEval 八组复验（2026-12-20）
 
 **BLOCKED_IMPLEMENTATION，等待 [草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63) 独立验收。**

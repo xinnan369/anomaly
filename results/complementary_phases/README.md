@@ -6,6 +6,12 @@
 - [Frozen staged configuration](freeze.json)
 - [Original cloud preflight receipt](preflight.json)
 
+## E0 interface v4
+
+[Protocol](../../instructions/TASK-019-E0-INTERFACE.md) · [Freeze](e0-interface-v4/freeze-v4.json) · [Matrix](e0-interface-v4/metrics.json) · [Tests](e0-interface-v4/validation.json) · [Execution](e0-interface-v4/execution.json) · [Receipt](e0-interface-v4/receipt.json) · [Audit](e0-interface-v4/audit.json)
+
+Run `python -B -m tools.attribution.phase_revision audit` from the repository root with full Git history and NumPy. Exit 0 confirms the blocked evidence. Original passed 2/8 and revision passed 4/8. All four strong cells reached paired resampling. All four ramp cells returned official NaN. Geometric agreement in 8/8 cells cannot authorize release. Use historical commits for the older verification commands below.
+
 ## Official ADEval rerun on 6b704cf
 
 All eight paired cells ran. Original passed two and revision passed none. BLOCKED_IMPLEMENTATION. No release.

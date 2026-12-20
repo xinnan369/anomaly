@@ -1,0 +1,3699 @@
+{
+  "cases": [
+    {
+      "boxes": 50,
+      "candidate": {
+        "0.05": {
+          "abs_difference": 0.0,
+          "geometric": 0.0,
+          "historical": 0.0
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "geometric": 0.0,
+          "historical": 0.0
+        },
+        "status": "PASS"
+      },
+      "device": "cpu",
+      "fixture": "ramp",
+      "m_hash": "82052dfe0852e94b7d17ce5c494cfd645c767e05430fc37bc764cdef0619362f",
+      "original": {
+        "dtype": "torch.float32",
+        "exception": "RuntimeError",
+        "reason": "torch.histogram: input tensor and hist tensor should have the same dtype, but got input float and hist double",
+        "status": "FAIL",
+        "warnings": []
+      },
+      "revision": {
+        "0.05": {
+          "abs_difference": 0.0,
+          "actual": 0.0,
+          "defined": true,
+          "reference": 0.0,
+          "zero": true
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "actual": 0.0,
+          "defined": true,
+          "reference": 0.0,
+          "zero": true
+        },
+        "adeval": "1.1.0",
+        "backend": "adeval.iterative",
+        "boxes": 50,
+        "cut": {
+          "interpolation": 0.9278688524590148,
+          "left": [
+            0.28148511612692184,
+            0.0
+          ],
+          "rect_denominator": 0.0,
+          "rect_ratio": null,
+          "right": [
+            0.3014393195943736,
+            0.0
+          ],
+          "straddles": true,
+          "width": 0.019954203467451748
+        },
+        "device": "cpu",
+        "dtype": "numpy.float64",
+        "exception": "MetricBlocked",
+        "mask_dtype": "numpy.uint8",
+        "maxima": 1,
+        "maxima_positive": 0,
+        "maximum": 0.9998372197151184,
+        "negative": [
+          [
+            0.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            113.0,
+            103.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            1.0
+          ]
+        ],
+        "official_30": "nan",
+        "official_30_abs_difference": null,
+        "official_30_finite": false,
+        "positive": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3333333507180214,
+            0.6666667014360428,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "reason": "BLOCKED_IMPLEMENTATION official ADEval curve integral mismatch",
+        "score_dtype": "float32",
+        "stage": "official_parity",
+        "status": "FAIL",
+        "temporaries": {
+          "accum.hist_neg": [
+            "cpu",
+            "numpy.int64"
+          ],
+          "accum.hist_pos": [
+            "cpu",
+            "numpy.int64"
+          ],
+          "accum.preds_neg": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "accum.preds_pos": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "accum.weight": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "accum.weight_neg": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "accum.weight_pos": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "add_anomap.anomap": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "add_anomap.gtmap": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "add_anomap.label": [
+            "cpu",
+            "numpy.bool"
+          ],
+          "add_anomap.weight": [
+            "cpu",
+            "numpy.float32"
+          ]
+        },
+        "torch": "2.2.2+cu121",
+        "upper": 0.9998372207151184,
+        "upper_float32": 0.9998372197151184,
+        "warnings": [
+          "invalid value encountered in scalar divide"
+        ],
+        "weighted_neg_stat": [
+          [
+            "cpu",
+            "numpy.float64"
+          ],
+          [
+            "cpu",
+            "numpy.float64"
+          ]
+        ],
+        "weighted_pos_stat": [
+          [
+            "cpu",
+            "numpy.float64"
+          ],
+          [
+            "cpu",
+            "numpy.float64"
+          ]
+        ]
+      },
+      "side": 16,
+      "x_hash": "44269d7393208941bf9b44390f8a0e4d31c585ffaf254623fb3a584de2ba0aeb"
+    },
+    {
+      "boxes": 50,
+      "candidate": {
+        "0.05": {
+          "abs_difference": 0.0,
+          "geometric": 0.0,
+          "historical": 0.0
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "geometric": 0.0,
+          "historical": 0.0
+        },
+        "status": "PASS"
+      },
+      "device": "cuda",
+      "fixture": "ramp",
+      "m_hash": "82052dfe0852e94b7d17ce5c494cfd645c767e05430fc37bc764cdef0619362f",
+      "original": {
+        "dtype": "torch.float32",
+        "exception": "ValueError",
+        "official_30": "nan",
+        "official_30_finite": false,
+        "reason": "ADEval curve integral mismatch",
+        "status": "FAIL",
+        "warnings": [
+          "invalid value encountered in scalar divide",
+          "invalid value encountered in scalar divide"
+        ]
+      },
+      "revision": {
+        "0.05": {
+          "abs_difference": 0.0,
+          "actual": 0.0,
+          "defined": true,
+          "reference": 0.0,
+          "zero": true
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "actual": 0.0,
+          "defined": true,
+          "reference": 0.0,
+          "zero": true
+        },
+        "adeval": "1.1.0",
+        "backend": "adeval.iterative_cuda",
+        "boxes": 50,
+        "cut": {
+          "interpolation": 0.9221311475409832,
+          "left": [
+            0.28160261651676205,
+            0.0
+          ],
+          "rect_denominator": 0.0,
+          "rect_ratio": null,
+          "right": [
+            0.3015535568274734,
+            0.0
+          ],
+          "straddles": true,
+          "width": 0.019950940310711374
+        },
+        "device": "cuda",
+        "dtype": "torch.float32",
+        "exception": "MetricBlocked",
+        "mask_dtype": "torch.uint8",
+        "maxima": 1,
+        "maxima_positive": 0,
+        "maximum": 0.9998372197151184,
+        "negative": [
+          [
+            0.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            113.0,
+            103.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            122.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            123.0,
+            1.0
+          ]
+        ],
+        "official_30": "nan",
+        "official_30_abs_difference": null,
+        "official_30_finite": false,
+        "positive": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3333333507180214,
+            0.6666667014360428,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "reason": "BLOCKED_IMPLEMENTATION official ADEval curve integral mismatch",
+        "score_dtype": "float32",
+        "stage": "official_parity",
+        "status": "FAIL",
+        "temporaries": {
+          "accum.hist_neg": [
+            "cuda:0",
+            "torch.float64"
+          ],
+          "accum.hist_pos": [
+            "cuda:0",
+            "torch.float64"
+          ],
+          "accum.preds_neg": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.preds_pos": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight_neg": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight_pos": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.wt": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.anomap": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.gtmap": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.label": [
+            "cuda:0",
+            "torch.bool"
+          ],
+          "add_anomap.weight": [
+            "cuda:0",
+            "torch.float32"
+          ]
+        },
+        "torch": "2.2.2+cu121",
+        "upper": 0.9998372207151184,
+        "upper_float32": 0.9998372197151184,
+        "warnings": [
+          "invalid value encountered in scalar divide"
+        ],
+        "weighted_neg_stat": [
+          [
+            "cuda:0",
+            "torch.float64"
+          ],
+          [
+            "cuda:0",
+            "torch.float64"
+          ]
+        ],
+        "weighted_pos_stat": [
+          [
+            "cuda:0",
+            "torch.float64"
+          ],
+          [
+            "cuda:0",
+            "torch.float64"
+          ]
+        ]
+      },
+      "side": 16,
+      "x_hash": "44269d7393208941bf9b44390f8a0e4d31c585ffaf254623fb3a584de2ba0aeb"
+    },
+    {
+      "boxes": 50,
+      "candidate": {
+        "0.05": {
+          "abs_difference": 2.220446049250313e-16,
+          "geometric": 1.0,
+          "historical": 1.0000000000000002
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "geometric": 1.0,
+          "historical": 1.0
+        },
+        "status": "PASS"
+      },
+      "device": "cpu",
+      "fixture": "strong",
+      "m_hash": "82052dfe0852e94b7d17ce5c494cfd645c767e05430fc37bc764cdef0619362f",
+      "original": {
+        "dtype": "torch.float32",
+        "exception": "RuntimeError",
+        "reason": "torch.histogram: input tensor and hist tensor should have the same dtype, but got input float and hist double",
+        "status": "FAIL",
+        "warnings": []
+      },
+      "revision": {
+        "0.05": {
+          "abs_difference": 2.220446049250313e-16,
+          "actual": 1.0000000000000002,
+          "defined": true,
+          "reference": 1.0,
+          "zero": false
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "actual": 1.0,
+          "defined": true,
+          "reference": 1.0,
+          "zero": false
+        },
+        "adeval": "1.1.0",
+        "backend": "adeval.iterative",
+        "boxes": 50,
+        "cut": {
+          "interpolation": 0.24537815126050266,
+          "left": [
+            0.2952240758913968,
+            1.0
+          ],
+          "rect_denominator": 1.0,
+          "rect_ratio": 1.0,
+          "right": [
+            0.314687602224403,
+            1.0
+          ],
+          "straddles": true,
+          "width": 0.019463526333006187
+        },
+        "device": "cpu",
+        "draw_count": 2,
+        "draws": {
+          "0.05": [
+            1.0000000000000002,
+            1.0000000000000002
+          ],
+          "0.3": [
+            1.0,
+            1.0
+          ]
+        },
+        "dtype": "numpy.float64",
+        "mask_dtype": "numpy.uint8",
+        "maxima": 1,
+        "maxima_positive": 1,
+        "maximum": 1.038476586341858,
+        "negative": [
+          [
+            0.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            9.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            119.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            106.0,
+            119.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            18.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "official_30": 1.0,
+        "official_30_abs_difference": 0.0,
+        "official_30_finite": true,
+        "population": {
+          "abnormal": 1,
+          "category": "Bird",
+          "fn": 0,
+          "fp": 0,
+          "n": 2,
+          "normal": 1,
+          "positive": 30,
+          "regions": 1,
+          "tiny": 1,
+          "views": 24
+        },
+        "positive": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.966666717082262,
+            0.03333333507180214
+          ]
+        ],
+        "prediction_seal": "f54fec41259e354c819abd66921e4546c86f485aeb47d26ea3ee7b55eee9aea3",
+        "score_dtype": "float32",
+        "seal_after": "f54fec41259e354c819abd66921e4546c86f485aeb47d26ea3ee7b55eee9aea3",
+        "stage": "complete",
+        "status": "PASS",
+        "summary": {
+          "A": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "B": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "B40": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "C20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "Cflip": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "D20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "H20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "P": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "R20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "V20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "temporaries": {
+          "accum.hist_neg": [
+            "cpu",
+            "numpy.int64"
+          ],
+          "accum.hist_pos": [
+            "cpu",
+            "numpy.int64"
+          ],
+          "accum.preds_neg": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "accum.preds_pos": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "accum.weight": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "accum.weight_neg": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "accum.weight_pos": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "add_anomap.anomap": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "add_anomap.gtmap": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "add_anomap.label": [
+            "cpu",
+            "numpy.bool"
+          ],
+          "add_anomap.weight": [
+            "cpu",
+            "numpy.float32"
+          ]
+        },
+        "torch": "2.2.2+cu121",
+        "upper": 1.038476587341858,
+        "upper_float32": 1.038476586341858,
+        "warnings": [],
+        "weighted_neg_stat": [
+          [
+            "cpu",
+            "numpy.float64"
+          ],
+          [
+            "cpu",
+            "numpy.float64"
+          ]
+        ],
+        "weighted_pos_stat": [
+          [
+            "cpu",
+            "numpy.float64"
+          ],
+          [
+            "cpu",
+            "numpy.float64"
+          ]
+        ]
+      },
+      "side": 16,
+      "x_hash": "b6532be326481a57d0852050324a7ce718f0f92bb166930f4368995a9b4630a3"
+    },
+    {
+      "boxes": 50,
+      "candidate": {
+        "0.05": {
+          "abs_difference": 2.220446049250313e-16,
+          "geometric": 1.0,
+          "historical": 1.0000000000000002
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "geometric": 1.0,
+          "historical": 1.0
+        },
+        "status": "PASS"
+      },
+      "device": "cuda",
+      "fixture": "strong",
+      "m_hash": "82052dfe0852e94b7d17ce5c494cfd645c767e05430fc37bc764cdef0619362f",
+      "original": {
+        "dtype": "torch.float32",
+        "official_30": 1.0,
+        "official_30_finite": true,
+        "status": "PASS",
+        "warnings": []
+      },
+      "revision": {
+        "0.05": {
+          "abs_difference": 2.220446049250313e-16,
+          "actual": 1.0000000000000002,
+          "defined": true,
+          "reference": 1.0,
+          "zero": false
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "actual": 1.0,
+          "defined": true,
+          "reference": 1.0,
+          "zero": false
+        },
+        "adeval": "1.1.0",
+        "backend": "adeval.iterative_cuda",
+        "boxes": 50,
+        "cut": {
+          "interpolation": 0.24537815126050266,
+          "left": [
+            0.2952240758913968,
+            1.0
+          ],
+          "rect_denominator": 1.0,
+          "rect_ratio": 1.0,
+          "right": [
+            0.314687602224403,
+            1.0
+          ],
+          "straddles": true,
+          "width": 0.019463526333006187
+        },
+        "device": "cuda",
+        "draw_count": 2,
+        "draws": {
+          "0.05": [
+            1.0000000000000002,
+            1.0000000000000002
+          ],
+          "0.3": [
+            1.0,
+            1.0
+          ]
+        },
+        "dtype": "torch.float32",
+        "mask_dtype": "torch.uint8",
+        "maxima": 1,
+        "maxima_positive": 1,
+        "maximum": 1.038476586341858,
+        "negative": [
+          [
+            0.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            9.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            119.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            106.0,
+            119.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            127.0,
+            128.0,
+            127.0,
+            128.0,
+            128.0,
+            18.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "official_30": 1.0,
+        "official_30_abs_difference": 0.0,
+        "official_30_finite": true,
+        "population": {
+          "abnormal": 1,
+          "category": "Bird",
+          "fn": 0,
+          "fp": 0,
+          "n": 2,
+          "normal": 1,
+          "positive": 30,
+          "regions": 1,
+          "tiny": 1,
+          "views": 24
+        },
+        "positive": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0000000521540642,
+            0.03333333507180214
+          ]
+        ],
+        "prediction_seal": "f54fec41259e354c819abd66921e4546c86f485aeb47d26ea3ee7b55eee9aea3",
+        "score_dtype": "float32",
+        "seal_after": "f54fec41259e354c819abd66921e4546c86f485aeb47d26ea3ee7b55eee9aea3",
+        "stage": "complete",
+        "status": "PASS",
+        "summary": {
+          "A": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "B": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "B40": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "C20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "Cflip": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "D20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "H20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "P": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "R20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          },
+          "V20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              1.0000000000000002,
+              1.0000000000000002
+            ],
+            "pro30": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "temporaries": {
+          "accum.hist_neg": [
+            "cuda:0",
+            "torch.float64"
+          ],
+          "accum.hist_pos": [
+            "cuda:0",
+            "torch.float64"
+          ],
+          "accum.preds_neg": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.preds_pos": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight_neg": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight_pos": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.wt": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.anomap": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.gtmap": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.label": [
+            "cuda:0",
+            "torch.bool"
+          ],
+          "add_anomap.weight": [
+            "cuda:0",
+            "torch.float32"
+          ]
+        },
+        "torch": "2.2.2+cu121",
+        "upper": 1.038476587341858,
+        "upper_float32": 1.038476586341858,
+        "warnings": [],
+        "weighted_neg_stat": [
+          [
+            "cuda:0",
+            "torch.float64"
+          ],
+          [
+            "cuda:0",
+            "torch.float64"
+          ]
+        ],
+        "weighted_pos_stat": [
+          [
+            "cuda:0",
+            "torch.float64"
+          ],
+          [
+            "cuda:0",
+            "torch.float64"
+          ]
+        ]
+      },
+      "side": 16,
+      "x_hash": "b6532be326481a57d0852050324a7ce718f0f92bb166930f4368995a9b4630a3"
+    },
+    {
+      "boxes": 50,
+      "candidate": {
+        "0.05": {
+          "abs_difference": 0.0,
+          "geometric": 0.0,
+          "historical": 0.0
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "geometric": 0.0,
+          "historical": 0.0
+        },
+        "status": "PASS"
+      },
+      "device": "cpu",
+      "fixture": "ramp",
+      "m_hash": "23e27388dfc57036953fc60839fc1da67ce55acfdc0cd7b250d4261ab4e96f2a",
+      "original": {
+        "dtype": "torch.float32",
+        "exception": "RuntimeError",
+        "reason": "torch.histogram: input tensor and hist tensor should have the same dtype, but got input float and hist double",
+        "status": "FAIL",
+        "warnings": []
+      },
+      "revision": {
+        "0.05": {
+          "abs_difference": 0.0,
+          "actual": 0.0,
+          "defined": true,
+          "reference": 0.0,
+          "zero": true
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "actual": 0.0,
+          "defined": true,
+          "reference": 0.0,
+          "zero": true
+        },
+        "adeval": "1.1.0",
+        "backend": "adeval.iterative",
+        "boxes": 50,
+        "cut": {
+          "interpolation": 0.9996346121906651,
+          "left": [
+            0.280007208140881,
+            0.0
+          ],
+          "rect_denominator": 0.0,
+          "rect_ratio": null,
+          "right": [
+            0.3000073077925982,
+            0.0
+          ],
+          "straddles": true,
+          "width": 0.02000009965171723
+        },
+        "device": "cpu",
+        "dtype": "numpy.float64",
+        "exception": "MetricBlocked",
+        "mask_dtype": "numpy.uint8",
+        "maxima": 1,
+        "maxima_positive": 0,
+        "maximum": 0.9999991655349731,
+        "negative": [
+          [
+            0.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24054.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24084.0,
+            1.0
+          ]
+        ],
+        "official_30": "nan",
+        "official_30_abs_difference": null,
+        "official_30_finite": false,
+        "positive": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0000000521540642,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "reason": "BLOCKED_IMPLEMENTATION official ADEval curve integral mismatch",
+        "score_dtype": "float32",
+        "stage": "official_parity",
+        "status": "FAIL",
+        "temporaries": {
+          "accum.hist_neg": [
+            "cpu",
+            "numpy.int64"
+          ],
+          "accum.hist_pos": [
+            "cpu",
+            "numpy.int64"
+          ],
+          "accum.preds_neg": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "accum.preds_pos": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "accum.weight": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "accum.weight_neg": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "accum.weight_pos": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "add_anomap.anomap": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "add_anomap.gtmap": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "add_anomap.label": [
+            "cpu",
+            "numpy.bool"
+          ],
+          "add_anomap.weight": [
+            "cpu",
+            "numpy.float32"
+          ]
+        },
+        "torch": "2.2.2+cu121",
+        "upper": 0.9999991665349731,
+        "upper_float32": 0.9999991655349731,
+        "warnings": [
+          "invalid value encountered in scalar divide"
+        ],
+        "weighted_neg_stat": [
+          [
+            "cpu",
+            "numpy.float64"
+          ],
+          [
+            "cpu",
+            "numpy.float64"
+          ]
+        ],
+        "weighted_pos_stat": [
+          [
+            "cpu",
+            "numpy.float64"
+          ],
+          [
+            "cpu",
+            "numpy.float64"
+          ]
+        ]
+      },
+      "side": 224,
+      "x_hash": "882021cc4e7c3d571aa1d7171fa73da507f5689b5b2206d5b33914245a349d12"
+    },
+    {
+      "boxes": 50,
+      "candidate": {
+        "0.05": {
+          "abs_difference": 0.0,
+          "geometric": 0.0,
+          "historical": 0.0
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "geometric": 0.0,
+          "historical": 0.0
+        },
+        "status": "PASS"
+      },
+      "device": "cuda",
+      "fixture": "ramp",
+      "m_hash": "23e27388dfc57036953fc60839fc1da67ce55acfdc0cd7b250d4261ab4e96f2a",
+      "original": {
+        "dtype": "torch.float32",
+        "exception": "ValueError",
+        "official_30": "nan",
+        "official_30_finite": false,
+        "reason": "ADEval curve integral mismatch",
+        "status": "FAIL",
+        "warnings": [
+          "invalid value encountered in scalar divide",
+          "invalid value encountered in scalar divide"
+        ]
+      },
+      "revision": {
+        "0.05": {
+          "abs_difference": 0.0,
+          "actual": 0.0,
+          "defined": true,
+          "reference": 0.0,
+          "zero": true
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "actual": 0.0,
+          "defined": true,
+          "reference": 0.0,
+          "zero": true
+        },
+        "adeval": "1.1.0",
+        "backend": "adeval.iterative_cuda",
+        "boxes": 50,
+        "cut": {
+          "interpolation": 0.9996055472512873,
+          "left": [
+            0.28000780604470205,
+            0.0
+          ],
+          "rect_denominator": 0.0,
+          "rect_ratio": null,
+          "right": [
+            0.3000078890877308,
+            0.0
+          ],
+          "straddles": true,
+          "width": 0.02000008304302875
+        },
+        "device": "cuda",
+        "dtype": "torch.float32",
+        "exception": "MetricBlocked",
+        "mask_dtype": "torch.uint8",
+        "maxima": 1,
+        "maxima_positive": 0,
+        "maximum": 0.9999991655349731,
+        "negative": [
+          [
+            0.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24054.0,
+            24085.0,
+            24084.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            24084.0,
+            24085.0,
+            1.0
+          ]
+        ],
+        "official_30": "nan",
+        "official_30_abs_difference": null,
+        "official_30_finite": false,
+        "positive": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0000000521540642,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "reason": "BLOCKED_IMPLEMENTATION official ADEval curve integral mismatch",
+        "score_dtype": "float32",
+        "stage": "official_parity",
+        "status": "FAIL",
+        "temporaries": {
+          "accum.hist_neg": [
+            "cuda:0",
+            "torch.float64"
+          ],
+          "accum.hist_pos": [
+            "cuda:0",
+            "torch.float64"
+          ],
+          "accum.preds_neg": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.preds_pos": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight_neg": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight_pos": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.wt": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.anomap": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.gtmap": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.label": [
+            "cuda:0",
+            "torch.bool"
+          ],
+          "add_anomap.weight": [
+            "cuda:0",
+            "torch.float32"
+          ]
+        },
+        "torch": "2.2.2+cu121",
+        "upper": 0.9999991665349731,
+        "upper_float32": 0.9999991655349731,
+        "warnings": [
+          "invalid value encountered in scalar divide"
+        ],
+        "weighted_neg_stat": [
+          [
+            "cuda:0",
+            "torch.float64"
+          ],
+          [
+            "cuda:0",
+            "torch.float64"
+          ]
+        ],
+        "weighted_pos_stat": [
+          [
+            "cuda:0",
+            "torch.float64"
+          ],
+          [
+            "cuda:0",
+            "torch.float64"
+          ]
+        ]
+      },
+      "side": 224,
+      "x_hash": "882021cc4e7c3d571aa1d7171fa73da507f5689b5b2206d5b33914245a349d12"
+    },
+    {
+      "boxes": 50,
+      "candidate": {
+        "0.05": {
+          "abs_difference": 2.220446049250313e-16,
+          "geometric": 0.9787030439724274,
+          "historical": 0.9787030439724276
+        },
+        "0.3": {
+          "abs_difference": 2.220446049250313e-16,
+          "geometric": 0.9964505073287377,
+          "historical": 0.996450507328738
+        },
+        "status": "PASS"
+      },
+      "device": "cpu",
+      "fixture": "strong",
+      "m_hash": "23e27388dfc57036953fc60839fc1da67ce55acfdc0cd7b250d4261ab4e96f2a",
+      "original": {
+        "dtype": "torch.float32",
+        "exception": "RuntimeError",
+        "reason": "torch.histogram: input tensor and hist tensor should have the same dtype, but got input float and hist double",
+        "status": "FAIL",
+        "warnings": []
+      },
+      "revision": {
+        "0.05": {
+          "abs_difference": 0.0,
+          "actual": 0.9787030439724276,
+          "defined": true,
+          "reference": 0.9787030439724276,
+          "zero": false
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "actual": 0.996450507328738,
+          "defined": true,
+          "reference": 0.996450507328738,
+          "zero": false
+        },
+        "adeval": "1.1.0",
+        "backend": "adeval.iterative",
+        "boxes": 50,
+        "cut": {
+          "interpolation": 0.6238969088981322,
+          "left": [
+            0.2872950703956339,
+            1.0
+          ],
+          "rect_denominator": 1.0,
+          "rect_ratio": 1.0,
+          "right": [
+            0.30765889881530717,
+            1.0
+          ],
+          "straddles": true,
+          "width": 0.02036382841967327
+        },
+        "device": "cpu",
+        "draw_count": 2,
+        "draws": {
+          "0.05": [
+            0.9787030439724276,
+            0.9787030439724276
+          ],
+          "0.3": [
+            0.996450507328738,
+            0.996450507328738
+          ]
+        },
+        "dtype": "numpy.float64",
+        "mask_dtype": "numpy.uint8",
+        "maxima": 1,
+        "maxima_positive": 1,
+        "maximum": 1.0181597471237183,
+        "negative": [
+          [
+            0.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            13587.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            10935.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24491.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            2653.0,
+            0.0
+          ]
+        ],
+        "official_30": 0.9964505073287376,
+        "official_30_abs_difference": 3.3306690738754696e-16,
+        "official_30_finite": true,
+        "population": {
+          "abnormal": 1,
+          "category": "Bird",
+          "fn": 0,
+          "fp": 0,
+          "n": 2,
+          "normal": 1,
+          "positive": 30,
+          "regions": 1,
+          "tiny": 1,
+          "views": 24
+        },
+        "positive": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.966666717082262,
+            0.03333333507180214
+          ]
+        ],
+        "prediction_seal": "befc40da3d7608042d92ff082231575365d36710284e39d0942ed2f1f9cb7b4b",
+        "score_dtype": "float32",
+        "seal_after": "befc40da3d7608042d92ff082231575365d36710284e39d0942ed2f1f9cb7b4b",
+        "stage": "complete",
+        "status": "PASS",
+        "summary": {
+          "A": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          },
+          "B": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          },
+          "B40": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          },
+          "C20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          },
+          "Cflip": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          },
+          "D20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          },
+          "H20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          },
+          "P": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          },
+          "R20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          },
+          "V20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9787030439724276,
+              0.9787030439724276
+            ],
+            "pro30": [
+              0.996450507328738,
+              0.996450507328738
+            ]
+          }
+        },
+        "temporaries": {
+          "accum.hist_neg": [
+            "cpu",
+            "numpy.int64"
+          ],
+          "accum.hist_pos": [
+            "cpu",
+            "numpy.int64"
+          ],
+          "accum.preds_neg": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "accum.preds_pos": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "accum.weight": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "accum.weight_neg": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "accum.weight_pos": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "add_anomap.anomap": [
+            "cpu",
+            "numpy.float64"
+          ],
+          "add_anomap.gtmap": [
+            "cpu",
+            "numpy.float32"
+          ],
+          "add_anomap.label": [
+            "cpu",
+            "numpy.bool"
+          ],
+          "add_anomap.weight": [
+            "cpu",
+            "numpy.float32"
+          ]
+        },
+        "torch": "2.2.2+cu121",
+        "upper": 1.0181597481237183,
+        "upper_float32": 1.0181597471237183,
+        "warnings": [],
+        "weighted_neg_stat": [
+          [
+            "cpu",
+            "numpy.float64"
+          ],
+          [
+            "cpu",
+            "numpy.float64"
+          ]
+        ],
+        "weighted_pos_stat": [
+          [
+            "cpu",
+            "numpy.float64"
+          ],
+          [
+            "cpu",
+            "numpy.float64"
+          ]
+        ]
+      },
+      "side": 224,
+      "x_hash": "d9fd86ad6fbb45a12feebec143a5569db2bb92bccdc20562d4e9d27bb8c7e105"
+    },
+    {
+      "boxes": 50,
+      "candidate": {
+        "0.05": {
+          "abs_difference": 1.1102230246251565e-16,
+          "geometric": 0.9786793543661677,
+          "historical": 0.9786793543661676
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "geometric": 0.996446559061028,
+          "historical": 0.996446559061028
+        },
+        "status": "PASS"
+      },
+      "device": "cuda",
+      "fixture": "strong",
+      "m_hash": "23e27388dfc57036953fc60839fc1da67ce55acfdc0cd7b250d4261ab4e96f2a",
+      "original": {
+        "dtype": "torch.float32",
+        "official_30": 0.9964465590610277,
+        "official_30_finite": true,
+        "status": "PASS",
+        "warnings": []
+      },
+      "revision": {
+        "0.05": {
+          "abs_difference": 1.1102230246251565e-16,
+          "actual": 0.9786793543661676,
+          "defined": true,
+          "reference": 0.9786793543661677,
+          "zero": false
+        },
+        "0.3": {
+          "abs_difference": 0.0,
+          "actual": 0.996446559061028,
+          "defined": true,
+          "reference": 0.996446559061028,
+          "zero": false
+        },
+        "adeval": "1.1.0",
+        "backend": "adeval.iterative_cuda",
+        "boxes": 50,
+        "cut": {
+          "interpolation": 0.6238969088981322,
+          "left": [
+            0.2872950703956339,
+            1.0
+          ],
+          "rect_denominator": 1.0,
+          "rect_ratio": 1.0,
+          "right": [
+            0.30765889881530717,
+            1.0
+          ],
+          "straddles": true,
+          "width": 0.02036382841967327
+        },
+        "device": "cuda",
+        "draw_count": 2,
+        "draws": {
+          "0.05": [
+            0.9786793543661676,
+            0.9786793543661676
+          ],
+          "0.3": [
+            0.996446559061028,
+            0.996446559061028
+          ]
+        },
+        "dtype": "torch.float32",
+        "mask_dtype": "torch.uint8",
+        "maxima": 1,
+        "maxima_positive": 1,
+        "maximum": 1.0181597471237183,
+        "negative": [
+          [
+            0.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            13587.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            10935.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24491.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24522.0,
+            24521.0,
+            24522.0,
+            24522.0,
+            2653.0,
+            0.0
+          ]
+        ],
+        "official_30": 0.9964465590610277,
+        "official_30_abs_difference": 2.220446049250313e-16,
+        "official_30_finite": true,
+        "population": {
+          "abnormal": 1,
+          "category": "Bird",
+          "fn": 0,
+          "fp": 0,
+          "n": 2,
+          "normal": 1,
+          "positive": 30,
+          "regions": 1,
+          "tiny": 1,
+          "views": 24
+        },
+        "positive": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0000000521540642,
+            0.03333333507180214
+          ]
+        ],
+        "prediction_seal": "befc40da3d7608042d92ff082231575365d36710284e39d0942ed2f1f9cb7b4b",
+        "score_dtype": "float32",
+        "seal_after": "befc40da3d7608042d92ff082231575365d36710284e39d0942ed2f1f9cb7b4b",
+        "stage": "complete",
+        "status": "PASS",
+        "summary": {
+          "A": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          },
+          "B": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          },
+          "B40": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          },
+          "C20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          },
+          "Cflip": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          },
+          "D20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          },
+          "H20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          },
+          "P": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          },
+          "R20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          },
+          "V20": {
+            "AP": [
+              1.0,
+              1.0
+            ],
+            "pro05": [
+              0.9786793543661676,
+              0.9786793543661676
+            ],
+            "pro30": [
+              0.996446559061028,
+              0.996446559061028
+            ]
+          }
+        },
+        "temporaries": {
+          "accum.hist_neg": [
+            "cuda:0",
+            "torch.float64"
+          ],
+          "accum.hist_pos": [
+            "cuda:0",
+            "torch.float64"
+          ],
+          "accum.preds_neg": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.preds_pos": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight_neg": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.weight_pos": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "accum.wt": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.anomap": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.gtmap": [
+            "cuda:0",
+            "torch.float32"
+          ],
+          "add_anomap.label": [
+            "cuda:0",
+            "torch.bool"
+          ],
+          "add_anomap.weight": [
+            "cuda:0",
+            "torch.float32"
+          ]
+        },
+        "torch": "2.2.2+cu121",
+        "upper": 1.0181597481237183,
+        "upper_float32": 1.0181597471237183,
+        "warnings": [],
+        "weighted_neg_stat": [
+          [
+            "cuda:0",
+            "torch.float64"
+          ],
+          [
+            "cuda:0",
+            "torch.float64"
+          ]
+        ],
+        "weighted_pos_stat": [
+          [
+            "cuda:0",
+            "torch.float64"
+          ],
+          [
+            "cuda:0",
+            "torch.float64"
+          ]
+        ]
+      },
+      "side": 224,
+      "x_hash": "d9fd86ad6fbb45a12feebec143a5569db2bb92bccdc20562d4e9d27bb8c7e105"
+    }
+  ],
+  "elapsed_seconds": 5.503094605999991,
+  "free_after": 268826574848,
+  "free_before": 268826574848,
+  "output_bytes": 77966,
+  "peak_cuda_allocated_bytes": 5425664,
+  "peak_synthetic_output_bytes": 4817024,
+  "release_authorized": false,
+  "rss_bytes": 776421376,
+  "status": "BLOCKED_IMPLEMENTATION",
+  "v3_cpu_probe": {
+    "buffer": [
+      "cuda:0",
+      "torch.float64"
+    ],
+    "locals": {
+      "hist_neg": [
+        "cpu",
+        "torch.float64"
+      ],
+      "hist_pos": [
+        "cpu",
+        "torch.float64"
+      ],
+      "preds_neg": [
+        "cpu",
+        "torch.float64"
+      ],
+      "preds_pos": [
+        "cpu",
+        "torch.float64"
+      ],
+      "weight": [
+        "cpu",
+        "torch.float32"
+      ],
+      "weight_neg": [
+        "cpu",
+        "torch.float32"
+      ],
+      "weight_pos": [
+        "cpu",
+        "torch.float32"
+      ],
+      "wt": [
+        "cpu",
+        "torch.float32"
+      ]
+    },
+    "mask": [
+      "cpu",
+      "torch.uint8"
+    ],
+    "operation": "self.pos_stat.add_(hist_pos)",
+    "reason": "Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!",
+    "score": [
+      "cpu",
+      "torch.float64"
+    ]
+  },
+  "versions": {
+    "adeval": "1.1.0",
+    "cuda": "12.1",
+    "numpy": "1.26.4",
+    "python": "3.11.11",
+    "scipy": "1.13.0",
+    "sources": {
+      "adeval.cuda_mem_effic": "e3856c8396b8db65856eef98a03eef484b1ad69ba5058b2fe3d78dd558b96c70",
+      "adeval.iterative": "5374cf03b63bb90d03b97424b6ab6bb8988ca9d3e1b37c10ca83eb758531f060",
+      "adeval.iterative_cuda": "f28bb1d579efa6c6cf6ca4ef71eb272b115fb130b122b5b594ff9c82c0f2e898",
+      "adeval.mem_effic": "4bd0db96f6feec1a5b166e0101e56c955e13aae08875dc3b352515bde82a5b0c"
+    },
+    "torch": "2.2.2+cu121"
+  }
+}

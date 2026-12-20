@@ -53,3 +53,5 @@
 [第二轮 E0 整改](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [回执](../results/complementary_phases/e0-audit/receipt.json) · [检查明细](../results/complementary_phases/e0-audit/validation.json)。合成检查 28/28，官方库未运行，维持 BLOCKED_RESOURCE。
 
 [E0 官方八组实跑](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [本轮回执](../results/complementary_phases/e0-official-v3/receipt.json) · [独立复算](../results/complementary_phases/e0-official-v3/audit.json)。28/28 回归通过，original 2/8、revision 0/8 通过，BLOCKED_IMPLEMENTATION，待独立验收。
+
+[E0 接口 v4 报告](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [合成矩阵](../results/complementary_phases/e0-interface-v4/metrics.json) · [复核](../results/complementary_phases/e0-interface-v4/audit.json)。33/33 项通过，官方修订路径 4/8 通过，BLOCKED_IMPLEMENTATION。
