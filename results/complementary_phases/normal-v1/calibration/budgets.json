@@ -1,0 +1,682 @@
+{
+  "Bird": {
+    "A": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.31357964873313904,
+      "ties": 0
+    },
+    "B": {
+      "area": 12430,
+      "shortfall": -3581,
+      "threshold": 0.2958325147628784,
+      "ties": 0
+    },
+    "B40": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.30779829621315,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.3086000084877014,
+      "ties": 1
+    },
+    "C20": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.3082769513130188,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.3079357445240021,
+      "ties": 1
+    },
+    "D20": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.3088219463825226,
+      "ties": 1
+    },
+    "H20": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.3080693483352661,
+      "ties": 1
+    },
+    "P": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.31357964873313904,
+      "ties": 0
+    },
+    "R20": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.30789461731910706,
+      "ties": 1
+    },
+    "V20": {
+      "area": 8849,
+      "shortfall": 0,
+      "threshold": 0.3084723949432373,
+      "ties": 1
+    }
+  },
+  "Car": {
+    "A": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.15235215425491333,
+      "ties": 0
+    },
+    "B": {
+      "area": 8052,
+      "shortfall": -2271,
+      "threshold": 0.13660621643066406,
+      "ties": 0
+    },
+    "B40": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.14157553017139435,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.14306554198265076,
+      "ties": 1
+    },
+    "C20": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.14162851870059967,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.14175453782081604,
+      "ties": 1
+    },
+    "D20": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.14437204599380493,
+      "ties": 1
+    },
+    "H20": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.1415909081697464,
+      "ties": 1
+    },
+    "P": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.15235215425491333,
+      "ties": 0
+    },
+    "R20": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.14172916114330292,
+      "ties": 1
+    },
+    "V20": {
+      "area": 5781,
+      "shortfall": 0,
+      "threshold": 0.14192169904708862,
+      "ties": 1
+    }
+  },
+  "Cube": {
+    "A": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.3591448962688446,
+      "ties": 0
+    },
+    "B": {
+      "area": 12762,
+      "shortfall": -5939,
+      "threshold": 0.32679906487464905,
+      "ties": 0
+    },
+    "B40": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.34792423248291016,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.34952422976493835,
+      "ties": 1
+    },
+    "C20": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.3481091260910034,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.3478190302848816,
+      "ties": 1
+    },
+    "D20": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.3490055799484253,
+      "ties": 1
+    },
+    "H20": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.34769225120544434,
+      "ties": 1
+    },
+    "P": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.3591448962688446,
+      "ties": 0
+    },
+    "R20": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.3477439284324646,
+      "ties": 1
+    },
+    "V20": {
+      "area": 6823,
+      "shortfall": 0,
+      "threshold": 0.34794893860816956,
+      "ties": 1
+    }
+  },
+  "Dice": {
+    "A": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.20032401382923126,
+      "ties": 0
+    },
+    "B": {
+      "area": 8747,
+      "shortfall": -4027,
+      "threshold": 0.16846132278442383,
+      "ties": 0
+    },
+    "B40": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.18980221450328827,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.18978412449359894,
+      "ties": 1
+    },
+    "C20": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.1895664781332016,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.18995347619056702,
+      "ties": 1
+    },
+    "D20": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.18981891870498657,
+      "ties": 1
+    },
+    "H20": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.19033265113830566,
+      "ties": 1
+    },
+    "P": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.20032401382923126,
+      "ties": 0
+    },
+    "R20": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.19006778299808502,
+      "ties": 1
+    },
+    "V20": {
+      "area": 4720,
+      "shortfall": 0,
+      "threshold": 0.1893668919801712,
+      "ties": 1
+    }
+  },
+  "Doll": {
+    "A": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.3710536062717438,
+      "ties": 0
+    },
+    "B": {
+      "area": 12001,
+      "shortfall": -1920,
+      "threshold": 0.3526344895362854,
+      "ties": 0
+    },
+    "B40": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.36037907004356384,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.3616122007369995,
+      "ties": 1
+    },
+    "C20": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.3606531322002411,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.3604211211204529,
+      "ties": 1
+    },
+    "D20": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.3626224398612976,
+      "ties": 1
+    },
+    "H20": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.3611076772212982,
+      "ties": 1
+    },
+    "P": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.3710536062717438,
+      "ties": 0
+    },
+    "R20": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.36059585213661194,
+      "ties": 1
+    },
+    "V20": {
+      "area": 10081,
+      "shortfall": 0,
+      "threshold": 0.3604944348335266,
+      "ties": 1
+    }
+  },
+  "Holder": {
+    "A": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.1317460983991623,
+      "ties": 0
+    },
+    "B": {
+      "area": 21366,
+      "shortfall": -1437,
+      "threshold": 0.12636202573776245,
+      "ties": 0
+    },
+    "B40": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.12793676555156708,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.12859474122524261,
+      "ties": 1
+    },
+    "C20": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.12786774337291718,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.12800510227680206,
+      "ties": 1
+    },
+    "D20": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.1280689537525177,
+      "ties": 1
+    },
+    "H20": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.1280863881111145,
+      "ties": 1
+    },
+    "P": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.1317460983991623,
+      "ties": 0
+    },
+    "R20": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.1279345601797104,
+      "ties": 1
+    },
+    "V20": {
+      "area": 19929,
+      "shortfall": 0,
+      "threshold": 0.12787720561027527,
+      "ties": 1
+    }
+  },
+  "Motor": {
+    "A": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5331363677978516,
+      "ties": 0
+    },
+    "B": {
+      "area": 5797,
+      "shortfall": 94,
+      "threshold": 0.5316709280014038,
+      "ties": 0
+    },
+    "B40": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5233055949211121,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5269756317138672,
+      "ties": 1
+    },
+    "C20": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5230594277381897,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5234420299530029,
+      "ties": 1
+    },
+    "D20": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5244990587234497,
+      "ties": 1
+    },
+    "H20": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5225309133529663,
+      "ties": 1
+    },
+    "P": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5331363677978516,
+      "ties": 0
+    },
+    "R20": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5237795114517212,
+      "ties": 1
+    },
+    "V20": {
+      "area": 5891,
+      "shortfall": 0,
+      "threshold": 0.5241115093231201,
+      "ties": 1
+    }
+  },
+  "Ring": {
+    "A": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.18328694999217987,
+      "ties": 0
+    },
+    "B": {
+      "area": 17897,
+      "shortfall": -6277,
+      "threshold": 0.15974077582359314,
+      "ties": 0
+    },
+    "B40": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.1747516393661499,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.17530103027820587,
+      "ties": 1
+    },
+    "C20": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.1749356985092163,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.17467337846755981,
+      "ties": 1
+    },
+    "D20": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.17573295533657074,
+      "ties": 1
+    },
+    "H20": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.17490015923976898,
+      "ties": 1
+    },
+    "P": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.18328694999217987,
+      "ties": 0
+    },
+    "R20": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.17452454566955566,
+      "ties": 1
+    },
+    "V20": {
+      "area": 11620,
+      "shortfall": 0,
+      "threshold": 0.1749124974012375,
+      "ties": 1
+    }
+  },
+  "Teapot": {
+    "A": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11973966658115387,
+      "ties": 1
+    },
+    "B": {
+      "area": 22593,
+      "shortfall": -5883,
+      "threshold": 0.1086672767996788,
+      "ties": 0
+    },
+    "B40": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11501273512840271,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11598188430070877,
+      "ties": 1
+    },
+    "C20": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11513929814100266,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11516869813203812,
+      "ties": 1
+    },
+    "D20": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11539896577596664,
+      "ties": 1
+    },
+    "H20": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11523593217134476,
+      "ties": 1
+    },
+    "P": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11973966658115387,
+      "ties": 1
+    },
+    "R20": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11541232466697693,
+      "ties": 1
+    },
+    "V20": {
+      "area": 16710,
+      "shortfall": 0,
+      "threshold": 0.11506617814302444,
+      "ties": 1
+    }
+  },
+  "Tube": {
+    "A": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.1405649334192276,
+      "ties": 0
+    },
+    "B": {
+      "area": 12947,
+      "shortfall": 105,
+      "threshold": 0.1327902227640152,
+      "ties": 0
+    },
+    "B40": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.13051648437976837,
+      "ties": 1
+    },
+    "Bcal": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.1324414610862732,
+      "ties": 1
+    },
+    "C20": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.13083691895008087,
+      "ties": 1
+    },
+    "Cflip": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.13069285452365875,
+      "ties": 1
+    },
+    "D20": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.1316949725151062,
+      "ties": 1
+    },
+    "H20": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.13120557367801666,
+      "ties": 1
+    },
+    "P": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.1405649334192276,
+      "ties": 0
+    },
+    "R20": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.1305261254310608,
+      "ties": 1
+    },
+    "V20": {
+      "area": 13052,
+      "shortfall": 0,
+      "threshold": 0.13054150342941284,
+      "ties": 1
+    }
+  }
+}
