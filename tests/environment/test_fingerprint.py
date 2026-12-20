@@ -85,6 +85,11 @@ class EnvironmentTests(unittest.TestCase):
         other["resources"]["disk"]["free_bytes"] = 2**30
         self.assertEqual(f.classify(self.dot, other, P)["grade"], "DIRECT")
 
+    def test_failed_receipt_blocks_direct_even_if_environment_identical(self):
+        failed = evidence(self.dot)
+        failed["status"] = "FAIL"
+        self.assertEqual(f.classify(self.dot, self.dot, P, [evidence(self.dot), failed])["grade"], "SEPARATE")
+
     def test_conditional_bound_evidence(self):
         both = [evidence(x) for x in (self.dot, self.local)]
         result = f.classify(self.dot, self.local, P, both)

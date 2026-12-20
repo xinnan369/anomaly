@@ -95,6 +95,8 @@ def score(device, dtype):
 
 def receipt(profile, policy, root):
     f.validate(profile)
+    if Path(root).resolve() != Path(__file__).resolve().parents[2]:
+        raise ValueError("run from the same checkout as the bound scoring module")
     ex = profile["execution"]
     check = f.capture(root, root, profile["executor"], profile["environment_type"],
                       ex["device"], ex["dtype"], ex["seed"], ex["determinism"], policy)

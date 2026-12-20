@@ -361,6 +361,14 @@ def classify(a, b, policy, receipts=None):
     if base["reasons"]:
         return base
     if not delta:
+        if receipts is not None:
+            if not isinstance(receipts, (list, tuple)) or len(receipts) != 2:
+                fail("invalid receipt pair")
+            elif any(d is not None and (not isinstance(d, dict) or not _validate_receipt(d, e, policy))
+                     for d, e in zip(receipts, (a, b))):
+                fail("a supplied compatibility receipt is failing or invalid")
+        if base["reasons"]:
+            return base
         return {**base, "grade": "DIRECT", "retain_environment_strata": False}
     if (not isinstance(receipts, (list, tuple)) or len(receipts) != 2
             or not all(isinstance(d, dict) and _validate_receipt(d, e, policy)
