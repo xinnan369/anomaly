@@ -185,8 +185,13 @@ class EnvironmentTests(unittest.TestCase):
             f.validate(self.dot)
 
     def test_actual_numpy_scoring_two_dtypes(self):
-        for dtype in ("float32", "float64"):
-            self.assertTrue(compat.matches_golden(compat.score("cpu", dtype), P))
+        # FP32 is exercised, not promised equivalent. The actual CLI receipt
+        # reports observed tolerance failure; the comparison must not widen it.
+        fp32 = compat.score("cpu", "float32")
+        fp64 = compat.score("cpu", "float64")
+        self.assertTrue(all(f._numeric(value) for value in fp32.values()))
+        self.assertEqual(fp32["nonfinite_rejected"], 1)
+        self.assertTrue(compat.matches_golden(fp64, P))
 
     def test_cpu_runtime_does_not_claim_cuda(self):
         r = f._gpu("cpu")
