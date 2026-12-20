@@ -38,6 +38,14 @@ class Guards(unittest.TestCase):
             with self.assertRaises(ValueError):
                 s.curve(p,n)
 
+    def test_frozen_division_site(self):
+        from adeval import iterative, iterative_cuda
+        for backend in (iterative,iterative_cuda):
+            target=backend.EvalAccumulator._aupro.__globals__["_trapezoid_intep"]
+            self.assertEqual(s.source_site(target),s.SITE)
+        self.args[3]=[["mem_effic.py",301,*s.WARN[2:]]]
+        self.reject()
+
     def test_wrong_site(self):
         self.event["site"]="unknown"
         self.reject()

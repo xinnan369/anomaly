@@ -18,14 +18,14 @@ from . import phase_revision as rev
 from .phase_evidence import close, require
 METHODS = ('A','B','P','B40','C20','R20','D20','H20','V20','Cflip')
 
-START = "da19cca4f88fd93790dab1133e26360ae71671bb"
+START = "4eed16c23252c11d7a3fe25f85ce610c617f76bb"
 DEST = Path(rev.LEDGER, "e0-stable-v5")
 OLD = Path(rev.REV)
-FREEZE = DEST / "freeze-v5.json"
+FREEZE = DEST / "freeze-v5-source.json"
 DRAWS = [[1,1,1,1], [2,0,2,0], [0,2,0,2]]
 GIB = 1 << 30
-SITE = "adeval.mem_effic._trapezoid_intep:301"
-WARN = ["mem_effic.py", 301, "RuntimeWarning", "invalid value encountered in scalar divide"]
+SITE = "adeval.mem_effic._trapezoid_intep:302"
+WARN = ["mem_effic.py", 302, "RuntimeWarning", "invalid value encountered in scalar divide"]
 
 
 def load(path):
@@ -46,6 +46,8 @@ def config():
     files = list(rev.binding_paths()) + [
         "instructions/TASK-019-E0-STABLE.md", "tools/attribution/stable_e0.py",
         "tests/attribution/test_stable_e0.py", "vicad_syn/experiment.py",
+        (DEST/"freeze-v5.json").as_posix(),
+        *[q.as_posix() for q in (DEST/"initial").glob("*.json")],
         *[p.as_posix() for p in OLD.glob("*.json")]]
     return dict(base=START, version=5, seed=420190, draws=DRAWS, release_authorized=False,
                 boxes=50, limits=[.30,.05], atol=1e-10, bounds=load(Path(rev.CONFIG))["bounds"],
@@ -110,15 +112,25 @@ def correct(raw, cut, trace, notes, geometric):
     return value,True
 
 
+def source_site(target):
+    import inspect
+    lines,start=inspect.getsourcelines(target)
+    matches=[i for i,line in enumerate(lines,start)
+             if line.strip()=="rect_ratio = y1 / (y1 + 0.5 * (y2 - y1))"]
+    require(matches==[302],"unexpected division source")
+    return target.__module__+"."+target.__name__+":"+str(matches[0])
+
+
 def capture(acc):
     # Observe actual frames without changing the library or NumPy's arithmetic.
     target=acc._aupro.__func__.__globals__["_trapezoid_intep"]
+    site=source_site(target)
     trace=[]
     def watch(frame,event,result):
         if event=="return" and frame.f_code is target.__code__:
             z=frame.f_locals
             outer=frame.f_back.f_locals
-            trace.append(dict(site=target.__module__+"."+target.__name__+":"+str(target.__code__.co_firstlineno+4),
+            trace.append(dict(site=site,
                               rect_ratio=str(float(z["rect_ratio"])),
                               heights=[float(z["y1"]),float(z["y2"])],
                               fraction=float(z["interp"]),area=float(z["area"]),
@@ -412,7 +424,7 @@ def verdict(data,v):
     rows={(a["key"],a["device"]):a for a in data["rows"]}
     require(len(rows)==len(data["rows"])==10,"unique cells")
     tests=v["tests"]
-    require(len(tests)==len(set(tests))==45 and all(t.endswith(("... ok"," PASS")) for t in tests)
+    require(len(tests)==len(set(tests))==46 and all(t.endswith(("... ok"," PASS")) for t in tests)
             and v["command_exit"]==[0,0,0,0] and v["commands"]==COMMANDS,"regressions")
     require(min(v["free_before"],v["free_after"])>=30*GIB
             and 0<v["rss_bytes"]<=8*GIB and 0<data["cuda_bytes"]<=8*GIB
@@ -464,7 +476,7 @@ def collect(dest):
             save(dest/"validation.json",v)
             print(a.stderr[-1500:])
             return 1
-    require(len(set(v["tests"]))==45,"test count")
+    require(len(set(v["tests"]))==46,"test count")
     data=run_matrix()
     save(dest/"calls.json",data)
     v.update(free_after=free(),elapsed_seconds=time.monotonic()-start,
@@ -507,7 +519,7 @@ if __name__=="__main__":
     p.add_argument("--output",type=Path)
     args=p.parse_args()
     if args.action=="freeze":
-        DEST.mkdir(exist_ok=False)
+        DEST.mkdir(exist_ok=True)
         save(FREEZE,config())
     elif args.action=="collect":
         sys.exit(collect(args.output))
