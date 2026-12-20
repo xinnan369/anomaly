@@ -2,6 +2,90 @@
 
 [Issue #62](https://github.com/xinnan369/anomaly/issues/62) · [冻结协议](../instructions/TASK-019.md) · [结果索引](../results/complementary_phases/README.md) · [预查回执](../results/complementary_phases/preflight.json)
 
+## E0 v5 · 零高度段稳定积分
+
+[授权范围](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7886677617) · [第四次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6429973541) · [预登记及勘误](../instructions/TASK-019-E0-STABLE.md) · [草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63)
+
+**CUDA 稳定路径合成验证通过，CPU 对照合成验证通过。官方兼容性仍为 BLOCKED_IMPLEMENTATION。** 本次只验证 E0 评分实现，等待 [PR #63](https://github.com/xinnan369/anomaly/pull/63) 独立验收。release_authorized=false，真实 fit、calibration、development、E3 全部 NOT_RUN。
+
+### 执行顺序与来源
+
+1. 从 v4 归档 `da19cca4f88fd93790dab1133e26360ae71671bb` 冻结 [v5 首次规则](../results/complementary_phases/e0-stable-v5/freeze-v5.json) 至 `4eed16c23252c11d7a3fe25f85ce610c617f76bb`。先复算 32 条历史数组，不重采 v4。Windows 辅助检查最初因缺少 Unix resource 模块未启动，已将环境依赖限定到采集入口，无安装。
+2. [首次采集](../results/complementary_phases/e0-stable-v5/initial/receipt.json) 45 项检查通过，177.63 秒，退出 1。手算源码行号错一行，301 是断言，除法在 302。首次记录的 trace.site 由错误偏移推断，实际 warnings 始终指向 302。四个 ramp 及两个对照各在第一次 NaN 处拒绝，未修正任何调用。主矩阵 84 次、对照 6 次，该次计数不并入下表。完整保留[原始明细](../results/complementary_phases/e0-stable-v5/initial/calls.json)。
+3. 对照固定源按唯一除法语句定位，新增错行拒绝测试。将首次证据一并绑定到 [48 项重新冻结配置](../results/complementary_phases/e0-stable-v5/freeze-v5-source.json)，生产提交 `32c51bb103f83c9a115104a74666b8534960ed1e`。在另一独立干净工作树只做一次纠错采集。输入、阈值、容差及数学规则未变。
+
+### 逐格与逐次复核
+
+[调用记录](../results/complementary_phases/e0-stable-v5/calls.json)的 rows 按 key、device 标识。在 calls 中按方法名和抽样序号查 tag。原样为 0，分层重抽为 1。每条含原始 .30、警告、调用帧、截断段、触发状态、积分与汇总直方图摘要。逐件直方图在同一行的 hist 中共享，每个槽位均重新调用真实累计器并检查数组相同。原始 .30 非有限时差值为空。.05 始终是相同直方图的历史 p2_metrics 积分，无官方 .05。
+
+| 边长 | 输入 | 后端 | 官方 .30 | 稳定 .30 | 历史 .05 | 修正次数 / 调用 |
+|---|---|---|---:|---:|---:|---:|
+| 16 | ramp | CPU | NaN | 0 | 0 | 20/20 |
+| 16 | ramp | CUDA | NaN | 0 | 0 | 20/20 |
+| 16 | strong | CPU | 1 | 1 | 1.0000000000000002 | 0/20 |
+| 16 | strong | CUDA | 1 | 1 | 1.0000000000000002 | 0/20 |
+| 224 | ramp | CPU | NaN | 0 | 0 | 20/20 |
+| 224 | ramp | CUDA | NaN | 0 | 0 | 20/20 |
+| 224 | strong | CPU | 0.9964505073287376 | 0.9964505073287376 | 0.9787030439724276 | 0/20 |
+| 224 | strong | CUDA | 0.9964465590610277 | 0.9964465590610277 | 0.9786793543661676 | 0/20 |
+
+两后端各 4 格实跑，官方各 2 通过、2 失败，稳定各 4 通过、0 失败，未运行均为 0。主矩阵 8 格共 80 个方法槽位、160 次实际 .30 调用，触发 4 格、40 槽、80 次。strong 原值与 v4 相同，零触发，所有有限官方值与稳定值差均为 0。独立积分最大差 .30 为 3.33e-16，.05 为 2.22e-16。各格 10 个槽位共用同一封印合成图，逐槽复核原样和一次分层重抽的 AP、.30、.05。封印前后相同，各层仅一件使主矩阵权重恒为 [1,1]。
+
+### 触发与拒绝
+
+CUDA 使用 iterative_cuda，CPU 对照使用 iterative，固定 50 箱含两端共 52 项，不裁剪、不重新归一化。依据原库 weighted_roc 及前缀质量复核截断相邻点。捕获冻结源码 `adeval.mem_effic._trapezoid_intep` 的返回帧和实际警告。只允许一条来自 mem_effic.py 第 302 行的无效标量除法警告。输入、权重及直方图有限非负，正负质量均正，曲线单调，跨 .30 段宽为正，两个高度精确为零，分母为零，比例为 NaN，且其余积分和插值比例有效才触发。224 CUDA ramp 的总面积减两侧面积残差约 1.11e-16，原样记录。面积接近零本身不授予修正资格。
+
+令 w=x₁−x₀，d=clip(.30−x₀,0,w)。修正只重算截断段贡献 d·[y₀+(y₁−y₀)d/(2w)]，加到官方已累计的 lo 再除以 .30。零宽段无贡献，空质量仍未定义。有限原值直接保留并与独立积分对照，绝对容差 1e−10。拒绝极小正高度、缺证、错行、多个警告、其他非有限值和超差原值。
+
+### 非恒等分层重抽
+
+每设备两件正常、两件异常，类级边界固定。[1,1,1,1] 为原样，另两组保持分层总数均为 2。逐件统计加权与独立重建重复物件直方图的两档结果、触发状态均相同。下表每格依次列官方 .30、稳定 .30、历史 .05。
+
+| 权重 | CUDA | CPU | 是否触发 |
+|---|---|---|---|
+| [1,1,1,1] | 2/3、2/3、2/3 | 0.5、0.5、0.5 | 否 |
+| [2,0,2,0] | NaN、0、0 | NaN、0、0 | 是 |
+| [0,2,0,2] | 1、1、1 | 1、1、1 | 否 |
+
+非恒等对照另有 12 次调用、4 次触发。连同主矩阵，纠错采集的两个评分部分共 172 次官方调用、84 次 NaN、84 次有证据的修正，88 次保留有限值。测试进程和首次采集不计入。原样 CPU 与 CUDA 结果不同，保留端点的后端差异。
+
+### 自检与资源
+
+纠错采集从 2026-12-20 12:40:41 UTC 开始，外层耗时 312.89 秒，峰值子进程 RSS 822,673,408 字节，CUDA allocated 峰值 4,972,544 字节，可用空间约 249.36 GiB。原生 JSON 共 324,193 字节。29 项既有 unittest、4 项数学检查、13 项新增检查全部通过。三组测试和 v4 归档审计分别退出 0/0/0/0，采集与独立复核均退出 0。Windows 只读复核使用 Python 3.13 及 NumPy，通过原始输入、逐件权重与前缀质量重建判决。
+
+使用已安装 WSL2 Ubuntu 22.04 环境，Python 3.11.11、PyTorch 2.2.2+cu121、ADEval 1.1.0、NumPy 1.26.4、SciPy 1.13.0，RTX 3090。OMP 和 OpenBLAS 单线程，种子 420190。预登记确定性输入与配对权重。WSL 通过本机 Windows Git 核验历史对象，可信路径仅限独立工作树。未访问私有实验资产、真实尝试目录或测试标签。无实验下载、安装、训练或模型前向。P、C20 及 20 张预算不变。
+
+[测试与命令](../results/complementary_phases/e0-stable-v5/validation.json) · [资源记录](../results/complementary_phases/e0-stable-v5/execution.json) · [回执](../results/complementary_phases/e0-stable-v5/receipt.json) · [独立汇总](../results/complementary_phases/e0-stable-v5/audit.json)
+
+生产命令仅作记录，E0_OUTPUT 和 TMPDIR 位于仓外新目录。无需再次采集。
+
+```sh
+python -B -m tools.attribution.stable_e0 collect --output "$E0_OUTPUT"
+```
+
+只读复核命令，在有完整 Git 历史和 NumPy 的归档仓库根目录运行。
+
+```sh
+python -B -m tools.attribution.stable_e0 audit
+```
+
+| 文件 | LF SHA-256 |
+|---|---|
+| stable_e0.py | `632c95646958a21e9e3a61cb378fcb4da09f8286d5c086c8556656c7e8b721c7` |
+| test_stable_e0.py | `f19810f00b546ec899f7820adefe07c5cebebdaf6b7ade737f1cd526a10de648` |
+| freeze-v5-source.json | `74dfabc4f46fc832170c366c3f7231632e5b29bf55fd1c73115ca9b7b4365bd8` |
+| calls.json | `9ee515dae5b51fc228d2fe4d4673eee3d7e04a83da19dd5f9bde7391b460d0bb` |
+| validation.json | `ebb9c1b121d03ee8c2b3af8a5941e0acd2d5adcf26941d4fb5ce9a0ecef0714e` |
+| receipt.json | `29c159f249ae14a8572e0f360ff698542c2571356fb43589caa69ebe371ff0b0` |
+| execution.json | `e4727c6f7947bb8c2a609dc75be4de0715276ef029f583399049c51b76e0b590` |
+| audit.json | `9dd9a64c8c9f738b86497123398e7b09b30736ea8b5799ac2b34caf8edb9a1e0` |
+
+### 可比性及建议
+
+建议下一轮由独立审查者考虑仅批准固定 CUDA 稳定路径用于受控回放。原先有限的 CUDA 同直方图结果可比。原库 NaN 的记录必须同时保留官方缺值、稳定值与触发证据，不与历史官方有限结果混列。CPU 不可替代 CUDA。真实回放需另行授权并逐次检查，不满足条件即阻塞，未定义项不删除。合成样例不能证明真实数据上的触发率、方差或 C20 收益。
+
+以下为先前归档，保留 v4 原判。
+
 ## E0 评价接口 v4（2026-12-20）
 
 [本轮授权](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7883423546) · [第三次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6429024444) · [协议](../instructions/TASK-019-E0-INTERFACE.md) · [草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63)

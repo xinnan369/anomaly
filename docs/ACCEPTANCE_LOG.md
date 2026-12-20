@@ -101,3 +101,5 @@
 - 2026-12-20 · [PR #63](https://github.com/xinnan369/anomaly/pull/63) 官方 E0 八组实跑。[阻塞复核](../results/complementary_phases/e0-official-v3/audit.json)与新回执一致。28 项通过，两个旧审计反例在修订版均被拒绝。官方修订路径仍失败，等待独立验收，未授权真实阶段。
 
 - 2026-12-20 · [第三次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6429024444)接受 v3 阻塞归档。新[接口 v4 回执](../results/complementary_phases/e0-interface-v4/receipt.json)仍为 BLOCKED_IMPLEMENTATION，待独立验收。未授权真实阶段。
+
+- 2026-12-20 · [第四次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6429973541)接受 v4 诊断与阻塞归档。[v5](../results/complementary_phases/e0-stable-v5/receipt.json) 首次采集因行号绑定错误被拒，勘误后 46 项检查与 CUDA 稳定路径、CPU 对照合成验证通过。等待独立验收，官方兼容性仍阻塞，未授权 E1。

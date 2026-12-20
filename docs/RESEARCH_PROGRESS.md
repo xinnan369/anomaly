@@ -49,3 +49,5 @@ E0 整改：24/24 合成与工程检查通过，八格真实库复验未运行�
 2026-12-20 · 本机[官方库八组复验](../results/complementary_phases/e0-official-v3/metrics.json)覆盖 CPU 与 RTX 3090。原始通过 2/8，修订通过 0/8，BLOCKED_IMPLEMENTATION。修订 CPU 设备混用，CUDA 直方图长度不符。未进入真实阶段。
 
 2026-12-20 · [接口 v4](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md) 实跑八格，原始 2/8，修订 4/8 通过。四组 strong 完成封印、评分和重抽。四组 ramp 在官方 .30 一致性检查停止。几何候选 8/8 仅属合成诊断。
+
+2026-12-20 · [E0 v5](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md) CUDA 与 CPU 各 4 格完成评分、封印核对和配对重抽。主矩阵 160 次官方调用中 80 次 NaN，逐次证实零高度段。非恒等对照两种算法触发一致。真实阶段关闭。

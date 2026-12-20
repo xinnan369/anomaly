@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-12-20T12:40:41.642670+00:00",
+  "elapsed_seconds": 312.89368267199995,
+  "command_exit": 0,
+  "peak_child_rss_bytes": 822673408,
+  "output_bytes": 324193,
+  "clean_after": true,
+  "free_after": 267752833024,
+  "producer": "32c51bb103f83c9a115104a74666b8534960ed1e",
+  "command": "python -B -m tools.attribution.stable_e0 collect --output \"$E0_OUTPUT\""
+}

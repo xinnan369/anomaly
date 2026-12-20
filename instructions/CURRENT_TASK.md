@@ -1,6 +1,6 @@
 # 当前任务
 
-**当前任务为 TASK-019（#62），仅合成 E0。** [接口 v4](TASK-019-E0-INTERFACE.md) 复验 BLOCKED_IMPLEMENTATION，33/33 回归通过，官方修订路径 4/8 通过。release_authorized=false，保留 P，真实阶段全部 NOT_RUN。停止同配置重跑，[报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)等待草稿 PR #63 独立验收。
+**当前任务为 TASK-019（#62），仅合成 E0。** [v5 预登记](TASK-019-E0-STABLE.md) CUDA 稳定路径合成验证通过，CPU 对照通过。官方兼容性仍为 BLOCKED_IMPLEMENTATION。保留 P，release_authorized=false，真实阶段全部 NOT_RUN。[报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)等待草稿 PR #63 独立验收。
 
 [TASK-001](TASK-001.md) 已完成并验收通过（ACCEPTED）。
 

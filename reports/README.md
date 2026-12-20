@@ -55,3 +55,5 @@
 [E0 官方八组实跑](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [本轮回执](../results/complementary_phases/e0-official-v3/receipt.json) · [独立复算](../results/complementary_phases/e0-official-v3/audit.json)。28/28 回归通过，original 2/8、revision 0/8 通过，BLOCKED_IMPLEMENTATION，待独立验收。
 
 [E0 接口 v4 报告](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [合成矩阵](../results/complementary_phases/e0-interface-v4/metrics.json) · [复核](../results/complementary_phases/e0-interface-v4/audit.json)。33/33 项通过，官方修订路径 4/8 通过，BLOCKED_IMPLEMENTATION。
+
+[E0 v5 稳定积分](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [逐次证据](../results/complementary_phases/e0-stable-v5/calls.json) · [复核](../results/complementary_phases/e0-stable-v5/audit.json)。CUDA 稳定路径合成验证通过，CPU 对照通过，官方兼容性仍阻塞。

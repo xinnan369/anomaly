@@ -251,3 +251,7 @@ TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态�
 ## 2026-12-20 · TASK-019 E0 接口 v4
 
 [实测](../results/complementary_phases/e0-interface-v4/metrics.json)支持按 50 箱加双端点保留 52 项，CPU 显式使用官方 iterative。224 strong 的 CPU/CUDA 差异超过容差，不能互换。CUDA 历史值原样保留。零高度段的几何积分为零，官方 NaN 仍阻断。候选未获正式采用，等待独立裁决，保留 P。
+
+## 2026-12-20 · E0 v5 合成裁决
+
+[实测](../results/complementary_phases/e0-stable-v5/audit.json)支持仅在确认首次非有限运算为固定库零高度段矩形比例 0/0 时单列稳定积分。有限 CUDA 原值不变，CPU 单列。首次采集错行拒绝记录保留。建议独立审查是否批准 CUDA 路径受控回放，当前未放行。

@@ -6,7 +6,7 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 ## 当前状态
 
-- **TASK-019 · E0 接口 v4 仍阻塞。** 33 项检查通过。修订版 4 组 strong 通过，4 组 ramp 官方返回 NaN。几何候选仅作诊断，保留 P。[报告](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
+- **TASK-019 · E0 v5 CUDA 稳定路径合成验证通过，待独立验收。** CPU 对照通过，官方兼容性仍阻塞，真实阶段关闭，保留 P。[报告](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
 
 - **TASK-001 数据集与实验协议审计已完成并通过项目负责人验收（ACCEPTED）。** [审计报告](reports/TASK-001-REPORT.md) · [PR #1](https://github.com/xinnan369/anomaly/pull/1)
 - **TASK-002 已有限例外验收（ACCEPTED_WITH_EXCEPTION）。** 七组原版通过，Dinomaly/Doll 原版故障和独立稳定版分别留存。RTX 4090 未实测。[报告](reports/TASK-002-REPORT.md) · [合并](https://github.com/xinnan369/anomaly/commit/d1ddbb9d698114ccb616ad96c23565f7f2b1e275)

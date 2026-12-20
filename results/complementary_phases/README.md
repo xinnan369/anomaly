@@ -6,6 +6,12 @@
 - [Frozen staged configuration](freeze.json)
 - [Original cloud preflight receipt](preflight.json)
 
+## E0 v5 stable scoring
+
+[Protocol](../../instructions/TASK-019-E0-STABLE.md) · [First rejected capture](e0-stable-v5/initial/receipt.json) · [Source binding](e0-stable-v5/freeze-v5-source.json) · [Calls](e0-stable-v5/calls.json) · [Tests](e0-stable-v5/validation.json) · [Execution](e0-stable-v5/execution.json) · [Receipt](e0-stable-v5/receipt.json) · [Audit](e0-stable-v5/audit.json)
+
+Run `python -B -m tools.attribution.stable_e0 audit` from the repository root with full history and NumPy. CUDA stable scoring and the separate CPU control passed synthetic checks. Each retained two official NaN cells. No release or real-stage authorization.
+
 ## E0 interface v4
 
 [Protocol](../../instructions/TASK-019-E0-INTERFACE.md) · [Freeze](e0-interface-v4/freeze-v4.json) · [Matrix](e0-interface-v4/metrics.json) · [Tests](e0-interface-v4/validation.json) · [Execution](e0-interface-v4/execution.json) · [Receipt](e0-interface-v4/receipt.json) · [Audit](e0-interface-v4/audit.json)
