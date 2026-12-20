@@ -1,0 +1,48 @@
+{
+  "audit_exit": 1,
+  "base": "0e4a5dfab64a002fe0b3b607e59506a643ba1092",
+  "config_lf_sha256": "02ba97083bf908a977d4349635eb9898853be69758b7c96cece928fd56b7ea69",
+  "finished_utc": "2026-12-20T06:40:14.181239+00:00",
+  "inputs": {
+    "AGENTS.md": "2151f9745970d1369fc0f472f2ecff4406bc63a98723e0eb4b9516752610ae5a",
+    "instructions/TASK-019-E0-REVISION.md": "d3f725fe51c02046323882433f768590b34cf6246f1016146903480d6051d596",
+    "instructions/TASK-019.md": "cb5c66a0025f6f9eee97c96526aaf2d1a727acef07096371da1db25fb8dec6cb",
+    "results/complementary_phases/audit_e0.py": "8af2a84f0c9eff1fc2a602d6499b3fc44566f5869330e8ff7fe314fba321754f",
+    "tests/attribution/test_phase_evaluation.py": "05b04f04198a304ce2415ab8c6c29a14b6c02f1b91b36d31bc9b3e24ffa569a2",
+    "tests/attribution/test_phase_math.py": "4c9a34ba3dc6f30ef543972dceec2bb718ded96bf745ace506ac1900c650c5a9",
+    "tests/attribution/test_phase_pipeline.py": "04a17ce53f128809a18aefd88589bffa4e7ae37c2d92cbe76eeb4ebed8a6e26f",
+    "tests/attribution/test_phase_revision_diagnostics.py": "c7fd24a18e1edbeaf0870f3ca668d669ef8137d128aebc6424126dfeb760c2ed",
+    "tests/attribution/test_phase_revision_gate.py": "4144e78f69049d34eb69cf14b3630703c710bbfbfa4988ee1229cfdeec7a468d",
+    "tests/attribution/test_phase_revision_metrics.py": "3683c1a9acace30041ce34dc13f01ac27039d0a11ca23d44f23b928ed58d6c95",
+    "tests/attribution/test_phase_revision_stats.py": "4256db677827636b7da4a1846b72710ea9fd5ce8746030e4f01162569d8b8900",
+    "tests/attribution/test_phase_stats.py": "702768b79f6a56b92aa2a06acfb714147fb739b92a86b89b1a1073b2bd061570",
+    "tools/attribution/miispr_math.py": "e6b1c8ae89d8d5704eeb5f96a0b945c04dc0c93a15772fafca378b38762dc247",
+    "tools/attribution/p2_metrics.py": "5aa333a22f9bb94afe521bf0238a025f1b83217d6a59d1d85e0d2b34d8c45b11",
+    "tools/attribution/phase_audit.py": "a65309c11d29043a6edb072dcd103c94cdf9529403ae09ba5759ff1dfc00d6a6",
+    "tools/attribution/phase_diagnostics.py": "6e3591ae31937ae752d1fc6ce15504f857ff9b9cef2deee9a68a28e7d301a563",
+    "tools/attribution/phase_evaluation.py": "cf746e5e82483b1957cf0307190ba9bf08317464c9b0c75164c4c7b8df49340a",
+    "tools/attribution/phase_math.py": "1a7281c8019e813037ac9fc56bf9a5e2d40a643257950a92549c16a1be1f16b9",
+    "tools/attribution/phase_revised_metrics.py": "3b7df861ea9342cd9d51669082095d543ff8d6eb431bffd124f3c51801c41e49",
+    "tools/attribution/phase_revision.py": "d5669b4131dc8266880cc5be3e5322673f75b8f9dfdcf6e7e17bd0691cc044ab",
+    "tools/attribution/phase_run.py": "086765f4cceaf8270a9c25cfe2c10d2fd13c921a8379fa2086d6402f15e43e0d",
+    "tools/attribution/phase_stats.py": "477318778319da502ec15c4069a9101c448e058a65de70eaa778df6fbb0262f4",
+    "tools/environment/requirements-wsl2.lock": "402f854f43427541d3987bff5589d42a08f5dac55bc805a6ed289040f08f9c48"
+  },
+  "metric_library_status": "BLOCKED_RESOURCE",
+  "outputs": {
+    "metrics.json": "612647abde3d4d514d3ebc687159b806f04be4b83af98607c84d633ca914e6a6",
+    "validation.json": "2a058467aa1839d93f53d6a003d94d6be4dff3910d1fbe6554b9f4af42f1d0d5"
+  },
+  "private_access_count": 0,
+  "producer": "f2a89be84040fe33d117ee6e7dd4d0038d6b29e3",
+  "real_attempt_count": 0,
+  "release_authorized": false,
+  "schema": "TASK019_E0_REVISION_V1",
+  "stages": {
+    "calibration": "NOT_RUN",
+    "development": "NOT_RUN",
+    "fit": "NOT_RUN",
+    "test": "NOT_RUN"
+  },
+  "status": "BLOCKED_RESOURCE"
+}

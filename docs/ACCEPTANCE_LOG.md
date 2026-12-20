@@ -94,3 +94,4 @@
 - [#61 最终研究验收](https://github.com/xinnan369/anomaly/pull/61#pullrequestreview-6427546371) 接受恢复及核心补充归档，停止结论不变；+2.19178 点是历史 TASK-014 的 P−A，不是 X 的结果。
 - TASK-019 阻塞归档交付，待独立验收；不是 ACCEPTED 或正式批准。
 - TASK-019 本机 E0 复核（起点 985f774）完成。[登记回执](../results/complementary_phases/e0.json)为 PASS，[兼容性回执](../results/complementary_phases/e0-local.json)为 BLOCKED_IMPLEMENTATION。原始云端记录不变。未授权后续阶段，[草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63) 待独立验收。
+- [#63 前次独立验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6428737068)接受原 E0 阻塞归档、不放行真实阶段；本次安全及合成整改已交付待验收，不是 TASK-019 验收通过。

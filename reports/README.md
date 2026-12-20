@@ -47,3 +47,5 @@
 ## TASK-019
 
 [本机 E0 报告](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [登记回执](../results/complementary_phases/e0.json) · [兼容性回执](../results/complementary_phases/e0-local.json) · [结果索引](../results/complementary_phases/README.md)。登记入口 PASS，ADEval 补充检查 BLOCKED_IMPLEMENTATION。无真实阶段结果。
+
+[最新 E0 整改](TASK-019-COMPLEMENTARY-PHASES-REPORT.md#e0-整改及合成复验2026-12-20) · [版本回执](../results/complementary_phases/e0-revision/receipt.json)：24/24 合成检查通过，官方库复验仍阻塞，真实阶段 NOT_RUN。

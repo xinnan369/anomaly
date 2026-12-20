@@ -2,11 +2,67 @@
 
 [Issue #62](https://github.com/xinnan369/anomaly/issues/62) · [冻结协议](../instructions/TASK-019.md) · [结果索引](../results/complementary_phases/README.md) · [预查回执](../results/complementary_phases/preflight.json)
 
-## 本机 E0 复核（2026-12-20）
+## E0 整改及合成复验（2026-12-20）
+
+**已修复 E0 安全入口与判决逻辑；真实库兼容性未通过资格复核。**
+本次证据状态 `BLOCKED_RESOURCE`；云端没有已装 PyTorch/ADEval，Windows 的历史 WSL
+入口此次返回 `E_ACCESSDENIED`，无本次 CPU 或 CUDA 官方库复验结果。历史
+`BLOCKED_IMPLEMENTATION` 未被新的 PASS 推翻。**release_authorized=false，
+真实 fit/calibration/development/E3 均 NOT_RUN。** 保留 P，不合并、不启动 TASK-020。
+
+[整改授权](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7881918273) ·
+[前次独立验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6428737068) ·
+[修订冻结配置](../results/complementary_phases/e0-revision/freeze-v2.json) ·
+[版本回执](../results/complementary_phases/e0-revision/receipt.json) ·
+[测试结果](../results/complementary_phases/e0-revision/validation.json) ·
+[八格记录](../results/complementary_phases/e0-revision/metrics.json)
+
+- 起点 `0e4a5dfab64a002fe0b3b607e59506a643ba1092`；父线 `131fcf3ef11bfa496f952c6f71b05823675a2643`；
+  修订生产者 `f2a89be84040fe33d117ee6e7dd4d0038d6b29e3`。按起点 Git 树重算 35/35 项，旧配置 LF
+  SHA-256 保持 `7c845f9f14f750fe74a3aecac249a7f0539aced0adb24c530430663380056b09`。
+  原登记协议、云端回执和两份本机回执仍为原字节。旧审计代码的[起点快照](https://github.com/xinnan369/anomaly/blob/0e4a5dfab64a002fe0b3b607e59506a643ba1092/results/complementary_phases/audit_e0.py)
+  保留，当前对应脚本的私有读取入口已禁用。
+- `phase_run.py` 封住 CLI、`run/gate`、`Archive`、文件验证以及旧 E0 入口；
+  未设置可解锁真实的参数、环境变量或自签 PASS。复现“登记 PASS + 补充失败 + 无授权”
+  旧版返回成功。修订后在触及私有路径或创建真实 attempt 之前拒绝。
+  虚拟阶段验证缺件、错序、摘要篡改、前序失败、重复启动和路径隔离。
+- `phase_revised_metrics.py` 明示 CPU double / CUDA float32 候选入口，保留冻结
+  50 箱、官方原始 .30、float32 分数及布尔掩码。用逐段独立积分复核 .30/.05，
+  区分无有效正负分母与有限且截断面积为零。官方非有限仍失败，不做
+  `nan_to_num`，不改容差。8 格输入以原斜坡/强信号及掩码生成并记录摘要；
+  本次 8/8 均标未具备运行条件，不把常数直方图夹具列为生产通过。
+- `phase_stats.py` 先判全部主检验与护栏是否定义，再依次判 AP、留九类、
+  非劣、机制、护栏。复测 0.21 点/留九类 0.03 点为
+  `LIMITED_SINGLE_CATEGORY`；0.19 点但 tiny 未定义为 `INCONCLUSIVE`。
+  晋级四项单列，不自动替换 P。
+- `phase_diagnostics.py` 与虚拟评分链在逐类封存并核对预测摘要后才读取合成
+  标签和 O 相位分组（fit P99 higher；7 倍展开）。记录 0–3 灯分母和命中、
+  7px 边界和 B40 最高 1%（阈值并列整组）、正像素/背景误差、
+  Cflip−B、等预算对照及 B40 增益保留率。验证诊断数据不反馈至 20 张切片推断。
+  `phase_audit.py` / `phase_revision.py` 按版本绑定输入、退出、证据与提交；
+  从虚拟逐件表和配对权重复算风险与机制区间，篡改例被拒。像素 AP/AUPRO 及其
+  重抽仍需像素/区域资产，不能从这些小表重建。
+
+| 项目 | 旧起点回归 | 修订、干净提交 |
+|---|---|---|
+| 数学、统计、评分、虚拟流程 | 11/11 | 对应 11/11；留九类优先级的一条旧预期按补充协议调整 |
+| 新增检查 | 无 | 13/13（版本/拒绝 4，指标 4，诊断 2，判决及小表 3） |
+| 已装官方累计器 | 历史回执：2/8 通过，4 个 CPU 类型冲突，2 个 CUDA 斜坡非有限 | 本次 0/8 已运行，8/8 UNAVAILABLE；不推断修订候选解决历史异常 |
+| 四条复验命令退出 | 固定起点既有测试、数学均 0 | 0, 0, 0, 1；最后一项为真实库矩阵阻塞 |
+| 云端资源 | 见历史回执 | 98.83 秒；子进程 RSS 峰值 194.88 MiB；捕获输出 7,936 字节；工作卷起止余盘 4.44/4.44 GiB，低于 30 GiB。无加速分配实测（null） |
+
+Python 3.12.16、NumPy 2.3.5、SciPy 1.17.0，种子 420190。
+完整命令和逐项输出索引见复验回执。预提交试运行曾发现 JSON 标量序列化及
+配置元组往返不一致，已改用原生标量与 JSON 列表并在最新干净提交重跑。
+没有启动真实 attempt，没有读取仓外私有正常分数、测试数据、标签、共用索引或
+真实尝试目录；没有安装、实验下载、RGB 读取、前向、训练或重编码。
+本次仅归档合成 E0，等待独立验收；不以未验证的修订候选替代历史官方结果。
+
+## 历史：本机 E0 复核（2026-12-20）
 
 **冻结入口 PASS，补充兼容性检查 BLOCKED_IMPLEMENTATION。** 入口只用合成数据检查流程。实际安装的评价库可导入，但冻结调用方式在合成输入上失败。本机资源门槛满足，评价接口仍阻塞，未放行后续阶段。真实 fit、calibration、development 和 E3 均为 NOT_RUN。保留 P，未产生 C20 结果。
 
-[登记回执](../results/complementary_phases/e0.json) · [本机脱敏回执](../results/complementary_phases/e0-local.json) · [只读核查脚本](../results/complementary_phases/audit_e0.py) · [原草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63)
+[登记回执](../results/complementary_phases/e0.json) · [本机脱敏回执](../results/complementary_phases/e0-local.json) · [历史只读核查脚本](https://github.com/xinnan369/anomaly/blob/0e4a5dfab64a002fe0b3b607e59506a643ba1092/results/complementary_phases/audit_e0.py) · [原草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63)
 
 ### 冻结与资源
 
@@ -32,7 +88,7 @@
 
 ### 历史评价库的合成兼容性检查
 
-[冻结入口](../tools/attribution/phase_run.py)保存 FP32 图，调用 [evaluate_class](../tools/attribution/phase_evaluation.py) 时不指定设备，默认 CPU。[历史直方图](../tools/attribution/p2_metrics.py)使用 ADEval 的 `iterative_cuda.EvalAccumulator`。额外检查只调用这一底层接口，不调用真实阶段入口。
+[历史冻结入口](https://github.com/xinnan369/anomaly/blob/0e4a5dfab64a002fe0b3b607e59506a643ba1092/tools/attribution/phase_run.py)保存 FP32 图，调用 [历史 evaluate_class](https://github.com/xinnan369/anomaly/blob/0e4a5dfab64a002fe0b3b607e59506a643ba1092/tools/attribution/phase_evaluation.py) 时不指定设备，默认 CPU。[历史直方图](../tools/attribution/p2_metrics.py)使用 ADEval 的 `iterative_cuda.EvalAccumulator`。额外检查只调用这一底层接口，不调用真实阶段入口。
 
 以两件、各 12 幅的确定性合成斜坡图，在第二件一个视角放置 6×5 的人工区域。强信号对照给该区域加 0.35。分别检查 16² 与 224² 两种尺寸。无随机选样。另用 32²、63² 常量输入核对 PyTorch 读出形状和数值，通过。
 

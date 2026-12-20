@@ -1,6 +1,6 @@
 # 当前任务
 
-**当前登记任务为 TASK-019（#62），本轮仅限 E0。** 本机登记入口 PASS，历史 ADEval 补充兼容性检查 BLOCKED_IMPLEMENTATION。正常归档 390/390 可读。保留 P。fit、calibration、development、E3 均 NOT_RUN。等待原草稿 PR #63 独立复核。不得启动 fit、读取测试数据、合并或启动 TASK-020。[协议](TASK-019.md) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
+**当前登记任务为 TASK-019（#62），仅合成 E0。** 已完成入口与判决整改和合成回归；官方评价库兼容性未验通，release_authorized=false。真实各阶段均 NOT_RUN，保留 P，等待原 PR #63 独立验收。[修订协议](TASK-019-E0-REVISION.md) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
 
 [TASK-001](TASK-001.md) 已完成并验收通过（ACCEPTED）。
 
