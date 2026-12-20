@@ -1,0 +1,50 @@
+{
+  "e0_registered_pass": false,
+  "environment": {
+    "cloud_tmp_available_bytes": 4957409280,
+    "cloud_workspace_available_bytes": 19866800128,
+    "historic_adeval_available": false,
+    "historic_pytorch_available": false,
+    "required_available_bytes": 32212254720,
+    "windows_score_archive_metadata_check": "ACCESS_DENIED_NOT_ABSENT"
+  },
+  "experiment_download_bytes": 0,
+  "forward_count": 0,
+  "history": {
+    "A": 13.573901167931,
+    "B": 15.597864983106,
+    "B40": 15.926951625825,
+    "B40_minus_B": 0.329086642719,
+    "Bbal_minus_B": -0.0020665136469997236,
+    "M1": 14.306035916205,
+    "P": 15.765685509439999,
+    "positive_B40_B": 9,
+    "positive_B40_P": 5
+  },
+  "issue": 62,
+  "normal_and_test": "NOT_RUN",
+  "numpy": "2.3.5",
+  "parent": "131fcf3ef11bfa496f952c6f71b05823675a2643",
+  "private_score_open_count": 0,
+  "private_test_open_count": 0,
+  "python": "3.12.16",
+  "real_status": "BLOCKED_RESOURCE",
+  "rgb_read_count": 0,
+  "scipy": "1.17.0",
+  "secondary_blocker": "BLOCKED_ASSET",
+  "training_count": 0,
+  "virtual": {
+    "categories": 10,
+    "math_cases": 300,
+    "math_groups": 4,
+    "pipeline_groups": 2,
+    "pipeline_seconds": 75.617,
+    "scoring_groups": 2,
+    "seed": 420190,
+    "statistics_groups": 3,
+    "status": "PASS_WITH_FIXTURE_BACKENDS",
+    "uses_historical_pixel_or_metric_kernel": false,
+    "virtual_final_reason": "UNDEFINED_ZERO_MECHANISM_DENOMINATOR",
+    "virtual_final_verdict": "INCONCLUSIVE"
+  }
+}

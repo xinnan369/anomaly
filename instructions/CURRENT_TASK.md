@@ -1,5 +1,7 @@
 # 当前任务
 
+**当前登记任务：TASK-019（#62）。** 按协议完成数学与虚拟夹具验证；资源/访问受阻，注册 E0 未通过资格复核，真实阶段均 NOT_RUN。保留 P，待阻塞归档独立验收，不启动 TASK-020。[协议](TASK-019.md) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
+
 [TASK-001](TASK-001.md) 已完成并验收通过（ACCEPTED）。
 
 TASK-002 已有限例外验收通过（**ACCEPTED_WITH_EXCEPTION**）。七组 OFFICIAL_CLEAN、一组 OFFICIAL_FAILED、独立 NUMERICALLY_STABILIZED 和历史 RECOVERED_DEVIATION 保留。[执行报告](../reports/TASK-002-REPORT.md) · [合并提交](https://github.com/xinnan369/anomaly/commit/d1ddbb9d698114ccb616ad96c23565f7f2b1e275)

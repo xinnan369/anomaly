@@ -43,3 +43,7 @@
 - `Get-ChildItem -Force` 仅列出 `.git`，`git status --short --branch` 报告本地 `master` 尚无提交，`git remote -v` 无输出。
 - `gh api repos/xinnan369/anomaly --jq '{default_branch,size,permissions}'` 返回默认分支为 `main`、仓库大小为 0。对远端执行 `git ls-remote --symref` 查询 `HEAD` 和 `refs/heads/*` 时未返回任何引用。
 - 自检核对了 9 份 Markdown 文件、相对链接及标题锚点、12 条协作规则、12 项审计要求和 10 个报告章节。`git diff --check` 和 `git diff --cached --check` 均通过。
+
+## TASK-019
+
+[执行报告](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [结果索引](../results/complementary_phases/README.md)：BLOCKED_RESOURCE / BLOCKED_ASSET；真实阶段均未运行。

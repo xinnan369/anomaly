@@ -88,3 +88,8 @@
 | 2026-12-20 | TASK-018 核心算法补充 | [验证报告](../reports/TASK-018-CORE-VALIDATION.md) · [63 项 CPU 测试与两套环境回执](../results/core_validation/checks.txt) | 已见数据复算与合成检验完成，补充待独立复核。未改变原实验。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
+
+## 2026-12-20 · TASK-018 / TASK-019
+
+- [#61 最终研究验收](https://github.com/xinnan369/anomaly/pull/61#pullrequestreview-6427546371) 接受恢复及核心补充归档，停止结论不变；+2.19178 点是历史 TASK-014 的 P−A，不是 X 的结果。
+- TASK-019 阻塞归档交付，待独立验收；不是 ACCEPTED 或正式批准。

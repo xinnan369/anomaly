@@ -37,3 +37,7 @@
 | TASK-018 | 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P。恢复技术归档获 ACCEPTED_WITH_CLARIFICATIONS，核心算法补充待复核。 | [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [核心算法验证](../reports/TASK-018-CORE-VALIDATION.md) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。
+
+## TASK-019 · 2026-12-20
+
+虚拟验证完成；真实回放为 BLOCKED_RESOURCE / BLOCKED_ASSET，fit/cal/dev/E3 均 NOT_RUN。详见 [执行报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)。
