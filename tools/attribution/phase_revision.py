@@ -11,13 +11,16 @@ PARENT = "131fcf3ef11bfa496f952c6f71b05823675a2643"
 CLOUD = "985f774fdb73f46a9ddf981cdefa8d5dc74e9ccd"
 OLD_TREE = "7c845f9f14f750fe74a3aecac249a7f0539aced0adb24c530430663380056b09"
 LEDGER = "results/complementary_phases"
-REV = f"{LEDGER}/e0-revision"
-CONFIG = f"{REV}/freeze-v2.json"
+ROUND = "b494ca3730c9c03cd1f17771f4f9d67391411704"
+PRIOR = "f2a89be84040fe33d117ee6e7dd4d0038d6b29e3"
+PREV_CONFIG = "02ba97083bf908a977d4349635eb9898853be69758b7c96cece928fd56b7ea69"
+REV = f"{LEDGER}/e0-audit"
+CONFIG = f"{REV}/freeze-v3.json"
 PROTOCOL = "instructions/TASK-019-E0-REVISION.md"
-SCHEMA = "TASK019_E0_REVISION_V1"
+SCHEMA = "TASK019_E0_REVISION_V2"
 HIST = ("freeze.json", "preflight.json", "e0.json", "e0-local.json", "audit_e0.py")
 STAGES = ("fit", "calibration", "development", "test")
-FIXED = ("AGENTS.md", "instructions/TASK-019.md", PROTOCOL,
+FIXED = ("AGENTS.md", "instructions/TASK-019.md", PROTOCOL, "instructions/TASK-019-E0-AUDIT.md",
          "tools/attribution/p2_metrics.py", "tools/attribution/miispr_math.py",
          "tools/environment/requirements-wsl2.lock", f"{LEDGER}/audit_e0.py")
 
@@ -58,7 +61,18 @@ def audit_history(get=show, invoke=git):
          and extra["audit_script_sha256"] == lf(b["audit_e0.py"])
          and extra["physical_stages"] == {s:"NOT_RUN" for s in STAGES},
          "supplementary receipt")
-    return dict(start=START, parent=PARENT, old_bindings=len(freeze["bindings"]), old_config=OLD_TREE,
+    previous=f"{LEDGER}/e0-revision/"
+    raw=get(ROUND,previous+"freeze-v2.json")
+    cfg=plain(raw)
+    need(lf(raw)==PREV_CONFIG and len(cfg["bindings"])==23,"prior configuration")
+    need(invoke("rev-parse",ROUND+"^").decode().strip()==PRIOR
+         and invoke("rev-parse",PRIOR+"^").decode().strip()==START,"prior ancestry")
+    for name,digest in cfg["bindings"].items():
+        need(lf(get(PRIOR,name))==digest,"prior binding "+name)
+    for name in ("freeze-v2.json","metrics.json","validation.json","receipt.json"):
+        path=previous+name
+        need(lf(get(ROUND,path))==lf(Path(path).read_bytes()),"prior artifact "+name)
+    return dict(previous_bindings=23,start=START, parent=PARENT, old_bindings=len(freeze["bindings"]), old_config=OLD_TREE,
                 cloud=cloud["real_status"], registered=reg["status"],
                 supplemental=extra["supplementary_readiness"], supplemental_exit=extra["audit_exit"],
                 release_authorized=False, historic_hashes={n:lf(v) for n,v in b.items()})
@@ -68,7 +82,7 @@ def binding_paths():
                              | {str(p) for p in Path("tests/attribution").glob("test_phase_*.py")})
 
 def configuration():
-    return dict(schema=SCHEMA, start=START, parent=PARENT, seed=420190, phases=list(STAGES),
+    return dict(schema=SCHEMA, start=ROUND, parent=PARENT, previous_config=PREV_CONFIG, seed=420190, phases=list(STAGES),
                 bounds=dict(free_gib=30, rss_gib=8, allocated_gib=8, output_gib=20, e0_fit_hours=4),
                 release_authorized=False,
                 bindings={n:lf(Path(n).read_bytes()) for n in binding_paths()})
@@ -113,7 +127,7 @@ def audit():
     producer=r["producer"]
     head=git("rev-parse","HEAD").decode().strip()
     need(git("merge-base",producer,head).decode().strip()==producer and
-         git("rev-parse",producer+"^").decode().strip()==START and
+         git("rev-parse",producer+"^").decode().strip()==ROUND and
          lf(show(producer,CONFIG))==lf(cfg.read_bytes()), "producer ancestry or frozen config")
     for n,h in meta["bindings"].items():
         need(lf(show(producer,n))==h,"producer input mismatch: "+n)
@@ -122,16 +136,13 @@ def audit():
     output={n:lf((rpath.parent/n).read_bytes()) for n in names}
     m=plain((rpath.parent/"metrics.json").read_bytes())
     v=plain((rpath.parent/"validation.json").read_bytes())
-    need(m["status"]==r["metric_library_status"] and v["producer"]==producer
-         and v["synthetic_exit"] in (0,1) and v["metrics_exit"] ==
-              (0 if m["status"]=="E0_SYNTHETIC_PASS" else 1)
-         and m["release_authorized"] is False
-         and {(a["side"],a["fixture"],a["device"]) for a in m["cases"]} ==
-              {(n,k,d) for n in (16,224) for k in ("ramp","strong") for d in ("cpu","cuda")}
-         and len(m["cases"])==8, "evidence and receipt disagree")
-    need(v["synthetic_exit"]==0 or r["status"]=="BLOCKED_IMPLEMENTATION", "suite failed")
+    from .phase_evidence import validate
+    need("tests" in v,"missing test ledger")
+    status=validate(m,v)
+    need(status==r["status"] and m["status"]==r["metric_library_status"]
+         and v["producer"]==producer,"evidence and receipt disagree")
     out.update(verify_revision(meta,r,current=configuration()["bindings"],commit_ref=producer,
-                               output=output, config_hash=lf(cfg.read_bytes())))
+                               output=output, config_hash=lf(cfg.read_bytes()),starts_at=ROUND))
     return out
 
 def main():
@@ -141,6 +152,7 @@ def main():
     if a.command=="freeze":
         target=Path(CONFIG)
         need(not target.exists(), "refusing to overwrite frozen revision")
+        target.parent.mkdir(exist_ok=True)
         target.write_text(json.dumps(configuration(),sort_keys=True,indent=2)+"\n",encoding="utf-8")
     else:
         print(json.dumps(audit_history() if a.command=="history" else audit(),

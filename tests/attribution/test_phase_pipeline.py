@@ -57,5 +57,16 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(diagnostics["predictions"]),10)
         self.assertTrue(all("0-3" in x["lamp_groups"]["C20"] for x in diagnostics["rows"]))
 
+        # A decision and a small-table summary can each be internally consistent.
+        # Alter the reported mechanism alone and re-seal to exercise the link.
+        original=r.read(self.root/"test-decision.json")
+        original["main"]["ER"]["ordinary"][0]=9
+        r.write(self.root/"test-decision.json",original)
+        seal=r.read(self.root/"test-seal.json")
+        seal["outputs"]["test-decision.json"]=r.digest(self.root/"test-decision.json",True)
+        r.write(self.root/"test-seal.json",seal)
+        with self.assertRaisesRegex(ValueError,"mechanism ER"):
+            audit(self.root)
+
 if __name__ == "__main__":
     unittest.main()

@@ -74,6 +74,8 @@ def region_histograms_bound(maps, masks, device, receipt=None):
             target.append(hist.detach().cpu().numpy().copy())
             getattr(full._pixel_acc,key).add_(hist)
     p,n=np.stack(p),np.stack(n)
+    if receipt is not None:
+        report.update(positive=p.tolist(),negative=n.tolist())
     sp,sn=p.sum(0),n.sum(0)
     raw=float(full._aupro())
     report["official_30_finite"]=math.isfinite(raw)
@@ -173,7 +175,9 @@ def matrix():
                                 frozen._mmap.close()
                                 if seal!=hashlib.sha256(p.read_bytes()).hexdigest():
                                     raise MetricBlocked("synthetic prediction seal changed",rec)
-                            rec.update(prediction_seal=seal,draw_count=len(out["draws"]["A","pro30"]))
+                                rec.update(prediction_seal=seal,seal_after=hashlib.sha256(p.read_bytes()).hexdigest(),
+                                           draws={str(t):out["draws"]["A",k].tolist()
+                                                  for t,k in zip(LIMITS,("pro30","pro05"))},draw_count=len(out["draws"]["A","pro30"]))
                         rec["status"]="PASS" if pinned else "UNVERIFIED_VERSION"
                     except Exception as exc:
                         rec.update(status="FAIL",exception=type(exc).__name__,reason=str(exc))
@@ -182,7 +186,7 @@ def matrix():
     rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss*1024
     remaining=shutil.disk_usage(".").free
     st={r["revision"]["status"] for r in rows}
-    status=("BLOCKED_RESOURCE" if remaining<30*2**30 or max(rss,peak_cuda or 0)>8*2**30 or time.monotonic()-start>4*3600
+    status=("BLOCKED_RESOURCE" if min(free,remaining)<30*2**30 or peak_synthetic_output_bytes>20*2**30 or max(rss,peak_cuda or 0)>8*2**30 or time.monotonic()-start>4*3600
             else "BLOCKED_IMPLEMENTATION" if "FAIL" in st
             else "E0_SYNTHETIC_PASS" if st=={"PASS"} else "BLOCKED_ASSET")
     return dict(cases=rows,versions=versions,status=status,release_authorized=False,

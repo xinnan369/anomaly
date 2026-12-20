@@ -145,6 +145,12 @@ def gate(stage, root, virtual=False):
         req(receipt["verdict"] == "PASS" and receipt["exit"] == 0
             and receipt["stage"] == s and s + "-exit.json" in prior["outputs"],
             "ASSET", "predecessor exit invalid: " + s)
+        if s=="development":
+            from .phase_audit import verify_stage
+            try:
+                verify_stage(root,s,prior)
+            except (ValueError,KeyError,TypeError,OSError,IndexError,ArithmeticError) as exc:
+                raise Block("ASSET","inconsistent development evidence: "+str(exc)) from exc
     return cfg, anchor
 
 class Audit:
@@ -516,7 +522,7 @@ def virtual_small_tables(objects, errors, weights, labels=None):
             req(len(rs)==12,"INVARIANT","paired diagnostic view count")
             means={k.lower():float(np.mean([r[k] for r in rs]))
                       for k in ("E_C","E_R","E_H","E_V","M_C","M_B")}
-            rows.append(dict(c_pixels=a[counts[0]],p_pixels=b[counts[0]],total_pixels=12*224*224,
+            rows.append(dict(category=c,identity=a["identity"],c_pixels=a[counts[0]],p_pixels=b[counts[0]],total_pixels=12*224*224,
                              c_domains=a["domains"],p_domains=b["domains"],
                              **{k.replace("_",""):v for k,v in means.items()}))
         now.append(rows)

@@ -7,7 +7,7 @@ from itertools import combinations
 from math import isclose, isfinite
 from pathlib import Path
 from statistics import mean
-from .phase_stats import development, decide, decision_details, verify_small_table_claims
+from .phase_stats import decision_details, verify_small_table_claims
 
 CLASSES = "Bird Car Cube Dice Doll Holder Motor Ring Teapot Tube".split()
 PARENT = "131fcf3ef11bfa496f952c6f71b05823675a2643"
@@ -77,6 +77,110 @@ def design(p):
                         need({p for i,p in cut if l==i}==expected[l],"phase allocation")
     return len(data)*12
 
+def same(a,b,what):
+    if isinstance(a,(list,tuple)):
+        need(isinstance(b,(list,tuple)) and len(a)==len(b),what)
+        for u,v in zip(a,b):
+            same(u,v,what)
+    elif a is None:
+        need(b is None,what)
+    else:
+        need(type(b) in (int,float) and isfinite(b) and abs(a-b)<=1e-10,what)
+
+
+def verify_stage(root,stage,seal):
+    """Rebuild the decision inputs independently from the sealed virtual ledgers."""
+    from .phase_stats import interval
+    def path(suffix):
+        name=stage+"-"+suffix
+        p=root/name
+        need(name in seal["outputs"] and not p.is_symlink() and sha(p)==seal["outputs"][name],
+             "missing or unbound "+name)
+        return p
+
+    verdict=seal["verdict"]
+    ex=read(path("exit.json"))
+    need(ex["stage"]==stage and ex["verdict"]==verdict and ex["exit"]==0,"stage exit mismatch")
+    sm=read(path("small-tables.json"))
+    actual=verify_small_table_claims(sm["rows"],sm["weights"],sm["summary"],sm["labels"])
+    dev=stage=="development"
+    if dev:
+        risk=read(path("risk.json"))
+        for k in ("domains_c","domains_p"):
+            same(actual[k],risk[k],"development "+k)
+        for k in ("pixel","object"):
+            same(actual[k]["ordinary"],risk[k],"development "+k)
+        need(actual["development"]==verdict,"development verdict")
+    else:
+        d=read(path("decision.json"))
+        g=d["guards"]
+        for k in ("domains_c","domains_p"):
+            same(actual[k],g[k],"test "+k)
+        for k in ("pixel","object"):
+            same(actual[k]["ordinary"],d["guard_intervals"]["normal_"+k+"s"],"normal "+k)
+            same(actual[k]["ordinary"][2],g[k+"_hi"],k+" upper")
+        for k in ("ER","EHV","MB"):
+            for q in ("ordinary","adjusted"):
+                same(actual[k][q],d["main"][k][q],"mechanism "+k+" "+q)
+
+    objects=csvrows(path("objects.csv"))
+    errors=csvrows(path("errors.csv"))
+    need((sm["labels"] is None)==dev,"stage labels")
+    need(all(r["category"] in CLASSES for r in objects+errors),"unknown class")
+    paired=[]
+    for ci,c in enumerate(CLASSES):
+        pairs=[[r for r in objects if r["category"]==c and r["method"]==k] for k in ("C20","P")]
+        group=sm["rows"][ci]
+        err=[r for r in errors if r["category"]==c]
+        need(len(err)==12*len(group),"view count")
+        need(len(set(r["identity"] for r in pairs[0]))==len(group),"identity count")
+        for i,(a,b,row) in enumerate(zip(*pairs,group,strict=True)):
+            need(a["identity"]==b["identity"]==row["identity"] and row["category"]==c,"identity order")
+            need(row["total_pixels"]==12*224*224,"pixel denominator")
+            for prefix,r in zip(("c","p"),(a,b)):
+                need(int(r["K" if dev else "area"])==row[prefix+"_pixels"]
+                     and int(r["domains"])==row[prefix+"_domains"],"object counts")
+                if not dev:
+                    need(int(r["label"])==sm["labels"][ci][i],"object role")
+            views=[r for r in err if int(r["index"])==i]
+            need(sorted(int(r["view"]) for r in views)==list(range(12)),"view order")
+            for key in ("E_C","E_R","E_H","E_V","M_C","M_B"):
+                same(mean(float(r[key]) for r in views),row[key.lower().replace("_","")],"object "+key)
+        paired.append(pairs)
+    if dev:
+        return
+
+    def rate(group,w,num,den):
+        total=sum(n*int(r[den]) for n,r in zip(w,group))
+        return sum(n*float(r[num]) for n,r in zip(w,group))/total if total else float("nan")
+
+    for k,num,den in (("recall","tp","positive"),("tiny","tiny_sum","tiny")):
+        draws=[100*mean(rate(a,w,num,den)-rate(b,w,num,den)
+                        for (a,b),w in zip(paired,ws)) for ws in zip(*sm["weights"],strict=True)]
+        same(interval(draws),d["guard_intervals"][k],k+" interval")
+        same(interval(draws)[1],g[k+"_lo"],k+" lower")
+    for k,guard in (("pro30","aupro30_lo"),("pro05","aupro05_lo")):
+        same(d["guard_intervals"][k][1],g[guard],guard)
+    near=csvrows(path("near.csv"))
+    deltas=[]
+    for c in CLASSES:
+        rates=[]
+        for method in ("C20","P"):
+            r,=[x for x in near if x["category"]==c and x["method"]==method
+                and float(x["target"])==.5 and int(x["radius"])==7]
+            den=int(r["denominator"])
+            rates.append(int(r["near"])/den if den else None)
+        deltas.append(None if None in rates else rates[0]-rates[1])
+    same(None if None in deltas else 100*mean(deltas),g["near_fpr_delta"],"near FPR")
+    cls=d["class_c20_b"]
+    need(len(cls)==10,"class deltas")
+    same(mean(cls),d["main"]["CB"]["adjusted"][0],"macro AP difference")
+    same([mean(cls[:i]+cls[i+1:]) for i in range(10)],d["leave_one"],"leave one")
+    check=decision_details({k:v["adjusted"] for k,v in d["main"].items()},
+                           sum(x>0 for x in cls),d["leave_one"],g,d["p_positive_classes"])
+    need(check==d["decision"] and check["verdict"]==verdict,"test decision")
+
+
 def audit(root=ROOT):
     if root.resolve() == ROOT.resolve():
         from .phase_revision import audit as revision_audit
@@ -95,22 +199,9 @@ def audit(root=ROOT):
         found[name]=d["verdict"]
     if "fit" in found:
         need(design(root/"fit-design.json")==120,"design count")
-    if "development" in found:
-        rr=read(root/"development-risk.json")
-        need(development(rr["domains_c"],rr["domains_p"],rr["pixel"][2],rr["object"][2])==found["development"],"dev verdict")
     for stage in ("development","test"):
         if stage in found:
-            sm=read(root/(stage+"-small-tables.json"))
-            verify_small_table_claims(sm["rows"],sm["weights"],sm["summary"],sm["labels"])
-    if "test" in found:
-        d=read(root/"test-decision.json")
-        if d["class_c20_b"]:
-            need(decide({k:v["adjusted"] for k,v in d["main"].items()},sum(x>0 for x in d["class_c20_b"]),
-                        d["leave_one"],d["guards"])==found["test"],"test verdict")
-            check=decision_details({k:v["adjusted"] for k,v in d["main"].items()},
-                                   sum(x>0 for x in d["class_c20_b"]),d["leave_one"],
-                                   d["guards"],d["p_positive_classes"])
-            need(check==d["decision"],"full decision evidence")
+            verify_stage(root,stage,read(root/(stage+"-seal.json")))
     return dict(seals=found,release_authorized=False)
 
 if __name__=="__main__":
