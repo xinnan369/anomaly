@@ -243,3 +243,7 @@ TASK-015 [ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://gith
 TASK-019 E0 补充：明确未定义→AP→留九类→非劣→机制→护栏的优先级，单列晋级；仅允许合成，真实入口锁定。历史官方兼容性阻塞未被推翻。
 
 TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态推导评价库结论，以逐件计数和配对权重复核阶段裁决。证据矛盾时拒绝采信。保持 P、20 张预算、指标与阈值不变。历史 BLOCKED_IMPLEMENTATION 未解除。
+
+## 2026-12-20 · TASK-019 官方库复验
+
+[新明细](../results/complementary_phases/e0-official-v3/metrics.json)显示修订 CUDA strong 的官方 .30 有限，但 52 项直方图不符合冻结的 51 项约束。保留完整数组和 ramp NaN，禁止裁剪或替换。CPU 设备冲突与 CUDA 积分兼容性须分别解决，需另行授权。保持 P 和原评价定义，真实阶段继续关闭。

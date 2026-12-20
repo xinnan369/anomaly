@@ -1,0 +1,28 @@
+[
+  {
+    "10/10": {
+      "audit": "development domains_c",
+      "virtual_predecessor": "BLOCKED_ASSET: inconsistent development evidence: development domains_c"
+    },
+    "20/10": {
+      "audit": "STOP_DEV_FRAGMENTATION",
+      "virtual_predecessor": "BLOCKED_ASSET: predecessor seal invalid: development"
+    },
+    "false_pass": "inconsistent E0 evidence: matrix verdict",
+    "head": "6b704cff22da003b58e1acd49a4b80a5e19cdf50",
+    "release_authorized": false
+  },
+  {
+    "10/10": {
+      "audit": "PASS",
+      "virtual_predecessor": "accepted"
+    },
+    "20/10": {
+      "audit": "STOP_DEV_FRAGMENTATION",
+      "virtual_predecessor": "BLOCKED_ASSET: predecessor seal invalid: development"
+    },
+    "false_pass": "E0_SYNTHETIC_PASS",
+    "head": "b494ca3730c9c03cd1f17771f4f9d67391411704",
+    "release_authorized": false
+  }
+]

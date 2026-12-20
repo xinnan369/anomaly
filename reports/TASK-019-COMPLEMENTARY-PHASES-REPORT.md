@@ -2,6 +2,56 @@
 
 [Issue #62](https://github.com/xinnan369/anomaly/issues/62) · [冻结协议](../instructions/TASK-019.md) · [结果索引](../results/complementary_phases/README.md) · [预查回执](../results/complementary_phases/preflight.json)
 
+## E0 官方 ADEval 八组复验（2026-12-20）
+
+**BLOCKED_IMPLEMENTATION，等待 [草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63) 独立验收。**
+按 [八组复验指令](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7882675967)，以 `781c28e5e4c1559d677b2af383c822bdd3bb2ec0` 为归档起点。
+此前两轮未运行的矩阵原样保留。本轮 original 实跑 8、通过 2、失败 6、未运行 0。revision 实跑 8、通过 0、失败 8、未运行 0。
+仅使用合成输入。未访问私有资产、真实尝试目录或测试数据，无安装、网络探测或实验下载。fit、calibration、development、E3 均 NOT_RUN。P 保留，`release_authorized=false`。
+
+### 逐格结果
+
+表中数字为 ADEval 官方 .30 原值，数字均有限，NaN 为原回执的非有限字符串 `"nan"`，缺值表示抛错前未返回。A、B、C、D 对应下方首错。
+[八格原始明细与警告](../results/complementary_phases/e0-official-v3/metrics.json) · [原生回执](../results/complementary_phases/e0-official-v3/receipt.json) · [新归档独立复算](../results/complementary_phases/e0-official-v3/audit.json)
+
+| 边长 | 输入 | 设备 | original .30 / 状态 | revision .30 / 状态 |
+|---|---|---|---|---|
+| 16 | ramp | CPU | 缺值 FAIL A | 缺值 FAIL B |
+| 16 | ramp | CUDA | NaN FAIL C | NaN FAIL D |
+| 16 | strong | CPU | 缺值 FAIL A | 缺值 FAIL B |
+| 16 | strong | CUDA | 1.0 PASS | 1.0 FAIL D |
+| 224 | ramp | CPU | 缺值 FAIL A | 缺值 FAIL B |
+| 224 | ramp | CUDA | NaN FAIL C | NaN FAIL D |
+| 224 | strong | CPU | 缺值 FAIL A | 缺值 FAIL B |
+| 224 | strong | CUDA | 0.9964465590610277 PASS | 0.9964465590610277 FAIL D |
+
+- A  原始 CPU 在 torch.histogram 处报 float 输入与 double 直方图不匹配。
+- B  修订 CPU 使用 float64，首错变为 cuda:0 与 cpu 张量混用。两条 CPU 路径均无官方值或完整逐件直方图。
+- C  原始 CUDA ramp 返回 NaN，触发 ADEval curve integral mismatch。保留除法警告，未作置零处理。
+- D  修订 CUDA 保留 float32。四格各留存两件的正负加权直方图，共 16 条 float64 数组。设定 nstrips=50，实际每条 52 项，冻结独立积分要求 51 项，首先报 invalid 50-bin ADEval histogram。即使 strong 官方值有限，也未通过。此处只定位到接口不匹配，未据此断定 ramp NaN 的根因。
+
+所有修订格的 .30/.05 独立积分及误差、官方 .30 绝对误差均不可得。独立复核对四格已存直方图逐一尝试两个上限，均因形状被拒。未裁剪、改箱、放宽 1e-10 容差或插补。预测封印、evaluate_class、重抽均未到达，完成数各为 0。原始路径只记录官方值和原有一致性检查结论，不输出两档独立积分明细。合成回归中的模拟数值不进入此表。
+
+### 环境、预算与复核
+
+在独立干净工作树执行生产提交 `6b704cff22da003b58e1acd49a4b80a5e19cdf50`，输出指向全新仓外目录。WSL2 Ubuntu 22.04，RTX 3090，Python 3.11.11，PyTorch 2.2.2+cu121，CUDA 12.1，ADEval 1.1.0，NumPy 1.26.4，SciPy 1.13.0。配置种子 420190，矩阵采用确定性输入，OMP 与 OpenBLAS 单线程。WSL 通过本机 Windows Git 读取工作树和历史对象。
+
+```sh
+python -B -m tools.attribution.phase_collect --output "$E0_OUTPUT"
+```
+
+[命令及测试](../results/complementary_phases/e0-official-v3/validation.json)依次为 unittest 24 项、数学 4 项、历史复核、官方矩阵，退出码 0/0/0/1。[外层命令](../results/complementary_phases/e0-official-v3/execution.json)退出 1，UTC 07:37:13 启动，耗时 166.26 秒，子进程峰值 RSS 798,527,488 字节，矩阵 CUDA allocated 峰值 6,027,776 字节。采集前后可用空间约 251.35 GiB，三个 JSON 共 32,497 字节。未触及 30 GiB 余盘、4 小时、8 GiB RSS、8 GiB allocated 或 20 GiB 输出限制。
+
+[复核脚本](../results/complementary_phases/e0-official-v3/verify.py)以本目录新回执为准。核对历史 35、23 和生产 27 项绑定、冻结配置、输入与掩码摘要、版本、逐格首错、资源、退出码和输出哈希。旧矩阵只用于核对固定输入摘要。归档分支根目录执行以下命令，退出 0 仅表示阻塞记录自洽。
+
+```sh
+python -B results/complementary_phases/e0-official-v3/verify.py
+```
+
+[两组反例重放](../results/complementary_phases/e0-official-v3/counterexamples.json)使用 [counterexamples.py](../results/complementary_phases/e0-official-v3/counterexamples.py)。从 b494ca3 和 6b704cf 两个独立工作树根目录分别运行 `python -B "$COUNTEREXAMPLES"`，变量指向归档脚本绝对路径，TMPDIR 在仓外。两次脚本退出均为 0。只在临时合成副本中重算摘要或封印。旧版误收八格不可用却声明 PASS 的回执，修订版拒绝 matrix verdict。逐件 20/10 伪报 10/10 时，旧版审计及虚拟前序检查均接受，修订版均拒绝 domains_c。改回 20/10 后均确认 STOP_DEV_FRAGMENTATION，禁止后继。未创建虚拟 test 目录。
+
+以下为历史记录，保留当时的测量与判决。
+
 ## 第二轮 E0 整改（2026-12-20）
 
 **28/28 项合成和工程检查通过。官方库实跑 0/8，仍为 BLOCKED_RESOURCE。**

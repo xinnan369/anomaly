@@ -97,3 +97,5 @@
 - [#63 前次独立验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6428737068)接受原 E0 阻塞归档、不放行真实阶段；本次安全及合成整改已交付待验收，不是 TASK-019 验收通过。
 
 - [#63 第二次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6428808575)部分通过。按 [#62 补充指令](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7882364642) 修复两处跨表矛盾。28 项检查通过，官方库矩阵 BLOCKED_RESOURCE。本次提交等待独立复核，不授权真实阶段。
+
+- 2026-12-20 · [PR #63](https://github.com/xinnan369/anomaly/pull/63) 官方 E0 八组实跑。[阻塞复核](../results/complementary_phases/e0-official-v3/audit.json)与新回执一致。28 项通过，两个旧审计反例在修订版均被拒绝。官方修订路径仍失败，等待独立验收，未授权真实阶段。

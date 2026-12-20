@@ -6,6 +6,20 @@
 - [Frozen staged configuration](freeze.json)
 - [Original cloud preflight receipt](preflight.json)
 
+## Official ADEval rerun on 6b704cf
+
+All eight paired cells ran. Original passed two and revision passed none. BLOCKED_IMPLEMENTATION. No release.
+
+[Matrix](e0-official-v3/metrics.json) · [Checks](e0-official-v3/validation.json) · [Receipt](e0-official-v3/receipt.json) · [Resources](e0-official-v3/execution.json) · [Recalculation](e0-official-v3/audit.json) · [Counterexamples](e0-official-v3/counterexamples.json)
+
+Run [the verifier](e0-official-v3/verify.py) from the repository root with full Git history and NumPy.
+
+```sh
+python -B results/complementary_phases/e0-official-v3/verify.py
+```
+
+Exit 0 confirms the blocked record. The historical phase_audit command below targets the earlier archive. See the report for [counterexample replay](e0-official-v3/counterexamples.py) instructions.
+
 ## Second E0 audit revision
 
 [Scope](../../instructions/TASK-019-E0-AUDIT.md) · [Inputs](e0-audit/freeze-v3.json) · [Receipt](e0-audit/receipt.json) · [Checks](e0-audit/validation.json) · [Matrix](e0-audit/metrics.json)
