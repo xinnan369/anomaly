@@ -259,3 +259,7 @@ TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态�
 ## TASK-019 · 正常护栏与缺陷评价分离
 
 按[限定授权](../instructions/TASK-019-NORMAL.md)将 v5 接入合成评分循环。正常集只算报警和机制误差。C20 相对 P 少 251 域但多 3197 个报警像素，仍符合[预定上限](../results/complementary_phases/normal-v1/development/risk.json)。未按开发结果改切片或阈值。保留 P，不推断缺陷增益，E3 关闭。
+
+### TASK-019-ENV · 预登记的环境可比性
+
+采用 DIRECT / CONDITIONAL / SEPARATE；执行者不决定科学可比性。比较时绑定清洁源码和评价配置，跨后端仅限按冻结阈值通过的指标并保留环境分层。默认 Dot；达到明确硬资源/运行时门才升级。历史判定、P、E3 禁令不变。[协议](../instructions/TASK-019-ENV.md)。
