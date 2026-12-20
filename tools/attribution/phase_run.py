@@ -104,38 +104,47 @@ def frozen():
                 classes=CLASSES, view_order=list(range(12)),
                 bindings={p.as_posix(): digest(p, True) for p in paths() if p.is_file()})
 
+def reject_real():
+    # This is an E0-only code revision. No runtime input can confer release.
+    raise Block("UNAUTHORIZED", "TASK-019 revision restricts all execution to synthetic E0")
+
+def virtual_file(root, name):
+    q = Path(name)
+    req(not q.is_absolute() and ".." not in q.parts, "ASSET", "invalid fixture path")
+    p = root / q
+    req(p.resolve().is_relative_to(root.resolve()) and not p.is_symlink(),
+        "ASSET", "fixture path escapes synthetic root")
+    return p
+
 def gate(stage, root, virtual=False):
-    if virtual:
-        cfg = read(root / "virtual-config.json")
-        expect = cfg["bindings"]
-        for name, hash_ in expect.items():
-            req(digest(root / name, True) == hash_, "ASSET", "virtual config input changed")
-        anchor = cfg["head"]
-    else:
-        req(git("branch", "--show-current") == BRANCH and not git("status", "--porcelain"),
-            "CONFLICT", "wrong branch or dirty worktree")
-        cfgp = ART / "freeze.json"
-        cfg = read(cfgp)
-        req(cfg == frozen(), "ASSET", "configuration or bound file changed")
-        k = STAGES.index(stage)
-        anchor = git("rev-parse", f"HEAD~{k}")
-        req(git("merge-base", PARENT, anchor) == PARENT, "CONFLICT", "unexpected stage ancestry")
-        e0 = read(ART / "e0.json")
-        req(e0["status"] == "PASS" and e0["config"] == digest(cfgp, True), "ASSET", "E0 not passed")
+    if virtual is not True:
+        reject_real()
+    req(stage in STAGES and root is not None and root.name.startswith("virtual-")
+        and not root.is_symlink(), "ASSET", "invalid synthetic stage or directory")
+    cp = virtual_file(root, "virtual-config.json")
+    req(cp.is_file(), "ASSET", "missing synthetic config")
+    cfg = read(cp)
+    expect = cfg["bindings"]
+    for name, hash_ in expect.items():
+        p = virtual_file(root, name)
+        req(p.is_file() and digest(p, True) == hash_, "ASSET", "virtual config input changed")
+    anchor = cfg["head"]
     k = STAGES.index(stage)
-    ar = root if virtual else ART
-    for j, s in enumerate(STAGES[:k]):
-        p = ar / (s + "-seal.json")
+    for s in STAGES[:k]:
+        p = virtual_file(root, s + "-seal.json")
         req(p.is_file(), "ASSET", "missing predecessor seal: " + s)
         prior = read(p)
         req(prior["verdict"] == "PASS" and prior["anchor"] == anchor
-            and prior["stage"] == s and prior["virtual"] == virtual
-            and prior["config"] == cfg["bindings"], "ASSET", "predecessor seal invalid: " + s)
-        if not virtual:
-            req(prior["head"] == git("rev-parse", f"HEAD~{k-j}"),
-                "CONFLICT", "predecessor head mismatch: " + s)
+            and prior["head"] == anchor
+            and prior["stage"] == s and prior["virtual"] is True
+            and prior["config"] == expect, "ASSET", "predecessor seal invalid: " + s)
         for n, d in prior["outputs"].items():
-            req(digest(ar / n, True) == d, "ASSET", "predecessor output changed: " + n)
+            output = virtual_file(root, n)
+            req(output.is_file() and digest(output, True) == d, "ASSET", "predecessor output changed: " + n)
+        receipt = read(virtual_file(root, s + "-exit.json"))
+        req(receipt["verdict"] == "PASS" and receipt["exit"] == 0
+            and receipt["stage"] == s and s + "-exit.json" in prior["outputs"],
+            "ASSET", "predecessor exit invalid: " + s)
     return cfg, anchor
 
 class Audit:
@@ -157,13 +166,14 @@ class Audit:
             "RESOURCE", "time or RSS cap")
         req(used <= 20 * GIB and (self.virtual or free >= 30 * GIB),
             "RESOURCE", "capacity or free-space floor")
-        return dict(seconds=elapsed, output_bytes=used, peak_rss=mem, free_bytes=free, accelerator_allocated=0)
+        return dict(seconds=elapsed, output_bytes=used, peak_rss=mem, free_bytes=free, accelerator_allocated=None, accelerator_measurement="CPU synthetic fixture; no accelerator used")
 
     def note(self, **record):
         with (self.path / "events.jsonl").open("a", encoding="utf-8") as f:
             f.write(json.dumps(dict(utc=stamp(), **record), sort_keys=True) + "\n")
 
     def verify(self, path, rec, role, category, *, prediction=None):
+        reject_real()
         req(path.is_file(), "ASSET", "missing " + role + ": " + path.name)
         req(self.stage == "test" or role != "target", "INVARIANT", "private target before test")
         req(role != "target" or (prediction and prediction.is_file()), "INVARIANT", "target before prediction seal")
@@ -229,6 +239,7 @@ def fits(c, ci, j, z, virtual):
 
 class Archive:
     def __init__(self, stage, normal, targets, audit):
+        reject_real()
         self.stage, self.normal, self.targets, self.audit = stage, normal, targets, audit
         self.seal = read(HIST / (stage + "-seal.json"))
         req(self.seal["stage"] == stage and self.seal["status"] == ("STOP_MIISPR_AP" if stage == "test" else "PASS"), "ASSET", "historical stage not PASS")
@@ -240,6 +251,7 @@ class Archive:
         self.assign = rows(HIST / "assignments.csv")
 
     def p(self, name, role, c):
+        reject_real()
         req(name in self.seal["external"], "ASSET", "unregistered file: " + name)
         return self.audit.verify(self.normal / self.seal["attempt"] / name,
                                  self.seal["external"][name], role, c)
@@ -281,6 +293,7 @@ class Archive:
         return int(r[0]["n"])
 
     def target(self, c, sealed):
+        reject_real()
         needed = c + "-targets.npz"
         p = self.audit.verify(self.targets / needed, read(ASSESS)[needed],
                               "target", c, prediction=sealed)
@@ -478,10 +491,38 @@ def test_summarize(scored, error_rows, weights, virtual):
                 aupro05_lo=pairs["pro05"][1],near_fpr_delta=None if None in fpr else 100*float(np.mean(fpr)))
     cls=[100*(s["draws"]["C20","AP"][0]-s["draws"]["B","AP"][0]) for s in scored]
     leave=[float(np.mean(cls[:i]+cls[i+1:])) for i in range(10)]
-    verdict=ps.decide({k:v["adjusted"] for k,v in main.items()},sum(x>0 for x in cls),leave,guards)
-    return verdict,dict(main=main,guards=guards,guard_intervals=pairs,class_c20_b=cls,
+    ncp=sum(s["draws"]["C20","AP"][0]>s["draws"]["P","AP"][0] for s in scored)
+    decision=ps.decision_details({k:v["adjusted"] for k,v in main.items()},
+                                 sum(x>0 for x in cls),leave,guards,ncp)
+    cmp={m:ps.interval(ap["C20"]-ap[m]) for m in methods if m!="C20"}
+    cmp["Cflip-B"]=ps.interval(ap["Cflip"]-ap["B"])
+    return decision["verdict"],dict(main=main,guards=guards,guard_intervals=pairs,class_c20_b=cls,
                         leave_one=leave,category_flag=ps.category_flag(main["CB"]["ordinary"][0],leave),
-                        comparisons={m:ps.interval(ap["C20"]-ap[m]) for m in methods if m!="C20"})
+                        comparisons=cmp,p_positive_classes=int(ncp), decision=decision,
+                        AP_gain_retained=ps.interval(ps.retained_gain(c,f,b)
+                             for c,f,b in zip(ap["C20"],ap["B40"],ap["B"],strict=True)))
+
+def virtual_small_tables(objects, errors, weights, labels=None):
+    counts = ("area", "tp") if labels is not None else ("K", None)
+    now = []
+    for c in CLASSES:
+        group = {k:[r for r in objects if r["category"]==c and r["method"]==k]
+                 for k in ("C20","P")}
+        err=[r for r in errors if r["category"]==c]
+        rows=[]
+        for i,(a,b) in enumerate(zip(group["C20"],group["P"],strict=True)):
+            req(a["identity"]==b["identity"], "INVARIANT", "paired identity mismatch")
+            rs=[x for x in err if x["index"]==i]
+            req(len(rs)==12,"INVARIANT","paired diagnostic view count")
+            means={k.lower():float(np.mean([r[k] for r in rs]))
+                      for k in ("E_C","E_R","E_H","E_V","M_C","M_B")}
+            rows.append(dict(c_pixels=a[counts[0]],p_pixels=b[counts[0]],total_pixels=12*224*224,
+                             c_domains=a["domains"],p_domains=b["domains"],
+                             **{k.replace("_",""):v for k,v in means.items()}))
+        now.append(rows)
+    w=[a.tolist() for a in weights]
+    sm=ps.audit_small_tables(now,w,labels)
+    return dict(rows=now,weights=w,labels=labels,summary=sm)
 
 def virtual_lights(c,j,n):
     # Synthetic separable field raises no false confidence about real performance.
@@ -510,8 +551,11 @@ def fire_hist(c,ids,labels):
     return np.array([int(r["trigger"]) for r in old],dtype=bool)
 
 def run(stage, normal, targets, root, virtual=False, virtual_payload=virtual_lights):
+    if virtual is not True:
+        reject_real()
+    req(normal is None and targets is None, "UNAUTHORIZED", "private pointers are not accepted")
     stage_i=STAGES.index(stage)
-    ar=root if virtual else ART
+    ar=root
     if virtual:
         req(root.name.startswith("virtual-"),"ASSET","virtual output directory must start virtual-")
     else:
@@ -533,6 +577,7 @@ def run(stage, normal, targets, root, virtual=False, virtual_payload=virtual_lig
     aud=Audit(stage,sdir,virtual,0 if stage!="fit" or virtual else read(ART/"e0.json")["seconds"])
     o,v,err,test_blocks,pops,budgets=[],[],[],[],[],[]
     cuts={}; design={}; allw=[]
+    evaluation_only=[]; actual_seals=[]; labels_by_class=[]; fit_p99={}
     try:
         aud.probe()
         if not virtual:
@@ -548,6 +593,8 @@ def run(stage, normal, targets, root, virtual=False, virtual_payload=virtual_lig
             design=read(ar/"fit-design.json")
         if stage_i>=2:
             cuts=read(ar/"calibration-thresholds.json")
+        if stage=="test":
+            fit_p99=read(ar/"fit-synthetic-p99.json")
         norms=[(2 if virtual else (NORM_N.get(stage) or len(hst.ids(c))))
                for c in CLASSES] if stage!="test" else []
         dw=ps.bootstrap_views(norms,draws=40 if virtual else 10000) if stage=="development" else []
@@ -558,6 +605,9 @@ def run(stage, normal, targets, root, virtual=False, virtual_payload=virtual_lig
             maps, es, d, na, nb=category(c,ci,n,hst,virtual,virtual_payload,design,aud,stage=="fit")
             if stage=="fit":
                 design[c]=d
+                # As in historical fit per class/view: one pooled 99th percentile across lamps.
+                fit_p99[c]=[float(np.quantile(virtual_payload(c,j,n)[0],.99,method="higher"))
+                            for j in range(12)]
             if stage=="calibration":
                 cuts[c],bu=calibration_from(c,ids,maps,na,nb,virtual); budgets.append(bu)
             if stage=="development":
@@ -581,8 +631,22 @@ def run(stage, normal, targets, root, virtual=False, virtual_payload=virtual_lig
                 maps={p[:-4]:np.load(class_dir/p,mmap_mode="r",allow_pickle=False) for p in predictions}
                 req(all(digest(class_dir/p)==d for p,d in predictions.items()), "INVARIANT","prediction hash changed")
                 if virtual:
+                    from .phase_diagnostics import diagnostics, seal_predictions
+                    aud.note(event="prediction_sealed_before_fixture_labels",category=c)
+                    actual_seals.append(dict(category=c,sha256=digest(sealed,True)))
                     ids,m,y,_=virtual_targets(c,n); fire=np.ones(n,bool)
+                    labels_by_class.append(y.tolist())
                     w=ps.bootstrap_views([n]*10,labels=[y]*10,draws=12)[ci][1:]
+                    historical=np.stack([virtual_payload(c,j,n)[0] for j in range(12)],axis=1)
+                    for i, identity in enumerate(ids):
+                        original={k:maps[k][i] for k in maps}
+                        dseal=seal_predictions(original)
+                        thresholds={k:cuts[c]["Bcal" if k=="B" else k] for k in original}
+                        diag=diagnostics(dseal,historical_o=historical[i],
+                                         fit_p99=np.asarray(fit_p99[c])[:,None,None,None],
+                                         positive=m[i],threshold=thresholds)
+                        evaluation_only.append(dict(category=c,identity=identity,**diag))
+                    del historical
                 else:
                     ids,m,y,_=hst.target(c,sealed); fire=fire_hist(c,ids,y)
                     w=hst.weights(c)
@@ -623,15 +687,31 @@ def run(stage, normal, targets, root, virtual=False, virtual_payload=virtual_lig
         verdict="PASS"
         if stage=="fit":
             put("design.json",design)
+            put("synthetic-p99.json",fit_p99)
         elif stage=="calibration":
             req(virtual or sum(b["budget"] for b in budgets)==103456,
                 "BASELINE_REGRESSION","historical calibration total")
             put("thresholds.json",cuts);put("budget.csv",budgets)
         elif stage=="development":
             verdict,res=all_risk(o,allw,virtual);put("risk.json",res)
+            auditable=virtual_small_tables(o,err,allw)
+            for key in ("pixel","object"):
+                req(np.allclose(auditable["summary"][key]["ordinary"],res[key],atol=1e-10,rtol=0),
+                    "INVARIANT","independent development risk mismatch")
+            put("small-tables.json",auditable)
         else:
             verdict,res=test_summarize(test_blocks,err,allw,virtual)
             put("population.csv",pops);put("near.csv",[r for sb in test_blocks for r in sb["near"]])
+            put("diagnostic.json",{"predictions":actual_seals,"rows":evaluation_only})
+            auditable=virtual_small_tables(o,err,allw,labels_by_class)
+            ps.verify_small_table_claims(auditable["rows"],auditable["weights"],
+                                         auditable["summary"],labels_by_class)
+            for key in ("ER","EHV","MB"):
+                req(all(x==y or x is not None and y is not None and abs(x-y)<=1e-10
+                        for q in ("ordinary","adjusted") for x,y in zip(
+                           auditable["summary"][key][q],res["main"][key][q],strict=True)),
+                    "INVARIANT","independent test mechanism ratio mismatch")
+            put("small-tables.json",auditable)
             put("decision.json",res)
         put("exit.json",dict(stage=stage,utc=stamp(),exit=0,verdict=verdict,completed=aud.categories))
         seal=dict(stage=stage,virtual=virtual,anchor=anchor,head=h,config=cfg["bindings"],
@@ -651,44 +731,8 @@ def run(stage, normal, targets, root, virtual=False, virtual_payload=virtual_lig
         raise
 
 def qualify_e0(output):
-    import importlib.util
-    t=time.monotonic()
-    cfgp=ART/"freeze.json"
-    req(read(cfgp)==frozen(), "ASSET", "E0 freeze mismatch")
-    req(git("branch","--show-current")==BRANCH and not git("status","--porcelain"),
-        "CONFLICT","E0 requires committed clean branch")
-    head=git("rev-parse","HEAD")
-    output=output.resolve()
-    repo=Path.cwd().resolve()
-    req(not output.is_relative_to(repo) and not repo.is_relative_to(output),
-        "ASSET","E0 output must be isolated outside checkout")
-    req(output.is_dir() and shutil.disk_usage(output).free>=30*GIB,
-        "RESOURCE","E0 free-space floor")
-    req(all(importlib.util.find_spec(k) is not None for k in ("torch","adeval")),
-        "ASSET","existing historical readout/metric runtime not installed")
-    rd=output/"e0"
-    rd.mkdir(exist_ok=False)
-    write(rd/"attempt.json",dict(utc=stamp(),head=head,stage="e0"))
-    sink=rd/"tests.log"
-    env=dict(os.environ,TASK019_VIRTUAL_PARENT_KERNEL="1",OMP_NUM_THREADS="1",OPENBLAS_NUM_THREADS="1",
-             TMPDIR=str(rd))
-    commands=[[sys.executable,"-B","-m","unittest","discover","-s","tests/attribution","-p","test_phase_" + m + ".py"]
-              for m in ("stats","evaluation","pipeline")]
-    commands.append([sys.executable,"-B","-c",
-        "import runpy; m=runpy.run_path('tests/attribution/test_phase_math.py'); "
-        "[(print(k),m[k]()) for k in sorted(m) if k.startswith('test_')]"])
-    passed=False
-    try:
-        with sink.open("w",encoding="utf-8") as f:
-            for args in commands:
-                subprocess.run(args,stdout=f,stderr=subprocess.STDOUT,env=env,check=True,timeout=HOURS["fit"]*3600-(time.monotonic()-t))
-        req(shutil.disk_usage(output).free>=30*GIB,"RESOURCE","E0 final free-space floor")
-        passed=True
-    finally:
-        exit_record=dict(status="PASS" if passed else "BLOCKED_IMPLEMENTATION",head=head,
-               config=digest(cfgp,True),seconds=time.monotonic()-t,log_sha256=digest(sink),utc=stamp())
-        write(rd/"exit.json",exit_record)
-        write(ART/("e0.json" if passed else "e0-failure.json"),exit_record)
+    # Preserve the historical registered receipt; official revision checks use phase_revision.
+    reject_real()
 
 def main(argv=None):
     ap=argparse.ArgumentParser(description=__doc__)
@@ -699,12 +743,14 @@ def main(argv=None):
     ap.add_argument("--virtual",action="store_true")
     a=ap.parse_args(argv)
     if a.stage=="freeze":
-        req(not a.virtual,"ASSET","freeze real repository config only")
-        write(ART/"freeze.json",frozen());return
+        reject_real()
     if a.stage=="e0":
         req(not a.virtual and a.output is not None,"ASSET","E0 needs an isolated output path")
         qualify_e0(a.output)
         return
+    if not a.virtual:
+        reject_real()
+    req(a.score_root is None and a.target_root is None,"ASSET","private roots not supported by synthetic CLI")
     req(a.output is not None and (a.virtual or a.score_root is not None),
         "ASSET","logical score and isolated output roots required")
     req(a.stage!="test" or a.virtual or a.target_root is not None,"ASSET","logical test target root required")

@@ -34,7 +34,7 @@ class PhaseStatsTest(unittest.TestCase):
             with self.subTest(key=key):
                 self.assertEqual(decide(baseline | {key:row},7,[.1]*10,guard),status)
         self.assertEqual(decide(baseline,7,[.09]*10,guard | {"near_fpr_delta":.01}),
-                         "STOP_PHASE_GUARDRAIL")
+                         "LIMITED_SINGLE_CATEGORY")
         self.assertEqual(category_flag(.2,[.09]*10), "LIMITED_SINGLE_CATEGORY")
         self.assertIsNone(category_flag(.2,[.1]*10))
 

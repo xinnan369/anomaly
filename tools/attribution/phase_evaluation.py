@@ -71,7 +71,7 @@ def region_integral(pos, neg, limit):
 
 
 def evaluate_class(category, maps, masks, labels, fire, cuts, weights, *,
-                   device="cpu", region_histograms=None, deadline=None, ids=None,
+                   device=None, region_histograms=None, deadline=None, ids=None,
                    high=None):
     """Score one class after sealing every candidate prediction. Rates are fractions.
 
@@ -100,7 +100,9 @@ def evaluate_class(category, maps, masks, labels, fire, cuts, weights, *,
         if not np.equal(w[:,y==s].sum(1), (y==s).sum()).all():
             raise ValueError("BLOCKED_ASSET stratified bootstrap counts")
     if region_histograms is None:
-        from .p2_metrics import region_histograms
+        from .phase_revised_metrics import region_histograms_bound as region_histograms
+        if device is None:
+            raise ValueError("BLOCKED_IMPLEMENTATION explicit production metric device required")
     regions, dist = {}, {}
     tiny = 0
     for i,j in np.ndindex(m.shape[:2]):

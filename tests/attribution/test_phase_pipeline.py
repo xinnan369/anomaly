@@ -50,6 +50,12 @@ class Pipeline(unittest.TestCase):
             self.assertEqual(len(d["selected"]),12)
             self.assertTrue(all(len(v["C20"])==20 for v in d["selected"].values()))
         self.check_block("BLOCKED_CONFLICT","test")
+        from tools.attribution.phase_audit import audit
+        self.assertEqual(audit(self.root)["seals"]["test"],"INCONCLUSIVE")
+        diagnostics=r.read(self.root/"test-diagnostic.json")
+        self.assertEqual(len(diagnostics["rows"]),20)
+        self.assertEqual(len(diagnostics["predictions"]),10)
+        self.assertTrue(all("0-3" in x["lamp_groups"]["C20"] for x in diagnostics["rows"]))
 
 if __name__ == "__main__":
     unittest.main()

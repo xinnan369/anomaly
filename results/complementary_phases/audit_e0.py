@@ -17,6 +17,10 @@ import time
 import warnings
 from zipfile import ZipFile
 
+# Historical normal-archive CLI is disabled before any dependency import.
+if __name__ == "__main__":
+    raise SystemExit("BLOCKED_UNAUTHORIZED: original archive validator is disabled; synthetic E0 only")
+
 import adeval
 import numpy as np
 import scipy
@@ -38,6 +42,7 @@ def check(ok, reason):
 
 
 def stage_files(root, stage):
+    r.reject_real()
     # The private allow-list comes entirely from fixed role, category and view constants.
     attempt = ROLES[stage]
     directory = root / attempt
@@ -274,6 +279,7 @@ def runtime():
 
 
 def main():
+    r.reject_real()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--normal-root", type=Path, required=True)
     parser.add_argument("--e0-root", type=Path, required=True)

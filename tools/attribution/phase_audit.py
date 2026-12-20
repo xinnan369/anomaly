@@ -7,7 +7,7 @@ from itertools import combinations
 from math import isclose, isfinite
 from pathlib import Path
 from statistics import mean
-from .phase_stats import development, decide
+from .phase_stats import development, decide, decision_details, verify_small_table_claims
 
 CLASSES = "Bird Car Cube Dice Doll Holder Motor Ring Teapot Tube".split()
 PARENT = "131fcf3ef11bfa496f952c6f71b05823675a2643"
@@ -78,13 +78,17 @@ def design(p):
     return len(data)*12
 
 def audit(root=ROOT):
+    if root.resolve() == ROOT.resolve():
+        from .phase_revision import audit as revision_audit
+        return revision_audit()
+    need(root.name.startswith("virtual-") and not root.is_symlink(), "synthetic audit only")
     stage_names=("fit","calibration","development","test")
     found={}
     for name in stage_names:
         p=root/(name+"-seal.json")
         if not p.exists(): continue
         d=read(p)
-        need(d["stage"]==name,"seal role")
+        need(d["stage"]==name and d["virtual"] is True,"synthetic seal role")
         need(all(s in found and found[s]=="PASS" for s in stage_names[:stage_names.index(name)]),"stage order")
         for n,h in d["outputs"].items():
             need(Path(n).name==n and sha(root/n)==h,"hash mismatch "+n)
@@ -94,22 +98,20 @@ def audit(root=ROOT):
     if "development" in found:
         rr=read(root/"development-risk.json")
         need(development(rr["domains_c"],rr["domains_p"],rr["pixel"][2],rr["object"][2])==found["development"],"dev verdict")
+    for stage in ("development","test"):
+        if stage in found:
+            sm=read(root/(stage+"-small-tables.json"))
+            verify_small_table_claims(sm["rows"],sm["weights"],sm["summary"],sm["labels"])
     if "test" in found:
         d=read(root/"test-decision.json")
         if d["class_c20_b"]:
             need(decide({k:v["adjusted"] for k,v in d["main"].items()},sum(x>0 for x in d["class_c20_b"]),
                         d["leave_one"],d["guards"])==found["test"],"test verdict")
-    pre=root/"preflight.json"
-    if pre.exists():
-        q=read(pre)
-        need(q["parent"]==PARENT,"wrong parent")
-        if q.get("real_status","").startswith("BLOCKED_"):
-            need(not found,"blocker conflicts with real stage seal")
-        refs=public_parent(Path("results/core_validation/ap-percent.csv"))
-        for k,v in refs.items():
-            need(isclose(v,q["history"][k],rel_tol=0,abs_tol=1e-9),"bad historical ref "+k)
-        return dict(seals=found,real_status=q["real_status"],historical=refs)
-    return dict(seals=found)
+            check=decision_details({k:v["adjusted"] for k,v in d["main"].items()},
+                                   sum(x>0 for x in d["class_c20_b"]),d["leave_one"],
+                                   d["guards"],d["p_positive_classes"])
+            need(check==d["decision"],"full decision evidence")
+    return dict(seals=found,release_authorized=False)
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)

@@ -29,36 +29,68 @@ def development(domains_c, domains_p, pixel_hi, object_hi):
     return "PASS"
 
 
-def decide(main, positive_classes, leave_one, guardrails):
-    """Return first registered verdict. All main rows are (point,lo,hi).
+def decision_details(main, positive_classes, leave_one, guardrails, p_positive_classes=None):
+    """Report each registered gate and independent baseline promotion eligibility."""
+    clean = {}
+    for key in MAIN:
+        row = main.get(key)
+        clean[key] = tuple(map(float,row)) if row is not None and len(row) == 3 and all(map(finite, row)) else None
+    cb, cp = clean["CB"], clean["CP"]
+    counts_ok = finite(positive_classes) and int(positive_classes)==positive_classes and 0<=positive_classes<=10
+    loo_ok = leave_one is not None and len(leave_one) == 10 and all(map(finite, leave_one))
+    keys = ("domains_c", "domains_p", "pixel_hi", "object_hi", "recall_lo",
+            "tiny_lo", "aupro30_lo", "aupro05_lo", "near_fpr_delta")
+    g = {k: guardrails.get(k) for k in keys}
+    valid_g = all(map(finite, g.values())) and all(
+        g[k] == int(g[k]) and g[k] >= 0 for k in keys[:2])
+    parts = {
+        "cb_point": None if cb is None else cb[0] >= .20,
+        "cb_lower": None if cb is None else cb[1] > 0,
+        "cb_categories": None if not counts_ok else int(positive_classes) >= 7,
+        "leave_nine": None if cb is None or not loo_ok else min(leave_one) >= cb[0]/2,
+    }
+    parts.update({k: None if clean[k] is None else clean[k][1] > -.20 for k in NONINFERIOR})
+    parts.update({k: None if clean[k] is None else clean[k][2] < 1 for k, _ in MECHANISM})
+    def check(k, limit, lower=False):
+        v = g[k]
+        return None if not finite(v) else bool(v >= limit) if lower else bool(v <= limit)
+    parts["domains"] = (None if not all(finite(g[k]) and g[k] == int(g[k]) and g[k] >= 0 for k in keys[:2])
+                        else 10 * int(g["domains_c"]) <= 11 * int(g["domains_p"]))
+    parts.update(pixel_hi=check("pixel_hi", .10), object_hi=check("object_hi", 5.0))
+    parts.update({k: check(k, -1, lower=True) for k in keys[4:8]})
+    parts["near_fpr_delta"] = check("near_fpr_delta", 0)
+    practical = [parts[k] for k in ("domains", *keys[2:])]
+    promotion = dict(point=None if cp is None else cp[0] >= .50,
+                     lower=None if cp is None else cp[1] > 0,
+                     categories=None if not finite(p_positive_classes) else int(p_positive_classes) >= 7,
+                     guardrails=None if None in practical else all(practical))
+    eligible = None if None in promotion.values() else all(promotion.values())
+    if None in clean.values() or not (counts_ok and loo_ok and valid_g):
+        verdict = "INCONCLUSIVE"
+    elif not all(parts[k] for k in ("cb_point", "cb_lower", "cb_categories")):
+        verdict = "STOP_PHASE_AP"
+    elif not parts["leave_nine"]:
+        verdict = "LIMITED_SINGLE_CATEGORY"
+    elif not all(parts[k] for k in NONINFERIOR):
+        verdict = "INCONCLUSIVE_PHASE_NONINFERIORITY"
+    else:
+        verdict = next((reason for k, reason in MECHANISM if not parts[k]), None)
+        if verdict is None:
+            verdict = "GO_PHASE_EFFICIENCY_EXPLORATORY" if all(practical) else "STOP_PHASE_GUARDRAIL"
+    return dict(verdict=verdict, parts=parts, promotion=promotion,
+                promotion_eligible=eligible, baseline_replaced=False)
 
-    Guardrails mapping: domains_c/domains_p, pixel_hi/object_hi, and
-    recall_lo/tiny_lo/aupro30_lo/aupro05_lo (all pp), near_fpr_delta
-    (C20 minus P, pp, at first 50% recall in each class).
-    """
-    for k in MAIN:
-        row = main.get(k)
-        if row is None or len(row) != 3 or not all(map(finite, row)):
-            return "INCONCLUSIVE"
-    if not finite(positive_classes) or len(leave_one) != 10 or not all(map(finite, leave_one)):
-        return "INCONCLUSIVE"
-    pt, lo, _ = main["CB"]
-    if pt < 0.20 or lo <= 0 or positive_classes < 7:
-        return "STOP_PHASE_AP"
-    if any(main[key][1] <= -0.20 for key in NONINFERIOR):
-        return "INCONCLUSIVE_PHASE_NONINFERIORITY"
-    for key, reason in MECHANISM:
-        if main[key][2] >= 1:
-            return reason
-    dev = development(*(guardrails.get(k) for k in
-                        ("domains_c", "domains_p", "pixel_hi", "object_hi")))
-    lows = [guardrails.get(k) for k in ("recall_lo", "tiny_lo", "aupro30_lo", "aupro05_lo")]
-    near = guardrails.get("near_fpr_delta")
-    if dev == "INCONCLUSIVE" or not all(map(finite, [*lows, near])):
-        return "INCONCLUSIVE"
-    if dev != "PASS" or min(lows) < -1 or near > 0:
-        return "STOP_PHASE_GUARDRAIL"
-    return "GO_PHASE_EFFICIENCY_EXPLORATORY"
+
+def decide(main, positive_classes, leave_one, guardrails):
+    """Return the first registered verdict after validating all required data."""
+    return decision_details(main, positive_classes, leave_one, guardrails)["verdict"]
+
+
+def retained_gain(c20, b40, b):
+    """Return the fraction of B40-over-B AP gain retained by C20."""
+    if not all(map(finite, (c20, b40, b))) or b40 <= b:
+        return None
+    return (c20 - b) / (b40 - b)
 
 
 def interval(draws, adjusted=False):
@@ -68,14 +100,14 @@ def interval(draws, adjusted=False):
         raise ValueError("need the identity and at least one draw")
     point, *sample = x
     if not finite(point) or not all(map(finite, sample)):
-        return point if finite(point) else None, None, None
+        return float(point) if finite(point) else None, None, None
     sample.sort()
     def quantile(p):
         i = (len(sample) - 1) * p
         j = floor(i)
         return sample[j] + (sample[min(j + 1, len(sample) - 1)] - sample[j]) * (i - j)
     a, b = (1/240, 239/240) if adjusted else (0.025, 0.975)
-    return point, quantile(a), quantile(b)
+    return float(point), float(quantile(a)), float(quantile(b))
 
 
 def bootstrap_views(rows, labels=None, seed=None, draws=10000):
@@ -141,7 +173,7 @@ def macro_ratio(num, den, weights):
 
 
 def category_flag(cb_point, leave_one):
-    """Diagnostic, not a gate or permission to exclude a class."""
+    """Registered concentration flag, not permission to exclude a class."""
     if (finite(cb_point) and len(leave_one) == 10
             and all(map(finite, leave_one)) and min(leave_one) < cb_point / 2):
         return "LIMITED_SINGLE_CATEGORY"
@@ -169,3 +201,84 @@ def main_intervals(ap, *, ec, er, ehv, mc, mb):
         raise ValueError("mismatched paired draws")
     return {k: {"ordinary": interval(v), "adjusted": interval(v, adjusted=True)}
             for k, v in raw.items()}
+
+def audit_small_tables(rows, weights, labels=None):
+    """Pure Python; rows are ten class sequences of view-averaged object dicts.
+
+    Required fields: c_pixels,p_pixels,total_pixels,c_domains,p_domains,
+    ec,er,eh,ev,mc,mb. labels are ten sequences in frozen object order
+    (0 normal, 1 abnormal); weights include identity then common paired draws.
+    """
+    from math import fsum
+    if len(rows) != 10 or len(weights) != 10 or (labels is not None and len(labels) != 10):
+        raise ValueError("expected ten classes")
+    labs = [[0] * len(c) for c in rows] if labels is None else labels
+    samples = len(weights[0])
+    if samples < 2 or any(len(w) != samples for w in weights):
+        raise ValueError("invalid draw count")
+    keys = ("pixel", "object", "ER", "EHV", "MB")
+    draws = {k: [] for k in keys}
+    fields = ("ec", "er", "eh", "ev", "mc", "mb")
+    parsed = []
+    domains_c = domains_p = 0
+    for group, y, w in zip(rows, labs, weights):
+        if not group or len(group) != len(y) or any(v not in (0,1) for v in y):
+            raise ValueError("invalid object roles")
+        normal = [i for i,v in enumerate(y) if not v]
+        if not normal:
+            raise ValueError("no normal objects in class")
+        pairs = []
+        e = []
+        for i,r in enumerate(group):
+            c,p,n,dc,dp = (r[k] for k in
+                           ("c_pixels","p_pixels","total_pixels","c_domains","p_domains"))
+            if not all(finite(v) and v == int(v) and v >= 0 for v in (c,p,n,dc,dp)) or not (
+                    n > 0 and 0 <= dc <= c <= n and 0 <= dp <= p <= n):
+                raise ValueError("invalid object counts")
+            if i in normal:
+                domains_c += dc
+                domains_p += dp
+            pairs.append((100*(c-p)/n,100*(int(c>0)-int(p>0))))
+            e.append(tuple(r[k] for k in fields))
+        if any(not finite(v) or v < 0 for rr in e for v in rr):
+            raise ValueError("invalid MSE table")
+        parsed.append((pairs, e, w, normal, [i for i,v in enumerate(y) if v]))
+    for t in range(samples):
+        cc = []
+        for pairs,e,w,norm,abn in parsed:
+            z = [int(n) if finite(n) and n == int(n) else -1 for n in w[t]]
+            if len(z) != len(e) or min(z) < 0 or (not t and any(n != 1 for n in z)):
+                raise ValueError("invalid weight row")
+            if sum(z[i] for i in norm) != len(norm) or sum(z[i] for i in abn) != len(abn):
+                raise ValueError("invalid stratum weight sum")
+            risks = [fsum(z[i]*pairs[i][k] for i in norm)/len(norm) for k in range(2)]
+            mse = [fsum(z[i]*e[i][k] for i in range(len(e)))/len(e) for k in range(6)]
+            cc.append(risks+mse)
+        pixel,obj,ec,er,eh,ev,mc,mb = [fsum(c[k] for c in cc)/10 for k in range(8)]
+        den = .5*(eh+ev)
+        for k,v in zip(keys,(pixel,obj,ec/er if er else None,ec/den if den else None,mc/mb if mb else None)):
+            draws[k].append(v)
+    result = {k: {"ordinary": interval(draws[k])} for k in keys}
+    for k in ("ER", "EHV", "MB"):
+        result[k]["adjusted"] = interval(draws[k], adjusted=True)
+    result["domains_c"],result["domains_p"] = domains_c,domains_p
+    result["development"] = development(domains_c,domains_p,result["pixel"]["ordinary"][2],
+                                        result["object"]["ordinary"][2])
+    return result
+
+
+def verify_small_table_claims(rows, weights, claimed, labels=None, atol=1e-10):
+    """Reject inconsistent archived values; does not certify pixel AP/AUPRO."""
+    actual = audit_small_tables(rows, weights, labels)
+    def compare(a,b,key):
+        if isinstance(a,dict) and isinstance(b,dict) and a.keys()==b.keys():
+            for k in a:
+                compare(a[k],b[k],f"{key}.{k}")
+        elif isinstance(a,tuple) and isinstance(b,(tuple,list)) and len(a)==len(b):
+            for i,(u,v) in enumerate(zip(a,b)):
+                compare(u,v,f"{key}[{i}]")
+        elif a != b and (not isinstance(a,(int,float)) or not isinstance(b,(int,float))
+                         or not finite(b) or abs(a-b)>atol):
+            raise ValueError(f"small-table mismatch: {key}")
+    compare(actual,claimed,"audit")
+    return actual
