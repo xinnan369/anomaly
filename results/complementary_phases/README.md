@@ -6,6 +6,19 @@
 - [Frozen staged configuration](freeze.json)
 - [Original cloud preflight receipt](preflight.json)
 
+## TASK-019 normal-v1 · PASS through development
+
+[Authorization](normal-v1/authorization.json) · [Production freeze](normal-v1/freeze.json) · [Protocol](../../instructions/TASK-019-NORMAL.md). E3 NOT_RUN. Earlier sections describe historical gates.
+
+| Stage | Sealed evidence | Details |
+|---|---|---|
+| Synthetic | [bridge](normal-v1/bridge/seal.json) | [26 tests](normal-v1/bridge/tests.json), [CUDA calls and repeats](normal-v1/bridge/calls.json) |
+| Fit | [fit](normal-v1/fit/seal.json) | [cuts](normal-v1/fit/slices.json), [replay](normal-v1/fit/replay.json), [inputs](normal-v1/fit/access.json), per-class JSON and error CSV beside seal |
+| Calibration | [calibration](normal-v1/calibration/seal.json) | [thresholds](normal-v1/calibration/thresholds.json), [budgets](normal-v1/calibration/budgets.json), [inputs](normal-v1/calibration/access.json) |
+| Development | [development](normal-v1/development/seal.json) | [risk](normal-v1/development/risk.json), [summary](normal-v1/development/summary.json), [objects](normal-v1/development/objects.json), [views](normal-v1/development/views.csv), [errors](normal-v1/development/errors.json), [weight hashes](normal-v1/development/weights.json), [inputs](normal-v1/development/access.json) |
+
+CPU check from the repository with full Git history, LF files and Python 3.11.11 in the historical environment: `python -B -m tools.attribution.normal019 audit development`. See the report for the Python 3.13 summation caveat.
+
 ## E0 v5 stable scoring
 
 [Protocol](../../instructions/TASK-019-E0-STABLE.md) · [First rejected capture](e0-stable-v5/initial/receipt.json) · [Source binding](e0-stable-v5/freeze-v5-source.json) · [Calls](e0-stable-v5/calls.json) · [Tests](e0-stable-v5/validation.json) · [Execution](e0-stable-v5/execution.json) · [Receipt](e0-stable-v5/receipt.json) · [Audit](e0-stable-v5/audit.json)
