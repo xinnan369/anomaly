@@ -46,4 +46,4 @@
 
 ## TASK-019
 
-[执行报告](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [结果索引](../results/complementary_phases/README.md)：BLOCKED_RESOURCE / BLOCKED_ASSET；真实阶段均未运行。
+[本机 E0 报告](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [登记回执](../results/complementary_phases/e0.json) · [兼容性回执](../results/complementary_phases/e0-local.json) · [结果索引](../results/complementary_phases/README.md)。登记入口 PASS，ADEval 补充检查 BLOCKED_IMPLEMENTATION。无真实阶段结果。

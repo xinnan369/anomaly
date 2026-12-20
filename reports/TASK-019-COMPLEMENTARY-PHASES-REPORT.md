@@ -2,7 +2,61 @@
 
 [Issue #62](https://github.com/xinnan369/anomaly/issues/62) · [冻结协议](../instructions/TASK-019.md) · [结果索引](../results/complementary_phases/README.md) · [预查回执](../results/complementary_phases/preflight.json)
 
-## 裁决
+## 本机 E0 复核（2026-12-20）
+
+**冻结入口 PASS，补充兼容性检查 BLOCKED_IMPLEMENTATION。** 入口只用合成数据检查流程。实际安装的评价库可导入，但冻结调用方式在合成输入上失败。本机资源门槛满足，评价接口仍阻塞，未放行后续阶段。真实 fit、calibration、development 和 E3 均为 NOT_RUN。保留 P，未产生 C20 结果。
+
+[登记回执](../results/complementary_phases/e0.json) · [本机脱敏回执](../results/complementary_phases/e0-local.json) · [只读核查脚本](../results/complementary_phases/audit_e0.py) · [原草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63)
+
+### 冻结与资源
+
+- 原分支 `research/task-019-complementary-phases`，父线 `131fcf3ef11bfa496f952c6f71b05823675a2643`，实现 `9a4e5caa1ce5f78de3a707815dccb4fa1edb39b8`，本次执行起点 `985f774fdb73f46a9ddf981cdefa8d5dc74e9ccd`。入口执行前工作树干净。配置 LF SHA-256 为 `7c845f9f14f750fe74a3aecac249a7f0539aced0adb24c530430663380056b09`，35/35 项匹配。未改算法、种子 420190、20 张预算或判据。
+- WSL2 Ubuntu 22.04 既有 Python 3.11.11、PyTorch 2.2.2+cu121、ADEval 1.1.0、NumPy 1.26.4、SciPy 1.13.0。与历史版本及锁文件核对。原工作树未动，WSL 用本机 Git for Windows 识别独立工作树。
+- E 盘隔离输出卷在登记入口前后可用 251.84 / 251.84 GiB，均超过 30 GiB。只读核查还记录运行前后字节数。原入口单次运行 159.04 秒，外层命令含启动 181.91 秒，子进程峰值 RSS 535.98 MiB。原始日志与分数均留在本机。登记入口在本地 E0 目录留下 907 字节的尝试、日志与退出文件。
+- 入口退出 0，统计 3 组、评分 2 组、虚拟流程 2 组、数学 4 组全部通过。虚拟流程走历史 PyTorch 像素读出，区域直方图仍使用 `virtual_histograms`。登记入口只检查 ADEval 能否被发现，未检查其真实累计器的数值兼容性。已核对原始测试日志摘要和仓外退出回执。
+
+### 正常归档
+
+|正常登记目录|物件|逐灯文件|原生图文件|通过校验的字节数|
+|---|---:|---:|---:|---:|
+|fit3|180|120|10|691,040,080|
+|calibration3|60|120|10|230,453,200|
+|development4|59|120|10|226,614,976|
+|合计|299|360|30|1,148,108,256|
+
+390/390 份归档均通过，未读取其他 attempt。上表为本机已有文件规模，实验下载量为零。补充检查耗时 63.10 秒，峰值 RSS 750.91 MiB，RTX 3090 峰值张量分配 4.75 MiB。
+
+仅按 013 正常阶段白名单读取逐灯及原生 NPZ 字节流，核对 013 封印、014 输入登记、文件大小、SHA-256 与 ZIP 成员顺序。未解压或反序列化分数，不计算真实分数、拟合配对或重估阈值。此项验证文件可读与登记一致，不涵盖数组数值回归。核对正常物件角色不交叉、每类每视角的身份顺序、720 行历史分灯登记和 014 正常校准预算 103,456 像素。
+
+冻结入口对仓库内公开绑定、封印及资产登记按字节计算摘要，含公开的测试登记文件。未解析测试明细，未打开仓外测试目录中的任何输入、共用私有索引、图像、目标或标签。历史回顾仅用公开的逐类汇总。上述访问说明依据入口、白名单和参数，未做全系统文件访问追踪。未下载实验资源、安装软件、运行模型前向或训练。
+
+### 历史评价库的合成兼容性检查
+
+[冻结入口](../tools/attribution/phase_run.py)保存 FP32 图，调用 [evaluate_class](../tools/attribution/phase_evaluation.py) 时不指定设备，默认 CPU。[历史直方图](../tools/attribution/p2_metrics.py)使用 ADEval 的 `iterative_cuda.EvalAccumulator`。额外检查只调用这一底层接口，不调用真实阶段入口。
+
+以两件、各 12 幅的确定性合成斜坡图，在第二件一个视角放置 6×5 的人工区域。强信号对照给该区域加 0.35。分别检查 16² 与 224² 两种尺寸。无随机选样。另用 32²、63² 常量输入核对 PyTorch 读出形状和数值，通过。
+
+|接口|斜坡输入，两种尺寸|强信号，两种尺寸|
+|---|---|---|
+|默认 CPU|均出现输入 float 与直方图 double 的类型冲突|同一错误|
+|RTX 3090 CUDA|原累计器返回非有限值，冻结一致性检查拒绝|通过，与积分重算的绝对差最大为 2.22×10⁻¹⁶|
+
+CUDA 斜坡样例同时出现标量除法无效警告。ADEval 的截断梯形插值在两个端点高度均为零时存在 0/0 路径。该样例的重算积分为 0，原返回值为 NaN，未用 0 替换。此处只说明合成边界输入下的风险，无法推断真实数据的故障率。未改变默认设备、精度、积分或阈值。原生 PASS 回执只表达冻结入口通过，不能单独作为下阶段授权。需要独立复核评价接口后再决定是否另行授权。
+
+### 本机命令
+
+在仓库根使用已有环境。下列为本次执行的等价命令，省略本机绝对路径。第一条已执行一次，禁止对现有输出重跑。最后一条补充检查在发现兼容性阻塞时输出 JSON 并返回 1。
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PIP_NO_INDEX=1
+CUDA_VISIBLE_DEVICES="" python -B -m tools.attribution.phase_run e0 --output "$E0_ROOT"
+python -B -m tools.attribution.phase_audit
+PYTHONPATH=. python -B results/complementary_phases/audit_e0.py --normal-root "$NORMAL_ROOT" --e0-root "$E0_ROOT"
+```
+
+本机回执另附外层退出、资源和复核脚本摘要。旧审计器仍读取原 `preflight.json`，返回的是下方历史阻塞状态。两份回执分别保留，未覆盖云端记录。
+
+## 首次云端预检（历史记录）
 
 **BLOCKED_RESOURCE / BLOCKED_ASSET，未到科学裁决。** 合成数学和阶段夹具验证通过；注册 E0 未获 PASS，真实 fit、calibration、development、E3 均 **NOT_RUN**。C20 逼近 B40 的精度和真实定位价值都未知。保留 TASK-014 的 P，不更换对照、参数或判决。不合并、不启动 TASK-020。
 

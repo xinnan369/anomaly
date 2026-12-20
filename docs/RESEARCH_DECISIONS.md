@@ -237,3 +237,5 @@ TASK-015 [ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://gith
 ## 2026-12-20 · TASK-019
 
 冻结 C20 的配对目标、种子、预算、独立参照与分阶段判决。因云端 30 GiB 余盘门槛及 Windows 历史分数访问阻塞未运行真实阶段。P 继续作为研究基线；不得从合成验证推断实测增益。
+
+2026-12-20 本机仅复查 E0。登记入口采用虚拟直方图，无法据此确认历史 ADEval 的实际调用兼容性。默认 CPU 路径上，合成 FP32 输入和 double 直方图类型冲突。CUDA 对强信号通过，对弱信号边界样例返回非有限值。保留冻结实现、正式门槛和 P，不切换后端、不替换非有限值、不推进真实阶段。[补充回执](../results/complementary_phases/e0-local.json)

@@ -6,7 +6,7 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 ## 当前状态
 
-- **TASK-019 · BLOCKED_RESOURCE / BLOCKED_ASSET。** 互补相位的虚拟验证完成；真实阶段均未运行，保留 P。[报告](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
+- **TASK-019 · 仅 E0。** 本机冻结入口 PASS，正常分数归档 390/390 可读。历史 ADEval 接口的合成检查为 BLOCKED_IMPLEMENTATION，未放行 fit。保留 P。[报告](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
 
 - **TASK-001 数据集与实验协议审计已完成并通过项目负责人验收（ACCEPTED）。** [审计报告](reports/TASK-001-REPORT.md) · [PR #1](https://github.com/xinnan369/anomaly/pull/1)
 - **TASK-002 已有限例外验收（ACCEPTED_WITH_EXCEPTION）。** 七组原版通过，Dinomaly/Doll 原版故障和独立稳定版分别留存。RTX 4090 未实测。[报告](reports/TASK-002-REPORT.md) · [合并](https://github.com/xinnan369/anomaly/commit/d1ddbb9d698114ccb616ad96c23565f7f2b1e275)

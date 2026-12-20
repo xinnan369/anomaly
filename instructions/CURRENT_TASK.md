@@ -1,6 +1,6 @@
 # 当前任务
 
-**当前登记任务：TASK-019（#62）。** 按协议完成数学与虚拟夹具验证；资源/访问受阻，注册 E0 未通过资格复核，真实阶段均 NOT_RUN。保留 P，待阻塞归档独立验收，不启动 TASK-020。[协议](TASK-019.md) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
+**当前登记任务为 TASK-019（#62），本轮仅限 E0。** 本机登记入口 PASS，历史 ADEval 补充兼容性检查 BLOCKED_IMPLEMENTATION。正常归档 390/390 可读。保留 P。fit、calibration、development、E3 均 NOT_RUN。等待原草稿 PR #63 独立复核。不得启动 fit、读取测试数据、合并或启动 TASK-020。[协议](TASK-019.md) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
 
 [TASK-001](TASK-001.md) 已完成并验收通过（ACCEPTED）。
 
