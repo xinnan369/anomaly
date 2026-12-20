@@ -1,0 +1,56 @@
+{
+  "bindings": {
+    "instructions/TASK-019-ENV.md": "d8b7b79f9f9734368544898903a6291fe7b61b59113f232126b86c0d1cf5615f",
+    "instructions/TASK-019-NORMAL.md": "15362693068df4a013a3b283bcb107ca2e18af5f3e86eb93062427473826e68b",
+    "tools/attribution/normal019_score.py": "220d8aa67e5376604491edfdf87b47d8ad045164d7ce730502149da364c25874",
+    "tools/attribution/phase_evaluation.py": "77e85501add345a3e32525a76f8b321d0d203724262ca4453ff699dc120256e8",
+    "tools/attribution/stable_e0.py": "632c95646958a21e9e3a61cb378fcb4da09f8286d5c086c8556656c7e8b721c7",
+    "tools/environment/compatibility-v1.json": "241d5bb184e984957fb30665dffa349e38c859bf2a91350aa46214a7a752d9cf",
+    "tools/environment/environment.schema.json": "0e1c6f5ece3b34219ae51b81f2e0be23116ee25b6cf3977a0d528122f0c35af4",
+    "tools/environment/fingerprint.py": "da2e06f7cccae3d184bfc1ba4259d0191fcf568b05fb88940da4fd46c1388f7d",
+    "tools/environment/score_compat.py": "7a100beaef1bf237e51462f4f9e6b33100b9473d7c4dd784a58e5a1f6f7d9c12"
+  },
+  "captured_at": "2026-12-20T14:36:46+00:00",
+  "environment_type": "cloud",
+  "execution": {
+    "determinism": "on",
+    "device": "cpu",
+    "dtype": "float32",
+    "seed": 420190
+  },
+  "executor": "Dot",
+  "git": {
+    "dirty": false,
+    "sha": "ce3ae1c39bf2b80eddc68f8202eae1c8ec6d5eb7"
+  },
+  "gpu": {
+    "active_name": "NA",
+    "capability": "NA",
+    "cuda_build": "NA",
+    "cuda_usable": "NA",
+    "inventory": "UNKNOWN"
+  },
+  "packages": {
+    "adeval": "NA",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "torch": "NA"
+  },
+  "platform": {
+    "architecture": "x86_64",
+    "kernel": "6.18.64",
+    "os": "Linux"
+  },
+  "policy_sha256": "85d61d76cc477e8f1d641904ccd48beab463d95ea3381a2e4a34acfa1725e594",
+  "resources": {
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "disk": {
+      "free_bytes": 19866800128,
+      "total_bytes": 20957446144
+    },
+    "host_ram_bytes": 10451398656,
+    "logical_cpus": 9
+  },
+  "schema_version": 1
+}

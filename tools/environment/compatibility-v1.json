@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release",
+  "bindings": [
+    "tools/attribution/phase_evaluation.py",
+    "tools/attribution/normal019_score.py",
+    "tools/attribution/stable_e0.py",
+    "tools/environment/compatibility-v1.json",
+    "tools/environment/environment.schema.json",
+    "tools/environment/fingerprint.py",
+    "tools/environment/score_compat.py",
+    "instructions/TASK-019-NORMAL.md",
+    "instructions/TASK-019-ENV.md"
+  ],
+  "required_packages": ["python", "numpy", "scipy"],
+  "required_by_device": {"cpu": [], "cuda": ["torch"]},
+  "direct_fields": [
+    "platform.os", "platform.kernel", "platform.architecture", "resources.cpu_model",
+    "packages.python", "packages.numpy", "packages.scipy", "packages.torch", "packages.adeval",
+    "execution.device", "execution.dtype", "execution.seed", "execution.determinism",
+    "gpu.cuda_build", "gpu.capability", "gpu.active_name", "gpu.driver_versions"
+  ],
+  "conditional_fields": [
+    "platform.os", "platform.kernel", "resources.cpu_model", "packages.python", "packages.numpy",
+    "packages.scipy", "packages.torch", "execution.device", "execution.dtype", "gpu.cuda_build",
+    "gpu.capability", "gpu.active_name", "gpu.driver_versions"
+  ],
+  "seed": 420190,
+  "tolerance": {
+    "pixel_ap_unweighted": {"atol": 1e-10, "rtol": 0},
+    "pixel_ap_weighted": {"atol": 1e-10, "rtol": 0},
+    "region_integral_030": {"atol": 1e-10, "rtol": 0},
+    "region_integral_005": {"atol": 1e-10, "rtol": 0},
+    "normalized_prefix_index2": {"atol": 1e-7, "rtol": 0},
+    "nonfinite_rejected": {"atol": 0, "rtol": 0}
+  }
+}

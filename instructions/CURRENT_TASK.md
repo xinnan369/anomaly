@@ -1,6 +1,8 @@
 # 当前任务
 
-**TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。** [阶段授权](TASK-019-NORMAL.md)已执行至 development，release_authorized=false。不得重跑、进入 E3、合并 [草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63) 或启动 TASK-020。
+**当前：TASK-019-ENV（#64）仅实现和验证跨环境规范。** [协议](TASK-019-ENV.md) · [报告](../reports/TASK-019-ENV-REPORT.md)。不重跑历史阶段、不放行 E3，报告后等待独立验收。
+
+**历史 TASK-019：正常开发护栏 PASS。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。** [阶段授权](TASK-019-NORMAL.md)已执行至 development，release_authorized=false。不得重跑、进入 E3、合并 [草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63) 或启动 TASK-020。
 
 [TASK-001](TASK-001.md) 已完成并验收通过（ACCEPTED）。
 

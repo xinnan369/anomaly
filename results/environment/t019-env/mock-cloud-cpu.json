@@ -1,0 +1,56 @@
+{
+  "bindings": {
+    "instructions/TASK-019-ENV.md": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "instructions/TASK-019-NORMAL.md": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "tools/attribution/normal019_score.py": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "tools/attribution/phase_evaluation.py": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "tools/attribution/stable_e0.py": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "tools/environment/compatibility-v1.json": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "tools/environment/environment.schema.json": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "tools/environment/fingerprint.py": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "tools/environment/score_compat.py": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "captured_at": "2026-12-20T00:00:00Z",
+  "environment_type": "cloud",
+  "execution": {
+    "determinism": "on",
+    "device": "cpu",
+    "dtype": "float32",
+    "seed": 420190
+  },
+  "executor": "Dot",
+  "git": {
+    "dirty": false,
+    "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "gpu": {
+    "active_name": "NA",
+    "capability": "NA",
+    "cuda_build": "NA",
+    "cuda_usable": "NA",
+    "inventory": "UNKNOWN"
+  },
+  "packages": {
+    "adeval": "NA",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "torch": "NA"
+  },
+  "platform": {
+    "architecture": "x86_64",
+    "kernel": "6.8",
+    "os": "Linux"
+  },
+  "policy_sha256": "85d61d76cc477e8f1d641904ccd48beab463d95ea3381a2e4a34acfa1725e594",
+  "resources": {
+    "cpu_model": "synthetic CPU",
+    "disk": {
+      "free_bytes": 34359738368,
+      "total_bytes": 42949672960
+    },
+    "host_ram_bytes": 8589934592,
+    "logical_cpus": 8
+  },
+  "schema_version": 1
+}

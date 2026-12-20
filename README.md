@@ -6,6 +6,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 ## 当前状态
 
+- **TASK-019-ENV（#64）**：云端优先的跨环境指纹、合成可比性和 E3 前置审计；独立草稿，待验收。[报告](reports/TASK-019-ENV-REPORT.md)
+
 - **TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。** [报告](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
 
 - **TASK-001 数据集与实验协议审计已完成并通过项目负责人验收（ACCEPTED）。** [审计报告](reports/TASK-001-REPORT.md) · [PR #1](https://github.com/xinnan369/anomaly/pull/1)
