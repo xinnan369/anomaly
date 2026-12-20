@@ -95,3 +95,5 @@
 - TASK-019 阻塞归档交付，待独立验收；不是 ACCEPTED 或正式批准。
 - TASK-019 本机 E0 复核（起点 985f774）完成。[登记回执](../results/complementary_phases/e0.json)为 PASS，[兼容性回执](../results/complementary_phases/e0-local.json)为 BLOCKED_IMPLEMENTATION。原始云端记录不变。未授权后续阶段，[草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63) 待独立验收。
 - [#63 前次独立验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6428737068)接受原 E0 阻塞归档、不放行真实阶段；本次安全及合成整改已交付待验收，不是 TASK-019 验收通过。
+
+- [#63 第二次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6428808575)部分通过。按 [#62 补充指令](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7882364642) 修复两处跨表矛盾。28 项检查通过，官方库矩阵 BLOCKED_RESOURCE。本次提交等待独立复核，不授权真实阶段。

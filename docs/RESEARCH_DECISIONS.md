@@ -241,3 +241,5 @@ TASK-015 [ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://gith
 2026-12-20 本机仅复查 E0。登记入口采用虚拟直方图，无法据此确认历史 ADEval 的实际调用兼容性。默认 CPU 路径上，合成 FP32 输入和 double 直方图类型冲突。CUDA 对强信号通过，对弱信号边界样例返回非有限值。保留冻结实现、正式门槛和 P，不切换后端、不替换非有限值、不推进真实阶段。[补充回执](../results/complementary_phases/e0-local.json)
 
 TASK-019 E0 补充：明确未定义→AP→留九类→非劣→机制→护栏的优先级，单列晋级；仅允许合成，真实入口锁定。历史官方兼容性阻塞未被推翻。
+
+TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态推导评价库结论，以逐件计数和配对权重复核阶段裁决。证据矛盾时拒绝采信。保持 P、20 张预算、指标与阈值不变。历史 BLOCKED_IMPLEMENTATION 未解除。

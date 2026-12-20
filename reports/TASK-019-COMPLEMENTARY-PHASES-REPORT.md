@@ -2,6 +2,44 @@
 
 [Issue #62](https://github.com/xinnan369/anomaly/issues/62) · [冻结协议](../instructions/TASK-019.md) · [结果索引](../results/complementary_phases/README.md) · [预查回执](../results/complementary_phases/preflight.json)
 
+## 第二轮 E0 整改（2026-12-20）
+
+**28/28 项合成和工程检查通过。官方库实跑 0/8，仍为 BLOCKED_RESOURCE。**
+本轮没有验证 ADEval 故障是否解除。历史 BLOCKED_IMPLEMENTATION 保留。
+release_authorized=false，真实 fit、calibration、development、E3 全部 NOT_RUN。
+维持历史 P，尚无 C20 真实结果。等待 [#63](https://github.com/xinnan369/anomaly/pull/63) 独立验收。
+
+[执行范围](../instructions/TASK-019-E0-AUDIT.md) · [第二次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6428808575) ·
+[版本配置](../results/complementary_phases/e0-audit/freeze-v3.json) · [回执](../results/complementary_phases/e0-audit/receipt.json) ·
+[检查明细](../results/complementary_phases/e0-audit/validation.json) · [八格明细](../results/complementary_phases/e0-audit/metrics.json)
+
+### 反例与复核
+
+| 合成或副本输入 | 起点 b494ca3 | 修订提交 6b704cf |
+|---|---|---|
+| 八格 UNAVAILABLE，命令退出 0/0/0/1，修改汇总和摘要声称通过 | 审计接受 PASS，真实入口仍关闭 | 从八格、版本、测量及退出码重算，拒绝矛盾。原样阻塞可核实 |
+| 逐件域数合计 20/10，汇总 10/10，封印自洽 | 上轮审查复现开发 PASS，虚拟前序检查通过 | 审计拒绝，虚拟入口在创建 test 目录及接收标签前拒绝。恢复一致的 20/10 后可归档 STOP_DEV_FRAGMENTATION，继续禁止进入 test |
+| 测试机制 ER 的普通区间点值改为 9，更新封印 | 旧审计缺少跨表核对 | 完整虚拟流程先通过，再拒绝重新封印的冲突记录 |
+
+评价库审计将 original 与 revision 分列。通过的修订格须有设备、版本、精度、官方 .30 有限结果、逐件直方图、预测封印及配对重抽证据。独立积分重算 .30/.05。单元测试中的模拟成功样例仅用于检查裁决代码，不能证明官方库可用。
+阶段审计核对物件顺序、角色、误差、域数、重抽区间、固定召回、tiny 和邻近误报，再校对 exit、seal 与最终裁决。小表可复算风险和机制比值。实际 Pixel AP、AUPRO 及其完整重抽仍需原始分数、标签或区域统计。
+
+### 版本与运行
+
+原始和上轮分别按历史快照复核 35、23 项。以 `b494ca3730c9c03cd1f17771f4f9d67391411704` 为父提交，先创建 [修订提交](https://github.com/xinnan369/anomaly/commit/6b704cff22da003b58e1acd49a4b80a5e19cdf50) `6b704cff22da003b58e1acd49a4b80a5e19cdf50`，绑定 27 项，配置 LF SHA-256 为 `be3de5d83eeeaf6d0985522b6dd908c59faaa25ab23a6d1071f1cec710356269`，再单独归档。
+本次使用隔离的干净源码快照。环境中没有完整仓库对象库，通过 GitHub 核对逐提交关系及文件内容，历史相关测试使用只读适配器将 Git 查询映射到对应快照。适配器仅用于本次审查环境，验证明细中的 `../read_history.py` 不属于仓库。其余测试、矩阵与判决调用提交中的代码。上表第一个旧版反例另用起点副本重现，第二个旧版结果引自上轮验收。
+
+Python 3.12.16、NumPy 2.3.5、SciPy 1.17.0，种子 420190，OMP 和 OpenBLAS 单线程。24 项 unittest、4 项数学检查、历史核对、官方矩阵的退出码依次为 0、0、0、1。总耗时 81.78 秒，子进程峰值 RSS 195.13 MiB，捕获输出 8,372 字节。卷余量约 18.31 GiB，低于 30 GiB，缺少 PyTorch 和 ADEval。无 CUDA 实测值。未安装、下载实验资源、打开私有资产或运行真实阶段。
+
+在含历史对象的完整仓库，核对已有历史环境、CUDA 与余盘后，使用独立干净工作树和全新仓外输出目录进行同版合成复验。以下两个环境变量分别指定尚不存在的工作树和证据目录。命令不安装依赖。
+
+```sh
+git worktree add --detach "$E0_WORKTREE" 6b704cff22da003b58e1acd49a4b80a5e19cdf50
+(cd "$E0_WORKTREE" && python -B -m tools.attribution.phase_collect --output "$E0_OUTPUT")
+```
+
+在包含本轮归档的提交上运行 `python -B -m tools.attribution.phase_audit` 核对回执。审计程序正常退出仅表示归档内部一致，须另看 current 和 launch_eligible。任何结果均停在 E0。
+
 ## E0 整改及合成复验（2026-12-20）
 
 **已修复 E0 安全入口与判决逻辑；真实库兼容性未通过资格复核。**

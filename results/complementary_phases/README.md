@@ -6,7 +6,13 @@
 - [Frozen staged configuration](freeze.json)
 - [Original cloud preflight receipt](preflight.json)
 
-## Current E0-only revision
+## Second E0 audit revision
+
+[Scope](../../instructions/TASK-019-E0-AUDIT.md) · [Inputs](e0-audit/freeze-v3.json) · [Receipt](e0-audit/receipt.json) · [Checks](e0-audit/validation.json) · [Matrix](e0-audit/metrics.json)
+
+All 28 synthetic and engineering checks passed. No official accumulator cell ran. The audit verifies consistency of a blocked record. Its successful exit cannot authorize execution.
+
+## First E0 revision
 
 - [Revision protocol](../../instructions/TASK-019-E0-REVISION.md)
 - [Frozen revision](e0-revision/freeze-v2.json) · [Receipt](e0-revision/receipt.json)

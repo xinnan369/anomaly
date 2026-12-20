@@ -48,4 +48,6 @@
 
 [本机 E0 报告](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [登记回执](../results/complementary_phases/e0.json) · [兼容性回执](../results/complementary_phases/e0-local.json) · [结果索引](../results/complementary_phases/README.md)。登记入口 PASS，ADEval 补充检查 BLOCKED_IMPLEMENTATION。无真实阶段结果。
 
-[最新 E0 整改](TASK-019-COMPLEMENTARY-PHASES-REPORT.md#e0-整改及合成复验2026-12-20) · [版本回执](../results/complementary_phases/e0-revision/receipt.json)：24/24 合成检查通过，官方库复验仍阻塞，真实阶段 NOT_RUN。
+[第一轮 E0 整改](TASK-019-COMPLEMENTARY-PHASES-REPORT.md#e0-整改及合成复验2026-12-20) · [版本回执](../results/complementary_phases/e0-revision/receipt.json)：24/24 合成检查通过，官方库复验仍阻塞，真实阶段 NOT_RUN。
+
+[第二轮 E0 整改](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [回执](../results/complementary_phases/e0-audit/receipt.json) · [检查明细](../results/complementary_phases/e0-audit/validation.json)。合成检查 28/28，官方库未运行，维持 BLOCKED_RESOURCE。
