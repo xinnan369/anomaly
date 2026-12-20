@@ -29,14 +29,14 @@ def close(x,y,label):
 def integral(p,n,limit):
     """Recompute from stored object histograms with the registered endpoint convention."""
     for h in (p,n):
-        require(len(h)==2 and all(len(a)==51 and all(finite(v) and v>=0 for v in a)
+        require(len(h)==2 and all(len(a)==52 and all(finite(v) and v>=0 for v in a)
                                   for a in h),"object histograms")
     pp,nn=([fsum(col) for col in zip(*h)] for h in (p,n))
     require(fsum(pp)>0 and fsum(nn)>0,"empty histogram")
     x=y=area=0.
-    for j in range(50,0,-1):
+    for j in range(len(pp)-1,0,-1):
         u,v=fsum(nn[j:])/fsum(nn),fsum(pp[j:])/fsum(pp)
-        if j<50 and x<limit and u>x:
+        if j<len(pp)-1 and x<limit and u>x:
             w=min(limit,u)-x
             area+=w*(y+.5*(v-y)*w/(u-x))
         x,y=u,v
@@ -46,9 +46,9 @@ def integral(p,n,limit):
 def check_pass(a,versions):
     r=a["revision"]
     device=a["device"]
-    dtype="torch.float64" if device=="cpu" else "torch.float32"
+    dtype="numpy.float64" if device=="cpu" else "torch.float32"
     require(r["device"]==device and r["dtype"]==dtype and r["score_dtype"]=="float32"
-            and r["mask_dtype"]=="torch.uint8" and r["boxes"]==50,"device or dtype")
+            and r["mask_dtype"]==("numpy.uint8" if device=="cpu" else "torch.uint8") and r["boxes"]==50,"device or dtype")
     require(all(versions.get(k,"").split("+")[0]==v for k,v in PIN.items())
             and versions.get("cuda") and r["torch"]==versions["torch"]
             and r["adeval"]==versions["adeval"],"runtime version")

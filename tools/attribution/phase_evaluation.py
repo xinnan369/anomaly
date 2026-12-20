@@ -62,6 +62,9 @@ def independent_ap(x, m, weights, check):
 
 
 def region_integral(pos, neg, limit):
+    if (pos.shape != neg.shape or pos.shape[-1:] != (52,) or not 0 < limit <= 1
+            or any(not np.isfinite(h).all() or (h < 0).any() for h in (pos, neg))):
+        raise ValueError("invalid 50-bin ADEval histogram or limit")
     f = ratio(np.cumsum(neg[..., ::-1], axis=-1)[..., :-1], neg.sum(-1, keepdims=True))
     p = ratio(np.cumsum(pos[..., ::-1], axis=-1)[..., :-1], pos.sum(-1, keepdims=True))
     width = np.diff(f, axis=-1)

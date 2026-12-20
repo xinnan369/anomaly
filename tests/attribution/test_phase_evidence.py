@@ -13,11 +13,11 @@ def simulated():
     m.update(status=ev.PASS, versions=dict(ev.PIN,cuda="12.1"),free_before=32*ev.GIB,
              free_after=32*ev.GIB,peak_cuda_allocated_bytes=4096,peak_synthetic_output_bytes=64)
     for a in m["cases"]:
-        pos,neg=[[0]*51 for _ in range(2)],[[0]*51 for _ in range(2)]
+        pos,neg=[[0]*52 for _ in range(2)],[[0]*52 for _ in range(2)]
         pos[1][49]=1
         neg[0][48]=1
         a["revision"]=dict(status="PASS", device=a["device"], boxes=50,score_dtype="float32",
-            mask_dtype="torch.uint8",dtype="torch.float64" if a["device"]=="cpu" else "torch.float32",
+            mask_dtype="numpy.uint8" if a["device"]=="cpu" else "torch.uint8",dtype="numpy.float64" if a["device"]=="cpu" else "torch.float32",
             torch="2.2.2",adeval="1.1.0",official_30_finite=True,official_30=1.,
             prediction_seal="b"*64,seal_after="b"*64,draw_count=2,positive=pos,negative=neg,
             official_30_abs_difference=0.,draws={"0.3":[1.,1.],"0.05":[1.,1.]})

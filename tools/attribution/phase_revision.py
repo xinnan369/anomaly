@@ -11,16 +11,18 @@ PARENT = "131fcf3ef11bfa496f952c6f71b05823675a2643"
 CLOUD = "985f774fdb73f46a9ddf981cdefa8d5dc74e9ccd"
 OLD_TREE = "7c845f9f14f750fe74a3aecac249a7f0539aced0adb24c530430663380056b09"
 LEDGER = "results/complementary_phases"
-ROUND = "b494ca3730c9c03cd1f17771f4f9d67391411704"
+V3_BASE = "b494ca3730c9c03cd1f17771f4f9d67391411704"
 PRIOR = "f2a89be84040fe33d117ee6e7dd4d0038d6b29e3"
 PREV_CONFIG = "02ba97083bf908a977d4349635eb9898853be69758b7c96cece928fd56b7ea69"
-REV = f"{LEDGER}/e0-audit"
-CONFIG = f"{REV}/freeze-v3.json"
+ROUND = "1871da9d0daf3b8e5953483f26e48d0702267868"
+REV = f"{LEDGER}/e0-interface-v4"
+CONFIG = f"{REV}/freeze-v4.json"
 PROTOCOL = "instructions/TASK-019-E0-REVISION.md"
-SCHEMA = "TASK019_E0_REVISION_V2"
+SCHEMA = "TASK019_E0_INTERFACE_V4"
 HIST = ("freeze.json", "preflight.json", "e0.json", "e0-local.json", "audit_e0.py")
 STAGES = ("fit", "calibration", "development", "test")
-FIXED = ("AGENTS.md", "instructions/TASK-019.md", PROTOCOL, "instructions/TASK-019-E0-AUDIT.md",
+FIXED = ("AGENTS.md", "instructions/TASK-019-E0-INTERFACE.md",
+         f"{LEDGER}/e0-official-v3/metrics.json", f"{LEDGER}/e0-audit/freeze-v3.json", "instructions/TASK-019.md", PROTOCOL, "instructions/TASK-019-E0-AUDIT.md",
          "tools/attribution/p2_metrics.py", "tools/attribution/miispr_math.py",
          "tools/environment/requirements-wsl2.lock", f"{LEDGER}/audit_e0.py")
 
@@ -62,27 +64,39 @@ def audit_history(get=show, invoke=git):
          and extra["physical_stages"] == {s:"NOT_RUN" for s in STAGES},
          "supplementary receipt")
     previous=f"{LEDGER}/e0-revision/"
-    raw=get(ROUND,previous+"freeze-v2.json")
+    raw=get(V3_BASE,previous+"freeze-v2.json")
     cfg=plain(raw)
     need(lf(raw)==PREV_CONFIG and len(cfg["bindings"])==23,"prior configuration")
-    need(invoke("rev-parse",ROUND+"^").decode().strip()==PRIOR
+    need(invoke("rev-parse",V3_BASE+"^").decode().strip()==PRIOR
          and invoke("rev-parse",PRIOR+"^").decode().strip()==START,"prior ancestry")
     for name,digest in cfg["bindings"].items():
         need(lf(get(PRIOR,name))==digest,"prior binding "+name)
     for name in ("freeze-v2.json","metrics.json","validation.json","receipt.json"):
         path=previous+name
-        need(lf(get(ROUND,path))==lf(Path(path).read_bytes()),"prior artifact "+name)
-    return dict(previous_bindings=23,start=START, parent=PARENT, old_bindings=len(freeze["bindings"]), old_config=OLD_TREE,
+        need(lf(get(V3_BASE,path))==lf(Path(path).read_bytes()),"prior artifact "+name)
+    v3 = "6b704cff22da003b58e1acd49a4b80a5e19cdf50"
+    need(invoke("rev-parse",ROUND+"^^").decode().strip()==v3
+         and invoke("rev-parse",v3+"^").decode().strip()==V3_BASE,"v3 ancestry")
+    path = f"{LEDGER}/e0-audit/freeze-v3.json"
+    raw = get(v3,path)
+    need(lf(raw)==lf(Path(path).read_bytes())=="be3de5d83eeeaf6d0985522b6dd908c59faaa25ab23a6d1071f1cec710356269","v3 freeze")
+    bindings = plain(raw)["bindings"]
+    need(len(bindings)==27 and all(lf(get(v3,n))==h for n,h in bindings.items()),"v3 bindings")
+    for folder in ("e0-audit","e0-official-v3"):
+        for key in ("metrics","receipt","validation"):
+            name=f"{LEDGER}/{folder}/{key}.json"
+            need(lf(get(ROUND,name))==lf(Path(name).read_bytes()),"v3 output "+name)
+    return dict(v3_bindings=27,previous_bindings=23,start=START, parent=PARENT, old_bindings=len(freeze["bindings"]), old_config=OLD_TREE,
                 cloud=cloud["real_status"], registered=reg["status"],
                 supplemental=extra["supplementary_readiness"], supplemental_exit=extra["audit_exit"],
                 release_authorized=False, historic_hashes={n:lf(v) for n,v in b.items()})
 
 def binding_paths():
-    return sorted(set(FIXED) | {str(p) for p in Path("tools/attribution").glob("phase_*.py")}
-                             | {str(p) for p in Path("tests/attribution").glob("test_phase_*.py")})
+    return sorted(set(FIXED) | {p.as_posix() for p in Path("tools/attribution").glob("phase_*.py")}
+                             | {p.as_posix() for p in Path("tests/attribution").glob("test_phase_*.py")})
 
 def configuration():
-    return dict(schema=SCHEMA, start=ROUND, parent=PARENT, previous_config=PREV_CONFIG, seed=420190, phases=list(STAGES),
+    return dict(schema=SCHEMA, start=ROUND, parent=PARENT, previous_config=lf(Path(LEDGER,'e0-audit','freeze-v3.json').read_bytes()), seed=420190, phases=list(STAGES),
                 bounds=dict(free_gib=30, rss_gib=8, allocated_gib=8, output_gib=20, e0_fit_hours=4),
                 release_authorized=False,
                 bindings={n:lf(Path(n).read_bytes()) for n in binding_paths()})
@@ -139,6 +153,8 @@ def audit():
     from .phase_evidence import validate
     need("tests" in v,"missing test ledger")
     status=validate(m,v)
+    from .phase_interface import verify
+    out['paths']=verify(m,v)
     need(status==r["status"] and m["status"]==r["metric_library_status"]
          and v["producer"]==producer,"evidence and receipt disagree")
     out.update(verify_revision(meta,r,current=configuration()["bindings"],commit_ref=producer,

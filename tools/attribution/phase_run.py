@@ -545,7 +545,7 @@ def virtual_histograms(x, masks, *args, **kw):
     # Fixture backend with known deterministic histograms; never used in real E3.
     n=len(x)
     bins=50
-    p=np.ones((n,bins),dtype=float); q=p.copy()
+    p=np.ones((n,bins+2),dtype=float); q=p.copy()
     from .phase_evaluation import region_integral
     return p,q,float(region_integral(p.sum(0),q.sum(0),.30))
 

@@ -21,7 +21,7 @@ class ScoreTests(unittest.TestCase):
         masks[1,0,1,0]=True
         y=np.array([0,1])
         def hist(a,b,d):
-            h=np.ones((2,51))
+            h=np.ones((2,52))
             return h,h,region_integral(h.sum(0),h.sum(0),.3)
         cutoff=dict.fromkeys(METHODS,.5)
         cutoff["Bcal"]=1.

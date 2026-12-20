@@ -14,7 +14,7 @@ class RevisedMetricTests(unittest.TestCase):
             self.assertAlmostEqual(w,expected)
 
     def test_zero_area_is_not_undefined(self):
-        p,n=np.zeros((2,51))
+        p,n=np.zeros((2,52))
         p[2]=1
         n[48]=1
         for t in [.30,.05]:
@@ -23,7 +23,7 @@ class RevisedMetricTests(unittest.TestCase):
             self.pair(p,n*0,None,t)
 
     def test_vertical_zero_width_tie_and_cut(self):
-        p,n=np.zeros((2,51))
+        p,n=np.zeros((2,52))
         p[49]=1
         n[48]=1
         for t in [.30,.05]:
@@ -35,7 +35,7 @@ class RevisedMetricTests(unittest.TestCase):
     def test_independent_random(self):
         rng=np.random.default_rng(420190)
         for _ in range(150):
-            p,n=rng.integers(0,4,(2,51))
+            p,n=rng.integers(0,4,(2,52))
             for t in [.30,.05]:
                 self.assertAlmostEqual(independent_integral(p,n,t),region_integral(p,n,t),places=12)
 
