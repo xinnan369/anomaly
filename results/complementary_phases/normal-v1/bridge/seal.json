@@ -1,0 +1,36 @@
+{
+  "E3": "NOT_RUN",
+  "completed": [],
+  "config": "17b3604ba92900aa3396cef169fe5a65f3675579d26f6c8adb78ca0136f4f9e3",
+  "e3_authorized": false,
+  "estimate_seconds": null,
+  "exit": 0,
+  "finished": "2026-12-20T14:08:27.297607+00:00",
+  "first_error": null,
+  "issue": 7887891872,
+  "outputs": {
+    "access.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "calls.json": "bd015b7d09aa8e56e6a6292f14c8606195beb8feb9da1a3a513111795f8290ab",
+    "tests.json": "6d2725de5fccb164f0f33f7d97a046f0e439b6c6a173474e65bc647651fabe67"
+  },
+  "parent": "059c2ebc73d8b331e98b311c71ce1a210c4ac55e",
+  "previous": null,
+  "producer": "059c2ebc73d8b331e98b311c71ce1a210c4ac55e",
+  "release_authorized": false,
+  "resources": {
+    "allocated": 31232,
+    "free_bytes": 267750998016,
+    "output_bytes": 1949,
+    "peak_rss": 769404928,
+    "seconds": 16.127400214999998
+  },
+  "stage": "bridge",
+  "started": "2026-12-20T14:08:14.363691+00:00",
+  "synthetic": true,
+  "verdict": "PASS",
+  "versions": {
+    "numpy": "1.26.4",
+    "python": "3.11.11",
+    "torch": "2.2.2+cu121"
+  }
+}
