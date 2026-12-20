@@ -1,0 +1,20 @@
+{
+  "case": "t019-fixed-v1",
+  "device": "cuda",
+  "dtype": "float32",
+  "fixture_sha256": "281e39351b5f36d6d9fcd4ab663d0fe484b2d4fb2798e51e8d1536a3f15e5f71",
+  "metrics": {
+    "nonfinite_rejected": 1,
+    "normalized_prefix_index2": 0.1796875,
+    "pixel_ap_unweighted": 0.6333333333333333,
+    "pixel_ap_weighted": 0.7111111111111111,
+    "region_integral_005": 0.1875,
+    "region_integral_030": 0.6805555555555556
+  },
+  "output_sha256": "932488e9194318e295b3ee6f11f6c2aedcfa9c84fca567938a1048afc45551fb",
+  "policy_sha256": "85d61d76cc477e8f1d641904ccd48beab463d95ea3381a2e4a34acfa1725e594",
+  "profile_sha256": "5ad1194810499eab8395516dacad69fd90cd9c4ffb0e5ebd9bfec6434c24a4f2",
+  "schema_version": 1,
+  "seed": 420190,
+  "status": "PASS"
+}

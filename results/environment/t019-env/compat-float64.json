@@ -1,0 +1,20 @@
+{
+  "case": "t019-fixed-v1",
+  "device": "cpu",
+  "dtype": "float64",
+  "fixture_sha256": "281e39351b5f36d6d9fcd4ab663d0fe484b2d4fb2798e51e8d1536a3f15e5f71",
+  "metrics": {
+    "nonfinite_rejected": 1,
+    "normalized_prefix_index2": 0.1796875,
+    "pixel_ap_unweighted": 0.6333333333333333,
+    "pixel_ap_weighted": 0.711111111111111,
+    "region_integral_005": 0.18750000000000003,
+    "region_integral_030": 0.6805555555555555
+  },
+  "output_sha256": "c60c73cd65e6a10af447ae2d6f075818a9e123bb66e8ed1248b2c0e0b4b4fd2e",
+  "policy_sha256": "85d61d76cc477e8f1d641904ccd48beab463d95ea3381a2e4a34acfa1725e594",
+  "profile_sha256": "cc6a0340493049a3c46472ba1225a4af1c1c0400ca7f6b707637a61e801a2191",
+  "schema_version": 1,
+  "seed": 420190,
+  "status": "PASS"
+}

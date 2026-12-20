@@ -1,0 +1,95 @@
+{
+  "grade": "CONDITIONAL",
+  "next": "manual protocol and owner authorization review; no data inspected",
+  "pairs": {
+    "calibration:development": {
+      "grade": "DIRECT",
+      "reasons": [],
+      "release_authorized": false,
+      "retain_environment_strata": false,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "calibration:e3": {
+      "allowed_metrics": [
+        "nonfinite_rejected",
+        "normalized_prefix_index2",
+        "pixel_ap_unweighted",
+        "pixel_ap_weighted",
+        "region_integral_005",
+        "region_integral_030"
+      ],
+      "grade": "CONDITIONAL",
+      "reasons": [
+        "execution.device",
+        "gpu.active_name",
+        "gpu.capability",
+        "gpu.cuda_build",
+        "gpu.driver_versions",
+        "packages.torch"
+      ],
+      "release_authorized": false,
+      "retain_environment_strata": true,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "development:e3": {
+      "allowed_metrics": [
+        "nonfinite_rejected",
+        "normalized_prefix_index2",
+        "pixel_ap_unweighted",
+        "pixel_ap_weighted",
+        "region_integral_005",
+        "region_integral_030"
+      ],
+      "grade": "CONDITIONAL",
+      "reasons": [
+        "execution.device",
+        "gpu.active_name",
+        "gpu.capability",
+        "gpu.cuda_build",
+        "gpu.driver_versions",
+        "packages.torch"
+      ],
+      "release_authorized": false,
+      "retain_environment_strata": true,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "fit:calibration": {
+      "grade": "DIRECT",
+      "reasons": [],
+      "release_authorized": false,
+      "retain_environment_strata": false,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "fit:development": {
+      "grade": "DIRECT",
+      "reasons": [],
+      "release_authorized": false,
+      "retain_environment_strata": false,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "fit:e3": {
+      "allowed_metrics": [
+        "nonfinite_rejected",
+        "normalized_prefix_index2",
+        "pixel_ap_unweighted",
+        "pixel_ap_weighted",
+        "region_integral_005",
+        "region_integral_030"
+      ],
+      "grade": "CONDITIONAL",
+      "reasons": [
+        "execution.device",
+        "gpu.active_name",
+        "gpu.capability",
+        "gpu.cuda_build",
+        "gpu.driver_versions",
+        "packages.torch"
+      ],
+      "release_authorized": false,
+      "retain_environment_strata": true,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    }
+  },
+  "release_authorized": false,
+  "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+}

@@ -1,0 +1,56 @@
+{
+  "grade": "SEPARATE",
+  "next": "manual protocol and owner authorization review; no data inspected",
+  "pairs": {
+    "calibration:development": {
+      "grade": "DIRECT",
+      "reasons": [],
+      "release_authorized": false,
+      "retain_environment_strata": false,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "calibration:e3": {
+      "grade": "SEPARATE",
+      "reasons": [
+        "environment-bound frozen parity evidence missing or invalid"
+      ],
+      "release_authorized": false,
+      "retain_environment_strata": true,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "development:e3": {
+      "grade": "SEPARATE",
+      "reasons": [
+        "environment-bound frozen parity evidence missing or invalid"
+      ],
+      "release_authorized": false,
+      "retain_environment_strata": true,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "fit:calibration": {
+      "grade": "DIRECT",
+      "reasons": [],
+      "release_authorized": false,
+      "retain_environment_strata": false,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "fit:development": {
+      "grade": "DIRECT",
+      "reasons": [],
+      "release_authorized": false,
+      "retain_environment_strata": false,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    },
+    "fit:e3": {
+      "grade": "SEPARATE",
+      "reasons": [
+        "environment-bound frozen parity evidence missing or invalid"
+      ],
+      "release_authorized": false,
+      "retain_environment_strata": true,
+      "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+    }
+  },
+  "release_authorized": false,
+  "scope": "T019 fixed synthetic CPU score reductions and device transfer/prefix probe only; excludes official ADEval, full CUDA scoring, and E3 release"
+}

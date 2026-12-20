@@ -1,0 +1,35 @@
+test_actual_numpy_scoring_two_dtypes (test_fingerprint.EnvironmentTests.test_actual_numpy_scoring_two_dtypes) ... FAIL
+test_conditional_bound_evidence (test_fingerprint.EnvironmentTests.test_conditional_bound_evidence) ... ok
+test_cpu_runtime_does_not_claim_cuda (test_fingerprint.EnvironmentTests.test_cpu_runtime_does_not_claim_cuda) ... ok
+test_cross_backend_without_receipts (test_fingerprint.EnvironmentTests.test_cross_backend_without_receipts) ... ok
+test_different_golden_metrics_cannot_be_resealed (test_fingerprint.EnvironmentTests.test_different_golden_metrics_cannot_be_resealed) ... ok
+test_direct_ignores_executor_and_capacity (test_fingerprint.EnvironmentTests.test_direct_ignores_executor_and_capacity) ... ok
+test_evidence_for_another_worktree_rejected (test_fingerprint.EnvironmentTests.test_evidence_for_another_worktree_rejected) ... ok
+test_fixture_drift_same_on_both_sides (test_fingerprint.EnvironmentTests.test_fixture_drift_same_on_both_sides) ... ok
+test_inconsistent_cpu_cuda_metadata (test_fingerprint.EnvironmentTests.test_inconsistent_cpu_cuda_metadata) ... ok
+test_manifest_exclusive_and_bound_environment (test_fingerprint.EnvironmentTests.test_manifest_exclusive_and_bound_environment) ... ok
+test_missing_gpu_inventory_unknown (test_fingerprint.EnvironmentTests.test_missing_gpu_inventory_unknown) ... ok
+test_missing_or_dirty_git (test_fingerprint.EnvironmentTests.test_missing_or_dirty_git) ... ok
+test_missing_runtime_is_not_matching (test_fingerprint.EnvironmentTests.test_missing_runtime_is_not_matching) ... ok
+test_no_duplicate_json_or_nan (test_fingerprint.EnvironmentTests.test_no_duplicate_json_or_nan) ... ok
+test_pair_tolerance_even_if_both_within_golden (test_fingerprint.EnvironmentTests.test_pair_tolerance_even_if_both_within_golden) ... ok
+test_policy_cannot_change_after_capture (test_fingerprint.EnvironmentTests.test_policy_cannot_change_after_capture) ... ok
+test_pre_e3_reports_all_pairs_no_authorization (test_fingerprint.EnvironmentTests.test_pre_e3_reports_all_pairs_no_authorization) ... ok
+test_schema_dirty_not_integer (test_fingerprint.EnvironmentTests.test_schema_dirty_not_integer) ... ok
+test_schema_external (test_fingerprint.EnvironmentTests.test_schema_external) ... ok
+test_seed_difference_not_bridgeable (test_fingerprint.EnvironmentTests.test_seed_difference_not_bridgeable) ... ok
+test_two_profiles (test_fingerprint.EnvironmentTests.test_two_profiles) ... ok
+test_unknown_cuda_driver_or_runtime (test_fingerprint.EnvironmentTests.test_unknown_cuda_driver_or_runtime) ... ok
+
+======================================================================
+FAIL: test_actual_numpy_scoring_two_dtypes (test_fingerprint.EnvironmentTests.test_actual_numpy_scoring_two_dtypes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/environment/test_fingerprint.py", line 189, in test_actual_numpy_scoring_two_dtypes
+    self.assertTrue(compat.matches_golden(compat.score("cpu", dtype), P))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.239s
+
+FAILED (failures=1)
