@@ -2,7 +2,40 @@
 
 [Issue #62](https://github.com/xinnan369/anomaly/issues/62) · [冻结协议](../instructions/TASK-019.md) · [结果索引](../results/complementary_phases/README.md) · [预查回执](../results/complementary_phases/preflight.json)
 
-## 2026-12-20 · 受控正常回放，待独立验收
+## 2026-12-21 · E3 CPU 准备交接
+
+[专项授权](../instructions/TASK-019-E3.md) · [自检](../results/complementary_phases/e3-prep/check.json) · [设备检查](../results/complementary_phases/e3-prep/device.json) · [测试明细](../results/complementary_phases/e3-prep/tests.json)
+
+**E3 NOT_RUN，当前执行端创建真实 attempt 0 次。** 预检发现 BLOCKED_RESOURCE 和 BLOCKED_ASSET。当前卷约 18.3 GiB 可用，未达到 30 GiB。无可见 NVIDIA 设备，未安装 PyTorch 或 ADEval，未挂载历史分数卷。没有打开测试身份、分数、标签或权重。无实验下载、安装、训练、前向或重新采集。没有 C20 测试集 AP 或科研裁决。P 保留。
+
+### 范围与证据
+
+Codex 云端 CPU，Linux x86_64，Python 3.12.16、NumPy 2.3.5、SciPy 1.17.0。依据 #63 起点 `15b77e3a0da0b5a30eec709ed30aa4f74a0e1d07`，从 GitHub 固定提交提取所需文件到隔离目录，无完整本地 Git 检出。准备结果单列 SEPARATE，未做 CUDA 环境等价声明。未生成正式 attempt 指纹。#65 有限例外不追加整改。
+
+- 核验 normal-v1 四段封印的生产 SHA、父提交字段、配置、前序摘要、59 项绑定和 38 项输出。复核 120 组切片及校准阈值表结构。用正常小表重建开发权重和统计量，PASS。首次直接比较 Python 元组与 JSON 数组不相等，归一为 JSON 表示后逐值相等，未更改数据或容差。历史 fit 92.80 秒已含 bridge 16.13 秒。
+- [准备工具](../tools/attribution/e3_prepare.py)提供独占封存、只读验封、身份顺序、物件优先的机制误差整理、分层权重回归及全量汇总检查。[逐类评分](../tools/attribution/e3_score.py)从已验收 normal019_score 派生。[流式日志](../tools/attribution/e3_ledger.py)按方法逐行保存 v5 原始记录，内存仅保留数值向量。权重 420123，评分传不含原样的 10000 行，汇总含原样的 10001 行。完整日志和直方图只留仓外。
+- 18 项 CPU 单测通过。合成记录复核覆盖原组和置换组。10001 行流式测试使用桩，逐类接入测试使用已归档的合成结果替代直方图采集与设备计算。没有本轮 CUDA 实跑。扩展集 31 项中 30 项通过，检查真实 ADEval 除法位置的一项缺包报错，未标通过。无 pytest，使用 unittest。
+- 预计 1,000,100 次官方 .30 调用。即使完全忽略其余耗时，12 小时也仅允许平均约 43.2 ms/次。十方法 8388 视角 FP32 全量预测约 15.68 GiB，未含文件头、日志等。优先逐类流式处理，跨类标签资料延后读取。该估算不能证明正式硬件满足预算。
+
+### 在合格设备接手
+
+核对 PR #63 最新交接 SHA 及远端，确认未在其他机器登记过正式 attempt。在 LF 检出、仓库根目录用已配置的运行时执行下列非实验检查，最后一项参数替换为实际输出卷已有目录。
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=.:tests/attribution
+python -B -m tools.attribution.e3_prepare check
+python -B -m unittest -v test_e3_prepare test_phase_revision_stats test_phase_evaluation test_phase_stats test_phase_revision_diagnostics
+python -B -m unittest -v test_e3_prepare test_phase_revision_stats test_phase_evaluation test_phase_stats test_phase_revision_diagnostics test_stable_e0
+python -B -m tools.attribution.e3_device "$OUTPUT_VOLUME"
+```
+
+本端设备检查参数为当前目录，退出 1，CPU 检查退出 0。以上命令均不启动真实评价。接手端仍须按 [#62 授权](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7888684517) 在原分支完成以下生产工作。
+
+1. 在固定历史提交上核对真实 Git 链、前序提交与授权。接入 #65 固定工具生成实际指纹。结合已有归档布局完成专用入口、只读资产适配、唯一 attempt 登记、运行监控与失败回执。保持旧入口关闭。
+2. 接线 normal019_compute、冻结切片及历史 016 诊断。先在独立清单中持久保存输入和预测摘要，验封后才允许评分端读对应目标。共用标签包须等全部相关类别封存。接入门控、历史逐类逐件回归、完整统计和去敏小表审计。严禁直接将旧 virtual 路径改为真实启动。
+3. 合成验证完整入口及受控 CUDA 逐次评分、监测资源与截止时间，先提交生产冻结和通过证据。条件满足后沿用本次授权执行一次 E3，不需再次请示。失败保全首错，禁止重试。回报原 PR。
+
+## 2026-12-20 · 受控正常回放，已验收
 
 [补充授权及预登记](../instructions/TASK-019-NORMAL.md)限定本轮止于 development。[原草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63) 分支 `research/task-019-complementary-phases`。**P 逐件复现，C20 通过正常护栏。** E3 未授权，NOT_RUN。无首错或提前停止。未读取测试资产、共用私有明细或 RGB，无下载、安装、训练、模型前向或重编码。旧官方 BLOCKED_IMPLEMENTATION 保留。P Pixel AP 15.76569% 仅为历史值，正常数据未计算 AP 或 AUPRO。
 

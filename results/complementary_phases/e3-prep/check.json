@@ -1,0 +1,32 @@
+{
+  "E3": "NOT_RUN",
+  "architecture": "x86_64",
+  "base": "15b77e3a0da0b5a30eec709ed30aa4f74a0e1d07",
+  "created_attempts": 0,
+  "cwd_disk_floor_met": false,
+  "designs": 120,
+  "disk_free_bytes": 19652468736,
+  "env_source": "fd34f5acd9757acd5cf91d8ac8a3316cfc2129ed",
+  "estimate": {
+    "all_predictions_bytes_before_headers": 16835051520,
+    "calls": 1000100,
+    "query_images_B40": 335520,
+    "query_images_C20": 167760,
+    "remaining_output_bytes_before_overhead": 4639784960,
+    "seconds_per_call_ceiling_without_overhead": 0.043195680431956804
+  },
+  "normal": {
+    "development_seal": "c8ce5891385c8d7f48becde494dc2e2bbe93d2fe55bb079dd1eb9073682ebc23",
+    "files": 59,
+    "outputs": 38
+  },
+  "normal_table_verdict": "PASS",
+  "numpy": "2.3.5",
+  "packages_present": {
+    "adeval": false,
+    "torch": false
+  },
+  "platform": "Linux",
+  "python": "3.12.16",
+  "scope": "CPU_HANDOFF_ONLY"
+}

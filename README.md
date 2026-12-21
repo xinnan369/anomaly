@@ -1,5 +1,7 @@
 # VICAD-Syn
 
+**2026-12-21 · [TASK-019 E3 准备交接](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　正常阶段已验收。E3 NOT_RUN，正式运行需满足 CUDA、资产与资源要求。
+
 VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项目拟使用 M²AD 数据集，重点审计并研究 M²AD-Synergy 协议。Car、Cube、Doll、Ring 是第一阶段候选类别，类别名称、可用样本与数据设置以官方发布为准。
 
 基础模型候选为 DINOv2 ViT-B/14。光照条件化特征预测、双上下文预测稳定性、预测不确定性建模和可靠性加权异常融合均为**待验证的研究假设**。计划硬件为 NVIDIA RTX 3090 或 RTX 4090（均为 24 GB 显存），预计研究周期为 2～3 个月。现行投稿目标为 Pattern Recognition（PR）或 IEEE Transactions on Industrial Informatics（TII），可投稿性仍取决于后续证据。
