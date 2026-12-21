@@ -1,0 +1,186 @@
+{
+  "allocated_probe": 31232,
+  "attempts": 0,
+  "comparison": "SEPARATE; historical manifests unavailable",
+  "config": "56f8d643decc1f61121853f2c2b660f8e555d03df05c37dd9a6ea09fd74343bd",
+  "device": {
+    "E3": "NOT_RUN",
+    "architecture": "x86_64",
+    "base": "15b77e3a0da0b5a30eec709ed30aa4f74a0e1d07",
+    "created_attempts": 0,
+    "cuda_available": true,
+    "cuda_build": "12.1",
+    "cwd_disk_floor_met": true,
+    "designs": 120,
+    "device_check": "BLOCKED",
+    "disk_free_bytes": 294167437312,
+    "env_source": "fd34f5acd9757acd5cf91d8ac8a3316cfc2129ed",
+    "estimate": {
+      "all_predictions_bytes_before_headers": 16835051520,
+      "calls": 1000100,
+      "query_images_B40": 335520,
+      "query_images_C20": 167760,
+      "remaining_output_bytes_before_overhead": 4639784960,
+      "seconds_per_call_ceiling_without_overhead": 0.043195680431956804
+    },
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "mismatches": [
+      "torch"
+    ],
+    "normal": {
+      "development_seal": "c8ce5891385c8d7f48becde494dc2e2bbe93d2fe55bb079dd1eb9073682ebc23",
+      "files": 59,
+      "outputs": 38
+    },
+    "normal_table_verdict": "PASS",
+    "numpy": "1.26.4",
+    "packages_present": {
+      "adeval": true,
+      "torch": true
+    },
+    "platform": "Linux",
+    "python": "3.11.11",
+    "scope": "DEVICE_METADATA_ONLY",
+    "source_hashes": {
+      "adeval.cuda_mem_effic": "e3856c8396b8db65856eef98a03eef484b1ad69ba5058b2fe3d78dd558b96c70",
+      "adeval.iterative": "5374cf03b63bb90d03b97424b6ab6bb8988ca9d3e1b37c10ca83eb758531f060",
+      "adeval.iterative_cuda": "f28bb1d579efa6c6cf6ca4ef71eb272b115fb130b122b5b594ff9c82c0f2e898",
+      "adeval.mem_effic": "4bd0db96f6feec1a5b166e0101e56c955e13aae08875dc3b352515bde82a5b0c"
+    },
+    "target_free_bytes": 267741298688,
+    "torch_runtime": "2.2.2+cu121",
+    "version": {
+      "adeval": "1.1.0",
+      "numpy": "1.26.4",
+      "scipy": "1.13.0",
+      "torch": "2.2.2"
+    }
+  },
+  "environment": {
+    "attempt_id": "E3-7888684517",
+    "comparison_policy_sha256": "85d61d76cc477e8f1d641904ccd48beab463d95ea3381a2e4a34acfa1725e594",
+    "environment": {
+      "bindings": {
+        "instructions/TASK-019-ENV.md": "d8b7b79f9f9734368544898903a6291fe7b61b59113f232126b86c0d1cf5615f",
+        "instructions/TASK-019-NORMAL.md": "15362693068df4a013a3b283bcb107ca2e18af5f3e86eb93062427473826e68b",
+        "tools/attribution/normal019_score.py": "220d8aa67e5376604491edfdf87b47d8ad045164d7ce730502149da364c25874",
+        "tools/attribution/phase_evaluation.py": "77e85501add345a3e32525a76f8b321d0d203724262ca4453ff699dc120256e8",
+        "tools/attribution/stable_e0.py": "632c95646958a21e9e3a61cb378fcb4da09f8286d5c086c8556656c7e8b721c7",
+        "tools/environment/compatibility-v1.json": "241d5bb184e984957fb30665dffa349e38c859bf2a91350aa46214a7a752d9cf",
+        "tools/environment/environment.schema.json": "0e1c6f5ece3b34219ae51b81f2e0be23116ee25b6cf3977a0d528122f0c35af4",
+        "tools/environment/fingerprint.py": "da2e06f7cccae3d184bfc1ba4259d0191fcf568b05fb88940da4fd46c1388f7d",
+        "tools/environment/score_compat.py": "7a100beaef1bf237e51462f4f9e6b33100b9473d7c4dd784a58e5a1f6f7d9c12"
+      },
+      "captured_at": "2026-12-21T05:31:02+00:00",
+      "environment_type": "local",
+      "execution": {
+        "determinism": "off",
+        "device": "cuda",
+        "dtype": "float32",
+        "seed": 420123
+      },
+      "executor": "Codex",
+      "git": {
+        "dirty": false,
+        "sha": "fd34f5acd9757acd5cf91d8ac8a3316cfc2129ed"
+      },
+      "gpu": {
+        "active_name": "NVIDIA GeForce RTX 3090",
+        "capability": "8.6",
+        "cuda_build": "12.1",
+        "cuda_usable": true,
+        "inventory": [
+          {
+            "driver": "610.88",
+            "name": "NVIDIA GeForce RTX 3090",
+            "vram_bytes": 25769803776
+          }
+        ]
+      },
+      "packages": {
+        "adeval": "1.1.0",
+        "numpy": "1.26.4",
+        "python": "3.11.11",
+        "scipy": "1.13.0",
+        "torch": "2.2.2"
+      },
+      "platform": {
+        "architecture": "x86_64",
+        "kernel": "5.15.167.4-microsoft-standard-WSL2",
+        "os": "Linux"
+      },
+      "policy_sha256": "85d61d76cc477e8f1d641904ccd48beab463d95ea3381a2e4a34acfa1725e594",
+      "resources": {
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12600KF",
+        "disk": {
+          "free_bytes": 267741298688,
+          "total_bytes": 1000170586112
+        },
+        "host_ram_bytes": 33561055232,
+        "logical_cpus": 16
+      },
+      "schema_version": 1
+    },
+    "environment_sha256": "e63af9899200252c57a7862edf15fc46237787715bd563058b43a524e15182bb",
+    "manifest_version": 1,
+    "release_authorized": false,
+    "stage": "e3"
+  },
+  "estimate_seconds": 26055.956297714038,
+  "producer": "48662421094aaa4a6544bb2330f511ea033dfe94",
+  "rss_estimate": 6424461312,
+  "rss_probe": 783536128,
+  "runtime_check": "MATCH",
+  "seconds_per_call": 0.012569380593749985,
+  "space_estimate": 19956998144,
+  "status": "PASS",
+  "synthetic": [
+    0.6666666666666666,
+    0.0,
+    1.0
+  ],
+  "tests": [
+    "test_bridge_logs (test_e3_prepare.Preparation.test_bridge_logs) ... ok",
+    "test_class_integration_with_recorded_fixture (test_e3_prepare.Preparation.test_class_integration_with_recorded_fixture) ... ok",
+    "test_full_stream_synthetic_stub (test_e3_prepare.Preparation.test_full_stream_synthetic_stub) ... ok",
+    "test_manifest_and_order (test_e3_prepare.Preparation.test_manifest_and_order) ... ok",
+    "test_old_real_entry_denied (test_e3_prepare.Preparation.test_old_real_entry_denied) ... ok",
+    "test_order_and_view_identity (test_e3_prepare.Preparation.test_order_and_view_identity) ... ok",
+    "test_population_guard (test_e3_prepare.Preparation.test_population_guard) ... ok",
+    "test_stratified_weights (test_e3_prepare.Preparation.test_stratified_weights) ... ok",
+    "test_precedence (test_phase_revision_stats.RevisedStats.test_precedence) ... ok",
+    "test_promotion_separate (test_phase_revision_stats.RevisedStats.test_promotion_separate) ... ok",
+    "test_weighted_audit_and_tamper (test_phase_revision_stats.RevisedStats.test_weighted_audit_and_tamper) ... ok",
+    "test_ties_and_reject (test_phase_evaluation.ScoreTests.test_ties_and_reject) ... ok",
+    "test_virtual_end_to_end (test_phase_evaluation.ScoreTests.test_virtual_end_to_end) ... ok",
+    "test_all_main_gates (test_phase_stats.PhaseStatsTest.test_all_main_gates) ... ok",
+    "test_bootstrap_reproducible_and_undefined (test_phase_stats.PhaseStatsTest.test_bootstrap_reproducible_and_undefined) ... ok",
+    "test_development_exact_boundaries (test_phase_stats.PhaseStatsTest.test_development_exact_boundaries) ... ok",
+    "test_p99_native_mapping_and_controls (test_phase_revision_diagnostics.DiagnosticsTests.test_p99_native_mapping_and_controls) ... ok",
+    "test_sealed_evaluation_and_no_feedback (test_phase_revision_diagnostics.DiagnosticsTests.test_sealed_evaluation_and_no_feedback) ... ok",
+    "test_eligible (test_stable_e0.Guards.test_eligible) ... ok",
+    "test_finite_tolerance (test_stable_e0.Guards.test_finite_tolerance) ... ok",
+    "test_frozen_division_site (test_stable_e0.Guards.test_frozen_division_site) ... ok",
+    "test_infinite (test_stable_e0.Guards.test_infinite) ... ok",
+    "test_mass (test_stable_e0.Guards.test_mass) ... ok",
+    "test_multiple_or_absent (test_stable_e0.Guards.test_multiple_or_absent) ... ok",
+    "test_nonmonotone (test_stable_e0.Guards.test_nonmonotone) ... ok",
+    "test_nonzero (test_stable_e0.Guards.test_nonzero) ... ok",
+    "test_old_32_histograms (test_stable_e0.Guards.test_old_32_histograms) ... ok",
+    "test_shape (test_stable_e0.Guards.test_shape) ... ok",
+    "test_tiny (test_stable_e0.Guards.test_tiny) ... ok",
+    "test_wrong_site (test_stable_e0.Guards.test_wrong_site) ... ok",
+    "test_zero_width (test_stable_e0.Guards.test_zero_width) ... ok",
+    "test_duplicate (test_e3_once.Gate.test_duplicate) ... ok",
+    "test_fixed_threshold_and_few_lamps (test_e3_once.Gate.test_fixed_threshold_and_few_lamps) ... ok",
+    "test_incomplete_set (test_e3_once.Gate.test_incomplete_set) ... ok",
+    "test_interval_missing (test_e3_once.Gate.test_interval_missing) ... ok",
+    "test_missing_predecessor (test_e3_once.Gate.test_missing_predecessor) ... ok",
+    "test_no_direct_asset_access (test_e3_once.Gate.test_no_direct_asset_access) ... ok",
+    "test_seal_corruption (test_e3_once.Gate.test_seal_corruption) ... ok",
+    "test_synthetic_production_readout (test_e3_once.Gate.test_synthetic_production_readout) ... ok",
+    "test_target_before_seal (test_e3_once.Gate.test_target_before_seal) ... ok",
+    "test_view_order (test_e3_once.Gate.test_view_order) ... ok"
+  ],
+  "utc": "2026-12-21T05:31:17.845336+00:00"
+}
