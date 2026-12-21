@@ -1,0 +1,322 @@
+[
+  {
+    "area": 8866,
+    "category": "Motor",
+    "cleared_P": 1484,
+    "errors": {
+      "background": [
+        42136491,
+        2519.181961451015
+      ],
+      "edge": [
+        5103840,
+        271.76633626073897
+      ],
+      "positive": [
+        11349,
+        11.186202881004403
+      ],
+      "tail": [
+        421683,
+        552.4805617455416
+      ]
+    },
+    "fp": 5677,
+    "low_positive": 562,
+    "low_tp": 0,
+    "method": "A",
+    "new_P": 1484,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5331363677978516,
+    "tp": 3189
+  },
+  {
+    "area": 7319,
+    "category": "Motor",
+    "cleared_P": 1559,
+    "errors": {
+      "background": [
+        42136491,
+        312.98826126580656
+      ],
+      "edge": [
+        5103840,
+        32.88872157634753
+      ],
+      "positive": [
+        11349,
+        1.4566478586100469
+      ],
+      "tail": [
+        421683,
+        61.16210930299454
+      ]
+    },
+    "fp": 4110,
+    "low_positive": 562,
+    "low_tp": 0,
+    "method": "B",
+    "new_P": 12,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5316709280014038,
+    "tp": 3209
+  },
+  {
+    "area": 8866,
+    "category": "Motor",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42136491,
+        427.45753014583283
+      ],
+      "edge": [
+        5103840,
+        43.558473755429176
+      ],
+      "positive": [
+        11349,
+        5.447892411778309
+      ],
+      "tail": [
+        421683,
+        119.71504768245234
+      ]
+    },
+    "fp": 5280,
+    "low_positive": 562,
+    "low_tp": 1,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5331363677978516,
+    "tp": 3586
+  },
+  {
+    "area": 7705,
+    "category": "Motor",
+    "cleared_P": 1524,
+    "errors": {
+      "background": [
+        42136491,
+        0.0
+      ],
+      "edge": [
+        5103840,
+        0.0
+      ],
+      "positive": [
+        11349,
+        0.0
+      ],
+      "tail": [
+        421683,
+        0.0
+      ]
+    },
+    "fp": 4326,
+    "low_positive": 562,
+    "low_tp": 2,
+    "method": "B40",
+    "new_P": 363,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5233055949211121,
+    "tp": 3379
+  },
+  {
+    "area": 7723,
+    "category": "Motor",
+    "cleared_P": 1551,
+    "errors": {
+      "background": [
+        42136491,
+        55.215237336419285
+      ],
+      "edge": [
+        5103840,
+        5.394945350384811
+      ],
+      "positive": [
+        11349,
+        0.17418311942102893
+      ],
+      "tail": [
+        421683,
+        5.24842777736357
+      ]
+    },
+    "fp": 4342,
+    "low_positive": 562,
+    "low_tp": 2,
+    "method": "C20",
+    "new_P": 408,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5230594277381897,
+    "tp": 3381
+  },
+  {
+    "area": 7738,
+    "category": "Motor",
+    "cleared_P": 1554,
+    "errors": {
+      "background": [
+        42136491,
+        66.93668698480772
+      ],
+      "edge": [
+        5103840,
+        6.053792636773383
+      ],
+      "positive": [
+        11349,
+        0.2341940994544633
+      ],
+      "tail": [
+        421683,
+        7.190233546289556
+      ]
+    },
+    "fp": 4364,
+    "low_positive": 562,
+    "low_tp": 2,
+    "method": "R20",
+    "new_P": 426,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5237795114517212,
+    "tp": 3374
+  },
+  {
+    "area": 7714,
+    "category": "Motor",
+    "cleared_P": 1518,
+    "errors": {
+      "background": [
+        42136491,
+        316.8265336327873
+      ],
+      "edge": [
+        5103840,
+        20.12123728496327
+      ],
+      "positive": [
+        11349,
+        1.1767597582960434
+      ],
+      "tail": [
+        421683,
+        55.87089116850169
+      ]
+    },
+    "fp": 4366,
+    "low_positive": 562,
+    "low_tp": 1,
+    "method": "D20",
+    "new_P": 366,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5244990587234497,
+    "tp": 3348
+  },
+  {
+    "area": 7822,
+    "category": "Motor",
+    "cleared_P": 1493,
+    "errors": {
+      "background": [
+        42136491,
+        91.64386348171759
+      ],
+      "edge": [
+        5103840,
+        9.822600393008344
+      ],
+      "positive": [
+        11349,
+        0.2989953790727184
+      ],
+      "tail": [
+        421683,
+        9.370913557700058
+      ]
+    },
+    "fp": 4414,
+    "low_positive": 562,
+    "low_tp": 2,
+    "method": "H20",
+    "new_P": 449,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5225309133529663,
+    "tp": 3408
+  },
+  {
+    "area": 7629,
+    "category": "Motor",
+    "cleared_P": 1647,
+    "errors": {
+      "background": [
+        42136491,
+        88.84512259614075
+      ],
+      "edge": [
+        5103840,
+        10.165165141732437
+      ],
+      "positive": [
+        11349,
+        0.3574608375788399
+      ],
+      "tail": [
+        421683,
+        8.913757210119083
+      ]
+    },
+    "fp": 4276,
+    "low_positive": 562,
+    "low_tp": 2,
+    "method": "V20",
+    "new_P": 410,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5241115093231201,
+    "tp": 3353
+  },
+  {
+    "area": 7683,
+    "category": "Motor",
+    "cleared_P": 1545,
+    "errors": {
+      "background": [
+        42136491,
+        55.215238529332666
+      ],
+      "edge": [
+        5103840,
+        5.394945288348342
+      ],
+      "positive": [
+        11349,
+        0.17418319660346965
+      ],
+      "tail": [
+        421683,
+        5.24842924621028
+      ]
+    },
+    "fp": 4307,
+    "low_positive": 562,
+    "low_tp": 2,
+    "method": "Cflip",
+    "new_P": 362,
+    "rejected_positive": 25,
+    "rejected_tp": 0,
+    "threshold": 0.5234420299530029,
+    "tp": 3376
+  }
+]

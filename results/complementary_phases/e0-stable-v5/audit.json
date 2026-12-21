@@ -1,0 +1,96 @@
+{
+  "cpu": {
+    "control": {
+      "calls": 6,
+      "official": {
+        "failed": 1,
+        "not_run": 0,
+        "passed": 0,
+        "run": 1
+      },
+      "official_nan": 2,
+      "slots": 0,
+      "stable": {
+        "failed": 0,
+        "not_run": 0,
+        "passed": 1,
+        "run": 1
+      },
+      "triggered_cells": 1,
+      "triggered_slots": 0,
+      "triggers": 2
+    },
+    "matrix": {
+      "calls": 80,
+      "official": {
+        "failed": 2,
+        "not_run": 0,
+        "passed": 2,
+        "run": 4
+      },
+      "official_nan": 40,
+      "slots": 40,
+      "stable": {
+        "failed": 0,
+        "not_run": 0,
+        "passed": 4,
+        "run": 4
+      },
+      "triggered_cells": 2,
+      "triggered_slots": 20,
+      "triggers": 40
+    },
+    "stable_pass": true
+  },
+  "cuda": {
+    "control": {
+      "calls": 6,
+      "official": {
+        "failed": 1,
+        "not_run": 0,
+        "passed": 0,
+        "run": 1
+      },
+      "official_nan": 2,
+      "slots": 0,
+      "stable": {
+        "failed": 0,
+        "not_run": 0,
+        "passed": 1,
+        "run": 1
+      },
+      "triggered_cells": 1,
+      "triggered_slots": 0,
+      "triggers": 2
+    },
+    "matrix": {
+      "calls": 80,
+      "official": {
+        "failed": 2,
+        "not_run": 0,
+        "passed": 2,
+        "run": 4
+      },
+      "official_nan": 40,
+      "slots": 40,
+      "stable": {
+        "failed": 0,
+        "not_run": 0,
+        "passed": 4,
+        "run": 4
+      },
+      "triggered_cells": 2,
+      "triggered_slots": 20,
+      "triggers": 40
+    },
+    "stable_pass": true
+  },
+  "official_compatible": false,
+  "release_authorized": false,
+  "stages": {
+    "calibration": "NOT_RUN",
+    "development": "NOT_RUN",
+    "fit": "NOT_RUN",
+    "test": "NOT_RUN"
+  }
+}

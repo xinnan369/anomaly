@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-12-20T08:42:07.334861+00:00",
+  "elapsed_seconds": 227.58956429199998,
+  "command_exit": 1,
+  "peak_child_rss_bytes": 776421376,
+  "output_bytes": 87170,
+  "clean_after": true,
+  "free_after": 268825788416,
+  "producer": "aba93c7e6d63ac225fcea7a091d605f279ffd505",
+  "command": "python -B -m tools.attribution.phase_collect --output \"$E0_OUTPUT\""
+}

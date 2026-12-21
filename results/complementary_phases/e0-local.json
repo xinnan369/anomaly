@@ -1,0 +1,164 @@
+{
+  "audit_exit": 1,
+  "audit_script_sha256": "f99857e648e05eb5c59869d54772ba40d14f1c273754cbaba4194afb223b92f4",
+  "bindings": 35,
+  "entry": {
+    "free_after": 270411235328,
+    "free_before": 270412546048,
+    "peak_child_rss_bytes": 562012160,
+    "returncode": 0,
+    "seconds": 181.908,
+    "utc": "2026-12-20T05:38:22.684730+00:00"
+  },
+  "experiment_download_bytes": 0,
+  "free_after": 270410973184,
+  "free_before": 270410973184,
+  "normal_archives": {
+    "calibration": {
+      "attempt": "calibration3",
+      "bytes": 230453200,
+      "errors": {},
+      "lights": 120,
+      "manifest_sha256": "a096d8b44454e79ec549d513dd0f6d6d2533d754c177fd15b9de36f78b59c48c",
+      "native": 10,
+      "objects": 60,
+      "public_output_hashes": 27,
+      "view_bindings": 120
+    },
+    "development": {
+      "attempt": "development4",
+      "bytes": 226614976,
+      "errors": {},
+      "lights": 120,
+      "manifest_sha256": "6cfa8174ead494c39075c96835d3e71b9bb8631a189e2d3b7d198a5d92935960",
+      "native": 10,
+      "objects": 59,
+      "public_output_hashes": 24,
+      "view_bindings": 120
+    },
+    "fit": {
+      "attempt": "fit3",
+      "bytes": 691040080,
+      "errors": {},
+      "lights": 120,
+      "manifest_sha256": "f33fefb56194af4768690013d557163ef12ac497dac03f4663cee7ec4d0d5dbd",
+      "native": 10,
+      "objects": 180,
+      "public_output_hashes": 28,
+      "view_bindings": 120
+    }
+  },
+  "normal_registry": {
+    "assignment_rows": 720,
+    "calibration_budget": 103456,
+    "threshold_categories": 10
+  },
+  "peak_rss_bytes": 787390464,
+  "physical_stages": {
+    "calibration": "NOT_RUN",
+    "development": "NOT_RUN",
+    "fit": "NOT_RUN",
+    "test": "NOT_RUN"
+  },
+  "private_access": "normal NPZ byte streams and ZIP directories only",
+  "private_test_open_count": 0,
+  "registered": {
+    "config": "7c845f9f14f750fe74a3aecac249a7f0539aced0adb24c530430663380056b09",
+    "head": "985f774fdb73f46a9ddf981cdefa8d5dc74e9ccd",
+    "log_sha256": "acbc10077794bae4ec35901bea8f7436c2491e1a94fe90d149fb21282710512c",
+    "seconds": 159.03756349800003,
+    "status": "PASS",
+    "utc": "2026-12-20T05:41:24.554479+00:00"
+  },
+  "registered_start": "2026-12-20T05:38:45.841809+00:00",
+  "release_authorized": false,
+  "required_free_bytes": 32212254720,
+  "scope": "E0_ONLY",
+  "score_arrays_decoded": 0,
+  "started_utc": "2026-12-20T05:44:53.961618+00:00",
+  "supplemental_seconds": 63.099,
+  "supplementary_readiness": "BLOCKED_IMPLEMENTATION",
+  "synthetic_runtime": {
+    "adeval_cuda": true,
+    "cases": [
+      {
+        "device": "cpu",
+        "fixture": "ramp",
+        "invalid_divide_warning": false,
+        "reason": "HISTOGRAM_INPUT_FLOAT_HIST_DOUBLE",
+        "side": 16,
+        "status": "FAIL"
+      },
+      {
+        "device": "cuda",
+        "fixture": "ramp",
+        "invalid_divide_warning": true,
+        "official_finite": false,
+        "reason": "ADEVAL_CURVE_INTEGRAL_MISMATCH",
+        "side": 16,
+        "status": "FAIL"
+      },
+      {
+        "device": "cpu",
+        "fixture": "strong",
+        "invalid_divide_warning": false,
+        "reason": "HISTOGRAM_INPUT_FLOAT_HIST_DOUBLE",
+        "side": 16,
+        "status": "FAIL"
+      },
+      {
+        "abs_difference": 0.0,
+        "device": "cuda",
+        "fixture": "strong",
+        "invalid_divide_warning": false,
+        "side": 16,
+        "status": "PASS"
+      },
+      {
+        "device": "cpu",
+        "fixture": "ramp",
+        "invalid_divide_warning": false,
+        "reason": "HISTOGRAM_INPUT_FLOAT_HIST_DOUBLE",
+        "side": 224,
+        "status": "FAIL"
+      },
+      {
+        "device": "cuda",
+        "fixture": "ramp",
+        "invalid_divide_warning": true,
+        "official_finite": false,
+        "reason": "ADEVAL_CURVE_INTEGRAL_MISMATCH",
+        "side": 224,
+        "status": "FAIL"
+      },
+      {
+        "device": "cpu",
+        "fixture": "strong",
+        "invalid_divide_warning": false,
+        "reason": "HISTOGRAM_INPUT_FLOAT_HIST_DOUBLE",
+        "side": 224,
+        "status": "FAIL"
+      },
+      {
+        "abs_difference": 2.220446049250313e-16,
+        "device": "cuda",
+        "fixture": "strong",
+        "invalid_divide_warning": false,
+        "side": 224,
+        "status": "PASS"
+      }
+    ],
+    "default_device": "cpu",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "peak_cuda_allocated_bytes": 4978688,
+    "torch_constant_readout": "PASS",
+    "versions": {
+      "adeval": "1.1.0",
+      "cuda": "12.1",
+      "numpy": "1.26.4",
+      "python": "3.11.11",
+      "scipy": "1.13.0",
+      "torch": "2.2.2+cu121"
+    }
+  }
+}

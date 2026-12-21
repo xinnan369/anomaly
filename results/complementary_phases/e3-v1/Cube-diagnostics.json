@@ -1,0 +1,322 @@
+[
+  {
+    "area": 402448,
+    "category": "Cube",
+    "cleared_P": 45698,
+    "errors": {
+      "background": [
+        42140057,
+        6074.185309585045
+      ],
+      "edge": [
+        5103840,
+        349.3457513942532
+      ],
+      "positive": [
+        7783,
+        7.636337403114491
+      ],
+      "tail": [
+        421680,
+        523.7001104205094
+      ]
+    },
+    "fp": 394972,
+    "low_positive": 201,
+    "low_tp": 98,
+    "method": "A",
+    "new_P": 45698,
+    "rejected_positive": 566,
+    "rejected_tp": 500,
+    "threshold": 0.3591448962688446,
+    "tp": 7476
+  },
+  {
+    "area": 600126,
+    "category": "Cube",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42140057,
+        721.5007899664264
+      ],
+      "edge": [
+        5103840,
+        40.56297615657957
+      ],
+      "positive": [
+        7783,
+        0.8813904176455052
+      ],
+      "tail": [
+        421680,
+        56.855498825415
+      ]
+    },
+    "fp": 592505,
+    "low_positive": 201,
+    "low_tp": 133,
+    "method": "B",
+    "new_P": 197678,
+    "rejected_positive": 566,
+    "rejected_tp": 542,
+    "threshold": 0.32679906487464905,
+    "tp": 7621
+  },
+  {
+    "area": 402448,
+    "category": "Cube",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42140057,
+        890.9099209263597
+      ],
+      "edge": [
+        5103840,
+        57.6808506441696
+      ],
+      "positive": [
+        7783,
+        2.243407574125471
+      ],
+      "tail": [
+        421680,
+        98.07874425807009
+      ]
+    },
+    "fp": 394927,
+    "low_positive": 201,
+    "low_tp": 118,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 566,
+    "rejected_tp": 522,
+    "threshold": 0.3591448962688446,
+    "tp": 7521
+  },
+  {
+    "area": 435727,
+    "category": "Cube",
+    "cleared_P": 13732,
+    "errors": {
+      "background": [
+        42140057,
+        0.0
+      ],
+      "edge": [
+        5103840,
+        0.0
+      ],
+      "positive": [
+        7783,
+        0.0
+      ],
+      "tail": [
+        421680,
+        0.0
+      ]
+    },
+    "fp": 428170,
+    "low_positive": 201,
+    "low_tp": 127,
+    "method": "B40",
+    "new_P": 47011,
+    "rejected_positive": 566,
+    "rejected_tp": 530,
+    "threshold": 0.34792423248291016,
+    "tp": 7557
+  },
+  {
+    "area": 434361,
+    "category": "Cube",
+    "cleared_P": 14663,
+    "errors": {
+      "background": [
+        42140057,
+        95.75816830638848
+      ],
+      "edge": [
+        5103840,
+        5.934436941636705
+      ],
+      "positive": [
+        7783,
+        0.14244962882113743
+      ],
+      "tail": [
+        421680,
+        4.464737851409302
+      ]
+    },
+    "fp": 426808,
+    "low_positive": 201,
+    "low_tp": 126,
+    "method": "C20",
+    "new_P": 46576,
+    "rejected_positive": 566,
+    "rejected_tp": 528,
+    "threshold": 0.3481091260910034,
+    "tp": 7553
+  },
+  {
+    "area": 437872,
+    "category": "Cube",
+    "cleared_P": 13869,
+    "errors": {
+      "background": [
+        42140057,
+        119.87544197325043
+      ],
+      "edge": [
+        5103840,
+        6.575615190966061
+      ],
+      "positive": [
+        7783,
+        0.17707285245660564
+      ],
+      "tail": [
+        421680,
+        5.928573556226217
+      ]
+    },
+    "fp": 430325,
+    "low_positive": 201,
+    "low_tp": 124,
+    "method": "R20",
+    "new_P": 49293,
+    "rejected_positive": 566,
+    "rejected_tp": 530,
+    "threshold": 0.3477439284324646,
+    "tp": 7547
+  },
+  {
+    "area": 432491,
+    "category": "Cube",
+    "cleared_P": 15186,
+    "errors": {
+      "background": [
+        42140057,
+        801.8065124192347
+      ],
+      "edge": [
+        5103840,
+        30.415858488974003
+      ],
+      "positive": [
+        7783,
+        0.6818364433087034
+      ],
+      "tail": [
+        421680,
+        45.53536020318266
+      ]
+    },
+    "fp": 424947,
+    "low_positive": 201,
+    "low_tp": 121,
+    "method": "D20",
+    "new_P": 45229,
+    "rejected_positive": 566,
+    "rejected_tp": 522,
+    "threshold": 0.3490055799484253,
+    "tp": 7544
+  },
+  {
+    "area": 438130,
+    "category": "Cube",
+    "cleared_P": 14297,
+    "errors": {
+      "background": [
+        42140057,
+        159.164844815758
+      ],
+      "edge": [
+        5103840,
+        9.948262042917792
+      ],
+      "positive": [
+        7783,
+        0.2456782725307176
+      ],
+      "tail": [
+        421680,
+        8.571044071683593
+      ]
+    },
+    "fp": 430572,
+    "low_positive": 201,
+    "low_tp": 128,
+    "method": "H20",
+    "new_P": 49979,
+    "rejected_positive": 566,
+    "rejected_tp": 530,
+    "threshold": 0.34769225120544434,
+    "tp": 7558
+  },
+  {
+    "area": 436687,
+    "category": "Cube",
+    "cleared_P": 14948,
+    "errors": {
+      "background": [
+        42140057,
+        147.95642933958527
+      ],
+      "edge": [
+        5103840,
+        10.998289398001129
+      ],
+      "positive": [
+        7783,
+        0.23364005670812382
+      ],
+      "tail": [
+        421680,
+        8.033900494673816
+      ]
+    },
+    "fp": 429132,
+    "low_positive": 201,
+    "low_tp": 125,
+    "method": "V20",
+    "new_P": 49187,
+    "rejected_positive": 566,
+    "rejected_tp": 528,
+    "threshold": 0.34794893860816956,
+    "tp": 7555
+  },
+  {
+    "area": 437402,
+    "category": "Cube",
+    "cleared_P": 13995,
+    "errors": {
+      "background": [
+        42140057,
+        95.75816575455447
+      ],
+      "edge": [
+        5103840,
+        5.934437005664635
+      ],
+      "positive": [
+        7783,
+        0.14244958999312418
+      ],
+      "tail": [
+        421680,
+        4.464736887671082
+      ]
+    },
+    "fp": 429848,
+    "low_positive": 201,
+    "low_tp": 127,
+    "method": "Cflip",
+    "new_P": 48949,
+    "rejected_positive": 566,
+    "rejected_tp": 529,
+    "threshold": 0.3478190302848816,
+    "tp": 7554
+  }
+]

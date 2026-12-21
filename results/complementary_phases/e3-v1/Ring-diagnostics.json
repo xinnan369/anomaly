@@ -1,0 +1,322 @@
+[
+  {
+    "area": 240620,
+    "category": "Ring",
+    "cleared_P": 39702,
+    "errors": {
+      "background": [
+        42146802,
+        2700.421041552687
+      ],
+      "edge": [
+        5103840,
+        131.36720385811293
+      ],
+      "positive": [
+        1038,
+        2.5570614252419297
+      ],
+      "tail": [
+        421681,
+        977.8382825193794
+      ]
+    },
+    "fp": 239634,
+    "low_positive": 57,
+    "low_tp": 15,
+    "method": "A",
+    "new_P": 39702,
+    "rejected_positive": 92,
+    "rejected_tp": 84,
+    "threshold": 0.18328694999217987,
+    "tp": 986
+  },
+  {
+    "area": 344346,
+    "category": "Ring",
+    "cleared_P": 58,
+    "errors": {
+      "background": [
+        42146802,
+        320.12064401835744
+      ],
+      "edge": [
+        5103840,
+        17.676171372056203
+      ],
+      "positive": [
+        1038,
+        0.2720368459869419
+      ],
+      "tail": [
+        421681,
+        102.18586712018156
+      ]
+    },
+    "fp": 343335,
+    "low_positive": 57,
+    "low_tp": 33,
+    "method": "B",
+    "new_P": 103784,
+    "rejected_positive": 92,
+    "rejected_tp": 90,
+    "threshold": 0.15974077582359314,
+    "tp": 1011
+  },
+  {
+    "area": 240620,
+    "category": "Ring",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42146802,
+        467.4156681609312
+      ],
+      "edge": [
+        5103840,
+        26.344494641324566
+      ],
+      "positive": [
+        1038,
+        1.9951486438966468
+      ],
+      "tail": [
+        421681,
+        199.6696965544613
+      ]
+    },
+    "fp": 239620,
+    "low_positive": 57,
+    "low_tp": 25,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 92,
+    "rejected_tp": 89,
+    "threshold": 0.18328694999217987,
+    "tp": 1000
+  },
+  {
+    "area": 249354,
+    "category": "Ring",
+    "cleared_P": 17977,
+    "errors": {
+      "background": [
+        42146802,
+        0.0
+      ],
+      "edge": [
+        5103840,
+        0.0
+      ],
+      "positive": [
+        1038,
+        0.0
+      ],
+      "tail": [
+        421681,
+        0.0
+      ]
+    },
+    "fp": 248345,
+    "low_positive": 57,
+    "low_tp": 33,
+    "method": "B40",
+    "new_P": 26711,
+    "rejected_positive": 92,
+    "rejected_tp": 90,
+    "threshold": 0.1747516393661499,
+    "tp": 1009
+  },
+  {
+    "area": 249234,
+    "category": "Ring",
+    "cleared_P": 18804,
+    "errors": {
+      "background": [
+        42146802,
+        46.58073819040658
+      ],
+      "edge": [
+        5103840,
+        4.986076376578285
+      ],
+      "positive": [
+        1038,
+        0.021179411639590515
+      ],
+      "tail": [
+        421681,
+        5.4368640714043615
+      ]
+    },
+    "fp": 248225,
+    "low_positive": 57,
+    "low_tp": 33,
+    "method": "C20",
+    "new_P": 27418,
+    "rejected_positive": 92,
+    "rejected_tp": 89,
+    "threshold": 0.1749356985092163,
+    "tp": 1009
+  },
+  {
+    "area": 250935,
+    "category": "Ring",
+    "cleared_P": 18604,
+    "errors": {
+      "background": [
+        42146802,
+        57.48107177962247
+      ],
+      "edge": [
+        5103840,
+        5.276610223674809
+      ],
+      "positive": [
+        1038,
+        0.03079361081694823
+      ],
+      "tail": [
+        421681,
+        8.001111709563574
+      ]
+    },
+    "fp": 249927,
+    "low_positive": 57,
+    "low_tp": 32,
+    "method": "R20",
+    "new_P": 28919,
+    "rejected_positive": 92,
+    "rejected_tp": 90,
+    "threshold": 0.17452454566955566,
+    "tp": 1008
+  },
+  {
+    "area": 249636,
+    "category": "Ring",
+    "cleared_P": 18742,
+    "errors": {
+      "background": [
+        42146802,
+        333.3723372328077
+      ],
+      "edge": [
+        5103840,
+        12.458027805354602
+      ],
+      "positive": [
+        1038,
+        0.21613599584554938
+      ],
+      "tail": [
+        421681,
+        90.76162931964348
+      ]
+    },
+    "fp": 248630,
+    "low_positive": 57,
+    "low_tp": 32,
+    "method": "D20",
+    "new_P": 27758,
+    "rejected_positive": 92,
+    "rejected_tp": 88,
+    "threshold": 0.17573295533657074,
+    "tp": 1006
+  },
+  {
+    "area": 249871,
+    "category": "Ring",
+    "cleared_P": 18962,
+    "errors": {
+      "background": [
+        42146802,
+        75.07110527861248
+      ],
+      "edge": [
+        5103840,
+        7.72126622553339
+      ],
+      "positive": [
+        1038,
+        0.03981087332112786
+      ],
+      "tail": [
+        421681,
+        10.023862994859227
+      ]
+    },
+    "fp": 248862,
+    "low_positive": 57,
+    "low_tp": 32,
+    "method": "H20",
+    "new_P": 28213,
+    "rejected_positive": 92,
+    "rejected_tp": 90,
+    "threshold": 0.17490015923976898,
+    "tp": 1009
+  },
+  {
+    "area": 248510,
+    "category": "Ring",
+    "cleared_P": 19235,
+    "errors": {
+      "background": [
+        42146802,
+        71.10561415903695
+      ],
+      "edge": [
+        5103840,
+        8.998931669399479
+      ],
+      "positive": [
+        1038,
+        0.03668779613451183
+      ],
+      "tail": [
+        421681,
+        8.682384986406532
+      ]
+    },
+    "fp": 247502,
+    "low_positive": 57,
+    "low_tp": 33,
+    "method": "V20",
+    "new_P": 27125,
+    "rejected_positive": 92,
+    "rejected_tp": 90,
+    "threshold": 0.1749124974012375,
+    "tp": 1008
+  },
+  {
+    "area": 250070,
+    "category": "Ring",
+    "cleared_P": 18287,
+    "errors": {
+      "background": [
+        42146802,
+        46.58073774656142
+      ],
+      "edge": [
+        5103840,
+        4.986076385355141
+      ],
+      "positive": [
+        1038,
+        0.021179410307867616
+      ],
+      "tail": [
+        421681,
+        5.436863985779721
+      ]
+    },
+    "fp": 249061,
+    "low_positive": 57,
+    "low_tp": 32,
+    "method": "Cflip",
+    "new_P": 27737,
+    "rejected_positive": 92,
+    "rejected_tp": 90,
+    "threshold": 0.17467337846755981,
+    "tp": 1009
+  }
+]

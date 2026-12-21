@@ -1,0 +1,107 @@
+{
+  "command_exit": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "command_seconds": [
+    92.110068722,
+    6.070094996999956,
+    0.3452612380000346,
+    0.27621588299996347
+  ],
+  "commands": [
+    [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/attribution",
+      "-p",
+      "test_phase_*.py",
+      "-v"
+    ],
+    [
+      "python",
+      "-B",
+      "-c",
+      "import runpy; m=runpy.run_path('tests/attribution/test_phase_math.py'); [(m[k](),print(k,'PASS')) for k in sorted(m) if k.startswith('test_')]"
+    ],
+    [
+      "python",
+      "-B",
+      "-m",
+      "tools.attribution.phase_revision",
+      "history"
+    ],
+    [
+      "python",
+      "-B",
+      "-m",
+      "tools.attribution.phase_revised_metrics",
+      "--matrix"
+    ]
+  ],
+  "elapsed_seconds": 98.82752218599995,
+  "fixture_backends": {
+    "histogram": "constant fixture; separate real library matrix",
+    "pixel": "NumPy fixture"
+  },
+  "historical_tests": [
+    "test_ties_and_reject (test_phase_evaluation.ScoreTests.test_ties_and_reject) ... ok",
+    "test_virtual_end_to_end (test_phase_evaluation.ScoreTests.test_virtual_end_to_end) ... ok",
+    "test_faults_before_private_assets (test_phase_pipeline.Pipeline.test_faults_before_private_assets) ... ok",
+    "test_full_fixture (test_phase_pipeline.Pipeline.test_full_fixture) ... ok",
+    "test_all_main_gates (test_phase_stats.PhaseStatsTest.test_all_main_gates) ... ok",
+    "test_bootstrap_reproducible_and_undefined (test_phase_stats.PhaseStatsTest.test_bootstrap_reproducible_and_undefined) ... ok",
+    "test_development_exact_boundaries (test_phase_stats.PhaseStatsTest.test_development_exact_boundaries) ... ok",
+    "test_constant_single_lamp_main_effects_and_ap_counterexample PASS",
+    "test_exhaustive_300_seeded_maps PASS",
+    "test_geometry_against_scalar_reference PASS",
+    "test_isolated_cuts_and_invariance PASS"
+  ],
+  "measured": {
+    "free_after_bytes": 4770816000,
+    "free_before_bytes": 4769009664,
+    "metric_cuda_peak_bytes": null,
+    "output_log_bytes": 7936,
+    "peak_child_rss_bytes": 204345344
+  },
+  "metrics_exit": 1,
+  "numpy": "2.3.5",
+  "platform": "Linux",
+  "producer": "f2a89be84040fe33d117ee6e7dd4d0038d6b29e3",
+  "python": "3.12.16",
+  "revision_tests": [
+    "test_ties_and_reject (test_phase_evaluation.ScoreTests.test_ties_and_reject) ... ok",
+    "test_virtual_end_to_end (test_phase_evaluation.ScoreTests.test_virtual_end_to_end) ... ok",
+    "test_faults_before_private_assets (test_phase_pipeline.Pipeline.test_faults_before_private_assets) ... ok",
+    "test_full_fixture (test_phase_pipeline.Pipeline.test_full_fixture) ... ok",
+    "test_p99_native_mapping_and_controls (test_phase_revision_diagnostics.DiagnosticsTests.test_p99_native_mapping_and_controls) ... ok",
+    "test_sealed_evaluation_and_no_feedback (test_phase_revision_diagnostics.DiagnosticsTests.test_sealed_evaluation_and_no_feedback) ... ok",
+    "test_failed_virtual_predecessor_never_opens_test (test_phase_revision_gate.Gate.test_failed_virtual_predecessor_never_opens_test) ... ok",
+    "test_legacy_accepts_pass_plus_supplemental_failure (test_phase_revision_gate.Gate.test_legacy_accepts_pass_plus_supplemental_failure) ... ok",
+    "test_real_entrypoints_have_no_private_access_or_attempt (test_phase_revision_gate.Gate.test_real_entrypoints_have_no_private_access_or_attempt) ... ok",
+    "test_versioned_receipt_matrix (test_phase_revision_gate.Gate.test_versioned_receipt_matrix) ... ok",
+    "test_independent_random (test_phase_revision_metrics.RevisedMetricTests.test_independent_random) ... ok",
+    "test_regression_fixture_shapes_and_hash_inputs (test_phase_revision_metrics.RevisedMetricTests.test_regression_fixture_shapes_and_hash_inputs) ... ok",
+    "test_vertical_zero_width_tie_and_cut (test_phase_revision_metrics.RevisedMetricTests.test_vertical_zero_width_tie_and_cut) ... ok",
+    "test_zero_area_is_not_undefined (test_phase_revision_metrics.RevisedMetricTests.test_zero_area_is_not_undefined) ... ok",
+    "test_precedence (test_phase_revision_stats.RevisedStats.test_precedence) ... ok",
+    "test_promotion_separate (test_phase_revision_stats.RevisedStats.test_promotion_separate) ... ok",
+    "test_weighted_audit_and_tamper (test_phase_revision_stats.RevisedStats.test_weighted_audit_and_tamper) ... ok",
+    "test_all_main_gates (test_phase_stats.PhaseStatsTest.test_all_main_gates) ... ok",
+    "test_bootstrap_reproducible_and_undefined (test_phase_stats.PhaseStatsTest.test_bootstrap_reproducible_and_undefined) ... ok",
+    "test_development_exact_boundaries (test_phase_stats.PhaseStatsTest.test_development_exact_boundaries) ... ok",
+    "test_constant_single_lamp_main_effects_and_ap_counterexample PASS",
+    "test_exhaustive_300_seeded_maps PASS",
+    "test_geometry_against_scalar_reference PASS",
+    "test_isolated_cuts_and_invariance PASS"
+  ],
+  "scipy": "1.17.0",
+  "seed": 420190,
+  "synthetic_exit": 0
+}

@@ -1,0 +1,80 @@
+{
+  "config": "56f8d643decc1f61121853f2c2b660f8e555d03df05c37dd9a6ea09fd74343bd",
+  "issue": 7888684517,
+  "nonce": "41e275f29010a807b60e188defae6b8b",
+  "preflight": "7734a418fc243d78ce7fb91c98217fbea8e75f88",
+  "preflight_sha": "91bfe485b58dd6d698269c39d39242da92d20c80e06fed70e3f481b7b64255a7",
+  "previous": "c8ce5891385c8d7f48becde494dc2e2bbe93d2fe55bb079dd1eb9073682ebc23",
+  "producer": "48662421094aaa4a6544bb2330f511ea033dfe94",
+  "profile": {
+    "attempt_id": "E3-7888684517",
+    "comparison_policy_sha256": "85d61d76cc477e8f1d641904ccd48beab463d95ea3381a2e4a34acfa1725e594",
+    "environment": {
+      "bindings": {
+        "instructions/TASK-019-ENV.md": "d8b7b79f9f9734368544898903a6291fe7b61b59113f232126b86c0d1cf5615f",
+        "instructions/TASK-019-NORMAL.md": "15362693068df4a013a3b283bcb107ca2e18af5f3e86eb93062427473826e68b",
+        "tools/attribution/normal019_score.py": "220d8aa67e5376604491edfdf87b47d8ad045164d7ce730502149da364c25874",
+        "tools/attribution/phase_evaluation.py": "77e85501add345a3e32525a76f8b321d0d203724262ca4453ff699dc120256e8",
+        "tools/attribution/stable_e0.py": "632c95646958a21e9e3a61cb378fcb4da09f8286d5c086c8556656c7e8b721c7",
+        "tools/environment/compatibility-v1.json": "241d5bb184e984957fb30665dffa349e38c859bf2a91350aa46214a7a752d9cf",
+        "tools/environment/environment.schema.json": "0e1c6f5ece3b34219ae51b81f2e0be23116ee25b6cf3977a0d528122f0c35af4",
+        "tools/environment/fingerprint.py": "da2e06f7cccae3d184bfc1ba4259d0191fcf568b05fb88940da4fd46c1388f7d",
+        "tools/environment/score_compat.py": "7a100beaef1bf237e51462f4f9e6b33100b9473d7c4dd784a58e5a1f6f7d9c12"
+      },
+      "captured_at": "2026-12-21T05:31:47+00:00",
+      "environment_type": "local",
+      "execution": {
+        "determinism": "off",
+        "device": "cuda",
+        "dtype": "float32",
+        "seed": 420123
+      },
+      "executor": "Codex",
+      "git": {
+        "dirty": false,
+        "sha": "fd34f5acd9757acd5cf91d8ac8a3316cfc2129ed"
+      },
+      "gpu": {
+        "active_name": "NVIDIA GeForce RTX 3090",
+        "capability": "8.6",
+        "cuda_build": "12.1",
+        "cuda_usable": true,
+        "inventory": [
+          {
+            "driver": "610.88",
+            "name": "NVIDIA GeForce RTX 3090",
+            "vram_bytes": 25769803776
+          }
+        ]
+      },
+      "packages": {
+        "adeval": "1.1.0",
+        "numpy": "1.26.4",
+        "python": "3.11.11",
+        "scipy": "1.13.0",
+        "torch": "2.2.2"
+      },
+      "platform": {
+        "architecture": "x86_64",
+        "kernel": "5.15.167.4-microsoft-standard-WSL2",
+        "os": "Linux"
+      },
+      "policy_sha256": "85d61d76cc477e8f1d641904ccd48beab463d95ea3381a2e4a34acfa1725e594",
+      "resources": {
+        "cpu_model": "12th Gen Intel(R) Core(TM) i5-12600KF",
+        "disk": {
+          "free_bytes": 267741298688,
+          "total_bytes": 1000170586112
+        },
+        "host_ram_bytes": 33561055232,
+        "logical_cpus": 16
+      },
+      "schema_version": 1
+    },
+    "environment_sha256": "8fa609acf6c658685786e9dcc758be742d4ab038af94efdb9bed366b4e29891d",
+    "manifest_version": 1,
+    "release_authorized": false,
+    "stage": "e3"
+  },
+  "utc": "2026-12-21T05:31:48.797033+00:00"
+}

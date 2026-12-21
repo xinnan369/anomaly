@@ -37,3 +37,27 @@
 | TASK-018 | 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P。恢复技术归档获 ACCEPTED_WITH_CLARIFICATIONS，核心算法补充待复核。 | [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [核心算法验证](../reports/TASK-018-CORE-VALIDATION.md) |
 
 更新本页时记录变更日期、任务 ID、状态与可核查的报告链接。重要算法变更另记入[研究决策](RESEARCH_DECISIONS.md)。
+
+## TASK-019 · 2026-12-20
+
+首次云端资源及资产阻塞记录保留。本机 E0 核对 35 项绑定、390 个正常归档及 30 GiB 余盘门槛。登记入口 PASS，补充检查复现默认 CPU 直方图类型冲突和 CUDA 合成边界异常，状态 BLOCKED_IMPLEMENTATION。真实各阶段均 NOT_RUN。[报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
+
+E0 整改：24/24 合成与工程检查通过，八格真实库复验未运行，维持禁止启动真实阶段。[版本回执](../results/complementary_phases/e0-revision/receipt.json)
+
+第二轮 E0 已修复两个审计反例，28/28 项合成与工程检查通过。[官方库八格](../results/complementary_phases/e0-audit/metrics.json)全部 UNAVAILABLE。未测得 C20 的真实表现，等待独立验收。
+
+2026-12-20 · 本机[官方库八组复验](../results/complementary_phases/e0-official-v3/metrics.json)覆盖 CPU 与 RTX 3090。原始通过 2/8，修订通过 0/8，BLOCKED_IMPLEMENTATION。修订 CPU 设备混用，CUDA 直方图长度不符。未进入真实阶段。
+
+2026-12-20 · [接口 v4](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md) 实跑八格，原始 2/8，修订 4/8 通过。四组 strong 完成封印、评分和重抽。四组 ramp 在官方 .30 一致性检查停止。几何候选 8/8 仅属合成诊断。
+
+2026-12-20 · [E0 v5](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md) CUDA 与 CPU 各 4 格完成评分、封印核对和配对重抽。主矩阵 160 次官方调用中 80 次 NaN，逐次证实零高度段。非恒等对照两种算法触发一致。真实阶段关闭。
+
+2026-12-20 · [TASK-019](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md) 合成接入与 180/60/59 件正常回放各一次通过。P 1269 域，C20 1018 域。像素、物件报警率差的 95% 上界分别为 +0.029648、0 个百分点。止于 development，等待独立验收。
+
+## 2026-12-21 · [TASK-019 E3 准备](../instructions/TASK-019-E3.md)
+
+CPU 单测 18/18，扩展集 30/31，缺 ADEval。当前卷余量不足，E3 NOT_RUN，未创建正式 attempt。按原授权向具备历史资产的 CUDA 端交接。
+
+## 2026-12-21 · [TASK-019 E3](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
+
+GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。 699 件，100 个方法类别组合，1,000,100 次官方积分。正常阶段 fit 预算已含 bridge，避免重复加总。

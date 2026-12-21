@@ -88,3 +88,28 @@
 | 2026-12-20 | TASK-018 核心算法补充 | [验证报告](../reports/TASK-018-CORE-VALIDATION.md) · [63 项 CPU 测试与两套环境回执](../results/core_validation/checks.txt) | 已见数据复算与合成检验完成，补充待独立复核。未改变原实验。 |
 
 执行证据见[报告目录](../reports/README.md)。后续记录验收日期、任务 ID、报告与提交链接、验收结论和待修正项。
+
+## 2026-12-20 · TASK-018 / TASK-019
+
+- [#61 最终研究验收](https://github.com/xinnan369/anomaly/pull/61#pullrequestreview-6427546371) 接受恢复及核心补充归档，停止结论不变；+2.19178 点是历史 TASK-014 的 P−A，不是 X 的结果。
+- TASK-019 阻塞归档交付，待独立验收；不是 ACCEPTED 或正式批准。
+- TASK-019 本机 E0 复核（起点 985f774）完成。[登记回执](../results/complementary_phases/e0.json)为 PASS，[兼容性回执](../results/complementary_phases/e0-local.json)为 BLOCKED_IMPLEMENTATION。原始云端记录不变。未授权后续阶段，[草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63) 待独立验收。
+- [#63 前次独立验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6428737068)接受原 E0 阻塞归档、不放行真实阶段；本次安全及合成整改已交付待验收，不是 TASK-019 验收通过。
+
+- [#63 第二次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6428808575)部分通过。按 [#62 补充指令](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7882364642) 修复两处跨表矛盾。28 项检查通过，官方库矩阵 BLOCKED_RESOURCE。本次提交等待独立复核，不授权真实阶段。
+
+- 2026-12-20 · [PR #63](https://github.com/xinnan369/anomaly/pull/63) 官方 E0 八组实跑。[阻塞复核](../results/complementary_phases/e0-official-v3/audit.json)与新回执一致。28 项通过，两个旧审计反例在修订版均被拒绝。官方修订路径仍失败，等待独立验收，未授权真实阶段。
+
+- 2026-12-20 · [第三次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6429024444)接受 v3 阻塞归档。新[接口 v4 回执](../results/complementary_phases/e0-interface-v4/receipt.json)仍为 BLOCKED_IMPLEMENTATION，待独立验收。未授权真实阶段。
+
+- 2026-12-20 · [第四次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6429973541)接受 v4 诊断与阻塞归档。[v5](../results/complementary_phases/e0-stable-v5/receipt.json) 首次采集因行号绑定错误被拒，勘误后 46 项检查与 CUDA 稳定路径、CPU 对照合成验证通过。等待独立验收，官方兼容性仍阻塞，未授权 E1。
+
+- 2026-12-20 · [第五次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6430396517)通过 E0 v5 限定路径。按[补充授权](../instructions/TASK-019-NORMAL.md)完成接入与三段正常回放，[开发回执](../results/complementary_phases/normal-v1/development/seal.json) PASS。本轮待独立验收，E3 NOT_RUN。
+
+## 2026-12-21 · [TASK-019 E3 准备](../instructions/TASK-019-E3.md)
+
+[E1–E2 通过](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6430669709)，[ENV 有限例外通过](https://github.com/xinnan369/anomaly/pull/65#pullrequestreview-6430756118)。本次 CPU 准备尚非 E3 验收。
+
+## 2026-12-21 · TASK-019 E3 待独立验收
+
+正常阶段和 ENV 有限例外验收记录沿用。按[专项授权](../instructions/TASK-019-E3.md)执行一次，退出 0。[预登记判定](../results/complementary_phases/e3-v1/summary.json)为 GO_PHASE_EFFICIENCY_EXPLORATORY，未获整体独立验收。原草稿保持打开。

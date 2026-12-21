@@ -1,0 +1,43 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests/attribution",
+    "-p",
+    "test_normal019.py",
+    "-v"
+  ],
+  "exit": 0,
+  "tests": [
+    "test_eligible (test_stable_e0.Guards.test_eligible) ... ok",
+    "test_finite_tolerance (test_stable_e0.Guards.test_finite_tolerance) ... ok",
+    "test_frozen_division_site (test_stable_e0.Guards.test_frozen_division_site) ... ok",
+    "test_infinite (test_stable_e0.Guards.test_infinite) ... ok",
+    "test_mass (test_stable_e0.Guards.test_mass) ... ok",
+    "test_multiple_or_absent (test_stable_e0.Guards.test_multiple_or_absent) ... ok",
+    "test_nonmonotone (test_stable_e0.Guards.test_nonmonotone) ... ok",
+    "test_nonzero (test_stable_e0.Guards.test_nonzero) ... ok",
+    "test_old_32_histograms (test_stable_e0.Guards.test_old_32_histograms) ... ok",
+    "test_shape (test_stable_e0.Guards.test_shape) ... ok",
+    "test_tiny (test_stable_e0.Guards.test_tiny) ... ok",
+    "test_wrong_site (test_stable_e0.Guards.test_wrong_site) ... ok",
+    "test_zero_width (test_stable_e0.Guards.test_zero_width) ... ok",
+    "test_precedence (test_phase_revision_stats.RevisedStats.test_precedence) ... ok",
+    "test_promotion_separate (test_phase_revision_stats.RevisedStats.test_promotion_separate) ... ok",
+    "test_weighted_audit_and_tamper (test_phase_revision_stats.RevisedStats.test_weighted_audit_and_tamper) ... ok",
+    "test_cli (test_normal019.Scope.test_cli) ... ok",
+    "test_counts (test_normal019.Scope.test_counts) ... ok",
+    "test_decision (test_normal019.Scope.test_decision) ... ok",
+    "test_denied_before_any_access (test_normal019.Scope.test_denied_before_any_access) ... ok",
+    "test_fake_pass (test_normal019.Scope.test_fake_pass) ... ok",
+    "test_scope (test_normal019.Scope.test_scope) ... ok",
+    "test_slot_and_input (test_normal019.Scope.test_slot_and_input) ... ok",
+    "test_stage_order (test_normal019.Scope.test_stage_order) ... ok",
+    "test_ties_and_reject (test_phase_evaluation.ScoreTests.test_ties_and_reject) ... ok",
+    "test_virtual_end_to_end (test_phase_evaluation.ScoreTests.test_virtual_end_to_end) ... ok"
+  ]
+}

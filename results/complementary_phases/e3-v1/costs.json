@@ -1,0 +1,118 @@
+[
+  {
+    "event": "first_category_first_view",
+    "rough_upper_seconds": 679.2554026800002,
+    "seconds": 5.660461689000002,
+    "utc": "2026-12-21T05:31:57.173714+00:00"
+  },
+  {
+    "category": "Bird",
+    "event": "prediction_time",
+    "seconds": 94.77538392700001,
+    "utc": "2026-12-21T05:33:26.468466+00:00"
+  },
+  {
+    "category": "Car",
+    "event": "prediction_time",
+    "seconds": 96.38970532299999,
+    "utc": "2026-12-21T05:35:02.870749+00:00"
+  },
+  {
+    "category": "Cube",
+    "event": "prediction_time",
+    "seconds": 95.80010282400002,
+    "utc": "2026-12-21T05:36:38.688678+00:00"
+  },
+  {
+    "category": "Dice",
+    "event": "prediction_time",
+    "seconds": 95.74123335299998,
+    "utc": "2026-12-21T05:38:14.445065+00:00"
+  },
+  {
+    "category": "Doll",
+    "event": "prediction_time",
+    "seconds": 97.16204157500005,
+    "utc": "2026-12-21T05:39:51.623219+00:00"
+  },
+  {
+    "category": "Holder",
+    "event": "prediction_time",
+    "seconds": 93.16044919300009,
+    "utc": "2026-12-21T05:41:24.799768+00:00"
+  },
+  {
+    "category": "Motor",
+    "event": "prediction_time",
+    "seconds": 98.00154972600001,
+    "utc": "2026-12-21T05:43:02.833946+00:00"
+  },
+  {
+    "category": "Ring",
+    "event": "prediction_time",
+    "seconds": 100.16721147600003,
+    "utc": "2026-12-21T05:44:43.015645+00:00"
+  },
+  {
+    "category": "Teapot",
+    "event": "prediction_time",
+    "seconds": 98.28282492799997,
+    "utc": "2026-12-21T05:46:21.315006+00:00"
+  },
+  {
+    "category": "Tube",
+    "event": "prediction_time",
+    "seconds": 97.765600597,
+    "utc": "2026-12-21T05:47:59.097554+00:00"
+  },
+  {
+    "category": "Bird",
+    "event": "evaluated",
+    "utc": "2026-12-21T06:11:59.502512+00:00"
+  },
+  {
+    "category": "Car",
+    "event": "evaluated",
+    "utc": "2026-12-21T06:35:13.174498+00:00"
+  },
+  {
+    "category": "Cube",
+    "event": "evaluated",
+    "utc": "2026-12-21T06:57:26.396739+00:00"
+  },
+  {
+    "category": "Dice",
+    "event": "evaluated",
+    "utc": "2026-12-21T07:20:09.028893+00:00"
+  },
+  {
+    "category": "Doll",
+    "event": "evaluated",
+    "utc": "2026-12-21T07:44:09.333784+00:00"
+  },
+  {
+    "category": "Holder",
+    "event": "evaluated",
+    "utc": "2026-12-21T08:06:04.539204+00:00"
+  },
+  {
+    "category": "Motor",
+    "event": "evaluated",
+    "utc": "2026-12-21T08:31:29.690258+00:00"
+  },
+  {
+    "category": "Ring",
+    "event": "evaluated",
+    "utc": "2026-12-21T08:57:17.616136+00:00"
+  },
+  {
+    "category": "Teapot",
+    "event": "evaluated",
+    "utc": "2026-12-21T09:23:00.356755+00:00"
+  },
+  {
+    "category": "Tube",
+    "event": "evaluated",
+    "utc": "2026-12-21T09:48:36.407428+00:00"
+  }
+]

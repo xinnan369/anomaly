@@ -1,0 +1,104 @@
+{
+  "base": "da19cca4f88fd93790dab1133e26360ae71671bb",
+  "config": "9a79e8f40b32efa651824a290c288eb0462d0c325e6aaf49a602fdb69e3c2ecf",
+  "cpu": {
+    "control": {
+      "calls": 3,
+      "official": {
+        "failed": 1,
+        "not_run": 0,
+        "passed": 0,
+        "run": 1
+      },
+      "official_nan": 1,
+      "slots": 0,
+      "stable": {
+        "failed": 1,
+        "not_run": 0,
+        "passed": 0,
+        "run": 1
+      },
+      "triggered_cells": 0,
+      "triggered_slots": 0,
+      "triggers": 0
+    },
+    "matrix": {
+      "calls": 42,
+      "official": {
+        "failed": 2,
+        "not_run": 0,
+        "passed": 2,
+        "run": 4
+      },
+      "official_nan": 2,
+      "slots": 20,
+      "stable": {
+        "failed": 2,
+        "not_run": 0,
+        "passed": 2,
+        "run": 4
+      },
+      "triggered_cells": 0,
+      "triggered_slots": 0,
+      "triggers": 0
+    },
+    "stable_pass": false
+  },
+  "cuda": {
+    "control": {
+      "calls": 3,
+      "official": {
+        "failed": 1,
+        "not_run": 0,
+        "passed": 0,
+        "run": 1
+      },
+      "official_nan": 1,
+      "slots": 0,
+      "stable": {
+        "failed": 1,
+        "not_run": 0,
+        "passed": 0,
+        "run": 1
+      },
+      "triggered_cells": 0,
+      "triggered_slots": 0,
+      "triggers": 0
+    },
+    "matrix": {
+      "calls": 42,
+      "official": {
+        "failed": 2,
+        "not_run": 0,
+        "passed": 2,
+        "run": 4
+      },
+      "official_nan": 2,
+      "slots": 20,
+      "stable": {
+        "failed": 2,
+        "not_run": 0,
+        "passed": 2,
+        "run": 4
+      },
+      "triggered_cells": 0,
+      "triggered_slots": 0,
+      "triggers": 0
+    },
+    "stable_pass": false
+  },
+  "exit": 1,
+  "official_compatible": false,
+  "outputs": {
+    "calls.json": "5263e8b686a51da75bc28d54bcde036fca183577cfb6ada2e54e3c1c77edcd00",
+    "validation.json": "32f18f7fa799a4427b3c56cb2b87c9d6b721459bb774bbe841bf5917148d1f45"
+  },
+  "producer": "4eed16c23252c11d7a3fe25f85ce610c617f76bb",
+  "release_authorized": false,
+  "stages": {
+    "calibration": "NOT_RUN",
+    "development": "NOT_RUN",
+    "fit": "NOT_RUN",
+    "test": "NOT_RUN"
+  }
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "area": 1721161,
+    "category": "Holder",
+    "cleared_P": 160524,
+    "errors": {
+      "background": [
+        41544395,
+        3460.3975023049857
+      ],
+      "edge": [
+        5030928,
+        269.14090907832355
+      ],
+      "positive": [
+        1333,
+        4.251262753374265
+      ],
+      "tail": [
+        415660,
+        1011.6426613401567
+      ]
+    },
+    "fp": 1719828,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "A",
+    "new_P": 160524,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.1317460983991623,
+    "tp": 1333
+  },
+  {
+    "area": 1901613,
+    "category": "Holder",
+    "cleared_P": 495,
+    "errors": {
+      "background": [
+        41544395,
+        420.910789819314
+      ],
+      "edge": [
+        5030928,
+        31.517671724895333
+      ],
+      "positive": [
+        1333,
+        0.4704953165514838
+      ],
+      "tail": [
+        415660,
+        110.7883828756779
+      ]
+    },
+    "fp": 1900280,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "B",
+    "new_P": 180947,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.12636202573776245,
+    "tp": 1333
+  },
+  {
+    "area": 1721161,
+    "category": "Holder",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        41544395,
+        552.6480376348572
+      ],
+      "edge": [
+        5030928,
+        43.05392650617337
+      ],
+      "positive": [
+        1333,
+        1.5730614533383596
+      ],
+      "tail": [
+        415660,
+        183.94273760530933
+      ]
+    },
+    "fp": 1719828,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.1317460983991623,
+    "tp": 1333
+  },
+  {
+    "area": 1829509,
+    "category": "Holder",
+    "cleared_P": 46864,
+    "errors": {
+      "background": [
+        41544395,
+        0.0
+      ],
+      "edge": [
+        5030928,
+        0.0
+      ],
+      "positive": [
+        1333,
+        0.0
+      ],
+      "tail": [
+        415660,
+        0.0
+      ]
+    },
+    "fp": 1828176,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "B40",
+    "new_P": 155212,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.12793676555156708,
+    "tp": 1333
+  },
+  {
+    "area": 1833529,
+    "category": "Holder",
+    "cleared_P": 51844,
+    "errors": {
+      "background": [
+        41544395,
+        60.32810305116845
+      ],
+      "edge": [
+        5030928,
+        5.271702602565967
+      ],
+      "positive": [
+        1333,
+        0.02782244616989571
+      ],
+      "tail": [
+        415660,
+        6.182353230164025
+      ]
+    },
+    "fp": 1832196,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "C20",
+    "new_P": 164212,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.12786774337291718,
+    "tp": 1333
+  },
+  {
+    "area": 1832558,
+    "category": "Holder",
+    "cleared_P": 52333,
+    "errors": {
+      "background": [
+        41544395,
+        78.38085509090202
+      ],
+      "edge": [
+        5030928,
+        5.770882491764224
+      ],
+      "positive": [
+        1333,
+        0.04774404550226974
+      ],
+      "tail": [
+        415660,
+        9.257405534231923
+      ]
+    },
+    "fp": 1831225,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "R20",
+    "new_P": 163730,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.1279345601797104,
+    "tp": 1333
+  },
+  {
+    "area": 1830339,
+    "category": "Holder",
+    "cleared_P": 50560,
+    "errors": {
+      "background": [
+        41544395,
+        384.39470723647514
+      ],
+      "edge": [
+        5030928,
+        15.559945712619
+      ],
+      "positive": [
+        1333,
+        0.2794886485961794
+      ],
+      "tail": [
+        415660,
+        85.44791562914787
+      ]
+    },
+    "fp": 1829006,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "D20",
+    "new_P": 159738,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.1280689537525177,
+    "tp": 1333
+  },
+  {
+    "area": 1825077,
+    "category": "Holder",
+    "cleared_P": 56533,
+    "errors": {
+      "background": [
+        41544395,
+        103.9973566392951
+      ],
+      "edge": [
+        5030928,
+        10.075190429278535
+      ],
+      "positive": [
+        1333,
+        0.06107537345724645
+      ],
+      "tail": [
+        415660,
+        11.760302337838668
+      ]
+    },
+    "fp": 1823744,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "H20",
+    "new_P": 160449,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.1280863881111145,
+    "tp": 1333
+  },
+  {
+    "area": 1833745,
+    "category": "Holder",
+    "cleared_P": 53460,
+    "errors": {
+      "background": [
+        41544395,
+        108.46427706287142
+      ],
+      "edge": [
+        5030928,
+        10.633885380227564
+      ],
+      "positive": [
+        1333,
+        0.09986299815654176
+      ],
+      "tail": [
+        415660,
+        13.107773963522346
+      ]
+    },
+    "fp": 1832412,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "V20",
+    "new_P": 166044,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.12787720561027527,
+    "tp": 1333
+  },
+  {
+    "area": 1828816,
+    "category": "Holder",
+    "cleared_P": 50942,
+    "errors": {
+      "background": [
+        41544395,
+        60.328102401281804
+      ],
+      "edge": [
+        5030928,
+        5.2717026232388875
+      ],
+      "positive": [
+        1333,
+        0.02782233069531803
+      ],
+      "tail": [
+        415660,
+        6.18235223345161
+      ]
+    },
+    "fp": 1827483,
+    "low_positive": 0,
+    "low_tp": 0,
+    "method": "Cflip",
+    "new_P": 158597,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.12800510227680206,
+    "tp": 1333
+  }
+]

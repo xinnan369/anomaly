@@ -1,0 +1,32 @@
+{
+  "cuda_histogram_length": 52,
+  "current": "BLOCKED_IMPLEMENTATION",
+  "draws": 0,
+  "independent_integrals_completed": 0,
+  "launch_eligible": false,
+  "old_bindings": 35,
+  "original": {
+    "failed": 6,
+    "not_run": 0,
+    "passed": 2,
+    "run": 8
+  },
+  "outputs": {
+    "metrics.json": "341a78ac5709d8aba3ed5a5919d8f13850e087384293b3fd43e28806bdd6292d",
+    "validation.json": "fa8467212be276aaa5062587a04f683fb229b0bb088ca38977205fe0dc3a0892"
+  },
+  "prediction_seals": 0,
+  "previous_bindings": 23,
+  "producer": "6b704cff22da003b58e1acd49a4b80a5e19cdf50",
+  "receipt_lf_sha256": "c91928c7505f0a0d33f86c3dac64c4510a47e1f29a75900625c033f795058e05",
+  "release_authorized": false,
+  "required_length": 51,
+  "revision": {
+    "failed": 8,
+    "not_run": 0,
+    "passed": 0,
+    "run": 8
+  },
+  "revision_bindings": 27,
+  "tests": 28
+}

@@ -1,0 +1,1172 @@
+[
+  {
+    "bytes": 6519976,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-native.npz",
+    "role": "native",
+    "sha256": "7f928e39141013b34c9cfb3ed15ef3ff64010eccc8fb30a4a1be0e49893d447f",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-0-lights.npz",
+    "role": "lights",
+    "sha256": "161d59f5f6a7132bad0b5c815ad370948c9c1f731e91a7675db76b5cc2574298",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-1-lights.npz",
+    "role": "lights",
+    "sha256": "f70444b1fecdc14e16db031c14f12e030ed89bc81a1e7d8665b2ba0d835efb07",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-2-lights.npz",
+    "role": "lights",
+    "sha256": "a8a3a5f8c36924032a2e428f9c7d8f24d27eeac2f06139e6d8cc0dc9b37135a5",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-3-lights.npz",
+    "role": "lights",
+    "sha256": "f0593e6dba08f1bb5865395d604a415805f3ee31dc3cf3302dfa584270167abf",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-4-lights.npz",
+    "role": "lights",
+    "sha256": "b3f8ce7c56aedc8fb88756da5f1b59e669fc675f54039a1c0a738eba7f2ffc6e",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-5-lights.npz",
+    "role": "lights",
+    "sha256": "9279018b4b9cdff32d41feae4e4f67330fd40fca3eca1915f2c6e294ff7eb446",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-6-lights.npz",
+    "role": "lights",
+    "sha256": "6459e99aa9a23b7fab16bc1626c06eaf3e131db837cf1ac83b2f9c1075aa3afa",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-7-lights.npz",
+    "role": "lights",
+    "sha256": "d26f1ba1e3d214601c406f0210f9d9610eb3357e6f239a95f102e21889d095d6",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-8-lights.npz",
+    "role": "lights",
+    "sha256": "35430a3d38c817160bc3d084a1ab5cc47a4d4a506bd88a71063358a19b5d6a90",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-9-lights.npz",
+    "role": "lights",
+    "sha256": "cd2e6033af88b2bd8c5f94bda2440f3ac487a10fab703c35816dd01629f709c6",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-10-lights.npz",
+    "role": "lights",
+    "sha256": "9925044eed6528a01f6bb316b60eec21bf70dc9d921677c8f2d8f5126863e98a",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Bird",
+    "ids": "9a176a152c120cfcf5d53d8dc59122f1f3a6b3e74249ed58936f453c9f0a2b7b",
+    "name": "Bird-11-lights.npz",
+    "role": "lights",
+    "sha256": "14d9e2e2e89ad3c053fe37dd6a673dc47b154a63269ec9ec7e9683a08ef1f906",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 6519976,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-native.npz",
+    "role": "native",
+    "sha256": "92c73025eb461a5354047b542c81f6d5a4ada93b63a02c08718988bb68f08d1a",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-0-lights.npz",
+    "role": "lights",
+    "sha256": "cca9093c98a1d374f259f6b4c96459ca9b2b64fb5b78258665501e825c0a66bf",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-1-lights.npz",
+    "role": "lights",
+    "sha256": "f1253693a8bd39c330bc4b15e7a2935435a14f3fc667be60f214bef13660764e",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-2-lights.npz",
+    "role": "lights",
+    "sha256": "e4a4a7f4c016f6c814a31eca67812a5150fd7dbc3170fa910409dfe9566a9311",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-3-lights.npz",
+    "role": "lights",
+    "sha256": "61d8e29ea5b69f650098124e2c02ba7c6d241379b0274ea3a65fce01af617d6a",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-4-lights.npz",
+    "role": "lights",
+    "sha256": "e3df54f0bda5e2d0d6925576175712985061dbd3adbbce911aed248d3dbeaa7a",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-5-lights.npz",
+    "role": "lights",
+    "sha256": "3225f62cae2db8bd097a775c20fcf522b07a268c9140f925ea34658974f40038",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-6-lights.npz",
+    "role": "lights",
+    "sha256": "787048f6de87e2a37a06b50f24c84f8a49e5dd3ec2422ff48cec5bd2f76054c6",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-7-lights.npz",
+    "role": "lights",
+    "sha256": "007f63042a4f2a51077b69cf9a5b280dbe9766b808b4442025ff73b003e34142",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-8-lights.npz",
+    "role": "lights",
+    "sha256": "1e7bb190b2c3d1f58004a21693ddb80613c257904995a3f6453e7fa9e0060258",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-9-lights.npz",
+    "role": "lights",
+    "sha256": "30b261f62980384c81ea7d9a7772c4f549cbd14e4b04c34f90118e349b23364c",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-10-lights.npz",
+    "role": "lights",
+    "sha256": "db14f41a3998b05d1e6d2bcf209b291dc521639ba61a6ad2bf916eafd7492943",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Car",
+    "ids": "8a967479d74ac85aec9365559870cc195f6c23ef9db7895aeb606b77788b9392",
+    "name": "Car-11-lights.npz",
+    "role": "lights",
+    "sha256": "6640e34a50c1b7108099eee09fa7146f836004297ff978a85e9183b5c0ab29ac",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 6519976,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-native.npz",
+    "role": "native",
+    "sha256": "714dcb3ec071c562047b4cfb34ab36d598a2308840bae3d69a9a3afd30f83ea9",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-0-lights.npz",
+    "role": "lights",
+    "sha256": "856ee724470ba2e8cab2fb3a79b41074a71211d19af5252d967b793f6c2410fb",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-1-lights.npz",
+    "role": "lights",
+    "sha256": "e13a407df8632cc01c1debaf6fc88839492fd32bca02afdc6093cf6138b6089a",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-2-lights.npz",
+    "role": "lights",
+    "sha256": "54a87970af23a7b5ec27e7a62fef014f29988d3bb88c31e6e8ed4af885d39afe",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-3-lights.npz",
+    "role": "lights",
+    "sha256": "a22d7f732f6fd32247cb4ba3a913de48a68224336073fe92a5635ec5df4986a5",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-4-lights.npz",
+    "role": "lights",
+    "sha256": "1599d80ac5ff355706ab888fe63793354124216fb01e38552cbdfc0594c2b4ac",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-5-lights.npz",
+    "role": "lights",
+    "sha256": "432c32a5f74f067bc46b72a40e1088ff12bf94ee600274f4f2bd032c696b0682",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-6-lights.npz",
+    "role": "lights",
+    "sha256": "5d5acbf3badd5d64b9e061053990b9616a4fc5f85d8470db70bcee71a351bcdf",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-7-lights.npz",
+    "role": "lights",
+    "sha256": "6ae8d90277a84be8d8b08ad0f9abef79f31abad3d39e5245e55665de46bc24aa",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-8-lights.npz",
+    "role": "lights",
+    "sha256": "4f2b8debebbc817deb10a4dd02a715c028115e2a5ab88dac3b0ea8815a3d5430",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-9-lights.npz",
+    "role": "lights",
+    "sha256": "63b07d02d5db63e814a5f004fc850ee36a65bef39042a0558fb6700205bef24a",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-10-lights.npz",
+    "role": "lights",
+    "sha256": "de4c927cf3f2afd84a26c139603f561e0ed4603d16ea86d02ff88ced8c988ec8",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Cube",
+    "ids": "82ad1da1f988472f1940d2db64b57b82860dbf5db47c59de4598a4ff3ae11186",
+    "name": "Cube-11-lights.npz",
+    "role": "lights",
+    "sha256": "11986f264afd26f82f9d5f9dd0f2f6c00078454de3cf8ca8e43c6b9f329ff8d7",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 6519976,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-native.npz",
+    "role": "native",
+    "sha256": "199f9cf20536cc4ba12605f3121bff6b04343b340243e93106372c775366f8e2",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-0-lights.npz",
+    "role": "lights",
+    "sha256": "065c252e806982de3c10665d5e663e1d70545d2334c80f9390efebc6d650a2ed",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-1-lights.npz",
+    "role": "lights",
+    "sha256": "324682bfb50e3452d71d7003b5a46d04d8b5a6ce53e4edb25d5709d9d9b70996",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-2-lights.npz",
+    "role": "lights",
+    "sha256": "63afaaa57fac7a9fb803651b3fe0fbfc796dec2921556de32303ccb37c284411",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-3-lights.npz",
+    "role": "lights",
+    "sha256": "59d4c4930641a6ae913fc653458b056c450ff2cf22b5e92ac884a532ef93743c",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-4-lights.npz",
+    "role": "lights",
+    "sha256": "1813a65c79272243e2546fe486e85db4e3c54cbbe64bd0691138aeed500f3263",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-5-lights.npz",
+    "role": "lights",
+    "sha256": "25ff7cf220cb0c7be86751a4d8b5f7cf92ba493f9231c6f38ec3daab043917cc",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-6-lights.npz",
+    "role": "lights",
+    "sha256": "86bb958ef59f486d71dad1f1dfd8a37e41ff19a335b455b718cfef2307b59807",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-7-lights.npz",
+    "role": "lights",
+    "sha256": "1743483b32e74904467a746e29d3b968fb43a8a7946b1b6517baed32825c9330",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-8-lights.npz",
+    "role": "lights",
+    "sha256": "3c73413c7ff392757353c70e4f1a7eebce42cb87ed0c4c11264cfdccf00a74e8",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-9-lights.npz",
+    "role": "lights",
+    "sha256": "46c4d8fe443b3a8f30c838e24864c7f30aa70ea617682dc463f80dbc8d0e92e7",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-10-lights.npz",
+    "role": "lights",
+    "sha256": "91e588492e7ba2924d031625199324f8472e65443bf3f58ee998fcc04f3aa952",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Dice",
+    "ids": "5aa12ef17fcc2827ea457b4abfa050c8dd38144e2216738655f409103e6bfea8",
+    "name": "Dice-11-lights.npz",
+    "role": "lights",
+    "sha256": "02c18d47453b37bf795109eda74f02ec2b054c3c6a94534112b114b1c20fa9ef",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 6519976,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-native.npz",
+    "role": "native",
+    "sha256": "cb005cd210b72b5bac0e513afb714f5e9274522e6aa420355ed9f6455cb9fc18",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-0-lights.npz",
+    "role": "lights",
+    "sha256": "b900f9883c889b10bf7f838f8023c18d3280c1c417b5157bf1762c2f7d3486c8",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-1-lights.npz",
+    "role": "lights",
+    "sha256": "565cb7ac6e2d1459e95a6a531c574d96149bfb35048396bc6918b9dd429623b1",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-2-lights.npz",
+    "role": "lights",
+    "sha256": "d44081b1153f61850e5c5c20b5a3b3a91626d44c90bfb842f518d4a474f26aa8",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-3-lights.npz",
+    "role": "lights",
+    "sha256": "c0989adad512c9825e646d1bad5c897992e16f3ec8ad9a105f4fd13d06881db7",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-4-lights.npz",
+    "role": "lights",
+    "sha256": "fdfb54ad279240a3e813f7b48990627d66b358a027c3bb9586da83ff0ecdba15",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-5-lights.npz",
+    "role": "lights",
+    "sha256": "5435325825af1ef80e527bcb39ba0d7a48be2d2711c178f690ec972f7d9be1dc",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-6-lights.npz",
+    "role": "lights",
+    "sha256": "0f986dcd8aff3f9161f5804b942153b59b153986131dbc596438b96bae2376f4",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-7-lights.npz",
+    "role": "lights",
+    "sha256": "9ec64d37b8bfdaee9407821efe43ecbb543283658df8dfca5a8100bd5e680b24",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-8-lights.npz",
+    "role": "lights",
+    "sha256": "953c55f69e4d81ffb4a0aa6749558b955b493050917fc834e5479af927aac167",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-9-lights.npz",
+    "role": "lights",
+    "sha256": "6d152e9fbb006857c11566a9d6717b73251be2d00b72dc75dbf42aeffb55f070",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-10-lights.npz",
+    "role": "lights",
+    "sha256": "f2f2635e906850cfbd0cef9ca3a0401a606b1b83b193da617fc46ffb952b917f",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Doll",
+    "ids": "d5815fe4629a0a2e6a0acf3643b4359a31c166ca7a852a7c9d813423f721f510",
+    "name": "Doll-11-lights.npz",
+    "role": "lights",
+    "sha256": "19dbb326b0a043a6cd62d2fd77120a79a5e0a6f431a58792d98ea5f205f49ebe",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 6519976,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-native.npz",
+    "role": "native",
+    "sha256": "39ec0d4a6f7881420e6eff3adca45c3db51b0b401f8a2fa6e9574eb525fe8bd0",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-0-lights.npz",
+    "role": "lights",
+    "sha256": "7bbf5e839b5b4657795415f35c1ce4302d8fe862af0f6a5c6097a46072584c83",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-1-lights.npz",
+    "role": "lights",
+    "sha256": "e0a37df28ae4a9907dfd43a1fb6bbf00fcea8071cf5173abda874d1d7802fbba",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-2-lights.npz",
+    "role": "lights",
+    "sha256": "d11174751909c04cd11237a759d20d689cf6a4ab6046f7d8ac8c1193a17c2490",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-3-lights.npz",
+    "role": "lights",
+    "sha256": "2782329dcf10b7207dc1c849965b3dd0a0515d3a054cb13ff3760076c38db808",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-4-lights.npz",
+    "role": "lights",
+    "sha256": "ae3939aa0c3af0cd88c47444561b1c059f56b967314cc9075c06ece9e74b3070",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-5-lights.npz",
+    "role": "lights",
+    "sha256": "a66936c818452e2c9d916661072d9c465f2980af0937a9084b295ce8d76eb9f0",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-6-lights.npz",
+    "role": "lights",
+    "sha256": "ece03cdc284b0bcf731081d620288ec602a5a9dc1c79713e7826de8ca8803855",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-7-lights.npz",
+    "role": "lights",
+    "sha256": "285f330f695924d499a9ce6e5a6e0d3677e053c6f9055223d8dd954e01105d4b",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-8-lights.npz",
+    "role": "lights",
+    "sha256": "ed6661ac70dea27abb21edee37d9081cd274d4eb412c60605b6bd4c44b0f7f47",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-9-lights.npz",
+    "role": "lights",
+    "sha256": "9b714d4bd59b075f49e1da17167408bbb9897d37f6ba3ed4d462b403cd5222db",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-10-lights.npz",
+    "role": "lights",
+    "sha256": "1c8d65693083b204003bcc549e1f44e7a56b58d5468d361ca8711d34ae39b2c3",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Holder",
+    "ids": "876877eeb22bd5654e1025690cd416169752455b202d4d0cca5d99678835e5ca",
+    "name": "Holder-11-lights.npz",
+    "role": "lights",
+    "sha256": "a4a68cb9dce2b3a7895a5e2c658aa135d23fd55d9fdebb335377f242351d6112",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 6519976,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-native.npz",
+    "role": "native",
+    "sha256": "a78617586322e2b4670d56d1abd48fbd1e3fe927d0162017147d173e5862c6df",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-0-lights.npz",
+    "role": "lights",
+    "sha256": "aeb38c3d6e2025518eaddb1f47b7a6f46a15d87aec25e2ce4e1ebe74ad3d5f25",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-1-lights.npz",
+    "role": "lights",
+    "sha256": "739bbf5983ecfa596fabdf4a84a3629e9c6320b33d4fe14f86998b4e82ebf975",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-2-lights.npz",
+    "role": "lights",
+    "sha256": "b6027219cdbe6f9b466b44f0ca79ea8b3349398235db6726384b189715a3700e",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-3-lights.npz",
+    "role": "lights",
+    "sha256": "58aab6908e4e234c78012a6ff0f558d642fef00816e13d1b5c476fe4e96c905a",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-4-lights.npz",
+    "role": "lights",
+    "sha256": "31b6b83c83f673110e9e849b711670b9362ca2bd4130ee04d6d7d7a3c00485f0",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-5-lights.npz",
+    "role": "lights",
+    "sha256": "66f21f129744b4b56476494ef7fcc268e2c640bdc7878f3bfc7a8bef6722c9b0",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-6-lights.npz",
+    "role": "lights",
+    "sha256": "9696668594720ebe0478e127ad7f718ce3859dcf616cf79c79e5b278033f1313",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-7-lights.npz",
+    "role": "lights",
+    "sha256": "62687db6e44f7256174ff8e28d9963b8c00940c8faf4c3ade9cf7be3b03c3e9a",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-8-lights.npz",
+    "role": "lights",
+    "sha256": "98faff89d1f6d24d8a53b026f6265c57248b54cd94136fe43408ede902b62033",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-9-lights.npz",
+    "role": "lights",
+    "sha256": "4bb2c7c815e81f9f721e4076e1dca5c5ca42a53120374c4346c2851db215fb9f",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-10-lights.npz",
+    "role": "lights",
+    "sha256": "5164a4f5ed8998c2b176e8be1fe48959af3aa0ea0ff79a7d61e349f3642e74f2",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Motor",
+    "ids": "2a11c039e4eaf1366d90691e6e85a86c2f56d38b947c755a3ca73d9e8ef00ad2",
+    "name": "Motor-11-lights.npz",
+    "role": "lights",
+    "sha256": "0092947b9be4bf767aeac1c192b12fe54cc70995e400dc9a8e65a5932f1ca6ee",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 6519976,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-native.npz",
+    "role": "native",
+    "sha256": "f28a1e5f22a755c93c2be4e59e772c71fc48223cfada68ee8382780d25527ae5",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-0-lights.npz",
+    "role": "lights",
+    "sha256": "e37ae933871184bc4bf078900c1b01e518ed285b2cf994324fec1dd3782d6179",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-1-lights.npz",
+    "role": "lights",
+    "sha256": "c92f67d4ca619702c8946530d84cde5a1261aac7da6bb45e3657d56e6a190727",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-2-lights.npz",
+    "role": "lights",
+    "sha256": "32ea003fdf496e26ff18b6c15e7e2544a424abd68a6ed183b68f0af62d401bf1",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-3-lights.npz",
+    "role": "lights",
+    "sha256": "f56868bc3ca34ba4965060ccc4e6c20f17d26d44ed05189e7a123babfe342c45",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-4-lights.npz",
+    "role": "lights",
+    "sha256": "da576fee824ed9627b09b333b7d43c81ac2620a52345ec46d56fdaa7f8326b17",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-5-lights.npz",
+    "role": "lights",
+    "sha256": "7dc974da5e0b3dc06e93c1a1b2fa7c1e7175b7cee7ca1272a3f7853ce3db2787",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-6-lights.npz",
+    "role": "lights",
+    "sha256": "a876196da8b990c64e729e26804bec00f2347c3009115c1199eb5fe1b822032a",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-7-lights.npz",
+    "role": "lights",
+    "sha256": "97738270e26fa1770dbd139cc428a1b61114cde06861e137ba9e470b79ef1e09",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-8-lights.npz",
+    "role": "lights",
+    "sha256": "e033cbdd34ce225efaea0340ca51b89e24978a5ac418d884dbd32883c7c2bc3f",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-9-lights.npz",
+    "role": "lights",
+    "sha256": "8d00dcc2d0c79c4aaf842c4d2201f202f8b11a6aa876dd7b781a0d4c70821dd8",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-10-lights.npz",
+    "role": "lights",
+    "sha256": "4c0e5c313a1242e1ffdd0708e30b65b9d67daa6ba702545983a6c6161f92558f",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Ring",
+    "ids": "156f85bcc8fead3da2bbe54012ce25380fb7c6e76c1381f26c3fa0791209b16d",
+    "name": "Ring-11-lights.npz",
+    "role": "lights",
+    "sha256": "4f6cfbfc19fa9211e8e50c7df62d9a3bab014d757aa84e1eca4a92d3ce87ac9d",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 6519976,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-native.npz",
+    "role": "native",
+    "sha256": "6451517becc4dfa52232e2b76fa07705f55bf9e3805a6c4bc9a948d712ff73e2",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-0-lights.npz",
+    "role": "lights",
+    "sha256": "a1f5535887bbde7ad270567ea9f5a210e7a5a6163b20610681dd3ef6f4d442a1",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-1-lights.npz",
+    "role": "lights",
+    "sha256": "28ae631471cbb54eb0a9a938d89f9a6c344b0f459f604be6247338a391fbe85d",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-2-lights.npz",
+    "role": "lights",
+    "sha256": "6e9f596062b8362b70b4fd10f542288f3837d39bb86f0c7464ba3c0899824fd6",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-3-lights.npz",
+    "role": "lights",
+    "sha256": "ffc35baf009db2e1314dcaceca92e4ab5da64a9894d92d48966509dfe12b22c9",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-4-lights.npz",
+    "role": "lights",
+    "sha256": "c40e32080c698ec62eff64c93b8bd8bcbc5933b178eb2f9e87c1126458b9ed5b",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-5-lights.npz",
+    "role": "lights",
+    "sha256": "2288730d37907f45b328ff26c7d1fe16154c24173552febcd36336c108d94e3b",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-6-lights.npz",
+    "role": "lights",
+    "sha256": "81d8847a9b295daaca38d6db688f36d31b3f556edbb4e6790c2d404a9f72ac48",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-7-lights.npz",
+    "role": "lights",
+    "sha256": "4feba957d6aaae57009fafbc6c52cfab9ed6d480e282c6a4d002ebd6cf135acb",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-8-lights.npz",
+    "role": "lights",
+    "sha256": "f9192b2c6f6d7aec4112aeea4fdc906a74035130ad33e244ed2634825c939166",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-9-lights.npz",
+    "role": "lights",
+    "sha256": "c04c7c1c845e24b6e4513d4465dee2dc19fc3fb00ce8230c93ce2ef2ee0d36b0",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-10-lights.npz",
+    "role": "lights",
+    "sha256": "9d6e0ee88fdb855716386453560b1e2f3ade28b20b952cb2e25f288a78ba39ad",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Teapot",
+    "ids": "396138c848f0a2bdf062c0666eea4129edef5c6d23a51c6ca47b1a0d76e36f4b",
+    "name": "Teapot-11-lights.npz",
+    "role": "lights",
+    "sha256": "51b92ed14682c63b1abcd5ba4a6503d1a898bd97b42a02f1ca5c04ff5a36397f",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 6519976,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-native.npz",
+    "role": "native",
+    "sha256": "31ffc56dabfbacf2b211c2a1a45739e346d4748941ef6820537d074bf65f2c14",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-0-lights.npz",
+    "role": "lights",
+    "sha256": "face55b80cb0ec315008f1d89ecfcf0187ec81fb46c47c03065b2948f0a5e396",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-1-lights.npz",
+    "role": "lights",
+    "sha256": "0d75ce9f0916941a73b71c4262dfac8385243c5648308f078281711c627a2df2",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-2-lights.npz",
+    "role": "lights",
+    "sha256": "41ccef39d82feb042208c4c076c60dfa131fb6543109420aab7e0df307adc797",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-3-lights.npz",
+    "role": "lights",
+    "sha256": "c71b76094ebc40889c5e54c5977af5102cf90fc39253f794566c27420725ed22",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-4-lights.npz",
+    "role": "lights",
+    "sha256": "398d650560c2c86eb2383a44e80544c4c387812dd6e38dc9af22b0edb284a4e9",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-5-lights.npz",
+    "role": "lights",
+    "sha256": "3e30c3b8d3f9d66929efa29cb3d62b5933d8a60536261dc2fd548ad2b43d5cde",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-6-lights.npz",
+    "role": "lights",
+    "sha256": "21e5d1fb0caa2a558ebd571273a7591461941a61f83d390a9ff011c097b2f166",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-7-lights.npz",
+    "role": "lights",
+    "sha256": "44b8cbcca9b3ecad6cde3e5f1099891ae5179d8f07ad3f966b49b010b1d73450",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-8-lights.npz",
+    "role": "lights",
+    "sha256": "a718644d98ef95a3fe4c6fa626c35865a52a27ce189683087b69935110f3e45e",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-9-lights.npz",
+    "role": "lights",
+    "sha256": "4b24d9c08511bcaccbe25e8e2a0e35fc18839281680ef15e8c954066755983fe",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-10-lights.npz",
+    "role": "lights",
+    "sha256": "285b8900061429e3ef19194eb4df1d025de6452557d7e3be17cfc74ad1e056fb",
+    "stage": "calibration"
+  },
+  {
+    "bytes": 1377112,
+    "category": "Tube",
+    "ids": "b610cb2ec74d8a6805d562b0ee025100beea35857a5feadbfdc9e893114bcbd4",
+    "name": "Tube-11-lights.npz",
+    "role": "lights",
+    "sha256": "754928110ad241de69de4170d3dabbc0f22bf34633066d6e48c749f8915eab31",
+    "stage": "calibration"
+  }
+]

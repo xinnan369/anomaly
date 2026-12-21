@@ -1,0 +1,48 @@
+{
+  "E3": "NOT_RUN",
+  "completed": [
+    "Bird",
+    "Car",
+    "Cube",
+    "Dice",
+    "Doll",
+    "Holder",
+    "Motor",
+    "Ring",
+    "Teapot",
+    "Tube"
+  ],
+  "config": "17b3604ba92900aa3396cef169fe5a65f3675579d26f6c8adb78ca0136f4f9e3",
+  "e3_authorized": false,
+  "estimate_seconds": 51.81959556399917,
+  "exit": 0,
+  "finished": "2026-12-20T14:13:02.994550+00:00",
+  "first_error": null,
+  "issue": 7887891872,
+  "outputs": {
+    "access.json": "74ffb8dfd7c9c2b7a4f851a6dbbecaa33a8d8119460cff505c21be9ea2e8a6e1",
+    "budgets.json": "f46c8b2c2f63bca2ba7c71ec1ce85d47639224898ea95a9d1bce860512dd274b",
+    "replay.json": "96f3331145fb6043be0ec40fa75910dea6f998bf94f1095f10f3ce061f2c16d7",
+    "thresholds.json": "f5a4d10f0ee966b19721eecff2cdfdac25fda8684d0f809c59eacb632cc1ddb2"
+  },
+  "parent": "0d8d1bf515cdcb5253a83b15c7477101106684a7",
+  "previous": "d7a0129aa54fa968378ff20a294c5e4988ed131e180168dc99d08439d234cb43",
+  "producer": "059c2ebc73d8b331e98b311c71ce1a210c4ac55e",
+  "release_authorized": false,
+  "resources": {
+    "allocated": 0,
+    "free_bytes": 267748900864,
+    "output_bytes": 40066,
+    "peak_rss": 901918720,
+    "seconds": 48.86579437499998
+  },
+  "stage": "calibration",
+  "started": "2026-12-20T14:12:18.671474+00:00",
+  "synthetic": false,
+  "verdict": "PASS",
+  "versions": {
+    "numpy": "1.26.4",
+    "python": "3.11.11",
+    "torch": "2.2.2+cu121"
+  }
+}

@@ -1,5 +1,7 @@
 # 当前任务
 
+**TASK-019 E3 已完成唯一一次执行，授权已用。** GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。 [回执](../results/complementary_phases/e3-v1/receipt.json) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)。不得重跑、合并草稿 PR #63 或启动 TASK-020。
+
 [TASK-001](TASK-001.md) 已完成并验收通过（ACCEPTED）。
 
 TASK-002 已有限例外验收通过（**ACCEPTED_WITH_EXCEPTION**）。七组 OFFICIAL_CLEAN、一组 OFFICIAL_FAILED、独立 NUMERICALLY_STABILIZED 和历史 RECOVERED_DEVIATION 保留。[执行报告](../reports/TASK-002-REPORT.md) · [合并提交](https://github.com/xinnan369/anomaly/commit/d1ddbb9d698114ccb616ad96c23565f7f2b1e275)
@@ -62,6 +64,4 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 
 **TASK-017。** STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 [恢复登记](TASK-017-RECOVERY.md) · [协议](TASK-017.md) · [报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md)。ACCEPTED · [验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807)，不合并，不启动后续。
 
-**当前任务为 TASK-018。** 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P。恢复技术归档获 ACCEPTED_WITH_CLARIFICATIONS，核心算法补充待复核。 [协议](TASK-018.md) · [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [核心算法验证](../reports/TASK-018-CORE-VALIDATION.md) 未经另外授权不得恢复或启动后续任务。
-
-[一次恢复授权](TASK-018-RECOVERY.md)已用尽。[PR #61 的独立复核记录](https://github.com/xinnan369/anomaly/pull/61)对应 4b1bd39。补充分析仅复算历史小表、运行 CPU 合成检验。等待该补充独立复核，不重跑、不解封、不改选对照、不合并、不启动 TASK-019。
+**TASK-018 历史结论。** 首次 BLOCKED_BASELINE_REGRESSION，唯一恢复授权已用尽。恢复后 fit 和校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN，保留 P。[#61 最终验收](https://github.com/xinnan369/anomaly/pull/61#pullrequestreview-6427546371)为 ACCEPTED_WITH_CLARIFICATIONS，含[核心算法验证](../reports/TASK-018-CORE-VALIDATION.md)。[协议](TASK-018.md) · [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [恢复记录](TASK-018-RECOVERY.md)。不重开 TASK-018。

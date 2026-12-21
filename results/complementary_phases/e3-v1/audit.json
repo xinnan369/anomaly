@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "receipt_sha256": "5d5d443928b1a31cdce5e967afc08c9f106690f5f5ca4db250186c91a9f39937",
+  "cli_exit": 0,
+  "attempts": 1,
+  "public_command": "python -B -m tools.attribution.e3_public",
+  "public_exit": 0,
+  "local_only_command": "python -B -m tools.attribution.audit019_local",
+  "local_exit": 0,
+  "local_hashes": 240,
+  "private_event_rows": 6171,
+  "all_ten_sealed_before_first_target_or_weight": true,
+  "public_output_hashes": 110,
+  "ap_aupro_risk_macro_max_delta": 2.9032332093947844e-14,
+  "metrics_per_class": 140,
+  "classes": 10,
+  "draw_rows_with_identity": 10001,
+  "official30_missing": 0,
+  "official30_triggers": 0,
+  "additional_tables": {
+    "fixed.csv": "2a5f92c94c3f53675bef9160299917c279b95cd12f81681c031537407e89a542",
+    "groups.csv": "98fcac08701b70c07fca5b293c678ea0fc97a41fff7206b2a79b839d4af3913b",
+    "mse.csv": "cee482d4ef160a65e2333a83e96a3b402a455714258244c0ec8b872a10049cc7",
+    "points.csv": "9eb560440159c6d5c81dd789f814f7e9b55669f1ba74d0d7bda2e70eb10d8ae3"
+  },
+  "tests": 41,
+  "markdown_relative_links": 538,
+  "git_diff_check": true,
+  "experimental_downloads_bytes": 0,
+  "limits": [
+    "No new generalization evidence",
+    "Aggregate tables cannot reconstruct raw pixel rankings",
+    "Historical CPU compatibility remains separate"
+  ]
+}

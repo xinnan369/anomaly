@@ -1,0 +1,145 @@
+{
+  "cases": [
+    {
+      "side": 16,
+      "fixture": "ramp",
+      "device": "cpu",
+      "x_hash": "44269d7393208941bf9b44390f8a0e4d31c585ffaf254623fb3a584de2ba0aeb",
+      "m_hash": "82052dfe0852e94b7d17ce5c494cfd645c767e05430fc37bc764cdef0619362f",
+      "boxes": 50,
+      "original": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      },
+      "revision": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      }
+    },
+    {
+      "side": 16,
+      "fixture": "ramp",
+      "device": "cuda",
+      "x_hash": "44269d7393208941bf9b44390f8a0e4d31c585ffaf254623fb3a584de2ba0aeb",
+      "m_hash": "82052dfe0852e94b7d17ce5c494cfd645c767e05430fc37bc764cdef0619362f",
+      "boxes": 50,
+      "original": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      },
+      "revision": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      }
+    },
+    {
+      "side": 16,
+      "fixture": "strong",
+      "device": "cpu",
+      "x_hash": "b6532be326481a57d0852050324a7ce718f0f92bb166930f4368995a9b4630a3",
+      "m_hash": "82052dfe0852e94b7d17ce5c494cfd645c767e05430fc37bc764cdef0619362f",
+      "boxes": 50,
+      "original": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      },
+      "revision": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      }
+    },
+    {
+      "side": 16,
+      "fixture": "strong",
+      "device": "cuda",
+      "x_hash": "b6532be326481a57d0852050324a7ce718f0f92bb166930f4368995a9b4630a3",
+      "m_hash": "82052dfe0852e94b7d17ce5c494cfd645c767e05430fc37bc764cdef0619362f",
+      "boxes": 50,
+      "original": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      },
+      "revision": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      }
+    },
+    {
+      "side": 224,
+      "fixture": "ramp",
+      "device": "cpu",
+      "x_hash": "882021cc4e7c3d571aa1d7171fa73da507f5689b5b2206d5b33914245a349d12",
+      "m_hash": "23e27388dfc57036953fc60839fc1da67ce55acfdc0cd7b250d4261ab4e96f2a",
+      "boxes": 50,
+      "original": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      },
+      "revision": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      }
+    },
+    {
+      "side": 224,
+      "fixture": "ramp",
+      "device": "cuda",
+      "x_hash": "882021cc4e7c3d571aa1d7171fa73da507f5689b5b2206d5b33914245a349d12",
+      "m_hash": "23e27388dfc57036953fc60839fc1da67ce55acfdc0cd7b250d4261ab4e96f2a",
+      "boxes": 50,
+      "original": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      },
+      "revision": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      }
+    },
+    {
+      "side": 224,
+      "fixture": "strong",
+      "device": "cpu",
+      "x_hash": "d9fd86ad6fbb45a12feebec143a5569db2bb92bccdc20562d4e9d27bb8c7e105",
+      "m_hash": "23e27388dfc57036953fc60839fc1da67ce55acfdc0cd7b250d4261ab4e96f2a",
+      "boxes": 50,
+      "original": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      },
+      "revision": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      }
+    },
+    {
+      "side": 224,
+      "fixture": "strong",
+      "device": "cuda",
+      "x_hash": "d9fd86ad6fbb45a12feebec143a5569db2bb92bccdc20562d4e9d27bb8c7e105",
+      "m_hash": "23e27388dfc57036953fc60839fc1da67ce55acfdc0cd7b250d4261ab4e96f2a",
+      "boxes": 50,
+      "original": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      },
+      "revision": {
+        "status": "UNAVAILABLE",
+        "reason": "ModuleNotFoundError: No module named 'adeval'"
+      }
+    }
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5"
+  },
+  "status": "BLOCKED_RESOURCE",
+  "release_authorized": false,
+  "elapsed_seconds": 0.044873503999951936,
+  "rss_bytes": 42721280,
+  "peak_cuda_allocated_bytes": null,
+  "free_before": 4770824192,
+  "free_after": 4770824192,
+  "peak_synthetic_output_bytes": 0,
+  "output_bytes": 4556
+}

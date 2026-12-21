@@ -1,0 +1,44 @@
+{
+  "cloud": "BLOCKED_RESOURCE",
+  "current": "BLOCKED_IMPLEMENTATION",
+  "historic_hashes": {
+    "audit_e0.py": "f99857e648e05eb5c59869d54772ba40d14f1c273754cbaba4194afb223b92f4",
+    "e0-local.json": "51cd5d44fc4de2972381f3a2f274371b1efc684cfbaf033f60f483ee2d602121",
+    "e0.json": "20b311f62b78ddc9e3b3430474a346485481038e1297e41295c184ada356a4d1",
+    "freeze.json": "7c845f9f14f750fe74a3aecac249a7f0539aced0adb24c530430663380056b09",
+    "preflight.json": "89b7cf5b3a7a9fc1a4023c0954ce40ff5a6382215d5ef7ddde3915ee68f221bf"
+  },
+  "launch_eligible": false,
+  "old_bindings": 35,
+  "old_config": "7c845f9f14f750fe74a3aecac249a7f0539aced0adb24c530430663380056b09",
+  "parent": "131fcf3ef11bfa496f952c6f71b05823675a2643",
+  "paths": {
+    "candidate": {
+      "failed": 0,
+      "not_run": 0,
+      "passed": 8,
+      "run": 8
+    },
+    "original": {
+      "failed": 6,
+      "not_run": 0,
+      "passed": 2,
+      "run": 8
+    },
+    "revision": {
+      "failed": 4,
+      "not_run": 0,
+      "passed": 4,
+      "run": 8
+    }
+  },
+  "previous_bindings": 23,
+  "producer": "aba93c7e6d63ac225fcea7a091d605f279ffd505",
+  "registered": "PASS",
+  "release_authorized": false,
+  "revision_bindings": 32,
+  "start": "0e4a5dfab64a002fe0b3b607e59506a643ba1092",
+  "supplemental": "BLOCKED_IMPLEMENTATION",
+  "supplemental_exit": 1,
+  "v3_bindings": 27
+}

@@ -1,5 +1,7 @@
 # 执行报告
 
+**2026-12-21 · [TASK-019 E3 单次评价](TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
+
 任务报告按 `TASK-<编号>-REPORT.md` 命名。报告记录任务范围、结果、证据与阻塞，并注明实际使用的命令、环境、参数和随机种子。不适用的字段注明原因。
 
 | 任务 | 报告路径 | 状态 |
@@ -43,3 +45,19 @@
 - `Get-ChildItem -Force` 仅列出 `.git`，`git status --short --branch` 报告本地 `master` 尚无提交，`git remote -v` 无输出。
 - `gh api repos/xinnan369/anomaly --jq '{default_branch,size,permissions}'` 返回默认分支为 `main`、仓库大小为 0。对远端执行 `git ls-remote --symref` 查询 `HEAD` 和 `refs/heads/*` 时未返回任何引用。
 - 自检核对了 9 份 Markdown 文件、相对链接及标题锚点、12 条协作规则、12 项审计要求和 10 个报告章节。`git diff --check` 和 `git diff --cached --check` 均通过。
+
+## TASK-019
+
+[本机 E0 报告](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [登记回执](../results/complementary_phases/e0.json) · [兼容性回执](../results/complementary_phases/e0-local.json) · [结果索引](../results/complementary_phases/README.md)。登记入口 PASS，ADEval 补充检查 BLOCKED_IMPLEMENTATION。无真实阶段结果。
+
+[第一轮 E0 整改](TASK-019-COMPLEMENTARY-PHASES-REPORT.md#e0-整改及合成复验2026-12-20) · [版本回执](../results/complementary_phases/e0-revision/receipt.json)：24/24 合成检查通过，官方库复验仍阻塞，真实阶段 NOT_RUN。
+
+[第二轮 E0 整改](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [回执](../results/complementary_phases/e0-audit/receipt.json) · [检查明细](../results/complementary_phases/e0-audit/validation.json)。合成检查 28/28，官方库未运行，维持 BLOCKED_RESOURCE。
+
+[E0 官方八组实跑](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [本轮回执](../results/complementary_phases/e0-official-v3/receipt.json) · [独立复算](../results/complementary_phases/e0-official-v3/audit.json)。28/28 回归通过，original 2/8、revision 0/8 通过，BLOCKED_IMPLEMENTATION，待独立验收。
+
+[E0 接口 v4 报告](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [合成矩阵](../results/complementary_phases/e0-interface-v4/metrics.json) · [复核](../results/complementary_phases/e0-interface-v4/audit.json)。33/33 项通过，官方修订路径 4/8 通过，BLOCKED_IMPLEMENTATION。
+
+[E0 v5 稳定积分](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [逐次证据](../results/complementary_phases/e0-stable-v5/calls.json) · [复核](../results/complementary_phases/e0-stable-v5/audit.json)。CUDA 稳定路径合成验证通过，CPU 对照通过，官方兼容性仍阻塞。
+
+[TASK-019 E1–E2](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [配对风险](../results/complementary_phases/normal-v1/development/risk.json)。TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。

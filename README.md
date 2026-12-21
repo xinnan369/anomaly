@@ -1,10 +1,14 @@
 # VICAD-Syn
 
+**2026-12-21 · [TASK-019 E3 单次评价](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
+
 VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项目拟使用 M²AD 数据集，重点审计并研究 M²AD-Synergy 协议。Car、Cube、Doll、Ring 是第一阶段候选类别，类别名称、可用样本与数据设置以官方发布为准。
 
 基础模型候选为 DINOv2 ViT-B/14。光照条件化特征预测、双上下文预测稳定性、预测不确定性建模和可靠性加权异常融合均为**待验证的研究假设**。计划硬件为 NVIDIA RTX 3090 或 RTX 4090（均为 24 GB 显存），预计研究周期为 2～3 个月。现行投稿目标为 Pattern Recognition（PR）或 IEEE Transactions on Industrial Informatics（TII），可投稿性仍取决于后续证据。
 
 ## 当前状态
+
+- **TASK-019** 正常阶段已验收。[单次 E3 评价](results/complementary_phases/README.md)已完成，未达到相对 P 的晋级条件。
 
 - **TASK-001 数据集与实验协议审计已完成并通过项目负责人验收（ACCEPTED）。** [审计报告](reports/TASK-001-REPORT.md) · [PR #1](https://github.com/xinnan369/anomaly/pull/1)
 - **TASK-002 已有限例外验收（ACCEPTED_WITH_EXCEPTION）。** 七组原版通过，Dinomaly/Doll 原版故障和独立稳定版分别留存。RTX 4090 未实测。[报告](reports/TASK-002-REPORT.md) · [合并](https://github.com/xinnan369/anomaly/commit/d1ddbb9d698114ccb616ad96c23565f7f2b1e275)
@@ -47,7 +51,7 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 - TASK-015 · STOP_BOUNDED_AREA_PRIMARY。C 对 Bcal 的宏召回 +0.66507 个百分点；C 对 P 的 Pixel AP 差 −0.14650，校正下界 −0.23980，未过 −0.20 非劣界。仅为已见集，[ACCEPTED_WITH_CLARIFICATIONS / STOP_BOUNDED_AREA_PRIMARY](https://github.com/xinnan369/anomaly/pull/55#pullrequestreview-6421715567)。 [报告](reports/TASK-015-BOUNDED-AREA-REPORT.md)
 - TASK-016 · STOP_LOCAL_RANK。已见十类 J 相对 P 的 Pixel AP 增 +0.30607 个百分点（校正区间 [+0.07857,+0.49388]，8 类提升），未达 +0.50 点差门槛。逐视角面积恒等。 待独立验收。[报告](reports/TASK-016-PAIRED-LOCAL-CONTRAST-REPORT.md)
 - TASK-017 · STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 ACCEPTED · [验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807)。[报告](reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md)
-- TASK-018 · 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P。恢复技术归档获 ACCEPTED_WITH_CLARIFICATIONS。已见十类上，同灯局部近邻结合平移观测与逐件分数重排，固定报警面积下 Pixel AP 提高 2.19 个百分点。 [报告](reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [核心算法验证](reports/TASK-018-CORE-VALIDATION.md)
+- TASK-018 · 首次 BLOCKED_BASELINE_REGRESSION 已归档。授权恢复后 fit、校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN。保留 P。恢复技术归档获 ACCEPTED_WITH_CLARIFICATIONS。补充复核的 +2.19178 个百分点属于历史 TASK-014 的 P 相对十灯基准 A（已见十类 699 件，宏 Pixel AP，逐件报警面积固定），不属于 TASK-018 的 X。 [报告](reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [核心算法验证](reports/TASK-018-CORE-VALIDATION.md)
 
 ## 项目文档
 

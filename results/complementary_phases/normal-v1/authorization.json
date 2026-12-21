@@ -1,0 +1,28 @@
+{
+  "allocated_gib": 8,
+  "allowed": [
+    "fit",
+    "calibration",
+    "development"
+  ],
+  "attempts": {
+    "calibration": "calibration3",
+    "development": "development4",
+    "fit": "fit3"
+  },
+  "dev_seed": 420122,
+  "draws": 10000,
+  "e3_authorized": false,
+  "free_gib": 30,
+  "hours": [
+    4,
+    2,
+    2
+  ],
+  "issue": 7887891872,
+  "output_gib": 20,
+  "release_authorized": false,
+  "rss_gib": 8,
+  "seed": 420190,
+  "start": "e83b0775b8967cce63bf4713d082701ba32279e9"
+}
