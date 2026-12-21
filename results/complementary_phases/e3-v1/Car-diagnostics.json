@@ -1,0 +1,322 @@
+[
+  {
+    "area": 372684,
+    "category": "Car",
+    "cleared_P": 53973,
+    "errors": {
+      "background": [
+        42143555,
+        2179.4666310403295
+      ],
+      "edge": [
+        5103840,
+        112.0270456712764
+      ],
+      "positive": [
+        4285,
+        8.05932027476027
+      ],
+      "tail": [
+        421688,
+        539.2264020710666
+      ]
+    },
+    "fp": 368616,
+    "low_positive": 168,
+    "low_tp": 77,
+    "method": "A",
+    "new_P": 53973,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.15235215425491333,
+    "tp": 4068
+  },
+  {
+    "area": 482706,
+    "category": "Car",
+    "cleared_P": 89,
+    "errors": {
+      "background": [
+        42143555,
+        274.2323028391477
+      ],
+      "edge": [
+        5103840,
+        14.682229065305917
+      ],
+      "positive": [
+        4285,
+        0.8698462221213075
+      ],
+      "tail": [
+        421688,
+        59.83682356732916
+      ]
+    },
+    "fp": 478504,
+    "low_positive": 168,
+    "low_tp": 125,
+    "method": "B",
+    "new_P": 110111,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.13660621643066406,
+    "tp": 4202
+  },
+  {
+    "area": 372684,
+    "category": "Car",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42143555,
+        396.13838537945236
+      ],
+      "edge": [
+        5103840,
+        19.579807261061443
+      ],
+      "positive": [
+        4285,
+        2.6721007857723658
+      ],
+      "tail": [
+        421688,
+        125.18184000012565
+      ]
+    },
+    "fp": 368542,
+    "low_positive": 168,
+    "low_tp": 110,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.15235215425491333,
+    "tp": 4142
+  },
+  {
+    "area": 423637,
+    "category": "Car",
+    "cleared_P": 15449,
+    "errors": {
+      "background": [
+        42143555,
+        0.0
+      ],
+      "edge": [
+        5103840,
+        0.0
+      ],
+      "positive": [
+        4285,
+        0.0
+      ],
+      "tail": [
+        421688,
+        0.0
+      ]
+    },
+    "fp": 419443,
+    "low_positive": 168,
+    "low_tp": 127,
+    "method": "B40",
+    "new_P": 66402,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.14157553017139435,
+    "tp": 4194
+  },
+  {
+    "area": 423375,
+    "category": "Car",
+    "cleared_P": 17177,
+    "errors": {
+      "background": [
+        42143555,
+        46.875350045365934
+      ],
+      "edge": [
+        5103840,
+        3.6163555749102057
+      ],
+      "positive": [
+        4285,
+        0.0587726324313307
+      ],
+      "tail": [
+        421688,
+        4.478679430421
+      ]
+    },
+    "fp": 419181,
+    "low_positive": 168,
+    "low_tp": 126,
+    "method": "C20",
+    "new_P": 67868,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.14162851870059967,
+    "tp": 4194
+  },
+  {
+    "area": 423452,
+    "category": "Car",
+    "cleared_P": 16801,
+    "errors": {
+      "background": [
+        42143555,
+        60.64744057480716
+      ],
+      "edge": [
+        5103840,
+        3.971772924845059
+      ],
+      "positive": [
+        4285,
+        0.07740546661568427
+      ],
+      "tail": [
+        421688,
+        6.718786953255176
+      ]
+    },
+    "fp": 419258,
+    "low_positive": 168,
+    "low_tp": 129,
+    "method": "R20",
+    "new_P": 67569,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.14172916114330292,
+    "tp": 4194
+  },
+  {
+    "area": 406423,
+    "category": "Car",
+    "cleared_P": 20934,
+    "errors": {
+      "background": [
+        42143555,
+        347.5318810675551
+      ],
+      "edge": [
+        5103840,
+        11.515778777446151
+      ],
+      "positive": [
+        4285,
+        0.5844043509908159
+      ],
+      "tail": [
+        421688,
+        60.99456417096679
+      ]
+    },
+    "fp": 402256,
+    "low_positive": 168,
+    "low_tp": 120,
+    "method": "D20",
+    "new_P": 54673,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.14437204599380493,
+    "tp": 4167
+  },
+  {
+    "area": 425253,
+    "category": "Car",
+    "cleared_P": 17209,
+    "errors": {
+      "background": [
+        42143555,
+        69.27628232433575
+      ],
+      "edge": [
+        5103840,
+        5.626089977076883
+      ],
+      "positive": [
+        4285,
+        0.10407575879778237
+      ],
+      "tail": [
+        421688,
+        7.564587377400056
+      ]
+    },
+    "fp": 421060,
+    "low_positive": 168,
+    "low_tp": 127,
+    "method": "H20",
+    "new_P": 69778,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.1415909081697464,
+    "tp": 4193
+  },
+  {
+    "area": 421597,
+    "category": "Car",
+    "cleared_P": 18034,
+    "errors": {
+      "background": [
+        42143555,
+        69.27043541327161
+      ],
+      "edge": [
+        5103840,
+        6.520449197127647
+      ],
+      "positive": [
+        4285,
+        0.1232556832575545
+      ],
+      "tail": [
+        421688,
+        7.5275771404111085
+      ]
+    },
+    "fp": 417409,
+    "low_positive": 168,
+    "low_tp": 127,
+    "method": "V20",
+    "new_P": 66947,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.14192169904708862,
+    "tp": 4188
+  },
+  {
+    "area": 423235,
+    "category": "Car",
+    "cleared_P": 16263,
+    "errors": {
+      "background": [
+        42143555,
+        46.87534962854032
+      ],
+      "edge": [
+        5103840,
+        3.6163556437714166
+      ],
+      "positive": [
+        4285,
+        0.05877270122522332
+      ],
+      "tail": [
+        421688,
+        4.478679582267857
+      ]
+    },
+    "fp": 419046,
+    "low_positive": 168,
+    "low_tp": 126,
+    "method": "Cflip",
+    "new_P": 66814,
+    "rejected_positive": 1,
+    "rejected_tp": 1,
+    "threshold": 0.14175453782081604,
+    "tp": 4189
+  }
+]

@@ -1,6 +1,6 @@
 # VICAD-Syn
 
-**2026-12-21 · [TASK-019 E3 准备交接](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　正常阶段已验收。E3 NOT_RUN，正式运行需满足 CUDA、资产与资源要求。
+**2026-12-21 · [TASK-019 E3 单次评价](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
 
 VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项目拟使用 M²AD 数据集，重点审计并研究 M²AD-Synergy 协议。Car、Cube、Doll、Ring 是第一阶段候选类别，类别名称、可用样本与数据设置以官方发布为准。
 
@@ -8,7 +8,7 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 ## 当前状态
 
-- **TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。** [报告](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
+- **TASK-019** 正常阶段已验收。[单次 E3 评价](results/complementary_phases/README.md)已完成，未达到相对 P 的晋级条件。
 
 - **TASK-001 数据集与实验协议审计已完成并通过项目负责人验收（ACCEPTED）。** [审计报告](reports/TASK-001-REPORT.md) · [PR #1](https://github.com/xinnan369/anomaly/pull/1)
 - **TASK-002 已有限例外验收（ACCEPTED_WITH_EXCEPTION）。** 七组原版通过，Dinomaly/Doll 原版故障和独立稳定版分别留存。RTX 4090 未实测。[报告](reports/TASK-002-REPORT.md) · [合并](https://github.com/xinnan369/anomaly/commit/d1ddbb9d698114ccb616ad96c23565f7f2b1e275)

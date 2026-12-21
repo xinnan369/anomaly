@@ -1,0 +1,698 @@
+{
+  "calls": {
+    "A": {
+      "bounds": [
+        0.004906403297798872,
+        1.195315958069397
+      ],
+      "ledger_sha256": "af10edf176c8c447d5ec439208a9ce7e86bd1db1a6b4b915a5a6ecce6ce20ac7",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    },
+    "B": {
+      "bounds": [
+        0.006387584308402776,
+        1.1350274095998536
+      ],
+      "ledger_sha256": "ba4d2f83f79d9b6df844a4ab1ce02b107c683558d148cae1da7eeec760ac9b82",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    },
+    "B40": {
+      "bounds": [
+        0.007017483400421381,
+        1.1275676498876344
+      ],
+      "ledger_sha256": "af94b0449002971bfcc2376b3eea0572d30efc92cb703477ca6e034baa557095",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    },
+    "C20": {
+      "bounds": [
+        0.006887840038405895,
+        1.1251912127004395
+      ],
+      "ledger_sha256": "f1944a328b8083a31e778511a94c7050a3a5a3d23282b0fe4a72970b87c52c42",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    },
+    "Cflip": {
+      "bounds": [
+        0.006951694773750543,
+        1.1299439678655396
+      ],
+      "ledger_sha256": "bb81bf9bc233209dc95655c4e5856a1398b0715d6b558615a5de2a483bcc6b1a",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    },
+    "D20": {
+      "bounds": [
+        0.007007949451225042,
+        1.133708120392395
+      ],
+      "ledger_sha256": "de129042b6db267a715839cb0e43aa0e592529c1dd8f37745ed5c96234a88baf",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    },
+    "H20": {
+      "bounds": [
+        0.006837796351181507,
+        1.134069562958313
+      ],
+      "ledger_sha256": "f3e9a3bdbb2e8a470689d63e3e00ee52f352bd7314af68aceeaa0999f35c3741",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    },
+    "P": {
+      "bounds": [
+        0.004906403297798872,
+        1.195315958069397
+      ],
+      "ledger_sha256": "6892354386a7c9aba239f03287f21e2e5144b38deac3ff2b573a604d10c49260",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    },
+    "R20": {
+      "bounds": [
+        0.006725268369781017,
+        1.1234606514440308
+      ],
+      "ledger_sha256": "602a0171081e6b4beaa0688e111cd04d79f0fd695fe77b0c0e082efe61fdc80d",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    },
+    "V20": {
+      "bounds": [
+        0.006608038140701294,
+        1.1133235702977906
+      ],
+      "ledger_sha256": "1ce46c48ad49b02bf1c7c75401702bfb52587d7221dda64ffe1546459b6dd0d2",
+      "point_trigger": 0,
+      "resample_trigger": 0,
+      "total_calls": 10001
+    }
+  },
+  "metrics": {
+    "A": {
+      "AP": {
+        "missing": 0,
+        "point": 0.07020921583236901
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.961152188006355
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.07508987864292306
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 664.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.0027463329081632653
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9819716904604122
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.900181916494632
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9819716904604122
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.9885308574549426
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.06378128550486406
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9605563626690292
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    },
+    "B": {
+      "AP": {
+        "missing": 0,
+        "point": 0.08490984702253788
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.9764374576296633
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.09181484356401828
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 357.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.0025628122342687075
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9834339768244142
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.9083524449971331
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9834339768244142
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.9963134898962316
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.07798745792077522
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9760760689430017
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    },
+    "B40": {
+      "AP": {
+        "missing": 0,
+        "point": 0.08702229072107069
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.9813529268492124
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.09433927753485113
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 304.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.0025135689041241496
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9837567224409546
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.908523679819124
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9837567224409546
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.997815401419989
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.08013171020539445
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9810669287947525
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    },
+    "C20": {
+      "AP": {
+        "missing": 0,
+        "point": 0.08750362957824155
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.9813529268492124
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.09506477695332533
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 300.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.00248757706207483
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9838464980484352
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.9082155570738237
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9838464980484352
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.997815401419989
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.08074794885672268
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9810669287947525
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    },
+    "Cflip": {
+      "AP": {
+        "missing": 0,
+        "point": 0.08620376455208772
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.9782674990675065
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.09324436475174802
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 305.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.0025267724277210886
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9838296970598503
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.9088981767539476
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9838296970598503
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.9975423265974878
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.07920169212460737
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9779341785010572
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    },
+    "D20": {
+      "AP": {
+        "missing": 0,
+        "point": 0.08490207586314885
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.9705867917604672
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.09169310145518662
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 340.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.0025555876647534014
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9836488175215434
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.9073399485719759
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9836488175215434
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.9960404150737302
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.07788405026661878
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9701356689347076
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    },
+    "H20": {
+      "AP": {
+        "missing": 0,
+        "point": 0.0882002390594114
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.9777639743947977
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.09568267105220879
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 307.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.0025122402476615647
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9833858793941677
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.9076400045642115
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9833858793941677
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.997405789186237
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.08127278763186659
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9774229310572945
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    },
+    "P": {
+      "AP": {
+        "missing": 0,
+        "point": 0.08407908184673589
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.9746751212751817
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.09025352206916096
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 392.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.0027463329081632653
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9842589636716053
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.9126415729803999
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9842589636716053
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.9960404150737302
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.07666127263684466
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9742867028898318
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    },
+    "R20": {
+      "AP": {
+        "missing": 0,
+        "point": 0.08824839395862148
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.9814814863401169
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.09593454095280575
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 303.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.0025204613095238097
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9838653865890823
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.9084144375235848
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9838653865890823
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.9980884762424904
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.08148672573285153
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9811974600569899
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    },
+    "V20": {
+      "AP": {
+        "missing": 0,
+        "point": 0.08700229920407361
+      },
+      "PRO": {
+        "missing": 0,
+        "point": 0.9821082138582758
+      },
+      "conditional": {
+        "missing": 0,
+        "point": 0.09416264311778927
+      },
+      "gate_coverage": {
+        "missing": 0,
+        "point": 0.849399235390497
+      },
+      "normal_domains": {
+        "missing": 0,
+        "point": 308.0
+      },
+      "normal_objects": {
+        "missing": 0,
+        "point": 1.0
+      },
+      "normal_pixels": {
+        "missing": 0,
+        "point": 0.0024932238520408165
+      },
+      "official30": {
+        "missing": 0,
+        "point": 0.9839078723884306
+      },
+      "pro05": {
+        "missing": 0,
+        "point": 0.9084506960027535
+      },
+      "pro30": {
+        "missing": 0,
+        "point": 0.9839078723884306
+      },
+      "recall": {
+        "missing": 0,
+        "point": 0.9979519388312398
+      },
+      "rejection": {
+        "missing": 0,
+        "point": 0.07998167706659845
+      },
+      "tiny": {
+        "missing": 0,
+        "point": 0.9818337999603967
+      },
+      "trigger": {
+        "missing": 0,
+        "point": 0.0
+      }
+    }
+  },
+  "population": {
+    "abnormal": 50,
+    "category": "Bird",
+    "fn": 14,
+    "fp": 3,
+    "n": 70,
+    "normal": 20,
+    "positive": 7324,
+    "regions": 331,
+    "tiny": 326,
+    "views": 840
+  }
+}

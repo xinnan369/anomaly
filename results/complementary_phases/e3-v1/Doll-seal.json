@@ -1,0 +1,7040 @@
+{
+  "category": "Doll",
+  "files": {
+    "A": "048bd5c355b0917e8e297291e8b837260f8e56cfee857be38c999c195b606019",
+    "B": "db001805591d85af9c697d1e0798164fb63200cf5cac81149728fef4526add76",
+    "B40": "65ece9540eaf3bbec601b421a4331d9a6d2b353cd03cab20ff27e8aaffb595de",
+    "C20": "36beac7d05d4d26ef483f7fcbbabd069a467b8a6a3b53328f202a73832221c4b",
+    "Cflip": "247e4161aacfc2c33a98ad6e540ca0794a529b33be5ed04f86ac6a9479ba90b9",
+    "D20": "06eefe9ed62966d552ad92f6c3f39535f9c64e0560fa719e9fefe5ad05509354",
+    "H20": "390920e78f088c468241d9b618cc01720725e1a163844f86a388d0822d341638",
+    "P": "909b8e8bdf4ea776e4eb43bb58b9398de083d4169dd2060964bb1fb331fb6925",
+    "R20": "c52d10102ed1ce817f0545f39580cbec5153e1e62cef321f546cdb2bc8f0f7ab",
+    "V20": "e9f5c3570b55ce14c5b950634af27c340315757279865c7124697ace6cc99a6c"
+  },
+  "inputs": {
+    "A": {
+      "count_per_view": 10,
+      "slices": "M0",
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "B": {
+      "count_per_view": 20,
+      "slices": "M2",
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "B40": {
+      "count_per_view": 40,
+      "slices": "OHVD x 10",
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "C20": {
+      "count_per_view": 20,
+      "slices": [
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ]
+      ],
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "Cflip": {
+      "count_per_view": 20,
+      "slices": [
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ]
+      ],
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "D20": {
+      "count_per_view": 20,
+      "slices": [
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ]
+      ],
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "H20": {
+      "count_per_view": 20,
+      "slices": [
+        [
+          [
+            1,
+            "V"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "H"
+          ]
+        ],
+        [
+          [
+            1,
+            "V"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "H"
+          ]
+        ],
+        [
+          [
+            1,
+            "V"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "H"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "H"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "H"
+          ]
+        ],
+        [
+          [
+            1,
+            "V"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "V"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "H"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "V"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "H"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ]
+      ],
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "P": {
+      "count_per_view": 20,
+      "slices": "M0+M2",
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "R20": {
+      "count_per_view": 20,
+      "slices": [
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ]
+      ],
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "V20": {
+      "count_per_view": 20,
+      "slices": [
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "O"
+          ],
+          [
+            2,
+            "V"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "H"
+          ],
+          [
+            7,
+            "D"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "H"
+          ],
+          [
+            3,
+            "D"
+          ],
+          [
+            4,
+            "O"
+          ],
+          [
+            4,
+            "V"
+          ],
+          [
+            5,
+            "H"
+          ],
+          [
+            5,
+            "D"
+          ],
+          [
+            6,
+            "O"
+          ],
+          [
+            6,
+            "V"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ],
+        [
+          [
+            1,
+            "H"
+          ],
+          [
+            1,
+            "D"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "O"
+          ],
+          [
+            8,
+            "V"
+          ],
+          [
+            9,
+            "H"
+          ],
+          [
+            9,
+            "D"
+          ],
+          [
+            10,
+            "O"
+          ],
+          [
+            10,
+            "V"
+          ]
+        ],
+        [
+          [
+            1,
+            "O"
+          ],
+          [
+            1,
+            "V"
+          ],
+          [
+            2,
+            "H"
+          ],
+          [
+            2,
+            "D"
+          ],
+          [
+            3,
+            "O"
+          ],
+          [
+            3,
+            "V"
+          ],
+          [
+            4,
+            "H"
+          ],
+          [
+            4,
+            "D"
+          ],
+          [
+            5,
+            "O"
+          ],
+          [
+            5,
+            "V"
+          ],
+          [
+            6,
+            "H"
+          ],
+          [
+            6,
+            "D"
+          ],
+          [
+            7,
+            "O"
+          ],
+          [
+            7,
+            "V"
+          ],
+          [
+            8,
+            "H"
+          ],
+          [
+            8,
+            "D"
+          ],
+          [
+            9,
+            "O"
+          ],
+          [
+            9,
+            "V"
+          ],
+          [
+            10,
+            "H"
+          ],
+          [
+            10,
+            "D"
+          ]
+        ]
+      ],
+      "source": [
+        {
+          "bytes": 76048552,
+          "category": "Doll",
+          "name": "Doll-native.npz",
+          "role": "native",
+          "sha256": "2a256fd6afab982deed209522e7f22d4a5465db2d14ad22f6e90be6bd9ff25c7"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-0-lights.npz",
+          "role": "lights",
+          "sha256": "2e880046bc592083298678a35019642cf061213038ffca5b3cd3b102006342de"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-1-lights.npz",
+          "role": "lights",
+          "sha256": "be1392cc101fdc30fa7521a8659fbb657699d3c83d49b49e230ef8f53db17c86"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-2-lights.npz",
+          "role": "lights",
+          "sha256": "e60daed6b4574721a1aa1e1f01d996e97a1cc7f693ac433f3cc5d36029698b06"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-3-lights.npz",
+          "role": "lights",
+          "sha256": "1fa90e4fcf93cd6bec53dd16abc404282083929685abdcdb02b6a5be56a0eae8"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-4-lights.npz",
+          "role": "lights",
+          "sha256": "8022270a5cf754a526c26d8e04f13f727d21c92a4dd239da3c13b51a2f22d97b"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-5-lights.npz",
+          "role": "lights",
+          "sha256": "f5caa6ea080396323d26cb8de69d11f6a835e653c1c990eb0c710cf490b8add2"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-6-lights.npz",
+          "role": "lights",
+          "sha256": "19e952f3308554edade460039f079e51608814ff0191c1a57a6544d9c54e7fe3"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-7-lights.npz",
+          "role": "lights",
+          "sha256": "bcdbdec56e68354207778de4c48b12ec02856a3e4285cdc086ee9a74f92f911e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-8-lights.npz",
+          "role": "lights",
+          "sha256": "23c0a4d2608b88198ff74bef7bd91cdbaff9f273fb1ccecf5f9b2964053e75d5"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-9-lights.npz",
+          "role": "lights",
+          "sha256": "e6a2fb2db1f16c67aa1fe19f0e39f7862b891c04d311231eb3f26832f7ac731e"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-10-lights.npz",
+          "role": "lights",
+          "sha256": "6195951177fa727f5f57b345b895c5eecb890f7579fa2d7d0c6afaab9e80394f"
+        },
+        {
+          "bytes": 16053592,
+          "category": "Doll",
+          "name": "Doll-11-lights.npz",
+          "role": "lights",
+          "sha256": "e35a3c5c644cd651330f26c6c290fc195ca14da5628f68641b2d555c7c15499d"
+        }
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "n": 70,
+  "order": "e3f8f19dbe995b3913f6e3b6ffea1b9731ab801f2693d1bb40608928b813c42d",
+  "sha256": "3de89b2a611f503b2a0ffa4615fc52c9018899e2723ab7669541d3e58235d3f2"
+}

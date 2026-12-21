@@ -109,3 +109,7 @@
 ## 2026-12-21 · [TASK-019 E3 准备](../instructions/TASK-019-E3.md)
 
 [E1–E2 通过](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6430669709)，[ENV 有限例外通过](https://github.com/xinnan369/anomaly/pull/65#pullrequestreview-6430756118)。本次 CPU 准备尚非 E3 验收。
+
+## 2026-12-21 · TASK-019 E3 待独立验收
+
+正常阶段和 ENV 有限例外验收记录沿用。按[专项授权](../instructions/TASK-019-E3.md)执行一次，退出 0。[预登记判定](../results/complementary_phases/e3-v1/summary.json)为 GO_PHASE_EFFICIENCY_EXPLORATORY，未获整体独立验收。原草稿保持打开。

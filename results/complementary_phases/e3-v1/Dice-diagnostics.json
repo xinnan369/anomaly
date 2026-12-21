@@ -1,0 +1,322 @@
+[
+  {
+    "area": 354526,
+    "category": "Dice",
+    "cleared_P": 35119,
+    "errors": {
+      "background": [
+        42136620,
+        3556.5138631127847
+      ],
+      "edge": [
+        5103840,
+        212.04466779980024
+      ],
+      "positive": [
+        11220,
+        26.78367808526655
+      ],
+      "tail": [
+        421686,
+        832.0241397599298
+      ]
+    },
+    "fp": 343734,
+    "low_positive": 372,
+    "low_tp": 78,
+    "method": "A",
+    "new_P": 35119,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.20032401382923126,
+    "tp": 10792
+  },
+  {
+    "area": 474589,
+    "category": "Dice",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42136620,
+        444.101843130009
+      ],
+      "edge": [
+        5103840,
+        26.939108035012154
+      ],
+      "positive": [
+        11220,
+        2.964867371488732
+      ],
+      "tail": [
+        421686,
+        93.69939527552584
+      ]
+    },
+    "fp": 463648,
+    "low_positive": 372,
+    "low_tp": 146,
+    "method": "B",
+    "new_P": 120063,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.16846132278442383,
+    "tp": 10941
+  },
+  {
+    "area": 354526,
+    "category": "Dice",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42136620,
+        583.8452643832399
+      ],
+      "edge": [
+        5103840,
+        40.40371837726988
+      ],
+      "positive": [
+        11220,
+        7.045937147779962
+      ],
+      "tail": [
+        421686,
+        150.5403934730604
+      ]
+    },
+    "fp": 343666,
+    "low_positive": 372,
+    "low_tp": 122,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.20032401382923126,
+    "tp": 10860
+  },
+  {
+    "area": 367262,
+    "category": "Dice",
+    "cleared_P": 13742,
+    "errors": {
+      "background": [
+        42136620,
+        0.0
+      ],
+      "edge": [
+        5103840,
+        0.0
+      ],
+      "positive": [
+        11220,
+        0.0
+      ],
+      "tail": [
+        421686,
+        0.0
+      ]
+    },
+    "fp": 356378,
+    "low_positive": 372,
+    "low_tp": 144,
+    "method": "B40",
+    "new_P": 26478,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.18980221450328827,
+    "tp": 10884
+  },
+  {
+    "area": 368277,
+    "category": "Dice",
+    "cleared_P": 13816,
+    "errors": {
+      "background": [
+        42136620,
+        65.2291380892791
+      ],
+      "edge": [
+        5103840,
+        6.375402024088009
+      ],
+      "positive": [
+        11220,
+        0.18719833933080718
+      ],
+      "tail": [
+        421686,
+        6.060267225779209
+      ]
+    },
+    "fp": 357393,
+    "low_positive": 372,
+    "low_tp": 142,
+    "method": "C20",
+    "new_P": 27567,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.1895664781332016,
+    "tp": 10884
+  },
+  {
+    "area": 366510,
+    "category": "Dice",
+    "cleared_P": 14795,
+    "errors": {
+      "background": [
+        42136620,
+        87.06233578569757
+      ],
+      "edge": [
+        5103840,
+        6.72265522104666
+      ],
+      "positive": [
+        11220,
+        0.30013150997551163
+      ],
+      "tail": [
+        421686,
+        9.58954285449737
+      ]
+    },
+    "fp": 355628,
+    "low_positive": 372,
+    "low_tp": 144,
+    "method": "R20",
+    "new_P": 26779,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.19006778299808502,
+    "tp": 10882
+  },
+  {
+    "area": 370340,
+    "category": "Dice",
+    "cleared_P": 12710,
+    "errors": {
+      "background": [
+        42136620,
+        418.5303334340245
+      ],
+      "edge": [
+        5103840,
+        16.46009900450183
+      ],
+      "positive": [
+        11220,
+        1.7717675893915317
+      ],
+      "tail": [
+        421686,
+        74.44491481222612
+      ]
+    },
+    "fp": 359457,
+    "low_positive": 372,
+    "low_tp": 140,
+    "method": "D20",
+    "new_P": 28524,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.18981891870498657,
+    "tp": 10883
+  },
+  {
+    "area": 365822,
+    "category": "Dice",
+    "cleared_P": 15217,
+    "errors": {
+      "background": [
+        42136620,
+        111.61377366590821
+      ],
+      "edge": [
+        5103840,
+        11.588303235866261
+      ],
+      "positive": [
+        11220,
+        0.4619837871020607
+      ],
+      "tail": [
+        421686,
+        12.575902069016864
+      ]
+    },
+    "fp": 354934,
+    "low_positive": 372,
+    "low_tp": 145,
+    "method": "H20",
+    "new_P": 26513,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.19033265113830566,
+    "tp": 10888
+  },
+  {
+    "area": 369156,
+    "category": "Dice",
+    "cleared_P": 13559,
+    "errors": {
+      "background": [
+        42136620,
+        113.8180622253445
+      ],
+      "edge": [
+        5103840,
+        12.037448959092377
+      ],
+      "positive": [
+        11220,
+        0.41459732074676814
+      ],
+      "tail": [
+        421686,
+        13.00464001625017
+      ]
+    },
+    "fp": 358270,
+    "low_positive": 372,
+    "low_tp": 141,
+    "method": "V20",
+    "new_P": 28189,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.1893668919801712,
+    "tp": 10886
+  },
+  {
+    "area": 367449,
+    "category": "Dice",
+    "cleared_P": 14307,
+    "errors": {
+      "background": [
+        42136620,
+        65.22913732412347
+      ],
+      "edge": [
+        5103840,
+        6.375402237320102
+      ],
+      "positive": [
+        11220,
+        0.18719814829780956
+      ],
+      "tail": [
+        421686,
+        6.060266262501363
+      ]
+    },
+    "fp": 356567,
+    "low_positive": 372,
+    "low_tp": 144,
+    "method": "Cflip",
+    "new_P": 27230,
+    "rejected_positive": 12,
+    "rejected_tp": 12,
+    "threshold": 0.18995347619056702,
+    "tp": 10882
+  }
+]

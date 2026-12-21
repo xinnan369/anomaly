@@ -1,0 +1,322 @@
+[
+  {
+    "area": 238833,
+    "category": "Doll",
+    "cleared_P": 24471,
+    "errors": {
+      "background": [
+        42113907,
+        4528.425123250448
+      ],
+      "edge": [
+        5103840,
+        300.87783021562285
+      ],
+      "positive": [
+        33933,
+        24.970727051062067
+      ],
+      "tail": [
+        421680,
+        562.8866650197708
+      ]
+    },
+    "fp": 215224,
+    "low_positive": 8797,
+    "low_tp": 271,
+    "method": "A",
+    "new_P": 24471,
+    "rejected_positive": 6867,
+    "rejected_tp": 1183,
+    "threshold": 0.3710536062717438,
+    "tp": 23609
+  },
+  {
+    "area": 270636,
+    "category": "Doll",
+    "cleared_P": 304,
+    "errors": {
+      "background": [
+        42113907,
+        558.7662030881205
+      ],
+      "edge": [
+        5103840,
+        34.337309465816915
+      ],
+      "positive": [
+        33933,
+        2.8882030409072703
+      ],
+      "tail": [
+        421680,
+        63.771652362334024
+      ]
+    },
+    "fp": 246545,
+    "low_positive": 8797,
+    "low_tp": 468,
+    "method": "B",
+    "new_P": 32107,
+    "rejected_positive": 6867,
+    "rejected_tp": 1292,
+    "threshold": 0.3526344895362854,
+    "tp": 24091
+  },
+  {
+    "area": 238833,
+    "category": "Doll",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42113907,
+        690.9512998270402
+      ],
+      "edge": [
+        5103840,
+        42.49504573624123
+      ],
+      "positive": [
+        33933,
+        6.1327345520459104
+      ],
+      "tail": [
+        421680,
+        106.83226027649285
+      ]
+    },
+    "fp": 215036,
+    "low_positive": 8797,
+    "low_tp": 372,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 6867,
+    "rejected_tp": 1234,
+    "threshold": 0.3710536062717438,
+    "tp": 23797
+  },
+  {
+    "area": 245539,
+    "category": "Doll",
+    "cleared_P": 10426,
+    "errors": {
+      "background": [
+        42113907,
+        0.0
+      ],
+      "edge": [
+        5103840,
+        0.0
+      ],
+      "positive": [
+        33933,
+        0.0
+      ],
+      "tail": [
+        421680,
+        0.0
+      ]
+    },
+    "fp": 221637,
+    "low_positive": 8797,
+    "low_tp": 437,
+    "method": "B40",
+    "new_P": 17132,
+    "rejected_positive": 6867,
+    "rejected_tp": 1261,
+    "threshold": 0.36037907004356384,
+    "tp": 23902
+  },
+  {
+    "area": 244818,
+    "category": "Doll",
+    "cleared_P": 11106,
+    "errors": {
+      "background": [
+        42113907,
+        86.27566863599048
+      ],
+      "edge": [
+        5103840,
+        5.364475684277827
+      ],
+      "positive": [
+        33933,
+        0.2986352783875868
+      ],
+      "tail": [
+        421680,
+        5.4578427569446735
+      ]
+    },
+    "fp": 220920,
+    "low_positive": 8797,
+    "low_tp": 435,
+    "method": "C20",
+    "new_P": 17091,
+    "rejected_positive": 6867,
+    "rejected_tp": 1261,
+    "threshold": 0.3606531322002411,
+    "tp": 23898
+  },
+  {
+    "area": 245452,
+    "category": "Doll",
+    "cleared_P": 11125,
+    "errors": {
+      "background": [
+        42113907,
+        122.13844149398308
+      ],
+      "edge": [
+        5103840,
+        5.779595272198174
+      ],
+      "positive": [
+        33933,
+        0.5093642198095127
+      ],
+      "tail": [
+        421680,
+        8.947644988835043
+      ]
+    },
+    "fp": 221559,
+    "low_positive": 8797,
+    "low_tp": 438,
+    "method": "R20",
+    "new_P": 17744,
+    "rejected_positive": 6867,
+    "rejected_tp": 1259,
+    "threshold": 0.36059585213661194,
+    "tp": 23893
+  },
+  {
+    "area": 241866,
+    "category": "Doll",
+    "cleared_P": 12499,
+    "errors": {
+      "background": [
+        42113907,
+        645.4269580975115
+      ],
+      "edge": [
+        5103840,
+        26.839398270902077
+      ],
+      "positive": [
+        33933,
+        2.8905094943954754
+      ],
+      "tail": [
+        421680,
+        63.41887498511741
+      ]
+    },
+    "fp": 218037,
+    "low_positive": 8797,
+    "low_tp": 422,
+    "method": "D20",
+    "new_P": 15532,
+    "rejected_positive": 6867,
+    "rejected_tp": 1238,
+    "threshold": 0.3626224398612976,
+    "tp": 23829
+  },
+  {
+    "area": 244086,
+    "category": "Doll",
+    "cleared_P": 11575,
+    "errors": {
+      "background": [
+        42113907,
+        130.6007366437752
+      ],
+      "edge": [
+        5103840,
+        9.000861845669558
+      ],
+      "positive": [
+        33933,
+        0.45451120550049084
+      ],
+      "tail": [
+        421680,
+        8.376545534018007
+      ]
+    },
+    "fp": 220205,
+    "low_positive": 8797,
+    "low_tp": 433,
+    "method": "H20",
+    "new_P": 16828,
+    "rejected_positive": 6867,
+    "rejected_tp": 1266,
+    "threshold": 0.3611076772212982,
+    "tp": 23881
+  },
+  {
+    "area": 245530,
+    "category": "Doll",
+    "cleared_P": 11355,
+    "errors": {
+      "background": [
+        42113907,
+        133.82475414471986
+      ],
+      "edge": [
+        5103840,
+        9.629978024657865
+      ],
+      "positive": [
+        33933,
+        0.4881768859217047
+      ],
+      "tail": [
+        421680,
+        9.12834859656093
+      ]
+    },
+    "fp": 221630,
+    "low_positive": 8797,
+    "low_tp": 435,
+    "method": "V20",
+    "new_P": 18052,
+    "rejected_positive": 6867,
+    "rejected_tp": 1261,
+    "threshold": 0.3604944348335266,
+    "tp": 23900
+  },
+  {
+    "area": 246058,
+    "category": "Doll",
+    "cleared_P": 10814,
+    "errors": {
+      "background": [
+        42113907,
+        86.27566840466413
+      ],
+      "edge": [
+        5103840,
+        5.364475592727357
+      ],
+      "positive": [
+        33933,
+        0.298635302861566
+      ],
+      "tail": [
+        421680,
+        5.457842057289167
+      ]
+    },
+    "fp": 222158,
+    "low_positive": 8797,
+    "low_tp": 433,
+    "method": "Cflip",
+    "new_P": 18039,
+    "rejected_positive": 6867,
+    "rejected_tp": 1259,
+    "threshold": 0.3604211211204529,
+    "tp": 23900
+  }
+]

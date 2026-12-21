@@ -1,0 +1,322 @@
+[
+  {
+    "area": 724766,
+    "category": "Tube",
+    "cleared_P": 96838,
+    "errors": {
+      "background": [
+        42142447,
+        2854.5897012397822
+      ],
+      "edge": [
+        5103840,
+        234.0594053482678
+      ],
+      "positive": [
+        5393,
+        12.373731783023848
+      ],
+      "tail": [
+        421699,
+        916.3755880428984
+      ]
+    },
+    "fp": 719969,
+    "low_positive": 410,
+    "low_tp": 55,
+    "method": "A",
+    "new_P": 96838,
+    "rejected_positive": 1815,
+    "rejected_tp": 1311,
+    "threshold": 0.1405649334192276,
+    "tp": 4797
+  },
+  {
+    "area": 813996,
+    "category": "Tube",
+    "cleared_P": 1066,
+    "errors": {
+      "background": [
+        42142447,
+        335.02933878956145
+      ],
+      "edge": [
+        5103840,
+        28.207313970811523
+      ],
+      "positive": [
+        5393,
+        1.308545571622733
+      ],
+      "tail": [
+        421699,
+        96.45228245894104
+      ]
+    },
+    "fp": 809104,
+    "low_positive": 410,
+    "low_tp": 108,
+    "method": "B",
+    "new_P": 90296,
+    "rejected_positive": 1815,
+    "rejected_tp": 1382,
+    "threshold": 0.1327902227640152,
+    "tp": 4892
+  },
+  {
+    "area": 724766,
+    "category": "Tube",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42142447,
+        500.17300108133844
+      ],
+      "edge": [
+        5103840,
+        39.23219762555619
+      ],
+      "positive": [
+        5393,
+        5.452872198485982
+      ],
+      "tail": [
+        421699,
+        192.63015539595315
+      ]
+    },
+    "fp": 719889,
+    "low_positive": 410,
+    "low_tp": 105,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 1815,
+    "rejected_tp": 1368,
+    "threshold": 0.1405649334192276,
+    "tp": 4877
+  },
+  {
+    "area": 850862,
+    "category": "Tube",
+    "cleared_P": 20298,
+    "errors": {
+      "background": [
+        42142447,
+        0.0
+      ],
+      "edge": [
+        5103840,
+        0.0
+      ],
+      "positive": [
+        5393,
+        0.0
+      ],
+      "tail": [
+        421699,
+        0.0
+      ]
+    },
+    "fp": 845946,
+    "low_positive": 410,
+    "low_tp": 128,
+    "method": "B40",
+    "new_P": 146394,
+    "rejected_positive": 1815,
+    "rejected_tp": 1396,
+    "threshold": 0.13051648437976837,
+    "tp": 4916
+  },
+  {
+    "area": 845948,
+    "category": "Tube",
+    "cleared_P": 22459,
+    "errors": {
+      "background": [
+        42142447,
+        48.19478969282016
+      ],
+      "edge": [
+        5103840,
+        4.916927955012464
+      ],
+      "positive": [
+        5393,
+        0.09306484488291915
+      ],
+      "tail": [
+        421699,
+        5.429833554280364
+      ]
+    },
+    "fp": 841033,
+    "low_positive": 410,
+    "low_tp": 128,
+    "method": "C20",
+    "new_P": 143641,
+    "rejected_positive": 1815,
+    "rejected_tp": 1394,
+    "threshold": 0.13083691895008087,
+    "tp": 4915
+  },
+  {
+    "area": 852786,
+    "category": "Tube",
+    "cleared_P": 21961,
+    "errors": {
+      "background": [
+        42142447,
+        55.76275950855259
+      ],
+      "edge": [
+        5103840,
+        5.143139313994431
+      ],
+      "positive": [
+        5393,
+        0.10448488401263288
+      ],
+      "tail": [
+        421699,
+        6.642958009161541
+      ]
+    },
+    "fp": 847875,
+    "low_positive": 410,
+    "low_tp": 128,
+    "method": "R20",
+    "new_P": 149981,
+    "rejected_positive": 1815,
+    "rejected_tp": 1390,
+    "threshold": 0.1305261254310608,
+    "tp": 4911
+  },
+  {
+    "area": 836819,
+    "category": "Tube",
+    "cleared_P": 21157,
+    "errors": {
+      "background": [
+        42142447,
+        322.31789286453466
+      ],
+      "edge": [
+        5103840,
+        19.556443087359025
+      ],
+      "positive": [
+        5393,
+        0.876524724298634
+      ],
+      "tail": [
+        421699,
+        82.50004805133305
+      ]
+    },
+    "fp": 831903,
+    "low_positive": 410,
+    "low_tp": 123,
+    "method": "D20",
+    "new_P": 133210,
+    "rejected_positive": 1815,
+    "rejected_tp": 1397,
+    "threshold": 0.1316949725151062,
+    "tp": 4916
+  },
+  {
+    "area": 837256,
+    "category": "Tube",
+    "cleared_P": 25566,
+    "errors": {
+      "background": [
+        42142447,
+        82.0324123963923
+      ],
+      "edge": [
+        5103840,
+        9.178749609836027
+      ],
+      "positive": [
+        5393,
+        0.1892949652517937
+      ],
+      "tail": [
+        421699,
+        8.882373094204423
+      ]
+    },
+    "fp": 832336,
+    "low_positive": 410,
+    "low_tp": 127,
+    "method": "H20",
+    "new_P": 138056,
+    "rejected_positive": 1815,
+    "rejected_tp": 1402,
+    "threshold": 0.13120557367801666,
+    "tp": 4920
+  },
+  {
+    "area": 852362,
+    "category": "Tube",
+    "cleared_P": 23883,
+    "errors": {
+      "background": [
+        42142447,
+        80.87432151612148
+      ],
+      "edge": [
+        5103840,
+        9.479608884792873
+      ],
+      "positive": [
+        5393,
+        0.1782768707905487
+      ],
+      "tail": [
+        421699,
+        9.411841266120343
+      ]
+    },
+    "fp": 847446,
+    "low_positive": 410,
+    "low_tp": 131,
+    "method": "V20",
+    "new_P": 151479,
+    "rejected_positive": 1815,
+    "rejected_tp": 1398,
+    "threshold": 0.13054150342941284,
+    "tp": 4916
+  },
+  {
+    "area": 848277,
+    "category": "Tube",
+    "cleared_P": 22499,
+    "errors": {
+      "background": [
+        42142447,
+        48.19478980913625
+      ],
+      "edge": [
+        5103840,
+        4.916928074200394
+      ],
+      "positive": [
+        5393,
+        0.0930648484983208
+      ],
+      "tail": [
+        421699,
+        5.429834270073369
+      ]
+    },
+    "fp": 843366,
+    "low_positive": 410,
+    "low_tp": 127,
+    "method": "Cflip",
+    "new_P": 146010,
+    "rejected_positive": 1815,
+    "rejected_tp": 1393,
+    "threshold": 0.13069285452365875,
+    "tp": 4911
+  }
+]

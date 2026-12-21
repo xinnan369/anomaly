@@ -1,0 +1,322 @@
+[
+  {
+    "area": 420621,
+    "category": "Teapot",
+    "cleared_P": 65366,
+    "errors": {
+      "background": [
+        42143115,
+        2067.824424700154
+      ],
+      "edge": [
+        5103840,
+        213.60363589243497
+      ],
+      "positive": [
+        4725,
+        13.279547234433961
+      ],
+      "tail": [
+        421688,
+        943.2444739258224
+      ]
+    },
+    "fp": 415896,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "A",
+    "new_P": 65366,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.11973966658115387,
+    "tp": 4725
+  },
+  {
+    "area": 539316,
+    "category": "Teapot",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42143115,
+        254.43179228059097
+      ],
+      "edge": [
+        5103840,
+        26.89615872038147
+      ],
+      "positive": [
+        4725,
+        1.3940671294940303
+      ],
+      "tail": [
+        421688,
+        98.4589907965595
+      ]
+    },
+    "fp": 534591,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "B",
+    "new_P": 118695,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.1086672767996788,
+    "tp": 4725
+  },
+  {
+    "area": 420621,
+    "category": "Teapot",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42143115,
+        371.278583599322
+      ],
+      "edge": [
+        5103840,
+        41.46196069086916
+      ],
+      "positive": [
+        4725,
+        6.362355120485745
+      ],
+      "tail": [
+        421688,
+        180.33284371118833
+      ]
+    },
+    "fp": 415896,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.11973966658115387,
+    "tp": 4725
+  },
+  {
+    "area": 443308,
+    "category": "Teapot",
+    "cleared_P": 27188,
+    "errors": {
+      "background": [
+        42143115,
+        0.0
+      ],
+      "edge": [
+        5103840,
+        0.0
+      ],
+      "positive": [
+        4725,
+        0.0
+      ],
+      "tail": [
+        421688,
+        0.0
+      ]
+    },
+    "fp": 438583,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "B40",
+    "new_P": 49875,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.11501273512840271,
+    "tp": 4725
+  },
+  {
+    "area": 443685,
+    "category": "Teapot",
+    "cleared_P": 29148,
+    "errors": {
+      "background": [
+        42143115,
+        43.01217823631564
+      ],
+      "edge": [
+        5103840,
+        5.2506509483373485
+      ],
+      "positive": [
+        4725,
+        0.08179309268469681
+      ],
+      "tail": [
+        421688,
+        5.339948120041333
+      ]
+    },
+    "fp": 438960,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "C20",
+    "new_P": 52212,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.11513929814100266,
+    "tp": 4725
+  },
+  {
+    "area": 439459,
+    "category": "Teapot",
+    "cleared_P": 31207,
+    "errors": {
+      "background": [
+        42143115,
+        51.62255518808729
+      ],
+      "edge": [
+        5103840,
+        5.684471402098361
+      ],
+      "positive": [
+        4725,
+        0.1236776404907729
+      ],
+      "tail": [
+        421688,
+        7.21583737292003
+      ]
+    },
+    "fp": 434734,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "R20",
+    "new_P": 50045,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.11541232466697693,
+    "tp": 4725
+  },
+  {
+    "area": 444194,
+    "category": "Teapot",
+    "cleared_P": 27701,
+    "errors": {
+      "background": [
+        42143115,
+        227.83720792280465
+      ],
+      "edge": [
+        5103840,
+        16.63219625996375
+      ],
+      "positive": [
+        4725,
+        1.3726022175086838
+      ],
+      "tail": [
+        421688,
+        80.91145165750629
+      ]
+    },
+    "fp": 439469,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "D20",
+    "new_P": 51274,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.11539896577596664,
+    "tp": 4725
+  },
+  {
+    "area": 443898,
+    "category": "Teapot",
+    "cleared_P": 29830,
+    "errors": {
+      "background": [
+        42143115,
+        75.9489811966935
+      ],
+      "edge": [
+        5103840,
+        9.257780455730742
+      ],
+      "positive": [
+        4725,
+        0.12250031336750755
+      ],
+      "tail": [
+        421688,
+        10.269922779000211
+      ]
+    },
+    "fp": 439173,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "H20",
+    "new_P": 53107,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.11523593217134476,
+    "tp": 4725
+  },
+  {
+    "area": 445854,
+    "category": "Teapot",
+    "cleared_P": 30448,
+    "errors": {
+      "background": [
+        42143115,
+        77.19909457120212
+      ],
+      "edge": [
+        5103840,
+        9.98836439889136
+      ],
+      "positive": [
+        4725,
+        0.16560125716368645
+      ],
+      "tail": [
+        421688,
+        11.631794161220213
+      ]
+    },
+    "fp": 441129,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "V20",
+    "new_P": 55681,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.11506617814302444,
+    "tp": 4725
+  },
+  {
+    "area": 442089,
+    "category": "Teapot",
+    "cleared_P": 29610,
+    "errors": {
+      "background": [
+        42143115,
+        43.012178328555564
+      ],
+      "edge": [
+        5103840,
+        5.2506509145212865
+      ],
+      "positive": [
+        4725,
+        0.08179307051209017
+      ],
+      "tail": [
+        421688,
+        5.33994794972279
+      ]
+    },
+    "fp": 437364,
+    "low_positive": 15,
+    "low_tp": 15,
+    "method": "Cflip",
+    "new_P": 51078,
+    "rejected_positive": 0,
+    "rejected_tp": 0,
+    "threshold": 0.11516869813203812,
+    "tp": 4725
+  }
+]

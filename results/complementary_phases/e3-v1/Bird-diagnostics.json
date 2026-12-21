@@ -1,0 +1,322 @@
+[
+  {
+    "area": 1096529,
+    "category": "Bird",
+    "cleared_P": 70196,
+    "errors": {
+      "background": [
+        42140516,
+        3595.3640307217975
+      ],
+      "edge": [
+        5103840,
+        184.86844978405716
+      ],
+      "positive": [
+        7324,
+        9.166644614397699
+      ],
+      "tail": [
+        421680,
+        509.30334146196356
+      ]
+    },
+    "fp": 1089289,
+    "low_positive": 252,
+    "low_tp": 176,
+    "method": "A",
+    "new_P": 70196,
+    "rejected_positive": 1103,
+    "rejected_tp": 1067,
+    "threshold": 0.31357964873313904,
+    "tp": 7240
+  },
+  {
+    "area": 1277126,
+    "category": "Bird",
+    "cleared_P": 197,
+    "errors": {
+      "background": [
+        42140516,
+        455.33137165260086
+      ],
+      "edge": [
+        5103840,
+        23.34426814884749
+      ],
+      "positive": [
+        7324,
+        1.0454763625475294
+      ],
+      "tail": [
+        421680,
+        58.99321186832862
+      ]
+    },
+    "fp": 1269817,
+    "low_positive": 252,
+    "low_tp": 238,
+    "method": "B",
+    "new_P": 180794,
+    "rejected_positive": 1103,
+    "rejected_tp": 1095,
+    "threshold": 0.2958325147628784,
+    "tp": 7309
+  },
+  {
+    "area": 1096529,
+    "category": "Bird",
+    "cleared_P": 0,
+    "errors": {
+      "background": [
+        42140516,
+        588.8328071147723
+      ],
+      "edge": [
+        5103840,
+        32.32722639511046
+      ],
+      "positive": [
+        7324,
+        2.969674766564996
+      ],
+      "tail": [
+        421680,
+        120.9092746424661
+      ]
+    },
+    "fp": 1089234,
+    "low_positive": 252,
+    "low_tp": 224,
+    "method": "P",
+    "new_P": 0,
+    "rejected_positive": 1103,
+    "rejected_tp": 1091,
+    "threshold": 0.31357964873313904,
+    "tp": 7295
+  },
+  {
+    "area": 1141967,
+    "category": "Bird",
+    "cleared_P": 22480,
+    "errors": {
+      "background": [
+        42140516,
+        0.0
+      ],
+      "edge": [
+        5103840,
+        0.0
+      ],
+      "positive": [
+        7324,
+        0.0
+      ],
+      "tail": [
+        421680,
+        0.0
+      ]
+    },
+    "fp": 1134659,
+    "low_positive": 252,
+    "low_tp": 238,
+    "method": "B40",
+    "new_P": 67918,
+    "rejected_positive": 1103,
+    "rejected_tp": 1095,
+    "threshold": 0.30779829621315,
+    "tp": 7308
+  },
+  {
+    "area": 1137391,
+    "category": "Bird",
+    "cleared_P": 25746,
+    "errors": {
+      "background": [
+        42140516,
+        74.9306217594595
+      ],
+      "edge": [
+        5103840,
+        4.960155691160417
+      ],
+      "positive": [
+        7324,
+        0.10916806185956651
+      ],
+      "tail": [
+        421680,
+        5.621611145659251
+      ]
+    },
+    "fp": 1130083,
+    "low_positive": 252,
+    "low_tp": 238,
+    "method": "C20",
+    "new_P": 66608,
+    "rejected_positive": 1103,
+    "rejected_tp": 1095,
+    "threshold": 0.3082769513130188,
+    "tp": 7308
+  },
+  {
+    "area": 1140273,
+    "category": "Bird",
+    "cleared_P": 25708,
+    "errors": {
+      "background": [
+        42140516,
+        111.13299046093152
+      ],
+      "edge": [
+        5103840,
+        5.378611004323414
+      ],
+      "positive": [
+        7324,
+        0.14913648295691995
+      ],
+      "tail": [
+        421680,
+        10.33704221314727
+      ]
+    },
+    "fp": 1132963,
+    "low_positive": 252,
+    "low_tp": 239,
+    "method": "R20",
+    "new_P": 69452,
+    "rejected_positive": 1103,
+    "rejected_tp": 1097,
+    "threshold": 0.30789461731910706,
+    "tp": 7310
+  },
+  {
+    "area": 1132968,
+    "category": "Bird",
+    "cleared_P": 27224,
+    "errors": {
+      "background": [
+        42140516,
+        540.519412454721
+      ],
+      "edge": [
+        5103840,
+        14.82171234937475
+      ],
+      "positive": [
+        7324,
+        0.9002034736487872
+      ],
+      "tail": [
+        421680,
+        64.65584241618785
+      ]
+    },
+    "fp": 1125673,
+    "low_positive": 252,
+    "low_tp": 228,
+    "method": "D20",
+    "new_P": 63663,
+    "rejected_positive": 1103,
+    "rejected_tp": 1093,
+    "threshold": 0.3088219463825226,
+    "tp": 7295
+  },
+  {
+    "area": 1139924,
+    "category": "Bird",
+    "cleared_P": 25360,
+    "errors": {
+      "background": [
+        42140516,
+        121.08551286738073
+      ],
+      "edge": [
+        5103840,
+        8.641267254474055
+      ],
+      "positive": [
+        7324,
+        0.18277136968984786
+      ],
+      "tail": [
+        421680,
+        9.207127606460922
+      ]
+    },
+    "fp": 1132619,
+    "low_positive": 252,
+    "low_tp": 236,
+    "method": "H20",
+    "new_P": 68755,
+    "rejected_positive": 1103,
+    "rejected_tp": 1094,
+    "threshold": 0.3080693483352661,
+    "tp": 7305
+  },
+  {
+    "area": 1136807,
+    "category": "Bird",
+    "cleared_P": 27885,
+    "errors": {
+      "background": [
+        42140516,
+        129.4894477002496
+      ],
+      "edge": [
+        5103840,
+        9.630574867619721
+      ],
+      "positive": [
+        7324,
+        0.1774588335437135
+      ],
+      "tail": [
+        421680,
+        9.70338571759786
+      ]
+    },
+    "fp": 1129498,
+    "low_positive": 252,
+    "low_tp": 239,
+    "method": "V20",
+    "new_P": 68163,
+    "rejected_positive": 1103,
+    "rejected_tp": 1095,
+    "threshold": 0.3084723949432373,
+    "tp": 7309
+  },
+  {
+    "area": 1140877,
+    "category": "Bird",
+    "cleared_P": 24294,
+    "errors": {
+      "background": [
+        42140516,
+        74.93062067851184
+      ],
+      "edge": [
+        5103840,
+        4.960155790095149
+      ],
+      "positive": [
+        7324,
+        0.1091679685124316
+      ],
+      "tail": [
+        421680,
+        5.621610320354465
+      ]
+    },
+    "fp": 1133571,
+    "low_positive": 252,
+    "low_tp": 237,
+    "method": "Cflip",
+    "new_P": 68642,
+    "rejected_positive": 1103,
+    "rejected_tp": 1094,
+    "threshold": 0.3079357445240021,
+    "tp": 7306
+  }
+]

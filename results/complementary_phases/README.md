@@ -1,6 +1,13 @@
 # TASK-019 evidence
 
-**2026-12-21 · [TASK-019 E3 准备交接](../../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　正常阶段已验收。E3 NOT_RUN，正式运行需满足 CUDA、资产与资源要求。
+**2026-12-21 · [TASK-019 E3 单次评价](../../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
+
+## E3 v1 · 已见十类
+
+- [冻结](e3-v1/freeze.json)、[预检](e3-v1/preflight.json)、[独占登记](e3-v1/reservation.json)、[输入](e3-v1/access.json)、[预测索引](e3-v1/prediction-index.json)、[读出校验](e3-v1/replay.json)、[回执](e3-v1/receipt.json)、[预测时间](e3-v1/costs.json)、[评分时间](e3-v1/score-time.json)。
+- [判决与区间](e3-v1/summary.json)、[宏平均](e3-v1/macro.json)、[逐类点估计](e3-v1/points.csv)、[固定点](e3-v1/fixed.csv)、[分灯组](e3-v1/groups.csv)、[误差分层](e3-v1/mse.csv)。比例以 0–1 表示，summary 内 AP 与率差为百分点。fixed 表 B 是 t_B，其他表 B 固定点用 Bcal。B 原阈值没有单列正常域。未计算的节点或像素对照留空。
+- 每类同名后缀。以 Bird 为例，含[封印](e3-v1/Bird-seal.json)、[核验](e3-v1/Bird-regression.json)、[逐件](e3-v1/Bird-objects.csv)、[逐视角](e3-v1/Bird-views.csv)、[误差](e3-v1/Bird-errors.csv)、[局部诊断](e3-v1/Bird-diagnostics.json)、[近邻](e3-v1/Bird-near.csv)、[灯组](e3-v1/Bird-lamps.csv)、[触发与统计](e3-v1/Bird-score.json)、[仓外摘要](e3-v1/Bird-private-hashes.json)。identity 为类内顺序号。diagnostics 中 B 使用原阈值。
+- 使用 Python 3.11.11、NumPy 1.26.4、SciPy 1.13.0，LF 检出运行 `python -B -m tools.attribution.e3_public`。不调用设备或读取私有分数。各阶段旧授权记录保留，真实 E3 不可再次启动。
 
 - [Registered protocol](../../instructions/TASK-019.md)
 - [Execution report](../../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
