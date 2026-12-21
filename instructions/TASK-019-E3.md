@@ -2,6 +2,12 @@
 
 [正式授权](https://github.com/xinnan369/anomaly/issues/62#issuecomment-7888684517)。此提交范围为 CPU 准备，真实 E3 尚未启动。下一执行端先读 [执行报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)，原样遵守下列授权。不从准备提交推定完整生产版本已经冻结。
 
+## CUDA 端生产冻结 · e3-v1
+
+接手 a775d2506dc779c29dc173455d93789d94a427c6。唯一入口为 `python -B -m tools.attribution.e3_once`，按 freeze、preflight、once 顺序执行。冻结提交是交接提交的唯一直接子提交，下一提交只能增加预检回执。每次核验 013/014 注册树未变及 normal-v1 封印。正式端先嵌入固定 #65 只读稀疏检出指纹，另记生产 SHA。用带随机 nonce 的唯一子提交普通快进推送到原分支争取一次执行权，失败不建真实目录。禁用重启、拼接和换根。固定本机单进程、CPU 线程 1、历史 FP32 插值、CUDA FP32 输入和 FP64 统计。区分 torch 包元数据 2.2.2 与运行时 2.2.2+cu121，分别精确验证，另验 CUDA 12.1 及 ADEval 四项源码。云端元数据比较的原始 torch 差异保留。
+
+正式端只用 test4 逐类 native 和 12 个 lights，按 013 绑定顺序、封印的视角切片、014 阈值和已验收 normal-v1 计算。C20 每视角只传 20 张。高响应灯计数从原相位与 013 登记的每视角 fit 高分位产生，单独用于评分。十类预测全部写出、逐方法验封后才开放每类 targets、weights，核对 011B 门控、013 物件分、014 效应、017 恢复表、历史掩膜摘要。全程保留封存预测于仓外，预估 15.68 GiB 加日志及中间量。按类、视角和重抽块处理。若版本、范围、身份、顺序、摘要、前序、数值或资源不符，按原文即停。预检使用 70 件合成直方图测速，估时取 1.5 倍外推另加 7200 秒，设备与 RSS 分限 8 GiB。按两秒监测并设置评分截止时间。阶段授权仅本次有效。公开 CPU 核验用 `python -B -m tools.attribution.e3_public`。下文为完整冻结判据。
+
 ## AUTHORIZED · TASK-019 E3｜单次已见测试集离线评价
 
 依据 [E1–E2 独立验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6430669709) 和 [ENV 有限例外验收](https://github.com/xinnan369/anomaly/pull/65#pullrequestreview-6430756118)，项目负责人批准推进 E3。**本条仅对本轮 E3 专用入口解除先前的测试阶段禁令。授权实现、冻结、预检，条件满足后直接执行一次正式离线评价、审计和归档，无需再次请示。** 保持原 [草稿 PR #63](https://github.com/xinnan369/anomaly/pull/63)，不合并。#64 已结束整改，不重跑 E0、E1、E2，不启动 TASK-020。
