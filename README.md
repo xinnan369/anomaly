@@ -8,6 +8,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 ## 当前状态
 
+- **TASK-020（#66）配对机制与固定点误报拆分，等待独立验收。** 仅复算 TASK-019 封存小表，不重跑 E3；P 保留。[报告](reports/TASK-020-PAIRING-ATTRIBUTION.md)
+
 - **TASK-019** 正常阶段已验收。[单次 E3 评价](results/complementary_phases/README.md)已完成，未达到相对 P 的晋级条件。
 
 - **TASK-001 数据集与实验协议审计已完成并通过项目负责人验收（ACCEPTED）。** [审计报告](reports/TASK-001-REPORT.md) · [PR #1](https://github.com/xinnan369/anomaly/pull/1)

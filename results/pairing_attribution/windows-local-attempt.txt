@@ -1,0 +1,3 @@
+Windows native Sol/max setup preflight: TEMP create/read/delete PASS; Python 3.12.7, NumPy 1.26.4, Matplotlib 3.9.2 import PASS.
+Direct Git fetch/clone from GitHub: exit 128, HTTPS connection unavailable; no analysis started.
+Authorized Library delivery of integrity-bound Git bundle: exit 1, download timed out; no archive mounted and no analysis started. Proxy/settings unchanged. Dot cloud CPU fallback uses exact frozen producer.

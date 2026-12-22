@@ -61,3 +61,7 @@ CPU 单测 18/18，扩展集 30/31，缺 ADEval。当前卷余量不足，E3 NOT
 ## 2026-12-21 · [TASK-019 E3](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)
 
 GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。 699 件，100 个方法类别组合，1,000,100 次官方积分。正常阶段 fit 预算已含 bridge，避免重复加总。
+
+### TASK-020 · #66
+
+完成一次已见数据的事后小表复算、独立审计和三幅矢量图。未访问原始测试资产，不追加 attempt，不启动 TASK-021。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
