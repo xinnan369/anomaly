@@ -1,5 +1,7 @@
 # VICAD-Syn
 
+**TASK-021 V2 / #69：正常 fit 匹配门槛停止。** 35 项合成测试通过；开发核验与正式计时均未启动，保留 P。[恢复报告](reports/TASK-021-RECOVERY-V2.md)。
+
 **TASK-021 / #68：BLOCKED_NUMERIC。** 本机真实 fit 探针通过，Bird 首个正常开发物件的 A 方案未通过数值一致性检查。未启动正式时延测量，不作 30% 节时或部署结论，保留 P。[报告](reports/TASK-021-INFERENCE-EFFICIENCY.md) · [证据](results/inference_efficiency/README.md)。
 
 **2026-12-21 · [TASK-019 E3 单次评价](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。

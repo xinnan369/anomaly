@@ -1,5 +1,7 @@
 # 验收记录
 
+**2026-12-22 · TASK-021。** [#69 首次验收](https://github.com/xinnan369/anomaly/pull/69#pullrequestreview-6452573274)接受 V1 阻塞证据，不接受效率实验完成。[V2 整改](../reports/TASK-021-RECOVERY-V2.md)已归档，等待复验，数值 fit 首错后未启动开发或正式计时。
+
 **2026-12-22 · TASK-020。** [#67 独立验收](https://github.com/xinnan369/anomaly/pull/67#pullrequestreview-6451824376)通过，验收绑定 b8913c5，未合并，不追加 E3，保留 P。
 
 **2026-12-22 · TASK-021。** [阻塞交付](../reports/TASK-021-INFERENCE-EFFICIENCY.md)待独立验收；合成验证、fit 探针通过，真实正常门槛失败，正式计时 NOT_RUN。

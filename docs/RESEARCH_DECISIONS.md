@@ -1,5 +1,7 @@
 # 研究决策
 
+**2026-12-22 · TASK-021 V2：BLOCKED_NUMERIC_FIT。** 参考库 FP16 与历史相同，逐灯差值发生于 fit 匹配；不据此推断开发集结果或提速。保留 P。[报告](../reports/TASK-021-RECOVERY-V2.md)。
+
 **2026-12-22 · TASK-021：BLOCKED_NUMERIC / BENCH NOT_RUN。** Bird A 原生门槛失败，封存首错；不放宽容差，不用离线 AP 或理论编码量替代实测；保留 P。[报告](../reports/TASK-021-INFERENCE-EFFICIENCY.md)。
 
 ## 2026-11-19 项目启动顺序

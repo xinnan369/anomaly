@@ -1,5 +1,7 @@
 # 当前任务
 
+**TASK-021 V2 已归档，等 #69 复验。** 真实正常 fit 首视角逐灯门槛失败，开发核验与正式计时 NOT_RUN。不重试、不合并、不启动 TASK-022，保留 P。[恢复协议](TASK-021-RECOVERY.md) · [报告](../reports/TASK-021-RECOVERY-V2.md)。
+
 **TASK-021 / #68 已完成阻塞归档，等待独立验收。** Bird 的 A 方案首个真实正常一致性门槛失败（原生图 5.19e−6 > 2e−6），正式计时 NOT_RUN。保留 P，不启动 TASK-022，不重跑、不合并。[协议](TASK-021.md) · [报告](../reports/TASK-021-INFERENCE-EFFICIENCY.md)。
 
 **TASK-020（#66）已独立验收通过，保持原草稿。** [验收](https://github.com/xinnan369/anomaly/pull/67#pullrequestreview-6451824376)仅接受事后机制复算，不授权新运行；#68 是本轮单独授权，不改写 #66 的限制。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。

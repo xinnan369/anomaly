@@ -1,5 +1,7 @@
 # TASK-021 · 冻结多光照定位与真实计算效率
 
+**V2 更新：** [另见恢复复验报告](TASK-021-RECOVERY-V2.md)。本页以下保留 V1 首轮记录；V2 未进入开发核验或正式计时。
+
 [授权 #68](https://github.com/xinnan369/anomaly/issues/68) · [冻结协议](../instructions/TASK-021.md) · [证据索引](../results/inference_efficiency/README.md)
 
 **BLOCKED_NUMERIC / BENCH NOT_RUN。** 本机 RTX 3090 能执行被冻结的编码、匹配和配对过程，但 Bird 正常开发首件的 A 路径未通过历史数值一致性门槛。**没有形成 C20 相对 B40 的时延或摊销结论。** P 保留，C20 不晋级，不启动 TASK-022。
