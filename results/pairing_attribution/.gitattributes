@@ -1,0 +1,2 @@
+# Keep frozen Matplotlib SVGs byte-identical; path attribute whitespace is benign.
+run-v1/*.svg whitespace=-blank-at-eol

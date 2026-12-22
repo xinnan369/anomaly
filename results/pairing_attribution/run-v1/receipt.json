@@ -1,0 +1,41 @@
+{
+  "command": "python -B -m tools.attribution.pairing020 run OUT --executor Dot-cloud",
+  "decision_override": false,
+  "environment": {
+    "architecture": "x86_64",
+    "device": "cpu",
+    "dtype": "float64 where numerics, integers for counts",
+    "environment_type": "Dot cloud CPU",
+    "git_dirty_at_start": false,
+    "git_producer": "841dc42261089bf28c988ed520f43aaa4ce92537",
+    "kernel": "6.18.64",
+    "libraries": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5"
+    },
+    "os": "Linux",
+    "resources": {
+      "affinity_cpu_count": 9,
+      "cwd_volume_available_bytes": 4559233024,
+      "host_ram_bytes": 10451398656,
+      "logical_cpu_count": 9,
+      "peak_rss_bytes": 152686592
+    },
+    "runtime": "3.12.16",
+    "seeds": {
+      "paired": 420123,
+      "synthetic": 420200
+    },
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "external_experimental_download_bytes": 0,
+  "metric_rescoring": false,
+  "new_historical_attempts": 0,
+  "status": "COMPLETE_RETROSPECTIVE",
+  "versions_bound": "results/pairing_attribution/freeze.json",
+  "wall_seconds": 33.106378845999984
+}

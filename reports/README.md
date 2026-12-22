@@ -61,3 +61,5 @@
 [E0 v5 稳定积分](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [逐次证据](../results/complementary_phases/e0-stable-v5/calls.json) · [复核](../results/complementary_phases/e0-stable-v5/audit.json)。CUDA 稳定路径合成验证通过，CPU 对照通过，官方兼容性仍阻塞。
 
 [TASK-019 E1–E2](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [配对风险](../results/complementary_phases/normal-v1/development/risk.json)。TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。
+
+- [TASK-020 · 配对采样与误报来源机制研究](TASK-020-PAIRING-ATTRIBUTION.md)

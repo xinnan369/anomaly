@@ -1,0 +1,66 @@
+{
+  "ap": {
+    "C20_B_pp": 0.3294807423083662,
+    "C20_R20_pp": 0.009009998308337486,
+    "classes": 10,
+    "leave_one": 10,
+    "leave_two": 45,
+    "leave_two_C20_B_pp": [
+      0.14434988227150503,
+      0.4177831743537169
+    ]
+  },
+  "design": {
+    "distribution_atoms": 34080,
+    "fit_cells": 1080,
+    "groups": 120,
+    "ratio_of_group_mean_errors": 0.7645097927408147
+  },
+  "false_positive": {
+    "counts_positive_zero_negative": [
+      430,
+      29,
+      240
+    ],
+    "global_fp_segments_plus_net": [
+      337209,
+      76536,
+      -6522,
+      407223
+    ],
+    "global_tp_segments_plus_net": [
+      -131,
+      202,
+      -7,
+      64
+    ],
+    "group_rows": 99,
+    "net_positive_negative_pixels": [
+      435481,
+      -28258
+    ],
+    "normal_abnormal_fp_change": [
+      4734,
+      402489
+    ],
+    "object_rows": 699,
+    "top_positive_shares": [
+      0.02565439135117261,
+      0.11023213412295829,
+      0.18943880444841452
+    ],
+    "view_rows": 1188
+  },
+  "historical_e3_attempts": 1,
+  "new_historical_attempts": 0,
+  "parent": "ec782275edfc92e64a13e619aecb1ea378333828",
+  "producer": "841dc42261089bf28c988ed520f43aaa4ce92537",
+  "status": "PASS",
+  "transfer": {
+    "checks_reimplemented": "historical interval point/endpoint parity, not pixel scoring",
+    "historical_mechanism_matches": 3
+  },
+  "vector_figures": 3,
+  "verified_inputs": 120,
+  "verified_outputs": 26
+}

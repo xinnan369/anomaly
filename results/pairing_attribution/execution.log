@@ -1,0 +1,49 @@
+Fontconfig non-fatal warning, repeated 57 times: Fontconfig error: No writable cache directories.
+Command: python -B -m tools.attribution.pairing020 run OUT --executor Dot-cloud
+Matplotlib is building the font cache; this may take a moment.
+production_exit=0
+Command: python -B -m tools.attribution.pairing020 audit OUT
+{"ap": {"C20_B_pp": 0.3294807423083662, "C20_R20_pp": 0.009009998308337486, "classes": 10, "leave_one": 10, "leave_two": 45, "leave_two_C20_B_pp": [0.14434988227150503, 0.4177831743537169]}, "design": {"distribution_atoms": 34080, "fit_cells": 1080, "groups": 120, "ratio_of_group_mean_errors": 0.7645097927408147}, "false_positive": {"counts_positive_zero_negative": [430, 29, 240], "global_fp_segments_plus_net": [337209, 76536, -6522, 407223], "global_tp_segments_plus_net": [-131, 202, -7, 64], "group_rows": 99, "net_positive_negative_pixels": [435481, -28258], "normal_abnormal_fp_change": [4734, 402489], "object_rows": 699, "top_positive_shares": [0.02565439135117261, 0.11023213412295829, 0.18943880444841452], "view_rows": 1188}, "historical_e3_attempts": 1, "new_historical_attempts": 0, "parent": "ec782275edfc92e64a13e619aecb1ea378333828", "producer": "841dc42261089bf28c988ed520f43aaa4ce92537", "status": "PASS", "transfer": {"checks_reimplemented": "historical interval point/endpoint parity, not pixel scoring", "historical_mechanism_matches": 3}, "vector_figures": 3, "verified_inputs": 120, "verified_outputs": 26}
+audit_exit=0
+Command: python -B -m unittest discover -s tests/attribution -p 'test_pairing020*.py' -v
+test_all_exclusion_pairs (test_pairing020_audit.TestNumericalAudit.test_all_exclusion_pairs) ... ok
+test_discrete_sign_examples (test_pairing020_audit.TestNumericalAudit.test_discrete_sign_examples) ... ok
+test_resealed_wrong_leave_two_rejected (test_pairing020_audit.TestNumericalAudit.test_resealed_wrong_leave_two_rejected) ... ok
+test_duplicate_and_nonfinite_fields (test_pairing020_audit.TestOutputInventory.test_duplicate_and_nonfinite_fields) ... ok
+test_good (test_pairing020_audit.TestOutputInventory.test_good) ... ok
+test_manifest_does_not_authorize_traversal (test_pairing020_audit.TestOutputInventory.test_manifest_does_not_authorize_traversal) ... ok
+test_no_extra_or_missing_files (test_pairing020_audit.TestOutputInventory.test_no_extra_or_missing_files) ... ok
+test_wrong_bytes_with_valid_length (test_pairing020_audit.TestOutputInventory.test_wrong_bytes_with_valid_length) ... ok
+test_all_equal_single_lamp_and_matching_ties (test_pairing020_design.TestDesign.test_all_equal_single_lamp_and_matching_ties) ... ok
+test_fit_row_order_and_missing (test_pairing020_design.TestDesign.test_fit_row_order_and_missing) ... ok
+test_full_63_squared_and_strong_correlation (test_pairing020_design.TestDesign.test_full_63_squared_and_strong_correlation) ... ok
+test_left_accumulation_not_compensated (test_pairing020_design.TestDesign.test_left_accumulation_not_compensated) ... ok
+test_synthetic_complete_run (test_pairing020_design.TestDesign.test_synthetic_complete_run) ... ok
+test_tail_counterexample (test_pairing020_design.TestDesign.test_tail_counterexample) ... ok
+test_uniform_matching_bijection_and_discrete_counts (test_pairing020_design.TestDesign.test_uniform_matching_bijection_and_discrete_counts) ... ok
+test_concentration_absent_positive_mass_is_undefined (test_pairing020_fp.CounterfactualCountsTests.test_concentration_absent_positive_mass_is_undefined) ... ok
+test_concentration_normalizer_is_positive_part_not_net (test_pairing020_fp.CounterfactualCountsTests.test_concentration_normalizer_is_positive_part_not_net) ... ok
+test_csv_rejects_missing_values_and_duplicate_columns (test_pairing020_fp.CounterfactualCountsTests.test_csv_rejects_missing_values_and_duplicate_columns) ... ok
+test_interval_keeps_identity_and_does_not_drop_undetermined_draw (test_pairing020_fp.CounterfactualCountsTests.test_interval_keeps_identity_and_does_not_drop_undetermined_draw) ... ok
+test_micro_not_macro_for_different_background_sizes (test_pairing020_fp.CounterfactualCountsTests.test_micro_not_macro_for_different_background_sizes) ... ok
+test_order_and_duplicate_coverage_rejected (test_pairing020_fp.CounterfactualCountsTests.test_order_and_duplicate_coverage_rejected) ... ok
+test_signed_redistribution_keeps_negative_counts_signed (test_pairing020_fp.CounterfactualCountsTests.test_signed_redistribution_keeps_negative_counts_signed) ... ok
+test_signed_stage_differences_telescope (test_pairing020_fp.CounterfactualCountsTests.test_signed_stage_differences_telescope) ... ok
+test_weighted_rate_denominator_varies_by_sampled_object (test_pairing020_fp.CounterfactualCountsTests.test_weighted_rate_denominator_varies_by_sampled_object) ... ok
+test_blob_drift (test_pairing020_root.ReadBoundary.test_blob_drift) ... ok
+test_json_duplicate_and_nonfinite (test_pairing020_root.ReadBoundary.test_json_duplicate_and_nonfinite) ... ok
+test_manifest_extra_missing (test_pairing020_root.ReadBoundary.test_manifest_extra_missing) ... ok
+test_scope (test_pairing020_root.ReadBoundary.test_scope) ... ok
+test_ap_identity_and_all_leave_two_combinations (test_pairing020_transfer.Transfer.test_ap_identity_and_all_leave_two_combinations) ... ok
+test_archived_parity_rejects_endpoint_or_missing_mismatch (test_pairing020_transfer.Transfer.test_archived_parity_rejects_endpoint_or_missing_mismatch) ... ok
+test_bootstrap_strata_and_order (test_pairing020_transfer.Transfer.test_bootstrap_strata_and_order) ... ok
+test_csv_schema_and_duplicate_keys (test_pairing020_transfer.Transfer.test_csv_schema_and_duplicate_keys) ... ok
+test_e3_rollup_is_order_sensitive_and_reconciles_gates (test_pairing020_transfer.Transfer.test_e3_rollup_is_order_sensitive_and_reconciles_gates) ... ok
+test_mismatched_error_order_data_and_references (test_pairing020_transfer.Transfer.test_mismatched_error_order_data_and_references) ... ok
+test_ratio_macro_then_division_preserves_undefined_draws (test_pairing020_transfer.Transfer.test_ratio_macro_then_division_preserves_undefined_draws) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 5.189s
+
+OK
+tests_exit=0
