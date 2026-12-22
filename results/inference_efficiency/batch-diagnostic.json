@@ -1,0 +1,27 @@
+{
+  "purpose": "independent_diagnostic_not_gate_or_timing",
+  "category": "Bird",
+  "view": 0,
+  "variants": {
+    "solo_forward_solo_match": {
+      "lamp": 2.467632293701172e-05,
+      "grid": 2.823770046234131e-06
+    },
+    "pair_forward_solo_match": {
+      "lamp": 2.384185791015625e-06,
+      "grid": 5.252659320831299e-07
+    },
+    "pair_forward_pair_match": {
+      "lamp": 0.0,
+      "grid": 0.0
+    },
+    "solo_first_pair_match": {
+      "lamp": 2.5391578674316406e-05,
+      "grid": 2.7157366275787354e-06
+    }
+  },
+  "reference_fp16_digest_matches": true,
+  "gamma_abs_error": 0.0,
+  "first_feature_fp16_changed": 344154,
+  "first_feature_fp16_max": 0.00048828125
+}

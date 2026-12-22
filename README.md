@@ -1,5 +1,7 @@
 # VICAD-Syn
 
+**TASK-021 / #68：BLOCKED_NUMERIC。** 本机真实 fit 探针通过，Bird 首个正常开发物件的 A 方案未通过数值一致性检查。未启动正式时延测量，不作 30% 节时或部署结论，保留 P。[报告](reports/TASK-021-INFERENCE-EFFICIENCY.md) · [证据](results/inference_efficiency/README.md)。
+
 **2026-12-21 · [TASK-019 E3 单次评价](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
 
 VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项目拟使用 M²AD 数据集，重点审计并研究 M²AD-Synergy 协议。Car、Cube、Doll、Ring 是第一阶段候选类别，类别名称、可用样本与数据设置以官方发布为准。

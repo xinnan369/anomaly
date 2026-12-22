@@ -1,5 +1,9 @@
 # 验收记录
 
+**2026-12-22 · TASK-020。** [#67 独立验收](https://github.com/xinnan369/anomaly/pull/67#pullrequestreview-6451824376)通过，验收绑定 b8913c5，未合并，不追加 E3，保留 P。
+
+**2026-12-22 · TASK-021。** [阻塞交付](../reports/TASK-021-INFERENCE-EFFICIENCY.md)待独立验收；合成验证、fit 探针通过，真实正常门槛失败，正式计时 NOT_RUN。
+
 | 日期 | 交付 | 自检范围 | 验收状态 |
 | --- | --- | --- | --- |
 | 2026-11-19 | VICAD-Syn 文档初始化 | 文件清单、Markdown 内容与相对链接、Git 差异空白检查 | 待项目负责人验收 |

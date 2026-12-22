@@ -1,6 +1,8 @@
 # 当前任务
 
-**TASK-020（#66）已按授权交付，只做封存小表事后复算，等待独立验收。** [协议](TASK-020.md) · [报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。不得重跑任何旧阶段、合并或启动 TASK-021。
+**TASK-021 / #68 已完成阻塞归档，等待独立验收。** Bird 的 A 方案首个真实正常一致性门槛失败（原生图 5.19e−6 > 2e−6），正式计时 NOT_RUN。保留 P，不启动 TASK-022，不重跑、不合并。[协议](TASK-021.md) · [报告](../reports/TASK-021-INFERENCE-EFFICIENCY.md)。
+
+**TASK-020（#66）已独立验收通过，保持原草稿。** [验收](https://github.com/xinnan369/anomaly/pull/67#pullrequestreview-6451824376)仅接受事后机制复算，不授权新运行；#68 是本轮单独授权，不改写 #66 的限制。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
 
 **历史：TASK-019 E3 已完成唯一一次执行，授权已用。** GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，已获第七次独立验收；#66 仅授权事后分析。 [回执](../results/complementary_phases/e3-v1/receipt.json) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)。不得重跑、合并草稿 PR #63。
 
