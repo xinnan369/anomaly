@@ -1,0 +1,43 @@
+{
+  "purpose": "fit_only_probe",
+  "production": "519125b609173d0c69bca34a6669b955cb619e3d",
+  "code_sha256": {
+    "tools/attribution/efficiency_assets.py": "9713aef4d084f44ebf9616168c71a8edfe07b611e956eb3f6a359a0150a7c3d1",
+    "tools/attribution/efficiency_run.py": "e1a365938203c97ccebfb1e05f4f34a61699fb14219dfb443fcd1ad1dbbb2f30",
+    "tools/attribution/efficiency_runtime.py": "db1dce21c19c5926a532dbfa195525c96db073cefcddab17f200ba1858d729bc",
+    "tools/attribution/efficiency_stats.py": "cc8286ba08b449a2558cb63b910c94bb0e69dba7f79f3a8a47ed04e0456cf45c"
+  },
+  "pass": true,
+  "batch": 20,
+  "device": {
+    "python": "3.11.11",
+    "torch": "2.2.2+cu121",
+    "torchvision": "0.17.2+cu121",
+    "numpy": "1.26.4",
+    "cuda": "12.1",
+    "device": "NVIDIA GeForce RTX 3090",
+    "threads": 4,
+    "batch": 20,
+    "ref_policy": "per-view/phase method-specific FP16 NPY, page cache uncontrolled",
+    "primary_clock": "perf_counter_ns, CUDA sync at boundaries, host outputs",
+    "host_rss_mode": "process high-water"
+  },
+  "finished_utc": "2026-12-22T02:22:36Z",
+  "probe_category": "Bird",
+  "views": 1,
+  "fit_reference_images": 720,
+  "fit_reference_batches": 36,
+  "fit_encode_seconds": 31.58829869500002,
+  "fit_gamma_leave_one_and_design_seconds": 1.706928629999993,
+  "frozen_fit_gamma_max_abs": 0.0,
+  "full_B40_all_classes_fp16_payload_bytes": 131681894400,
+  "free_bytes": 304139206656,
+  "peak_host_rss": 2793828352,
+  "peak_allocated": 3330028544,
+  "peak_reserved": 4129292288,
+  "estimate_seconds": {
+    "reference_encode_10class_full_four_phase": 3790.595843400002,
+    "design_match_10class_full_four_phase": 204.83143559999917
+  },
+  "trial_limitations": "One fit view; zero development rows. Runtime depends on measured gate and per-class bank I/O."
+}
