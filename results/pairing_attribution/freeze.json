@@ -1,0 +1,547 @@
+{
+  "draws": 10000,
+  "historical_e3_replay_authorized": false,
+  "implementation": {
+    "instructions/TASK-020.md": {
+      "bytes": 5532,
+      "sha256": "6867b82c9047901c362f106ef4efd32c619febcbcba75a17fcc86dfb3a72f23e"
+    },
+    "tests/attribution/test_pairing020_audit.py": {
+      "bytes": 6059,
+      "sha256": "5c8936bb86faaa16a94a29522dbb80cd7fa8921e51deeb1d1440267ddd8ec567"
+    },
+    "tests/attribution/test_pairing020_design.py": {
+      "bytes": 8544,
+      "sha256": "09ad876851bcbcd19371ce3109c6dc20fe1759bfe118c0d9f15054f6260760fd"
+    },
+    "tests/attribution/test_pairing020_fp.py": {
+      "bytes": 4310,
+      "sha256": "197b373b04a70f43717cee6a85625be5d6a90f035044331fc5f766e1a582ae7d"
+    },
+    "tests/attribution/test_pairing020_root.py": {
+      "bytes": 1641,
+      "sha256": "a916c271ba1dce0b35f12f647e6893154f7cdd83b786726f96cb95d151c230ce"
+    },
+    "tests/attribution/test_pairing020_transfer.py": {
+      "bytes": 6374,
+      "sha256": "cb04d36e20d3a9887d92d49b371aa38197d2d7d417f8e341eb5fa29b6b7cb382"
+    },
+    "tools/attribution/pairing020.py": {
+      "bytes": 14205,
+      "sha256": "a50258462394c1c94ea0c212de0e8cf4523448b99ce0df5a46e478375f07b374"
+    },
+    "tools/attribution/pairing020_audit.py": {
+      "bytes": 20453,
+      "sha256": "90c91485a41ff610fedf7884c2c9929cdb32db7d0cd481984ae84d1b6bc53281"
+    },
+    "tools/attribution/pairing020_design.py": {
+      "bytes": 18836,
+      "sha256": "8cef878aca19050b6f0ff5136ce399862093ac8f49427f801a9109fd3daa553d"
+    },
+    "tools/attribution/pairing020_figures.py": {
+      "bytes": 7490,
+      "sha256": "cd804c2e575ddd1831a6ba6bf60f3f3dec252d6b357e6bc06f635b850a8e6c6c"
+    },
+    "tools/attribution/pairing020_fp.py": {
+      "bytes": 35372,
+      "sha256": "19d8cb25ae6d761acf34e23707c552dd8a389720e95888df087b4a5a4297c678"
+    },
+    "tools/attribution/pairing020_transfer.py": {
+      "bytes": 24598,
+      "sha256": "7a4809c1c54e70a648ef6c0bd37e2dd3b9ed36844e1a2e2024ef6137e627e909"
+    }
+  },
+  "inputs": {
+    "results/complementary_phases/e3-v1/Bird-diagnostics.json": {
+      "bytes": 5858,
+      "sha256": "0d64ffbd1bf93d9ae3630176b140b3b35da6b0adba8b761abeacf78cee06eea5"
+    },
+    "results/complementary_phases/e3-v1/Bird-errors.csv": {
+      "bytes": 348614,
+      "sha256": "dda89043a500096fccf8f99ce40bc58b8cc3ac84ddada97b2f9c724451825f9a"
+    },
+    "results/complementary_phases/e3-v1/Bird-lamps.csv": {
+      "bytes": 566,
+      "sha256": "a058485b6bac24b0df7aa91a8d910a0c768522be6028813ab086ede973550e46"
+    },
+    "results/complementary_phases/e3-v1/Bird-near.csv": {
+      "bytes": 4648,
+      "sha256": "d54f327baa87af07607bef62521d15e02c7b4f54997b606e0028612baae3b92f"
+    },
+    "results/complementary_phases/e3-v1/Bird-objects.csv": {
+      "bytes": 42786,
+      "sha256": "31bdf6bb0fb319a41d22060335c4860fc6c12ffabae792a9a2a9cb95921cb583"
+    },
+    "results/complementary_phases/e3-v1/Bird-score.json": {
+      "bytes": 15019,
+      "sha256": "26cc658965d91dbc24860148c9c2699b95929aa55c8febd74b019309c0e94f5f"
+    },
+    "results/complementary_phases/e3-v1/Bird-seal.json": {
+      "bytes": 116230,
+      "sha256": "a5d025583aa3e89be53b3158534371d242be8cb3a55986fe9a8bf229f6f1d0d0"
+    },
+    "results/complementary_phases/e3-v1/Bird-views.csv": {
+      "bytes": 260916,
+      "sha256": "cdac6fec298e2c64cfdf0cc5e2259da56a739d92cc0695140225ea38230eafee"
+    },
+    "results/complementary_phases/e3-v1/Car-diagnostics.json": {
+      "bytes": 5778,
+      "sha256": "5540e164b27b28a28301f2319f589caf4c4b10b1d7d144ef6579bdb93e3aee7c"
+    },
+    "results/complementary_phases/e3-v1/Car-errors.csv": {
+      "bytes": 347876,
+      "sha256": "0f7ba1688ff01110100a5c8468e567541826b45afb530acff09d9d66315ec1eb"
+    },
+    "results/complementary_phases/e3-v1/Car-lamps.csv": {
+      "bytes": 552,
+      "sha256": "7aba0c0f3f9699028e219e31d2a8141b3be4ca070f6bd5c3455c704564308144"
+    },
+    "results/complementary_phases/e3-v1/Car-near.csv": {
+      "bytes": 5154,
+      "sha256": "11cae8d6305cde3dc8bc1fb13947abb3428462ea0de30b5d770d07da45409f78"
+    },
+    "results/complementary_phases/e3-v1/Car-objects.csv": {
+      "bytes": 41524,
+      "sha256": "232c08ad5db4e7a6e290b2bbe3723234b08fdcc0af0bf2e4ca5827a8d8e9c44d"
+    },
+    "results/complementary_phases/e3-v1/Car-score.json": {
+      "bytes": 15045,
+      "sha256": "034135b38868fb1c963c62df05c5f0ab2f615310e2b0471fa0c054d013003a83"
+    },
+    "results/complementary_phases/e3-v1/Car-seal.json": {
+      "bytes": 115969,
+      "sha256": "493e90fbadb963bc8eb58dc1f7e7247e2f22d5d21f2647389558755e92bc738e"
+    },
+    "results/complementary_phases/e3-v1/Car-views.csv": {
+      "bytes": 245815,
+      "sha256": "6be118f302fd1979f9716e6376790da1978b125fe7bbc0f7f630b46d4dd0f8cd"
+    },
+    "results/complementary_phases/e3-v1/Cube-diagnostics.json": {
+      "bytes": 5816,
+      "sha256": "b7610089be429c2a3fae65723f671b5860074ca2969a916b22ce7a358a2224b0"
+    },
+    "results/complementary_phases/e3-v1/Cube-errors.csv": {
+      "bytes": 347249,
+      "sha256": "d28ac25b7446b5f2593ea98b828056635a752719817b6dc9111c15648c460c03"
+    },
+    "results/complementary_phases/e3-v1/Cube-lamps.csv": {
+      "bytes": 556,
+      "sha256": "85bc4c7501e08a93ebaf118d907fd1d443c5493ff16635b58f9ed22342971074"
+    },
+    "results/complementary_phases/e3-v1/Cube-near.csv": {
+      "bytes": 5209,
+      "sha256": "ddcd23ffe7a8a70f70f4c41690bf714d67f72029abde67035c347b53619c5448"
+    },
+    "results/complementary_phases/e3-v1/Cube-objects.csv": {
+      "bytes": 45231,
+      "sha256": "3ee4703290c8d81505d50642a32cdc45e7019913550b4a9680f77d8b700ab400"
+    },
+    "results/complementary_phases/e3-v1/Cube-score.json": {
+      "bytes": 15017,
+      "sha256": "54f18a172d285665c44f4d1dddd1b1e35a191dda087d8b6dc8de173788b5634e"
+    },
+    "results/complementary_phases/e3-v1/Cube-seal.json": {
+      "bytes": 116230,
+      "sha256": "c03bedc61903c8093bd4985fc265344d060b0aaeed2cdb3102e196aa813a6add"
+    },
+    "results/complementary_phases/e3-v1/Cube-views.csv": {
+      "bytes": 257931,
+      "sha256": "93f0c8824e9c46d905a1055129363a4c3d98b2c8d18d64c0676fe2900bcaeeaa"
+    },
+    "results/complementary_phases/e3-v1/Dice-diagnostics.json": {
+      "bytes": 5822,
+      "sha256": "48cdb9c66760ac0c50b9ea8b2c068ce6fe491a80ea993618474cb44dcbe0b7b4"
+    },
+    "results/complementary_phases/e3-v1/Dice-errors.csv": {
+      "bytes": 349073,
+      "sha256": "fad5610d92c6911ca92f871501c8b843c7bfc3cd8d5c6cd4dfe3c83a205da872"
+    },
+    "results/complementary_phases/e3-v1/Dice-lamps.csv": {
+      "bytes": 586,
+      "sha256": "93c99f3901a25312612937b6f699480b824d713a1fcbc02545f135e2de1d05c8"
+    },
+    "results/complementary_phases/e3-v1/Dice-near.csv": {
+      "bytes": 4388,
+      "sha256": "1605db8f4af1a347e3c3a18cb93b4726c51ad17b5100af03ca190a37ca0c843d"
+    },
+    "results/complementary_phases/e3-v1/Dice-objects.csv": {
+      "bytes": 45273,
+      "sha256": "737f422c0ebdc8bed7b41fccc496cfd1f7bbbf7f89c73293be68751defc99842"
+    },
+    "results/complementary_phases/e3-v1/Dice-score.json": {
+      "bytes": 15019,
+      "sha256": "c669a93440071b6d010044877e4194c028f3cd49b5e69c0a59f1329a139a71c3"
+    },
+    "results/complementary_phases/e3-v1/Dice-seal.json": {
+      "bytes": 116230,
+      "sha256": "84606aad521a7543897ad563cdce5e316e76f667f32a516bdb3c23e4f71a67c7"
+    },
+    "results/complementary_phases/e3-v1/Dice-views.csv": {
+      "bytes": 258622,
+      "sha256": "55d20f1c4a08ce490933da40664412f76ec79bc91676ddf4cd8382ed9b08cabb"
+    },
+    "results/complementary_phases/e3-v1/Doll-diagnostics.json": {
+      "bytes": 5871,
+      "sha256": "1c7c21373d9f2f62d5d30abbdd0a00892f2b996ea38d42fd63992905ab2dff17"
+    },
+    "results/complementary_phases/e3-v1/Doll-errors.csv": {
+      "bytes": 348445,
+      "sha256": "f9b4acf6e814ba48660f19b8e095771348741c2b0ba7fdc5c902f5bc7927facb"
+    },
+    "results/complementary_phases/e3-v1/Doll-lamps.csv": {
+      "bytes": 635,
+      "sha256": "fd376651d38d3545ad85d7f4b1db803baf01a70ae493c291c7054baffad8a395"
+    },
+    "results/complementary_phases/e3-v1/Doll-near.csv": {
+      "bytes": 5273,
+      "sha256": "a97af6418b952de54933171b1c45d61542d071b68eb32ee94512c32185c2fec7"
+    },
+    "results/complementary_phases/e3-v1/Doll-objects.csv": {
+      "bytes": 47816,
+      "sha256": "0af8afaea17437f4b32cfa66cbaeaea64419dab3dfd40dae5bd99a84553df483"
+    },
+    "results/complementary_phases/e3-v1/Doll-score.json": {
+      "bytes": 15015,
+      "sha256": "12bdd4e492ecd69248e6bf55d16a303abb45314a8d4629b21a47f1ab307088e0"
+    },
+    "results/complementary_phases/e3-v1/Doll-seal.json": {
+      "bytes": 116230,
+      "sha256": "49a12fbef57f6c5563177c938a74b14fef176912f52bb0b16d2807a9d26863f7"
+    },
+    "results/complementary_phases/e3-v1/Doll-views.csv": {
+      "bytes": 248215,
+      "sha256": "b407002d3c04a750d79c65f5817baad52b025fc84d8a9c790f5576efd609efe2"
+    },
+    "results/complementary_phases/e3-v1/Holder-diagnostics.json": {
+      "bytes": 5800,
+      "sha256": "203fbfa2cd25fa35d386df1ee65de98f9fad2193f9abb210a634bc01d79b9ef3"
+    },
+    "results/complementary_phases/e3-v1/Holder-errors.csv": {
+      "bytes": 345434,
+      "sha256": "4bd146494a3226a052efe505ea856de513be1897ca6a726e84367b3773ced3a7"
+    },
+    "results/complementary_phases/e3-v1/Holder-lamps.csv": {
+      "bytes": 466,
+      "sha256": "c29a8055084e52e92c8635efec6ecdc8d8c4b1f76b0d608e90df7b0177afa064"
+    },
+    "results/complementary_phases/e3-v1/Holder-near.csv": {
+      "bytes": 5293,
+      "sha256": "e2fa6f43a5e14c9667d8c5ae300408c3966bc98180091bbbe680a85279bcfc47"
+    },
+    "results/complementary_phases/e3-v1/Holder-objects.csv": {
+      "bytes": 43920,
+      "sha256": "d77a02fe4e15d672c017830e18e4e614c1158b5c10bdb03a4171971ba9882e7e"
+    },
+    "results/complementary_phases/e3-v1/Holder-score.json": {
+      "bytes": 14436,
+      "sha256": "0d1a843f681d818c84f4e34fd94ec13115ff3461d5cceedf05817dac42b3f59c"
+    },
+    "results/complementary_phases/e3-v1/Holder-seal.json": {
+      "bytes": 116752,
+      "sha256": "0e8e3118a2b0c23fc1ecd6f9ba3963ee6abe5a045b3634dd367ceefd62e205d8"
+    },
+    "results/complementary_phases/e3-v1/Holder-views.csv": {
+      "bytes": 289100,
+      "sha256": "39b97b0f41adf1a2c1aa9db5a70b380a8b7dbf80d06567792674d753abb9943d"
+    },
+    "results/complementary_phases/e3-v1/Motor-diagnostics.json": {
+      "bytes": 5724,
+      "sha256": "e646e6336714cef601f315ac54343d27caa6ad13d83ef6d52671bcbaa48f328e"
+    },
+    "results/complementary_phases/e3-v1/Motor-errors.csv": {
+      "bytes": 350297,
+      "sha256": "a4d2c21c8aa84c1223ade1ce1337ac50881b16ea844d04b5c0cebb5409b0c806"
+    },
+    "results/complementary_phases/e3-v1/Motor-lamps.csv": {
+      "bytes": 536,
+      "sha256": "82aa4c480cccdb6fa787ae6084bea161417b0accc5c0c2e7933fa5f6c506c3fb"
+    },
+    "results/complementary_phases/e3-v1/Motor-near.csv": {
+      "bytes": 5343,
+      "sha256": "87838be369c0fcd6ff80bae53635dfff1320f3463cd20fbbed791ce8e2cfd011"
+    },
+    "results/complementary_phases/e3-v1/Motor-objects.csv": {
+      "bytes": 40690,
+      "sha256": "873c97d7df1d67da0b2320eb0349265b7aa9017edf501613908ad1a14e0b8ddf"
+    },
+    "results/complementary_phases/e3-v1/Motor-score.json": {
+      "bytes": 14884,
+      "sha256": "dcf9f1a3e750985e90823f686e73fb5f3f9a4ef614496b2be52a62deb24c12f6"
+    },
+    "results/complementary_phases/e3-v1/Motor-seal.json": {
+      "bytes": 116491,
+      "sha256": "e3e673ef272d258abab45d07998361d6527115ebe6b9f743f955d2eaa8b5ffe8"
+    },
+    "results/complementary_phases/e3-v1/Motor-views.csv": {
+      "bytes": 227691,
+      "sha256": "034ee77cc1f20b6c5846ff2e3e756fbee6fd598170655104d88235eaf2414b25"
+    },
+    "results/complementary_phases/e3-v1/Ring-diagnostics.json": {
+      "bytes": 5793,
+      "sha256": "ec10ea28583b3bed2006189b79ead75a5905b14a97b89dadfb57535ab6a6441c"
+    },
+    "results/complementary_phases/e3-v1/Ring-errors.csv": {
+      "bytes": 349540,
+      "sha256": "2c7bcc6d03064baa0f182ef5ec717cd5dca2971905db4f3a8f96b8480efd8267"
+    },
+    "results/complementary_phases/e3-v1/Ring-lamps.csv": {
+      "bytes": 500,
+      "sha256": "5abaf31d33116b72691778f05f101eebe35db42a92963a3726295eb408bb5e0d"
+    },
+    "results/complementary_phases/e3-v1/Ring-near.csv": {
+      "bytes": 4911,
+      "sha256": "e6a223e698a3759834868f713c9bfa832e4df32eb84d944e7f0964dbeaaeec8b"
+    },
+    "results/complementary_phases/e3-v1/Ring-objects.csv": {
+      "bytes": 41511,
+      "sha256": "17948f14bb964b6bf5f927634e3f22b9a0af06bfe9a59135d97d2d54bd1fe9e9"
+    },
+    "results/complementary_phases/e3-v1/Ring-score.json": {
+      "bytes": 15044,
+      "sha256": "b505ac1f61fb6b313230f3c7e69cbf63f1b8d80fc8bd472f2249ec151f55e1fb"
+    },
+    "results/complementary_phases/e3-v1/Ring-seal.json": {
+      "bytes": 116230,
+      "sha256": "b207f998f5142068265625766c5808e173e2908212fb445c59768e67ed014b3c"
+    },
+    "results/complementary_phases/e3-v1/Ring-views.csv": {
+      "bytes": 257625,
+      "sha256": "eaa43a267eed05d21bec74a14c7c1a02bcb037259bfe21069e6444ff0f169f97"
+    },
+    "results/complementary_phases/e3-v1/Teapot-diagnostics.json": {
+      "bytes": 5786,
+      "sha256": "34f4fb6ea24552fc3dfd65ae9f490c5f3c56078598bf46e7f6d33bd69047c0e5"
+    },
+    "results/complementary_phases/e3-v1/Teapot-errors.csv": {
+      "bytes": 350589,
+      "sha256": "cdaf130966e67ce3be2076120281364ad1a0a8b0be4d85039e3b0527bbe3703c"
+    },
+    "results/complementary_phases/e3-v1/Teapot-lamps.csv": {
+      "bytes": 506,
+      "sha256": "1015967f956e85834aea0e78aca9465c7205f1df8a95fc67ba7ef02a6e81c84e"
+    },
+    "results/complementary_phases/e3-v1/Teapot-near.csv": {
+      "bytes": 5294,
+      "sha256": "ae1432325f96853a924b49b5f88658ac5551c10d6c5e670693fececd7e5b2ab5"
+    },
+    "results/complementary_phases/e3-v1/Teapot-objects.csv": {
+      "bytes": 43416,
+      "sha256": "faa8c47138e0665030c83cefd68292b92b4cc2583cde88dbf86dea1743116cca"
+    },
+    "results/complementary_phases/e3-v1/Teapot-score.json": {
+      "bytes": 14425,
+      "sha256": "74a4a4c88c2ebfc771a9095faf9d9f656c3f52f9afa982a694b29ab72741b52f"
+    },
+    "results/complementary_phases/e3-v1/Teapot-seal.json": {
+      "bytes": 116752,
+      "sha256": "34138e634a20d1f19aef5dd466051a4020a6c758a6aca001de591222531dd7fa"
+    },
+    "results/complementary_phases/e3-v1/Teapot-views.csv": {
+      "bytes": 281855,
+      "sha256": "c92911552ab921d41b748e995255b4833632f06cf28e4f3076f4ce25f8a80672"
+    },
+    "results/complementary_phases/e3-v1/Tube-diagnostics.json": {
+      "bytes": 5849,
+      "sha256": "95d438d3de3c40b1ea50450280110c683bfe285b6790d2ef4be9512569f77fb7"
+    },
+    "results/complementary_phases/e3-v1/Tube-errors.csv": {
+      "bytes": 348450,
+      "sha256": "2bb6af7141375054a0d952d8356c982f714a60a891ab1f8ae49cf41076ea6953"
+    },
+    "results/complementary_phases/e3-v1/Tube-lamps.csv": {
+      "bytes": 565,
+      "sha256": "4e524cb8934653663b0ff16647a587726ac85712be262ed4602d9cf67d3acd37"
+    },
+    "results/complementary_phases/e3-v1/Tube-near.csv": {
+      "bytes": 5275,
+      "sha256": "d60c17e6887e3db9f73a9a64fa70a21822a1b8985097d733c4e06498808bb30c"
+    },
+    "results/complementary_phases/e3-v1/Tube-objects.csv": {
+      "bytes": 46599,
+      "sha256": "681610fa6616355f6cb2a8c07884a03f2feaedd266a21e6681ecba5bc80de400"
+    },
+    "results/complementary_phases/e3-v1/Tube-score.json": {
+      "bytes": 15023,
+      "sha256": "3fb3df4cb34ff672c7c1be02350ed4c02225a049325622fab851919a5fe6e2ca"
+    },
+    "results/complementary_phases/e3-v1/Tube-seal.json": {
+      "bytes": 116230,
+      "sha256": "bdaf706e4b586df30c5262e2b539392a0b85243f193ca62fb1b20b87b189add5"
+    },
+    "results/complementary_phases/e3-v1/Tube-views.csv": {
+      "bytes": 268497,
+      "sha256": "6037e566f0773694a2c975049f2d8f820057a31a9a08f2fc2dd746dfa35e0f60"
+    },
+    "results/complementary_phases/e3-v1/audit.json": {
+      "bytes": 1308,
+      "sha256": "38a3cd401afe63b41bc818db3485b50debe36e515ad3afb57d73e46844cf379f"
+    },
+    "results/complementary_phases/e3-v1/fixed.csv": {
+      "bytes": 8535,
+      "sha256": "2a5f92c94c3f53675bef9160299917c279b95cd12f81681c031537407e89a542"
+    },
+    "results/complementary_phases/e3-v1/groups.csv": {
+      "bytes": 10348,
+      "sha256": "98fcac08701b70c07fca5b293c678ea0fc97a41fff7206b2a79b839d4af3913b"
+    },
+    "results/complementary_phases/e3-v1/macro.json": {
+      "bytes": 12422,
+      "sha256": "376b3ed0b939d31473cf9db65f0bc5f082f1eef7ef5aa702bd3bfe15616eca8d"
+    },
+    "results/complementary_phases/e3-v1/mse.csv": {
+      "bytes": 12198,
+      "sha256": "cee482d4ef160a65e2333a83e96a3b402a455714258244c0ec8b872a10049cc7"
+    },
+    "results/complementary_phases/e3-v1/points.csv": {
+      "bytes": 22884,
+      "sha256": "9eb560440159c6d5c81dd789f814f7e9b55669f1ba74d0d7bda2e70eb10d8ae3"
+    },
+    "results/complementary_phases/e3-v1/receipt.json": {
+      "bytes": 10879,
+      "sha256": "5d5d443928b1a31cdce5e967afc08c9f106690f5f5ca4db250186c91a9f39937"
+    },
+    "results/complementary_phases/e3-v1/summary.json": {
+      "bytes": 5042,
+      "sha256": "3aad1875ab8e95b3d905e988ba83b573604c15b88e9fff4b66c2a392e3158f32"
+    },
+    "results/complementary_phases/normal-v1/bridge/seal.json": {
+      "bytes": 1100,
+      "sha256": "781a0f89e91f3fa61f019b3899804d45f8481796223c696fa1b9fedf72a81b14"
+    },
+    "results/complementary_phases/normal-v1/calibration/budgets.json": {
+      "bytes": 13155,
+      "sha256": "f46c8b2c2f63bca2ba7c71ec1ce85d47639224898ea95a9d1bce860512dd274b"
+    },
+    "results/complementary_phases/normal-v1/calibration/seal.json": {
+      "bytes": 1397,
+      "sha256": "d1e059147e6cbe53fef23df9ef47d681e33b874de8c585e56cbf6c6094e7ab0e"
+    },
+    "results/complementary_phases/normal-v1/calibration/thresholds.json": {
+      "bytes": 3603,
+      "sha256": "f5a4d10f0ee966b19721eecff2cdfdac25fda8684d0f809c59eacb632cc1ddb2"
+    },
+    "results/complementary_phases/normal-v1/development/errors.json": {
+      "bytes": 512466,
+      "sha256": "52d01b2af756e42c7c6ee076d0d19479dcdaf86772dce560d7d37b37448bf9b2"
+    },
+    "results/complementary_phases/normal-v1/development/risk.json": {
+      "bytes": 946,
+      "sha256": "1bcf7a5ba84493817647f38950f871c2ccfb425c495328857fa784bc0c191590"
+    },
+    "results/complementary_phases/normal-v1/development/seal.json": {
+      "bytes": 1740,
+      "sha256": "c8ce5891385c8d7f48becde494dc2e2bbe93d2fe55bb079dd1eb9073682ebc23"
+    },
+    "results/complementary_phases/normal-v1/development/summary.json": {
+      "bytes": 43987,
+      "sha256": "9bab8971ea42aa50a9e91568b3528049afbe33fcb92f807290cb7bbadf53991c"
+    },
+    "results/complementary_phases/normal-v1/development/views.csv": {
+      "bytes": 316703,
+      "sha256": "6fb28ce1eaeef41b6c0b031671d6511576d632480d4b64f669478567904b6195"
+    },
+    "results/complementary_phases/normal-v1/fit/Bird-errors.csv": {
+      "bytes": 80072,
+      "sha256": "c81c3822308b743ec92bfd41e935046f3f8d03b9480f2e0aaca939053f9acd38"
+    },
+    "results/complementary_phases/normal-v1/fit/Bird.json": {
+      "bytes": 181395,
+      "sha256": "693d3e2261371d2741b90226fcfe87c5aab8265786aee74c653c0478ef41e926"
+    },
+    "results/complementary_phases/normal-v1/fit/Car-errors.csv": {
+      "bytes": 79554,
+      "sha256": "5f2d01e5a7e41fc42bfe86d4cec0e991a8672187e8201f6409ea8c35bd216722"
+    },
+    "results/complementary_phases/normal-v1/fit/Car.json": {
+      "bytes": 181678,
+      "sha256": "ab0b024d67d13a592a29d2676cc61f82ccb94365b4efabf67c69afb650cbaff9"
+    },
+    "results/complementary_phases/normal-v1/fit/Cube-errors.csv": {
+      "bytes": 79825,
+      "sha256": "3268cc95f9c23fec9f55e227f6379a5d5bd3a65d95b1c75fd82d7c516679e90d"
+    },
+    "results/complementary_phases/normal-v1/fit/Cube.json": {
+      "bytes": 181582,
+      "sha256": "8298256eade982c1df9907db8f46518464d35ada9d0e47104789f1b1c5cf786f"
+    },
+    "results/complementary_phases/normal-v1/fit/Dice-errors.csv": {
+      "bytes": 80222,
+      "sha256": "5a7f222f490d962196860d12bba2006b7ba4738a907ab7fe6fd9cf95d22ffb8b"
+    },
+    "results/complementary_phases/normal-v1/fit/Dice.json": {
+      "bytes": 181220,
+      "sha256": "687242e57a5b50113e1bc35351d4becf5bbf2135b9d6b2c7644bbde7a49381c8"
+    },
+    "results/complementary_phases/normal-v1/fit/Doll-errors.csv": {
+      "bytes": 79891,
+      "sha256": "4a0887f093e29a5140f62e4b83401de4b0211662fd21a4157cfceacd4d220b50"
+    },
+    "results/complementary_phases/normal-v1/fit/Doll.json": {
+      "bytes": 181540,
+      "sha256": "63ff40fdc0e00abebd8710ce2ac2c660fb766e36fd95b9a2d45f55d1b37056e9"
+    },
+    "results/complementary_phases/normal-v1/fit/Holder-errors.csv": {
+      "bytes": 80518,
+      "sha256": "42f8a8392ee4e41be4eb09740d98db9c98348b770873ccbefe7a33e464dbb31c"
+    },
+    "results/complementary_phases/normal-v1/fit/Holder.json": {
+      "bytes": 181546,
+      "sha256": "810a256df64acebba7bff45c14123fe0a6350914e9d5fffdd8dac9846a1681bf"
+    },
+    "results/complementary_phases/normal-v1/fit/Motor-errors.csv": {
+      "bytes": 80402,
+      "sha256": "dca27b54deb693d8a40b2ceb35d2ffa583c77c9e109e6587b24ad30a0a3663ea"
+    },
+    "results/complementary_phases/normal-v1/fit/Motor.json": {
+      "bytes": 181276,
+      "sha256": "7dd160d1e36374072eacd32c22dcb71f1f3c39b5f6bb4f69bbaebfd8fe46134c"
+    },
+    "results/complementary_phases/normal-v1/fit/Ring-errors.csv": {
+      "bytes": 80165,
+      "sha256": "15e7fecde3a4bf7dc78660e1e3941e262df0c488dbae33978adf03dd16c22c3a"
+    },
+    "results/complementary_phases/normal-v1/fit/Ring.json": {
+      "bytes": 181609,
+      "sha256": "1851a0f9c897ee338d015e3f8fb27658394505597ac7b5f3fcd43da8b86e28c7"
+    },
+    "results/complementary_phases/normal-v1/fit/Teapot-errors.csv": {
+      "bytes": 80120,
+      "sha256": "89e825dcdaaed17a3acb693833699bf0bc4d3492e14d2e7b883724fdf06b1af5"
+    },
+    "results/complementary_phases/normal-v1/fit/Teapot.json": {
+      "bytes": 181764,
+      "sha256": "0504a0c9317b34ab0c374cddea4647eb382887cfef0077c2a38027d45935237c"
+    },
+    "results/complementary_phases/normal-v1/fit/Tube-errors.csv": {
+      "bytes": 79520,
+      "sha256": "808fa6a09a9e4a44ceb34c5e5109cb7f4fb718f18634bc8452b8724417ef1229"
+    },
+    "results/complementary_phases/normal-v1/fit/Tube.json": {
+      "bytes": 181786,
+      "sha256": "ded50e61d5d3774efd30afc369470370ac81e694fddb1f631ea0251e97d8eca1"
+    },
+    "results/complementary_phases/normal-v1/fit/seal.json": {
+      "bytes": 3056,
+      "sha256": "d7a0129aa54fa968378ff20a294c5e4988ed131e180168dc99d08439d234cb43"
+    },
+    "results/complementary_phases/normal-v1/fit/slices.json": {
+      "bytes": 711667,
+      "sha256": "6d980b10d7793b0d6b11829ca5487f456bd26775f667689c655c6c71df331381"
+    },
+    "results/complementary_phases/normal-v1/freeze.json": {
+      "bytes": 7533,
+      "sha256": "17b3604ba92900aa3396cef169fe5a65f3675579d26f6c8adb78ca0136f4f9e3"
+    }
+  },
+  "issue": "https://github.com/xinnan369/anomaly/issues/66",
+  "parent": "ec782275edfc92e64a13e619aecb1ea378333828",
+  "seeds": {
+    "historical_bootstrap": 420123,
+    "synthetic": 420200
+  },
+  "stage": "retrospective_public_tables",
+  "task": "TASK-020",
+  "threads": 1,
+  "tolerance": 1e-10,
+  "version": 1
+}
