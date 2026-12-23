@@ -65,3 +65,8 @@ GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B
 ### TASK-020 · #66
 
 完成一次已见数据的事后小表复算、独立审计和三幅矢量图。未访问原始测试资产，不追加 attempt，不启动 TASK-021。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+
+## TASK-022 · Eyecandies 六光照迁移
+
+基于已验收 020 直接冻结，代码、清单、探针、独立预测与评分、合成审计、未测图表齐备；真实参考/校准/开发/评价 0/180、0/500、0/500、0/500。阻塞点为资产、完整性及许可，未占用其他计时设备。 [独立报告](../reports/TASK-022-EYECANDIES.md)。

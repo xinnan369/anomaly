@@ -67,3 +67,8 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 **TASK-017。** STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 [恢复登记](TASK-017-RECOVERY.md) · [协议](TASK-017.md) · [报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md)。ACCEPTED · [验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807)，不合并，不启动后续。
 
 **TASK-018 历史结论。** 首次 BLOCKED_BASELINE_REGRESSION，唯一恢复授权已用尽。恢复后 fit 和校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN，保留 P。[#61 最终验收](https://github.com/xinnan369/anomaly/pull/61#pullrequestreview-6427546371)为 ACCEPTED_WITH_CLARIFICATIONS，含[核心算法验证](../reports/TASK-018-CORE-VALIDATION.md)。[协议](TASK-018.md) · [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [恢复记录](TASK-018-RECOVERY.md)。不重开 TASK-018。
+
+
+## TASK-022 · Eyecandies 六光照迁移
+
+本段仅登记 #70 独立分支。协议和实现已冻结，实际正常资产与回执缺失；不得从本分支访问公开测试、重开其他任务或挤占在测设备。 [独立报告](../reports/TASK-022-EYECANDIES.md)。

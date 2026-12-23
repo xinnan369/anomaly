@@ -117,3 +117,8 @@
 ### TASK-020 · #66 · 待独立验收
 
 [第七次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6451362801)确认 TASK-019 单次 E3、保留 GO_PHASE_EFFICIENCY_EXPLORATORY 和 P；[ENV 有限例外](https://github.com/xinnan369/anomaly/pull/65#pullrequestreview-6430756118)止于环境工具。#66 独立授权封存小表复算，未消耗新 E3 授权，不是独立确认。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+
+## TASK-022 · Eyecandies 六光照迁移
+
+交付待独立验收；不是已接受或已合并。36 个合成回归通过、零真实样本，不构成两个 AP 主问题的验收或正负结论。 [独立报告](../reports/TASK-022-EYECANDIES.md)。

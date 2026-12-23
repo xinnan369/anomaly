@@ -63,3 +63,8 @@
 [TASK-019 E1–E2](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [配对风险](../results/complementary_phases/normal-v1/development/risk.json)。TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。
 
 - [TASK-020 · 配对采样与误报来源机制研究](TASK-020-PAIRING-ATTRIBUTION.md)
+
+
+## TASK-022 · Eyecandies 六光照迁移
+
+六观测处理、逐类缺失项、编码预算与审批清单已归档；两个 AP 主对照未检验，不作非劣或真实工业外推。 [独立报告](TASK-022-EYECANDIES.md)。

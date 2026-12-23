@@ -1,0 +1,168 @@
+{
+  "task": "TASK-022",
+  "status": "BLOCKED_ASSET",
+  "verdict": "INCONCLUSIVE_UNMEASURED",
+  "scope": "Frozen methods, runnable offline tools and synthetic tests; no target-domain effect evidence",
+  "measured_classes": 0,
+  "expected_classes": 10,
+  "reference_objects_processed": 0,
+  "calibration_objects_processed": 0,
+  "development_objects_processed": 0,
+  "test_objects_predicted": 0,
+  "test_objects_scored": 0,
+  "expected_test_objects": 500,
+  "real_query_encodings": 0,
+  "real_download_bytes": 0,
+  "public_RGB_opened": 0,
+  "official_public_masks_or_labels_opened": 0,
+  "test_private_opened": 0,
+  "public_test_exposure_historical": "no experimental use found in scoped project documents; no proof of absence across all prior work. Acquisition provenance, rights and exposure still need confirmation.",
+  "thresholds": null,
+  "real_normal_probe": null,
+  "real_measured_gpu_peak": null,
+  "real_measured_mse": null,
+  "main_decisions": {
+    "C12-B12": "INCONCLUSIVE: no point, ordinary/adjusted CI or class signs",
+    "C12-B24": "INCONCLUSIVE: no non-inferiority endpoint"
+  },
+  "class_coverage": [
+    {
+      "class": "CandyCane",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    },
+    {
+      "class": "ChocolateCookie",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    },
+    {
+      "class": "ChocolatePraline",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    },
+    {
+      "class": "Confetto",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    },
+    {
+      "class": "GummyBear",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    },
+    {
+      "class": "HazelnutTruffle",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    },
+    {
+      "class": "LicoriceSandwich",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    },
+    {
+      "class": "Lollipop",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    },
+    {
+      "class": "Marshmallow",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    },
+    {
+      "class": "PeppermintCandy",
+      "expected_reference": 18,
+      "expected_calibration": 50,
+      "expected_development": 50,
+      "expected_test_public": 50,
+      "public_predictions": 0,
+      "real_pixel_AP": null,
+      "real_C12_minus_B12_CI": null,
+      "real_C12_minus_B24_CI": null
+    }
+  ],
+  "failure_types": [
+    {
+      "component": "Official ten-class raw RGB data and public GT",
+      "status": "BLOCKED_ASSET",
+      "reason": "No verified path in scoped caches; no external asset request made"
+    },
+    {
+      "component": "Data license, independent release digests, exact bytes and final route",
+      "status": "BLOCKED_PROVENANCE",
+      "reason": "No verified ten-archive release receipt; repository-source code GPL is not proof of data rights"
+    },
+    {
+      "component": "Normal fit / calibration / development / resource estimate on GPU",
+      "status": "NOT_RUN",
+      "reason": "Assets and independent hardware reservation prerequisites unmet; shared benchmark not disturbed"
+    },
+    {
+      "component": "Synthetic arithmetic, risk and separation regression + independent audit",
+      "status": "PASS_SYNTHETIC_ONLY",
+      "reason": "36 unit cases and 600 independent weighted AP cells; not scientific results"
+    },
+    {
+      "component": "One-shot public evaluation and direction sensitivity, two AP gates, runtime",
+      "status": "NOT_RUN",
+      "reason": "Normal-fit commit does not exist; both scientific gates unassessed. No private eval."
+    }
+  ],
+  "baseline": "P unchanged; no merge/acceptance asserted"
+}
