@@ -51,3 +51,9 @@ Dinomaly/Doll 原版失败留 NA；其独立稳定版 Doll AP=23.52040%，绝不
 - 65 项合成/档案测试，**64 通过，1 跳过**：缺 PyTorch 的真实 CPU gamma、匹配/留一与原插值核奇偶验证未执行；没有把替身驱动或合成图宣称为真实 GPU 验证。另有独立历史审计 68 源、19 产物、360 行近邻风险通过。S 的正式 ADEval CUDA、原生权重/LayerNorm 真实 token、正常回归以及实际跨骨干效应皆未验证。[测试日志](../results/backbones_baselines/tests.log) · [只读独立审计](../results/backbones_baselines/archive-audit.json) · [复核与解阻步骤](../results/backbones_baselines/runbook.md)。
 
 **决策：** 历史 B 证据可以单列；S 主对照、跨骨干外推、额外基线均不得宣称成功。下一项依赖是经核对且合规的 S 权重、可绑定的角色清单、离线栈与独占资源窗口，不是调整 AP 判据或再评分 B。待独立验收；不合并、不改基线、不替其他任务宣告状态。
+
+## 2026-12-23 本机补充：权重齐备，正常探针尚未启动
+
+此前的“未取得权重”已由[本机离线核验回执](../results/backbones_baselines/local-s-weights-preflight.json)更新。主实验的 ViT-S/14 reg4 与 AnomalyDINO 用的无寄存器 ViT-S 长度和冻结的完整候选 SHA-256 均匹配；PatchCore 的 WR50 V1 长度和官方文件名的 SHA 前八位匹配，实测全哈希见回执，不当作官方公布的全哈希。三项合计 314,798,392 字节，由负责人提供，执行端未下载。此前跳过的 CPU 合成用例[已单独通过](../results/backbones_baselines/local-torch-cpu-supplement.json)，不等同于真实 GPU 数据验证。
+
+原机已有 CUDA；在历史项目、模型缓存和清单位置，未确认冻结版本的干净 DINOv2 源码及带独立可信摘要的 fit、calibration、development 单角色原图清单。历史解释器也未装真实运行器要求的 psutil。历史特征库哈希不是逐帧 PNG 哈希，不能拿自建清单自证。即使有模型文件也不打开混合元数据、原图、测试标签或掩膜；正式 probe、建库、校准、开发和已见评价均未启动，未占用评价次数。两种主流基线还缺冻结口径的作者实现一致性桥接；不将权重到位记为新增模型结果。P 不变。
