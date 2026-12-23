@@ -264,15 +264,17 @@
     "experiment_payload_bytes": 10061614720,
     "experiment_preflight_floor_bytes": 14724502048,
     "minimum_archive_plus_experiment_payload_GiB": 34.689345955848694,
-    "proposed_staging_disk_GiB": 70,
-    "staging_assumption": "Allow extracted members up to archive bytes (25.32 GiB), plus 25.32 GiB archives and ~13.72 GiB experiment output/reserve = ~64.35 GiB before existing environment overhead. 70 GiB is a bounded local staging target, not a measured high-water mark. Check member sizes before extraction; stop if they exceed cap, never inflate an unknown archive unchecked.",
+    "proposed_staging_disk_GiB": 100,
+    "staging_assumption": "Default controlled downloader retains 25.32 GiB ranged parts after assembly. Budget parts + archives + extraction cap (each 27,185,786,880 B) + 14,724,502,048 B experiment floor = 96,281,862,688 B / 89.67 GiB; target 100 GiB free before launch. The alternative 64.35 GiB/70 GiB estimate applies only when complete verified archives are already available as a single copy without retained transport parts. Stop if member sizes exceed the cap. No cleanup authorization or actual free-space claim.",
     "actual_enforced_transfer_budget_bytes": 0,
     "required_before_transfer": [
       "Bind each file to trusted independently obtained SHA-256, revision and research-use rights; official file metadata via an authorized service can supply a digest when available. Computing a digest only after receipt is not independent verification.",
       "Verify all transfer hops to the final binary, physical Windows interface and local bytes free; HTML and third-party caches do not verify final binary route or license.",
       "Owner-controlled Windows allowed_signers and signature over exact per-file+total byte-limited plan in vicad-download-v1 namespace; retain distinct approval and foreign-source records. No signing material may be generated for the owner or published. A verbal source approval is not this signature.",
       "Existing verified upstream/weight/wheelhouse may be reused; do not download another package outside the bounded plan. No large I/O during any shared timing run."
-    ]
+    ],
+    "retained_parts_with_archive_extraction_experiment_bound_bytes": 96281862688,
+    "single_verified_copy_extraction_experiment_bound_bytes": 69096075808
   },
   "workload": {
     "fit_references": 180,
@@ -285,5 +287,7 @@
     "public_RGB_phase_encodings": 12000,
     "wall_time_ETA": null,
     "reason": "No trusted data and no normal measured GPU/CPU probe; direction scores reuse sealed phase outputs, 10,000 resamples do not re-encode."
-  }
+  },
+  "acquisition_worksheet": "download-plan.draft.json",
+  "acquisition_handoff": "ACQUISITION.md"
 }
