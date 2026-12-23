@@ -1,5 +1,7 @@
 # TASK-021 V2 · 单件布局恢复复验
 
+Historical failed run; immutable experimental outcome. See [prospective V3 result](TASK-021-RECOVERY-V3.md) for the later, separately authorized recovery.
+
 [验收及整改授权](https://github.com/xinnan369/anomaly/pull/69#pullrequestreview-6452573274) · [V2 冻结协议](../instructions/TASK-021-RECOVERY.md) · [V2 证据索引](../results/inference_efficiency_v2/README.md) · [V1 历史报告](TASK-021-INFERENCE-EFFICIENCY.md)
 
 **BLOCKED_NUMERIC_FIT / DEVELOPMENT GATE NOT_RUN / BENCH NOT_RUN。** V2 在正常 fit 的第一项逐灯匹配检查停止。没有验证 V2 的开发集数值表现；没有任何正式时延、30% 工程判断、成本或摊销结果。P 保留，原 PR #69 继续作为草稿等待复验。

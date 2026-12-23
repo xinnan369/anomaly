@@ -1,5 +1,7 @@
 # 验收记录
 
+**TASK-021 V3 / #69 (2026-12-23): ENGINEERING_POINT_TARGET_MET.** Fit 64/64, development 50/50, formal timing 1,475/1,475; C20 vs B40 saving 42.783924% (paired 95% CI 42.290331–43.304867%). Independent trace audit PASS; P retained; no new E3 or test. Original PR remains draft, pending review. [V3 report](../reports/TASK-021-RECOVERY-V3.md).
+
 **2026-12-22 · TASK-021。** [#69 首次验收](https://github.com/xinnan369/anomaly/pull/69#pullrequestreview-6452573274)接受 V1 阻塞证据，不接受效率实验完成。[V2 整改](../reports/TASK-021-RECOVERY-V2.md)已归档，等待复验，数值 fit 首错后未启动开发或正式计时。
 
 **2026-12-22 · TASK-020。** [#67 独立验收](https://github.com/xinnan369/anomaly/pull/67#pullrequestreview-6451824376)通过，验收绑定 b8913c5，未合并，不追加 E3，保留 P。

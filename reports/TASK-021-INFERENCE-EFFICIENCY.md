@@ -1,5 +1,7 @@
 # TASK-021 · 冻结多光照定位与真实计算效率
 
+Historical failed run; immutable experimental outcome. See [prospective V3 result](TASK-021-RECOVERY-V3.md) for the later, separately authorized recovery.
+
 **V2 更新：** [另见恢复复验报告](TASK-021-RECOVERY-V2.md)。本页以下保留 V1 首轮记录；V2 未进入开发核验或正式计时。
 
 [授权 #68](https://github.com/xinnan369/anomaly/issues/68) · [冻结协议](../instructions/TASK-021.md) · [证据索引](../results/inference_efficiency/README.md)

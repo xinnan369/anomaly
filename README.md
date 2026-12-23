@@ -1,5 +1,7 @@
 # VICAD-Syn
 
+**TASK-021 V3 / #69 (2026-12-23): ENGINEERING_POINT_TARGET_MET.** Fit 64/64, development 50/50, formal timing 1,475/1,475; C20 vs B40 saving 42.783924% (paired 95% CI 42.290331–43.304867%). Independent trace audit PASS; P retained; no new E3 or test. Original PR remains draft, pending review. [V3 report](reports/TASK-021-RECOVERY-V3.md).
+
 **TASK-021 V2 / #69：正常 fit 匹配门槛停止。** 35 项合成测试通过；开发核验与正式计时均未启动，保留 P。[恢复报告](reports/TASK-021-RECOVERY-V2.md)。
 
 **TASK-021 / #68：BLOCKED_NUMERIC。** 本机真实 fit 探针通过，Bird 首个正常开发物件的 A 方案未通过数值一致性检查。未启动正式时延测量，不作 30% 节时或部署结论，保留 P。[报告](reports/TASK-021-INFERENCE-EFFICIENCY.md) · [证据](results/inference_efficiency/README.md)。

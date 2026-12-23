@@ -1,0 +1,12 @@
+{
+  "source": "https://github.com/xinnan369/anomaly/blob/ec782275edfc92e64a13e619aecb1ea378333828/results/complementary_phases/e3-v1/points.csv",
+  "public_points_sha256": "9eb560440159c6d5c81dd789f814f7e9b55669f1ba74d0d7bda2e70eb10d8ae3",
+  "macro_pixel_ap_percent": {
+    "A": 13.573901167926513,
+    "B": 15.597864983095679,
+    "P": 15.76568550944089,
+    "C20": 15.927345725404043,
+    "B40": 15.926951625824326
+  },
+  "scope": "Historical TASK-019 already-seen data; never re-estimated by TASK-021"
+}

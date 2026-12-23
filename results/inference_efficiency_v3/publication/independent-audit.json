@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "inputs_sha256": {
+    "latency.csv": "a439d72782cfb772fce68f842977a336b8b76d9bd3b928a4ae92a31002dea00a",
+    "budgets.json": "b50501241930d5729adc022d992b9a011515ae2ec24e8f067f36110bf5588e01",
+    "timings.json": "6ef5ed8bc81a4f935edb9b29e01d01cce0868482bd8d7088adb077845bad17bc",
+    "bank-bindings.json": "1f3a850962f5be1898f50969be5e957966009838740c6a0a2a91ad11173655de",
+    "bank-gate-bindings.json": "0f53aef6d313ee709a230443f5c0032fc5921ce88b8abf3ff9c52d91b1c7795c"
+  },
+  "schedule_rows_verified": 1475,
+  "deployment_banks_verified": 50,
+  "paired_statistics": {
+    "saving_pct_c20_vs_b40": 42.78392401283257,
+    "speedup_b40_over_c20": 1.7477605423767313,
+    "saving_pct_paired_ci95": [
+      42.29033059560734,
+      43.30486743654091
+    ],
+    "ci_lower_meets_30pct": true,
+    "stable_saving_evidence": true,
+    "valid_objects": 59,
+    "valid_timing_rows": 1475,
+    "decision": "ENGINEERING_POINT_TARGET_MET",
+    "class_means": {
+      "Bird": [
+        20.265423531333333,
+        34.34253888666667,
+        34.6384938275,
+        34.270292603,
+        60.29846587216667
+      ],
+      "Car": [
+        19.581298260166665,
+        34.27821252216666,
+        33.747071514333335,
+        33.2109257635,
+        59.663414658499995
+      ],
+      "Cube": [
+        20.055589581,
+        34.67892463583333,
+        34.335277223,
+        33.59613039366666,
+        60.34593383283334
+      ],
+      "Dice": [
+        19.4539136544,
+        33.1996522976,
+        32.6001002102,
+        32.639715715399994,
+        55.503185462400005
+      ],
+      "Doll": [
+        19.105794987,
+        32.222730438,
+        32.7593288835,
+        32.88489694416666,
+        56.166151792166666
+      ],
+      "Holder": [
+        19.275030101166667,
+        32.541395849333334,
+        33.682228908666666,
+        32.722998331333336,
+        59.024185754
+      ],
+      "Motor": [
+        19.011227297166666,
+        32.420198486833335,
+        32.910221924666665,
+        32.5659153865,
+        56.39640098616667
+      ],
+      "Ring": [
+        19.573153607333335,
+        33.487012243833334,
+        34.524986461333334,
+        32.7820015725,
+        55.895345021999994
+      ],
+      "Teapot": [
+        20.556488447833335,
+        34.889908992833334,
+        35.308408273333335,
+        34.436442220833335,
+        61.0832520475
+      ],
+      "Tube": [
+        19.127846890666667,
+        32.89577481716667,
+        32.95331192966667,
+        33.3799009945,
+        56.7352039235
+      ]
+    },
+    "macro_means": [
+      19.600576635806668,
+      33.49563491702666,
+      33.74594291562,
+      33.24892199254,
+      58.11115393512333
+    ],
+    "by_category": {
+      "Bird": {
+        "saving_pct": 43.16556465026265,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.73973859176052
+      },
+      "Car": {
+        "saving_pct": 44.33619672358364,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.606314992838136
+      },
+      "Cube": {
+        "saving_pct": 44.327433084832805,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.60506332130019
+      },
+      "Dice": {
+        "saving_pct": 41.19307667933511,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.95191429293408
+      },
+      "Doll": {
+        "saving_pct": 41.45068534185562,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.92657291945022
+      },
+      "Holder": {
+        "saving_pct": 44.56001736692193,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.58312913947295
+      },
+      "Motor": {
+        "saving_pct": 42.25533045187048,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.84073726681188
+      },
+      "Ring": {
+        "saving_pct": 41.35110614381708,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.936409503582894
+      },
+      "Teapot": {
+        "saving_pct": 43.6237576315442,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.68527597798104
+      },
+      "Tube": {
+        "saving_pct": 41.16545163121573,
+        "c20_faster": true,
+        "leave_this_category_out_saving_pct": 42.959035577584416
+      }
+    }
+  },
+  "scope": "Independent public consistency check for observed keyed trace, bank identity and timing; no proof of hardware activity or asset replay."
+}

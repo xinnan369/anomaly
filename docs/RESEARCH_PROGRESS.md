@@ -1,5 +1,7 @@
 # 研究进度
 
+**TASK-021 V3 / #69 (2026-12-23): ENGINEERING_POINT_TARGET_MET.** Fit 64/64, development 50/50, formal timing 1,475/1,475; C20 vs B40 saving 42.783924% (paired 95% CI 42.290331–43.304867%). Independent trace audit PASS; P retained; no new E3 or test. Original PR remains draft, pending review. [V3 report](../reports/TASK-021-RECOVERY-V3.md).
+
 **2026-12-22 · TASK-021 V2。** 固定单件布局、部署库核验及预算／报告链通过合成测试，真实 fit 数值首错已封存，正式计时 0/1,475。[报告](../reports/TASK-021-RECOVERY-V2.md)。
 
 **2026-12-22 · TASK-021。** 本机 RTX 3090 已完成真实 fit 探针；正常数值门槛首错在 Bird A，未产生 1,475 行主计时数据，等待独立验收。[阻塞报告](../reports/TASK-021-INFERENCE-EFFICIENCY.md)。
