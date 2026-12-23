@@ -1,0 +1,70 @@
+{
+  "task": "TASK-022",
+  "base": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "branch": "research/task-022-eyecandies",
+  "base_branch": "research/task-020-pairing-attribution",
+  "classes": [
+    "CandyCane",
+    "ChocolateCookie",
+    "ChocolatePraline",
+    "Confetto",
+    "GummyBear",
+    "HazelnutTruffle",
+    "LicoriceSandwich",
+    "Lollipop",
+    "Marshmallow",
+    "PeppermintCandy"
+  ],
+  "seed": {
+    "split": 420220,
+    "design": 420221,
+    "bootstrap": 420222
+  },
+  "roles": {
+    "train": 1000,
+    "reference": 18,
+    "reference_loo": 17,
+    "val": 100,
+    "calibration": 50,
+    "development": 50,
+    "test_public": 50,
+    "expected_test_public_normal": 25,
+    "expected_test_public_abnormal": 25
+  },
+  "illumination": [
+    "all-spotlights",
+    "bottom",
+    "right",
+    "top",
+    "left",
+    "global"
+  ],
+  "phase": [
+    "O",
+    "H",
+    "V",
+    "D"
+  ],
+  "encoder": "DINOv2 ViT-B/14 reg4 Block 8 LayerNorm; fp16 stored then fp32 unit; no more than 20 images per forward",
+  "native_side": 448,
+  "evaluation_side": 224,
+  "radius": 2,
+  "quantile": "higher(P95, per-object higher P99); P12 inherits A6; strict >",
+  "budgets": {
+    "A6": 6,
+    "B12": 12,
+    "P12": 12,
+    "R12": 12,
+    "C12": 12,
+    "B24": 24
+  },
+  "draws": 10000,
+  "bootstrap": "class then official metadata stratum; PCG64 seed 420222; identical object counts shared by arms; linear percentiles",
+  "region_metric": "019 ADEval CPU, 50 bins, eight-connected; integrate caps .30 and .05; report undefined",
+  "main": [
+    "C12-B12",
+    "C12-B24"
+  ],
+  "resource_policy": "existing verified local assets only; no network; only a normal-only resource probe may authorize execution on a free device",
+  "one_shot": true
+}

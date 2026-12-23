@@ -1,0 +1,180 @@
+{
+  "status": "BLOCKED_ASSET_NO_NETWORK_AUTHORIZATION",
+  "task_id": "TASK-022",
+  "version": "Eyecandies ACCV 2022 official release; exact package revision and dataset license not established",
+  "project": "https://eyecan-ai.github.io/eyecandies/",
+  "format": "https://eyecan-ai.github.io/eyecandies/download",
+  "source_list": "https://raw.githubusercontent.com/eyecan-ai/eyecandies/main/docs/download.md",
+  "paper": "https://openaccess.thecvf.com/content/ACCV2022/papers/Bonfiglioli_The_Eyecandies_Dataset_for_Unsupervised_Multimodal_Anomaly_Detection_and_Localization_ACCV_2022_paper.pdf",
+  "code_license_not_dataset_license": "https://github.com/eyecan-ai/eyecandies/blob/main/LICENSE",
+  "approved_bytes": 0,
+  "downloaded_bytes": 0,
+  "task_budget_bytes": null,
+  "execution_enabled": false,
+  "policy": "Read project and paper metadata only. No requests to artifact endpoints; no HEAD, range, redirect probe or archive inspection. Request local verified cache first. Do not execute this draft. An approved verified transfer plan, independently signed on Windows, must replace all nulls and include separately approved foreign exceptions when applicable. Retain the single ledger, original and remaining byte budgets, SHA-256 and zip CRC where applicable. No automatic fallback.",
+  "required_files": [
+    {
+      "name": "CandyCane official class archive (archive suffix unverified)",
+      "class": "CandyCane",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / CandyCane",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/1OI0Jh5tUj98j3ihFXCXf7EW2qSpeaTSY/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    },
+    {
+      "name": "ChocolateCookie official class archive (archive suffix unverified)",
+      "class": "ChocolateCookie",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / ChocolateCookie",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/1PEvIXZOcxuDMBo4iuCsUVDN63jisg0QN/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    },
+    {
+      "name": "ChocolatePraline official class archive (archive suffix unverified)",
+      "class": "ChocolatePraline",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / ChocolatePraline",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/1dRlDAS31QJSwROgA6yFcXo85mL0EBh25/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    },
+    {
+      "name": "Confetto official class archive (archive suffix unverified)",
+      "class": "Confetto",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / Confetto",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/10GNPUIQTUheT-qd6EzO76fsUgAwsHfaq/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    },
+    {
+      "name": "GummyBear official class archive (archive suffix unverified)",
+      "class": "GummyBear",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / GummyBear",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/1OCAKXPmpNrD9s3oUcQ--mhRZTt4HGJ-W/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    },
+    {
+      "name": "HazelnutTruffle official class archive (archive suffix unverified)",
+      "class": "HazelnutTruffle",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / HazelnutTruffle",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/1PsKc4hXxsuIjqwyHh7ciPAeS-IxsPikm/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    },
+    {
+      "name": "LicoriceSandwich official class archive (archive suffix unverified)",
+      "class": "LicoriceSandwich",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / LicoriceSandwich",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/1dtU_l9gD1zoCN7fIYRksd_9KeyZklaHC/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    },
+    {
+      "name": "Lollipop official class archive (archive suffix unverified)",
+      "class": "Lollipop",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / Lollipop",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/1DbL91Zjm2I9-AfJewU3M354pW4vnuaNz/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    },
+    {
+      "name": "Marshmallow official class archive (archive suffix unverified)",
+      "class": "Marshmallow",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / Marshmallow",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/1pebIU3AegEFilqqoROaVzOZqkSgX-JTo/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    },
+    {
+      "name": "PeppermintCandy official class archive (archive suffix unverified)",
+      "class": "PeppermintCandy",
+      "purpose": "local authorized train/val/public-test release; no private member extraction or access",
+      "destination": "owner-approved isolated external archive cache / PeppermintCandy",
+      "version": "ACCV 2022 release; artifact revision not verified",
+      "mirror": "https://drive.google.com/file/d/1tF_1fPJYaUVaf1AwjlEi-fsGWzgCx6UF/view",
+      "route_status": "unverified",
+      "redirect_chain": null,
+      "size_bytes": null,
+      "sha256": null,
+      "file_budget_bytes": null,
+      "domestic_mirror": null
+    }
+  ],
+  "local_only_dependencies": [
+    {
+      "name": "dinov2_vitb14_reg4_pretrain.pth",
+      "sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+      "acquisition": "use existing archive after verification; no new weight download authorized"
+    },
+    {
+      "name": "M2AD encoder source, no M2AD dataset",
+      "commit": "a606aa0e1614f23dad70da26430dd66095192141",
+      "acquisition": "use existing offline worktree"
+    },
+    {
+      "name": "already installed compatible CUDA/PyTorch/torchvision, NumPy/SciPy/Pillow/PyYAML and ADEval CPU; no online installs",
+      "acquisition": "record exact versions in normal probe. If absent, expand approval plan with every transitive wheel/version/URL/size/digest; do not download."
+    }
+  ],
+  "space": {
+    "class_reference_bank_fp16_payload_bytes": 658409472,
+    "ten_banks_payload_bytes": 6584094720,
+    "one_public_object_score_native_f64_payload_bytes": 6955040,
+    "all_forecast_sealed_payload_bytes": 10061614720,
+    "excludes": "raw downloads, expanded source data, score workspace, aux receipts, archive overhead, filesystem safety margin. Not measured peak. 25% reserve + 2 GiB floor before real normal probe."
+  }
+}
