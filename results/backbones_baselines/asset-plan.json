@@ -1,0 +1,95 @@
+{
+  "stage": "OFFLINE_METADATA_ONLY",
+  "task_id": "TASK-023",
+  "authorized_experimental_downloads_bytes": 0,
+  "performed_experimental_downloads_bytes": 0,
+  "not_an_executable_or_signed_plan": true,
+  "issue_is_not_download_approval": true,
+  "raw_release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+  "published_source_code_metadata_is_not_model_payload": true,
+  "known_cache_check": "Project's known weight directory contained historical B-reg4 only; no hits for the three names in the named project/Windows/WSL model caches checked, not a global machine scan.",
+  "destination": "TASK023_PRIVATE/assets/ only; never commit model, wheel or raw archive",
+  "model_metadata_pointer": "https://huggingface.co/WiserZhou/DINOv2/tree/9dfd89f8766edfe1343cb764c28b285be7779157",
+  "assets": [
+    {
+      "name": "dinov2_vits14_reg4_pretrain.pth",
+      "version": "Meta DINOv2 ViT-S/14 reg4 LVD142M, native state_dict",
+      "purpose": "S 384-dimensional Block8 main arm",
+      "official_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_reg4_pretrain.pth",
+      "size_bytes_candidate": 88291785,
+      "sha256_candidate": "f433177089a681826f849f194ece3bb48f4d63fb38d32fc837e3dc7a4e5641fb",
+      "pointer": "https://huggingface.co/WiserZhou/DINOv2/raw/9dfd89f8766edfe1343cb764c28b285be7779157/dinov2_vits14_reg4_pretrain.pth",
+      "identity_evidence": "third party Git-LFS pointer; no authoritative Meta full SHA asserted",
+      "license": "DINOv2 standard model Apache-2.0"
+    },
+    {
+      "name": "dinov2_vits14_pretrain.pth",
+      "version": "Meta DINOv2 ViT-S/14 plain LVD142M, native state_dict",
+      "purpose": "AnomalyDINO last-block arm, NOT main reg4",
+      "official_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+      "size_bytes_candidate": 88283115,
+      "sha256_candidate": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "pointer": "https://huggingface.co/WiserZhou/DINOv2/raw/9dfd89f8766edfe1343cb764c28b285be7779157/dinov2_vits14_pretrain.pth",
+      "identity_evidence": "third party Git-LFS pointer; no authoritative Meta full SHA asserted",
+      "license": "DINOv2 standard model Apache-2.0"
+    },
+    {
+      "name": "wide_resnet50_2-95faca4d.pth",
+      "version": "TorchVision WR50x2 IMAGENET1K_V1 (not V2/DEFAULT)",
+      "purpose": "PatchCore author embedding, layer2+3",
+      "official_url": "https://download.pytorch.org/models/wide_resnet50_2-95faca4d.pth",
+      "size_bytes": null,
+      "official_rounded_size": "131.8 MB (not exact bytes)",
+      "sha256": null,
+      "filename_hash_prefix": "95faca4d",
+      "source": "https://docs.pytorch.org/vision/main/models/generated/torchvision.models.wide_resnet50_2.html",
+      "license": "TorchVision code BSD-3-Clause; weights may have separate dataset/model terms. Do not equate code license with weight license.",
+      "license_source": "https://docs.pytorch.org/vision/stable/models.html",
+      "approval_status": "BLOCKED_SIZE_HASH_LICENSE_VERIFICATION"
+    }
+  ],
+  "additional_dependencies": [
+    {
+      "asset": "facebookresearch/dinov2",
+      "commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "license": "Apache-2.0",
+      "use": "native local-only S encoder; no auto-download; author source cache identity not confirmed",
+      "missing_if_not_cached": "locked source archive bytes/full SHA and approved domestic endpoint required"
+    },
+    {
+      "asset": "amazon-science/patchcore-inspection",
+      "commit": "fcaa92f124fb1ad74a7acf56726decd4b27cbcad",
+      "license": "Apache-2.0",
+      "use": "original PatchCore implementation; no bridge substitution or training",
+      "missing_if_not_cached": "author source, local verified FAISS/scikit-learn/SciPy/timm/torchvision requirements and transitive wheels; obtain per-file metadata first"
+    },
+    {
+      "asset": "dammsi/AnomalyDINO",
+      "commit": "dd35b0f1f6ff6146d196fe4efd3457a58ebcb1e0",
+      "license": "Apache-2.0",
+      "use": "original nearest-neighbor method; without verified author parity stays blocked",
+      "missing_if_not_cached": "author source, FAISS, torch/vision, opencv/scikit-learn/Pillow and locked author dependencies; per-file metadata required; no dataset example fetch"
+    },
+    {
+      "asset": "verified GPU and metric environment",
+      "versions": "original verified region endpoint: Python 3.11.11 / NumPy 1.26.4 / SciPy 1.13.0 / PyTorch 2.2.2+cu121 / CUDA 12.1 / ADEval 1.1.0; see scoring.py full pinned source checks. DINO PyTorch CUDA, numpy, scipy, pillow, psutil; optional optimized ops conditional only if verified.",
+      "use": "GPU inference and original region-metric parity",
+      "missing_if_not_cached": "do not install wheels online; existing checked workstation environment first. Wheel-by-wheel license, version, byte size, hash, and all transitive dependencies before any transport."
+    },
+    {
+      "asset": "M2AD original release plus role-separated identity/order/RGB manifests",
+      "use": "existing 002/012B/013 local assets only; no new dataset download requested; cannot substitute unverified or mixed-role inventory. Separate labels only after all predictions.",
+      "new_download_requested": false
+    }
+  ],
+  "route": {
+    "candidate_domestic_mirror": null,
+    "final_https_redirects": null,
+    "windows_direct_physical_interface": null,
+    "status": "UNVERIFIED; neither domestic nor foreign source approved. No HEAD/Range transport probe from experiment machine.",
+    "exception": "Foreign original or any foreign redirect requires separate explicit owner authorization; no default fallback, no cumulative/unknown-size exemption. Unknown endpoints/size/weights are blocking even for under-threshold individual estimates."
+  },
+  "known_native_small_weights_bytes_only": 176574900,
+  "total_requested_download_size_bytes": null,
+  "next": "Check eligible local archives first; if unavailable only separately authorized route/metadata checks. When per-file scope, routes and cumulative byte budget known, use the repository's owner-signed Windows plan. No signature/private paths in Git. Documentation/read-only source references are not a license to fetch payloads."
+}
