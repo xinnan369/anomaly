@@ -146,7 +146,7 @@
     {
       "component": "Data license, independent release digests, exact bytes and final route",
       "status": "BLOCKED_PROVENANCE",
-      "reason": "No verified ten-archive release receipt; repository-source code GPL is not proof of data rights"
+      "reason": "Viewer metadata now provides ten TAR byte fields. Trusted release checksums, dataset rights, final binary routes and owner-held signed machine plan remain unverified. Owner substantive source consent received."
     },
     {
       "component": "Normal fit / calibration / development / resource estimate on GPU",
@@ -164,5 +164,14 @@
       "reason": "Normal-fit commit does not exist; both scientific gates unassessed. No private eval."
     }
   ],
-  "baseline": "P unchanged; no merge/acceptance asserted"
+  "baseline": "P unchanged; no merge/acceptance asserted",
+  "post_freeze_metadata_update": {
+    "official_viewer_archive_bytes": 27185786880,
+    "official_viewer_files": 10,
+    "archive_payload_bytes_read": 0,
+    "owner_source_consent": "yes",
+    "trusted_archive_sha256_files": 0,
+    "full_scientific_evaluation": "NOT_RUN",
+    "see": "asset-metadata.json"
+  }
 }
