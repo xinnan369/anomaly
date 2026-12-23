@@ -1,0 +1,86 @@
+{
+  "all_three_weights_bytes": 314798392,
+  "as_of": "2026-12-23T09:40:15+08:00",
+  "method": {
+    "body_bytes_read": 0,
+    "client": "Native Windows Python HTTPS HEAD; no configured HTTP proxy in this client, TLSv1.3. Actual connected socket matched a physical Windows network adapter on all three final endpoints. This is not a claim about wider ISP/VPN transit or provider geography.",
+    "head_requests": 6,
+    "network_configuration_changes": 0,
+    "no_get_or_range": true,
+    "payload_bytes_persisted": 0,
+    "utc_plus_8": [
+      "2026-12-23 09:39:32 Meta headers",
+      "2026-12-23 09:39:55 PyTorch redirect/final",
+      "2026-12-23 09:40:15 Meta route repeat"
+    ]
+  },
+  "official_full_sha256_returned_count": 0,
+  "owner_authorization": "The owner authorized necessary acquisition including the specified official overseas sources; a chat decision does not itself produce the independently owner-signed Windows transport plan or install its out-of-band public trust file.",
+  "privacy": "No private machine names, local/remote IPs, adapter identifiers, credentials, raw data or individual predictions are included.",
+  "provisioning": {
+    "missing": [
+      "Independent owner-provisioned signed plan and local public trust anchor; do not generate or self-sign for owner.",
+      "Full WR50x2 byte identity and weight-use terms; original bridge and parity for optional baselines. Do not equate ETags or 8-character filename prefix with a full SHA-256.",
+      "Role-isolated authoritative order/RGB inventories, offline prerequisites and an exclusive execution window."
+    ],
+    "owner_public_verifier_present_on_windows": false,
+    "owner_signed_plan_verified": false,
+    "performed_experimental_downloads_bytes": 0
+  },
+  "schema": "task023-asset-evidence-v1",
+  "scope_excludes": "Source code and dependency/wheel acquisition, raw roles and private working storage are not included in the size total.",
+  "status": "WEIGHT_SIZES_CONFIRMED__SIGNED_ACQUISITION_NOT_AVAILABLE",
+  "supersedes": "The acquisition/HEAD status in the immutable asset-plan.json only; algorithm, sources, task gates and weights are not changed.",
+  "weights": [
+    {
+      "candidate_source": "Third-party Git LFS pointer pinned in asset-plan.json; length match alone does not authenticate content.",
+      "etag": "\"40943bd215ae2c01dbd792f10c92fb38-11\"",
+      "file": "dinov2_vits14_reg4_pretrain.pth",
+      "final": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_reg4_pretrain.pth",
+      "http": 200,
+      "last_modified": "2023-10-27 10:37:16 GMT",
+      "license_note": "Meta DINOv2 standard model Apache-2.0.",
+      "purpose": "Principal frozen ViT-S/14 reg4 Block8.",
+      "redirects": [],
+      "sha256_candidate": "f433177089a681826f849f194ece3bb48f4d63fb38d32fc837e3dc7a4e5641fb",
+      "sha256_official": null,
+      "size_bytes": 88291785,
+      "source": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_reg4_pretrain.pth"
+    },
+    {
+      "candidate_source": "Third-party Git LFS pointer pinned in asset-plan.json; length match alone does not authenticate content.",
+      "etag": "\"0bd1417efc23bdb1d69200156f5a22bc-11\"",
+      "file": "dinov2_vits14_pretrain.pth",
+      "final": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+      "http": 200,
+      "last_modified": "2023-04-13 22:01:20 GMT",
+      "license_note": "Meta DINOv2 standard model Apache-2.0.",
+      "purpose": "Original AnomalyDINO plain ViT-S/14; not a substitute for the principal reg4 arm.",
+      "redirects": [],
+      "sha256_candidate": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "sha256_official": null,
+      "size_bytes": 88283115,
+      "source": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth"
+    },
+    {
+      "etag": "\"864a3db4531188caa2c402fd8bb0ac7d\"",
+      "file": "wide_resnet50_2-95faca4d.pth",
+      "final": "https://download-r2.pytorch.org/models/wide_resnet50_2-95faca4d.pth",
+      "http": 200,
+      "last_modified": "2026-01-19 16:09:41 GMT",
+      "license_note": "TorchVision software BSD-3-Clause; underlying weights/training dataset can have separate terms, not cleared by the software license.",
+      "official_sha256_prefix": "95faca4d",
+      "purpose": "Original PatchCore WR50x2 IMAGENET1K_V1 (not V2/DEFAULT).",
+      "redirects": [
+        {
+          "location": "https://download-r2.pytorch.org/models/wide_resnet50_2-95faca4d.pth",
+          "status": 301
+        }
+      ],
+      "sha256_candidate": null,
+      "sha256_official": null,
+      "size_bytes": 138223492,
+      "source": "https://download.pytorch.org/models/wide_resnet50_2-95faca4d.pth"
+    }
+  ]
+}

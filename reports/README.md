@@ -63,3 +63,8 @@
 [TASK-019 E1–E2](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [配对风险](../results/complementary_phases/normal-v1/development/risk.json)。TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。
 
 - [TASK-020 · 配对采样与误报来源机制研究](TASK-020-PAIRING-ATTRIBUTION.md)
+
+
+## TASK-023：M²AD 跨骨干与公平性
+
+[TASK-023 报告](TASK-023-BACKBONES-BASELINES.md)：B 档案与覆盖交集通过复核，S 正式阶段未运行，跨骨干结论未定。原版 Dinomaly/Doll 持续留空。

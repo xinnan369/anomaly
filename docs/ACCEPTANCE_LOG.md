@@ -117,3 +117,8 @@
 ### TASK-020 · #66 · 待独立验收
 
 [第七次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6451362801)确认 TASK-019 单次 E3、保留 GO_PHASE_EFFICIENCY_EXPLORATORY 和 P；[ENV 有限例外](https://github.com/xinnan369/anomaly/pull/65#pullrequestreview-6430756118)止于环境工具。#66 独立授权封存小表复算，未消耗新 E3 授权，不是独立确认。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+
+## TASK-023 独立提交，待验收
+
+状态为 PARTIAL / BLOCKED_ASSETS，非负责人验收或合并。65 项测试中 64 通过、1 项真 PyTorch 核验证因环境缺失跳过；历史独立审计核对 68 个源和 19 个产物。无新增真实评价尝试。[证据与局限](../reports/TASK-023-BACKBONES-BASELINES.md)。

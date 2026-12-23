@@ -64,3 +64,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 - [研究决策](docs/RESEARCH_DECISIONS.md)
 - [验收记录](docs/ACCEPTANCE_LOG.md)
 - [执行报告目录](reports/README.md)
+
+
+## TASK-023：跨骨干与主流方法对照
+
+历史 ViT-B 重算及同覆盖官方基线完成；ViT-S/14-reg4 正常与已见评价均未启动，不能宣称跨骨干有效。保留 P。[研究报告](reports/TASK-023-BACKBONES-BASELINES.md) · [可复核证据](results/backbones_baselines/README.md)。

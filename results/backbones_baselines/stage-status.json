@@ -1,0 +1,87 @@
+{
+  "base": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "decisions": [
+    {
+      "classes": 10,
+      "new_inference_attempts": 0,
+      "question": "B/14 sealed seen-method recalc",
+      "status": "PASS_ARCHIVE_ONLY"
+    },
+    {
+      "asset": "native VITS14-reg4; pinned source/runtime, authoritative normal-only manifests, isolated GPU and working storage",
+      "class_fit_count": 0,
+      "question": "S/14 physical normal probe, self-fitted bank/gamma/W/random map",
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "independent_confirmation": false,
+      "new_calibration": 0,
+      "new_development": 0,
+      "new_fit": 0,
+      "new_seen_prediction": 0,
+      "new_seen_score": 0,
+      "question": "S/14 paired gain C20-B, NI C20-B40, pairing changes, mechanism, risks and metrics",
+      "status": "NOT_RUN"
+    },
+    {
+      "question": "cross-backbone interaction",
+      "reason": "No verified S paired outcomes; historic B draw seed 420123 not new analysis 420232. No endpoint subtraction.",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "classes": 10,
+      "independent_runs": 0,
+      "question": "INP-Former",
+      "status": "AVAILABLE_HISTORICAL_ORIGINAL"
+    },
+    {
+      "classes": 9,
+      "independent_runs": 0,
+      "missing": "Doll failed, stabilized version separate",
+      "question": "Dinomaly (original)",
+      "status": "PARTIAL_HISTORICAL_ORIGINAL"
+    },
+    {
+      "methods_with_new_real_predictions": 0,
+      "question": "PatchCore/AnomalyDINO",
+      "status": "BLOCKED_VERIFIED_AUTHOR_ASSETS_AND_NATIVE_BRIDGE",
+      "target_methods": 2
+    },
+    {
+      "question": "M2AD Synergy/Invariant",
+      "reason": "Protocols not algorithms; CDO/RD++/MSFlow literature only. No new training.",
+      "status": "SOURCE_AUDIT_ONLY"
+    },
+    {
+      "benchmarked_this_task": false,
+      "question": "formal elapsed time and online speed",
+      "status": "NOT_MEASURED"
+    }
+  ],
+  "issue": {
+    "created_utc": "2026-12-23T00:39:36Z",
+    "title": "TASK-023 · M²AD 跨骨干验证与主流方法公平对比｜冻结 ViT-S/14 与 ViT-B/14 的互补采样实验",
+    "updated_utc": "2026-12-23T00:39:36Z",
+    "url": "https://github.com/xinnan369/anomaly/issues/71"
+  },
+  "metric_provenance_note": "Real scores in this delivery are re-tabulations of immutable historical B and original baseline evidence only; synthetic tests exercise contracts and math, not experiments; candidate registry is not coverage of all four original baselines.",
+  "producer_commit_sha": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "retained_baseline": "P",
+  "scope": {
+    "experimental_payload_bytes_downloaded": 0,
+    "publication_decision_or_merge": false,
+    "read_other_task_test_or_unpublished_results": false,
+    "real_evaluation_attempts": 0
+  },
+  "signed_asset_gate": {
+    "experimental_payload_bytes_downloaded": 0,
+    "metadata_receipt": "asset-metadata-update.json",
+    "named_weight_size_bytes": 314798392,
+    "owner_acquisition_consent": true,
+    "required_owner_public_verifier_present": false,
+    "verified_signed_download_plan": false,
+    "windows_physical_endpoint_observed": true
+  },
+  "task": "TASK-023",
+  "verdict": "PARTIAL_BLOCKED_ASSETS"
+}

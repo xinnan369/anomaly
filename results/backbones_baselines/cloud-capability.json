@@ -1,0 +1,43 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "platform": "Linux",
+  "installed": {
+    "numpy": true,
+    "scipy": true,
+    "PIL": true,
+    "torch": false,
+    "torchvision": false,
+    "adeval": false,
+    "faiss": false,
+    "timm": false,
+    "psutil": true
+  },
+  "disk_free_bytes": 19705614336,
+  "patches_per_lamp_four_phases": 3969,
+  "bank_bytes": 65840947200,
+  "seen_maps_bytes": 10101030912,
+  "physical_images": {
+    "fit": 86400,
+    "calibration": 28800,
+    "development": 28320,
+    "seen-rgb": 335520
+  },
+  "distinct_rgb": {
+    "fit": 21600,
+    "calibration": 7200,
+    "development": 7080,
+    "seen-rgb": 83880
+  },
+  "per_view_deployment": {
+    "A": 10,
+    "B": 20,
+    "P": 20,
+    "C20": 20,
+    "R20": 20,
+    "B40": 40
+  },
+  "speed_claim": false,
+  "compute_storage_floor_bytes": 86679396352,
+  "measured_normal_probe": "NOT_RUN"
+}

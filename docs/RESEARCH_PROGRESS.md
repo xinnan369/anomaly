@@ -65,3 +65,8 @@ GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B
 ### TASK-020 · #66
 
 完成一次已见数据的事后小表复算、独立审计和三幅矢量图。未访问原始测试资产，不追加 attempt，不启动 TASK-021。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+
+## TASK-023：来源与共同覆盖核实
+
+基于固定父线小表复核 699 件、8,388 视角。保存 ViT-B 逐类和风险证据；INP-Former 原版 10 类，Dinomaly 原版 9 类，稳定版 Doll 另列。S/14 和另外两种主流方法无新预测；未重开旧 E3。[共同类别主表](../results/backbones_baselines/archive/common_support.csv) · [报告](../reports/TASK-023-BACKBONES-BASELINES.md)。
