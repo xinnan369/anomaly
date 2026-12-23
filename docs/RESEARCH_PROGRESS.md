@@ -74,3 +74,7 @@ GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B
 ## TASK-023 正常冻结补记（2026-12-23）
 
 ViT-S 的 probe、fit、calibration、development 已完成；480 个参考库逐字节复核、三项正常风险门通过。[正常阶段证据](../results/backbones_baselines/normal-gate-audit.json)。已见预测/评分及新基线均未启动。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+已核验 699 件的角色元数据和容量；进程只读边界未证成，没有复制已见 RGB 或开启标签。两项基线的冻结来源、缺失依赖及独立核验门列入[整改清单](../results/backbones_baselines/baseline-remediation.md)。

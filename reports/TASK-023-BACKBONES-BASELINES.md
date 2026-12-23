@@ -73,3 +73,17 @@ Dinomaly/Doll 原版失败留 NA；其独立稳定版 Doll AP=23.52040%，绝不
 [版本化正常冻结锚点](../results/backbones_baselines/normal-freeze.json) · [独立核验与实际资源](../results/backbones_baselines/normal-gate-audit.json) · [逐类正常风险](../results/backbones_baselines/normal-development-class.csv) · [冻结前只读复核脚本](../results/backbones_baselines/audit-normal-freeze.py)。脚本只读带独立摘要的正常 job/handoff、正常回执和特征库，不读 RGB、测试清单、标签、掩膜或预测。正式独立验收尚未给出，未合并。
 
 [仅正常数据的容量预测](../results/backbones_baselines/seen-capacity-forecast-normal-only.json)：按各类正常 RGB 字节数外推，一份完整 699 件输入约 107.53 GiB，两份约 215.06 GiB，均非实际 seen 大小；六组预测数组另需 9.41 GiB 净载荷。已见阶段及两个主流基线本次均未启动。
+
+## TASK-023 已见阶段与主流基线：验收前最新状态（2026-12-23）
+
+**本轮结论为部分完成：S-reg4 的正常风险三项门已通过；其 699 件已见缺陷评价受运行隔离阻断，不是科学负结果。原基线 P 保留。** 未生成新的 S 已见定位分数，不能判断相等预算 AP 收益、对 B40 非劣或跨骨干交互。以下是正常冻结提交 `b9d8dcb66140570a44ea0ccd76200cc9c78bb22e` 之后的独立保管证据；此前记录是阶段快照，未改写。
+
+|子问题|当前可核验结果|不能推出|
+|---|---|---|
+|ViT-S 正常 probe / fit / calibration / development|四段 PASS。59 件正常开发中，C20/P 连通域 835/1,020，两项正常风险区间上界均过门。|缺陷 AP、AUPRO 或迁移收益。|
+|ViT-S 的 699 件已见评价|角色**元数据**：8,388 视角、83,880 个唯一 RGB 哈希、120/120 历史顺序绑定、正常身份交集 0。位于正常冻结之后的两次**合成**进程隔离检查均在进入隔离 Python 之前退出；未复制真实已见 RGB，未打开标签/掩膜，真实预测/评分尝试均为 0。|容量足够不代表只读与评分隔离成立；不得把合成失败记为模型失败或把未测指标填作 0。|
+|主流基线|原版 INP-Former 10/10、Dinomaly 9/10 为已有档案，未重评。PatchCore、AnomalyDINO 各 0/10 类得到新增可复核分数。|有权重、能访问作者 Git URL、合成适配测试通过，均不代表两个方法已经跑通。|
+
+**容量不是此次阻塞原因。** 每份所需逻辑字节为 **115,286,606,569**；源端 NTFS 按 4 KiB 簇约需 115,458,060,288 B，角色端 exFAT 按 256 KiB 簇约需 127,616,942,080 B。按当时各卷空闲量另留 30 GiB 安全下限、1 GiB 元数据等（角色卷还预留其他下载空间），两侧尚有余量；这是按元数据计算的规划，不是实测复制、更不是推理计时。第一项合成检查未完成运行时绑定，第二项完成窄绑定但最终只读重挂失败。真实预测端对 RGB 不能写、对原始来源/评分材料/密钥不能读、同时可写合法输出并使用 GPU 的组合仍缺证据。停止，不再尝试，不放宽约束。
+
+[保管方准予公开的原样回执（两次合成失败 SHA 与精确容量）](../results/backbones_baselines/seen-rgb-isolation-and-capacity.json) · [当前机器可读分项与依赖](../results/backbones_baselines/post-freeze-status.json) · [两套作者源码、官方固定下载链接及下一轮验收清单](../results/backbones_baselines/baseline-remediation.md)。作者模块、独立数值一致性和角色隔离是不同门；未经新核准整改与独立证据，不开启真实输入。草稿等待独立验收，未合并。

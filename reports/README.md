@@ -72,3 +72,7 @@
 ## TASK-023 正常冻结补记（2026-12-23）
 
 [TASK-023 正常冻结与分项风险](TASK-023-BACKBONES-BASELINES.md)：S 的正常开发已通过；非缺陷定位结果、非独立验收。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+[TASK-023 分项报告](TASK-023-BACKBONES-BASELINES.md)：正常门通过；真实已见定位未运行，隔离前置阻塞。历史原版 INP-Former 10/10、Dinomaly 9/10；PatchCore/AnomalyDINO 均为未测。

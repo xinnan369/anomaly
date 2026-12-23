@@ -126,3 +126,7 @@
 ## TASK-023 正常冻结补记（2026-12-23）
 
 这是执行侧正常门和封印[自检](../results/backbones_baselines/normal-gate-audit.json)，不是外部独立验收：四项正常阶段 PASS，尚无已见预测或评分，未合并。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+这是执行侧对[公开脱敏保管回执](../results/backbones_baselines/seen-rgb-isolation-and-capacity.json)的归档，不是独立验收通过。两次合成前置检查均未进入隔离 Python，0 次真实已见尝试；S 缺陷效果留空。

@@ -1,0 +1,142 @@
+{
+  "schema": "task023-post-normal-blocked-seen-baselines-static-audit-v1",
+  "task": "TASK-023",
+  "issue": 71,
+  "base": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "frozen_producer": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "normal_freeze_commit": "b9d8dcb66140570a44ea0ccd76200cc9c78bb22e",
+  "normal_gate": "PASS_NORMAL_ONLY",
+  "normal_audit_sha256": "6583560a63a9aba1ce22d4e4b968f66503d5084aa5a9eac27ff3cf281b644fdb",
+  "seen_prediction": "BLOCKED_SYNTHETIC_ISOLATION_BEFORE_REAL_INPUT",
+  "seen_scoring": "NOT_RUN",
+  "real_seen_evaluation_attempts": 0,
+  "public_custodian_receipt_bytes": 3636,
+  "public_custodian_receipt_sha256": "9c2011a22ebb98d0704a14ca06dc064d5b61080be59505011522ab8581149d0c",
+  "canary_attempts_synthetic_only": 2,
+  "release_scope": "sanitized custodian handoff only; this audit independently verifies its published bytes, structure and sums, not the private source inventories or the original synthetic runs",
+  "retained_baseline": "P",
+  "S_seen_Pixel_AP": null,
+  "S_seen_AUPRO": null,
+  "S_seen_cross_backbone_interaction": null,
+  "mainstream_historical_only": {
+    "INP-Former_original_classes": 10,
+    "Dinomaly_original_classes": 9,
+    "Dinomaly_Doll_original": null,
+    "stabilized_Doll_excluded_from_original": true,
+    "new_historical_runs": 0
+  },
+  "baselines": {
+    "PatchCore": {
+      "git_commit": "fcaa92f124fb1ad74a7acf56726decd4b27cbcad",
+      "author_commit_url": "https://github.com/amazon-science/patchcore-inspection/commit/fcaa92f124fb1ad74a7acf56726decd4b27cbcad",
+      "source_zip_identification_only_not_downloaded": "https://github.com/amazon-science/patchcore-inspection/archive/fcaa92f124fb1ad74a7acf56726decd4b27cbcad.zip",
+      "author_dependency_manifest": "https://github.com/amazon-science/patchcore-inspection/blob/fcaa92f124fb1ad74a7acf56726decd4b27cbcad/requirements.txt",
+      "weight": {
+        "bytes": 138223492,
+        "expected_length_match": true,
+        "local_sha256": "95faca4d11227dddf8633dbb5ff6c8a9003c1aa5b8945c73834b8007b10950b8",
+        "frozen_candidate_full_sha256_matches": null,
+        "official_filename_hash_prefix_matches": true,
+        "not_official_full_hash_claim": true
+      },
+      "scientific_classes_evaluated": 0,
+      "score": null,
+      "scientific_status": "BLOCKED_AUTHOR_BRIDGE_AND_ENVIRONMENT",
+      "declared_dependency_check": "The pinned author requirements lists faiss-cpu, pretrainedmodels>=0.7.4 and additional scientific packages. Distribution metadata below is not import/ABI parity.",
+      "weight_terms": "Do not infer weight license or an official full digest from TorchVision code license or the official filename prefix."
+    },
+    "AnomalyDINO": {
+      "git_commit": "dd35b0f1f6ff6146d196fe4efd3457a58ebcb1e0",
+      "author_commit_url": "https://github.com/dammsi/AnomalyDINO/commit/dd35b0f1f6ff6146d196fe4efd3457a58ebcb1e0",
+      "source_zip_identification_only_not_downloaded": "https://github.com/dammsi/AnomalyDINO/archive/dd35b0f1f6ff6146d196fe4efd3457a58ebcb1e0.zip",
+      "author_dependency_manifest": "https://github.com/dammsi/AnomalyDINO/blob/dd35b0f1f6ff6146d196fe4efd3457a58ebcb1e0/requirements.txt",
+      "weight": {
+        "bytes": 88283115,
+        "expected_length_match": true,
+        "local_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+        "frozen_candidate_full_sha256_matches": true,
+        "official_filename_hash_prefix_matches": null,
+        "not_official_full_hash_claim": true
+      },
+      "scientific_classes_evaluated": 0,
+      "score": null,
+      "scientific_status": "BLOCKED_AUTHOR_BRIDGE_AND_ENVIRONMENT",
+      "declared_dependency_check": "Pinned author OpenCV 4.11.0.86 differs from local 4.9.0.80. Original FAISS package route: faiss-gpu-cu12, or explicit CPU backend. DINOv3-only timm minimum not imposed on frozen DINOv2."
+    }
+  },
+  "baseline_frozen_static": {
+    "adapter_sha256": "e84c46f43ebccd9ea7131411c8d4e2c0acad169103962a9d55eb8e9d43fd56df",
+    "unit_module_sha256": "8912bb8c041861fc6a6eec5a561ff98127e97deaef7132e9c84039b0c5f6cc05",
+    "historical_test_log_sha256": "f630e5a4daafaceca5bfee2775be6d16decd5cbf0572f0712edbe0da8438b32e",
+    "historical_synthetic_tests_confirmed_from_log": [
+      "test_anomalydino_one_shot",
+      "test_binding_and_wrong_label",
+      "test_cropped_or_wrong_receipt",
+      "test_offline_assets_and_real_bridge_block",
+      "test_patchcore_bank",
+      "test_scalar_not_map_max"
+    ],
+    "real_registration": "Asset/source and registration digest are verified, followed unconditionally by NotImplementedError. No numerical author bridge or independent native parity receipt exists in the frozen producer. Demo callback is not a production baseline."
+  },
+  "provenance_inspection": {
+    "exact_candidate_name_hits_in_scoped_roots": {
+      "historical_torch_hub": {
+        "AnomalyDINO": null,
+        "patchcore-inspection": null
+      },
+      "local_source_top": {
+        "AnomalyDINO": 0,
+        "patchcore-inspection": 0
+      },
+      "owner_named_model_download_root": {
+        "AnomalyDINO": 0,
+        "patchcore-inspection": 0
+      },
+      "task_checkout_top": {
+        "AnomalyDINO": 0,
+        "patchcore-inspection": 0
+      },
+      "task_runtime_top": {
+        "AnomalyDINO": 0,
+        "patchcore-inspection": 0
+      }
+    },
+    "faiss_module_discoverable_without_import": false,
+    "package_distribution_metadata_only": {
+      "Pillow": "10.4.0",
+      "PyYAML": "6.0.3",
+      "click": "8.5.1",
+      "faiss": null,
+      "faiss-cpu": null,
+      "faiss-gpu": null,
+      "faiss-gpu-cu12": null,
+      "matplotlib": "3.11.2",
+      "numpy": "1.26.4",
+      "opencv-python": "4.9.0.80",
+      "opencv-python-headless": null,
+      "pandas": "2.2.3",
+      "pretrainedmodels": null,
+      "pytest": null,
+      "scikit-image": "0.24.0",
+      "scikit-learn": "1.5.2",
+      "scipy": "1.13.0",
+      "tifffile": "2026.3.3",
+      "timm": "0.8.15.dev0",
+      "torch": "2.2.2",
+      "torchvision": "0.17.2",
+      "tqdm": "4.70.1"
+    },
+    "python": "3.11.11"
+  },
+  "bounded_inventory_note": "Only exact author checkout/commit ZIP candidate names in named code/download/model roots; null means that candidate root is absent. Not a statement that no source or wheels exist anywhere. No new source/dependency payload or scientific data read; upstream commit and requirements metadata viewed only.",
+  "this_audit": {
+    "source_archive_downloads": 0,
+    "weights_or_dependency_downloads": 0,
+    "installs": 0,
+    "experimental_or_synthetic_test_executions": 0,
+    "real_GPU_runs": 0,
+    "raw_scientific_data_inputs_opened": 0,
+    "baseline_native_scores_generated": 0
+  },
+  "scientific_disposition": "PARTIAL: normal gates and historical comparisons stand; new S seen and both unavailable mainstream arms are unmeasured, not zeros or scientific negatives; no independent-dataset confirmation."
+}

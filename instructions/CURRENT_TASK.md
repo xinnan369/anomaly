@@ -76,3 +76,7 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 ## TASK-023 正常冻结补记（2026-12-23）
 
 #71 的四个正常阶段已封存，见[版本化正常冻结](../results/backbones_baselines/normal-freeze.json)。本补记不启动 seen 或基线，不扩大原授权；仍按原 #71 一次性评价和预测/标签分离规则执行，不改 P。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+#71 的已见队列不得由此记录启动：两项合成隔离检查均失败，未进入真实预测或评分。冻结方案、原结果与其他任务均不变。[执行侧交付和下一轮验收条件](../results/backbones_baselines/baseline-remediation.md)。

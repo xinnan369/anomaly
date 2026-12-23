@@ -280,3 +280,7 @@ TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态�
 ## TASK-023 正常冻结补记（2026-12-23）
 
 TASK-023 仅正常风险门通过，见[分项](../reports/TASK-023-BACKBONES-BASELINES.md)。保留 P，不据此宣称新骨干定位收益或推理加速。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+[已见输入阻塞](../results/backbones_baselines/seen-rgb-isolation-and-capacity.json)不构成 S 骨干的科学负结果。PatchCore 与 AnomalyDINO 只能登记为未评估；无已审阅作者桥接和原生等价性回执，不用权重或演示回调补数。保留 P。

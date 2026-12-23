@@ -16,3 +16,7 @@
 ```bash
 python -B results/backbones_baselines/audit-normal-freeze.py --repo . --job "$JOB" --job-sha256 "$JOB_SHA" --handoff "$HANDOFF" --handoff-sha256 "$HANDOFF_SHA"
 ```
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+[最新机器可读状态](post-freeze-status.json) · [保管方公开的原样回执](seen-rgb-isolation-and-capacity.json) · [两项基线的固定源码和独立验收清单](baseline-remediation.md)。S 已完成正常链；已见角色容量通过但隔离阻塞，0 次真实已见预测或评分。旧阶段文件保留。
