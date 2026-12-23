@@ -1,0 +1,59 @@
+{
+  "schema": "task023_supplemental_synthetic_test_v1",
+  "task": "TASK-023 / Issue 71 / PR 73",
+  "tested_head": "5a33144e93ebd8614a934091602a83313730a92d",
+  "unchanged_scientific_freeze": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "base": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "start_utc": "2026-12-23T05:21:53.051588+00:00",
+  "end_utc": "2026-12-23T05:21:53.208488+00:00",
+  "unittest_wall_seconds": 0.1568859370000002,
+  "local_environment": {
+    "platform": "Windows host / Linux WSL",
+    "python": "3.11.11",
+    "torch": "2.2.2+cu121",
+    "torch_build_cuda": "12.1",
+    "numpy": "1.26.4",
+    "scipy": "1.13.0",
+    "pillow": "10.4.0",
+    "device": "CPU",
+    "cuda_visible_devices": "-1",
+    "cuda_initialized_after": false,
+    "omp_mkl_openblas_threads": 1
+  },
+  "single_test": "test_phase.Geometry.test_torch_gamma_match_loo_and_readout",
+  "result": "PASS",
+  "run": 1,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "expected_failures": 0,
+  "unexpected_successes": 0,
+  "equivalent_cli": "CUDA_VISIBLE_DEVICES=-1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=tests/task023 python -B -s -m unittest -v test_phase.Geometry.test_torch_gamma_match_loo_and_readout",
+  "original_suite": "64 passed, 1 skipped in the original 65-test suite. Only that one skipped test executed here; not a full local 65-test rerun.",
+  "checks": [
+    "Generated seed-4 FP16 bank, 18 x 10 x 3 x 4 x 5; off-diagonal gamma vs independent NumPy calculation.",
+    "Three finite-neighborhood same-lamp leave-one-out distances vs explicit loops; fused lamp mean.",
+    "Constant 63-grid pixel readout and lifted 32-grid readout identity."
+  ],
+  "scope": "Only the synthetic CPU kernel/readout unit test. No image, mask, model, weight, real inference, training, or GPU stage. Public historical lamp-assignment table used in synthetic setUp. This does not verify real ViT-S, actual feature extraction, hardware kernel parity on GPU, or cross-backbone performance. All blocked real-data stages remain NOT_RUN; P unchanged.",
+  "input_sha256": {
+    "tests/task023/test_phase.py": "8e8feb7bf6fcff3432b4190de496b383a767ad2b6a4b55fded771a6b0c26e740",
+    "tools/task023/engine.py": "987c1fa268a3b9416970fa5f39e53e64e5ef794621bb305522a6e29374253f24",
+    "tools/task023/phase.py": "2f186b059fa9872a5950ec18c7280cd73415613faa90da84e68417ee221b6fdb",
+    "tools/task023/common.py": "c99bac31357459208b7041d9b2b26ae960c79690e2f3ae0b3d1639e13e4811e7",
+    "tools/attribution/phase_math.py": "1a7281c8019e813037ac9fc56bf9a5e2d40a643257950a92549c16a1be1f16b9",
+    "tools/attribution/phase_stats.py": "477318778319da502ec15c4069a9101c448e058a65de70eaa778df6fbb0262f4",
+    "tools/attribution/miispr_math.py": "e6b1c8ae89d8d5704eeb5f96a0b945c04dc0c93a15772fafca378b38762dc247",
+    "results/backbones_baselines/protocol.json": "1ae9d4e5909b317c97363df478fcc47b2a1e6e81e48c6c9321f357b2a2e21f42",
+    "results/multi_illumination_residual/assignments.csv": "c52049e2a493f66ed312c544a1ffa47718bc4cf29a100d7f6f189cabecbf1647",
+    "results/backbones_baselines/tests.log": "f630e5a4daafaceca5bfee2775be6d16decd5cbf0572f0712edbe0da8438b32e"
+  },
+  "unittest_output": [
+    "test_torch_gamma_match_loo_and_readout (test_phase.Geometry.test_torch_gamma_match_loo_and_readout) ... ok",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 1 test in 0.157s",
+    "",
+    "OK"
+  ]
+}
