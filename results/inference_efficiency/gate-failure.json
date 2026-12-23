@@ -1,0 +1,8 @@
+{
+  "stage": "gate",
+  "production": "f6538eb7f857d380d6590a7450ee58c5c7c1ca16",
+  "ended_utc": "2026-12-22T02:32:26Z",
+  "error": "BLOCKED_NUMERIC normal archive parity Bird A",
+  "kind": "ValueError",
+  "host_rss": 3194945536
+}

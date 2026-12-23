@@ -1,0 +1,1421 @@
+{
+  "volumes_objects_per_class": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "by_category": {
+    "Bird": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 20.265423531333337,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 34.34253888666667,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 34.6384938275,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 493.5674476059994,
+          "query_seconds_per_object": 34.270292603,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 527.8377402089994,
+              "amortized_seconds_per_object": 527.8377402089994
+            },
+            "10": {
+              "total_seconds": 836.2703736359994,
+              "amortized_seconds_per_object": 83.62703736359994
+            },
+            "100": {
+              "total_seconds": 3920.596707905999,
+              "amortized_seconds_per_object": 39.205967079059995
+            },
+            "1000": {
+              "total_seconds": 34763.860050606,
+              "amortized_seconds_per_object": 34.763860050606
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 60.29846587216667,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 26.02817326916667,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    },
+    "Car": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 19.58129826016667,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 34.27821252216666,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 33.747071514333335,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 468.28601963200344,
+          "query_seconds_per_object": 33.21092576349999,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 501.4969453955034,
+              "amortized_seconds_per_object": 501.4969453955034
+            },
+            "10": {
+              "total_seconds": 800.3952772670034,
+              "amortized_seconds_per_object": 80.03952772670033
+            },
+            "100": {
+              "total_seconds": 3789.3785959820025,
+              "amortized_seconds_per_object": 37.89378595982002
+            },
+            "1000": {
+              "total_seconds": 33679.21178313199,
+              "amortized_seconds_per_object": 33.67921178313199
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 59.663414658499995,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 26.452488895000005,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    },
+    "Cube": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 20.055589580999996,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 34.67892463583333,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 34.335277223,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 496.22330746399894,
+          "query_seconds_per_object": 33.59613039366666,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 529.8194378576655,
+              "amortized_seconds_per_object": 529.8194378576655
+            },
+            "10": {
+              "total_seconds": 832.1846114006655,
+              "amortized_seconds_per_object": 83.21846114006655
+            },
+            "100": {
+              "total_seconds": 3855.8363468306648,
+              "amortized_seconds_per_object": 38.55836346830665
+            },
+            "1000": {
+              "total_seconds": 34092.35370113066,
+              "amortized_seconds_per_object": 34.09235370113066
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 60.34593383283334,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 26.74980343916668,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    },
+    "Dice": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 19.4539136544,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 33.1996522976,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 32.60010021019999,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 474.7683543460007,
+          "query_seconds_per_object": 32.639715715399994,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 507.4080700614007,
+              "amortized_seconds_per_object": 507.4080700614007
+            },
+            "10": {
+              "total_seconds": 801.1655115000007,
+              "amortized_seconds_per_object": 80.11655115000006
+            },
+            "100": {
+              "total_seconds": 3738.739925886,
+              "amortized_seconds_per_object": 37.38739925886
+            },
+            "1000": {
+              "total_seconds": 33114.484069745995,
+              "amortized_seconds_per_object": 33.11448406974599
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 55.503185462400005,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 22.86346974700001,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    },
+    "Doll": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 19.105794987,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 32.222730438,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 32.7593288835,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 474.05907076800213,
+          "query_seconds_per_object": 32.88489694416666,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 506.9439677121688,
+              "amortized_seconds_per_object": 506.9439677121688
+            },
+            "10": {
+              "total_seconds": 802.9080402096687,
+              "amortized_seconds_per_object": 80.29080402096687
+            },
+            "100": {
+              "total_seconds": 3762.5487651846684,
+              "amortized_seconds_per_object": 37.62548765184668
+            },
+            "1000": {
+              "total_seconds": 33358.956014934665,
+              "amortized_seconds_per_object": 33.35895601493466
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 56.16615179216668,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 23.28125484800002,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    },
+    "Holder": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 19.275030101166667,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 32.541395849333334,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 33.682228908666666,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 477.0790582759946,
+          "query_seconds_per_object": 32.722998331333336,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 509.8020566073279,
+              "amortized_seconds_per_object": 509.8020566073279
+            },
+            "10": {
+              "total_seconds": 804.309041589328,
+              "amortized_seconds_per_object": 80.43090415893279
+            },
+            "100": {
+              "total_seconds": 3749.3788914093284,
+              "amortized_seconds_per_object": 37.49378891409328
+            },
+            "1000": {
+              "total_seconds": 33200.07738960933,
+              "amortized_seconds_per_object": 33.20007738960933
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 59.024185754,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 26.301187422666665,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    },
+    "Motor": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 19.011227297166666,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 32.42019848683333,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 32.910221924666665,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 472.9898491589993,
+          "query_seconds_per_object": 32.565915386499995,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 505.5557645454993,
+              "amortized_seconds_per_object": 505.5557645454993
+            },
+            "10": {
+              "total_seconds": 798.6490030239993,
+              "amortized_seconds_per_object": 79.86490030239992
+            },
+            "100": {
+              "total_seconds": 3729.581387808999,
+              "amortized_seconds_per_object": 37.29581387808999
+            },
+            "1000": {
+              "total_seconds": 33038.905235659,
+              "amortized_seconds_per_object": 33.038905235658994
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 56.39640098616667,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 23.830485599666677,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    },
+    "Ring": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 19.573153607333335,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 33.487012243833334,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 34.524986461333334,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 472.0685894500057,
+          "query_seconds_per_object": 32.78200157249999,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 504.8505910225057,
+              "amortized_seconds_per_object": 504.8505910225057
+            },
+            "10": {
+              "total_seconds": 799.8886051750056,
+              "amortized_seconds_per_object": 79.98886051750056
+            },
+            "100": {
+              "total_seconds": 3750.2687467000046,
+              "amortized_seconds_per_object": 37.502687467000044
+            },
+            "1000": {
+              "total_seconds": 33254.070161949996,
+              "amortized_seconds_per_object": 33.25407016195
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 55.89534502200001,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 23.11334344950002,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    },
+    "Teapot": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 20.55648844783333,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 34.889908992833334,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 35.30840827333333,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 488.09251762701024,
+          "query_seconds_per_object": 34.436442220833335,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 522.5289598478436,
+              "amortized_seconds_per_object": 522.5289598478436
+            },
+            "10": {
+              "total_seconds": 832.4569398353436,
+              "amortized_seconds_per_object": 83.24569398353435
+            },
+            "100": {
+              "total_seconds": 3931.736739710344,
+              "amortized_seconds_per_object": 39.31736739710344
+            },
+            "1000": {
+              "total_seconds": 34924.534738460345,
+              "amortized_seconds_per_object": 34.924534738460345
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 61.083252047500004,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 26.64680982666667,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    },
+    "Tube": {
+      "methods": {
+        "A": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 19.12784689066667,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "B": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 32.89577481716667,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "P": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 32.95331192966667,
+          "unknown_charges": [
+            "bp_gamma"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        },
+        "C20": {
+          "setup_status": "measured_or_verified_not_applicable",
+          "setup_seconds": 483.5501702509937,
+          "query_seconds_per_object": 33.3799009945,
+          "unknown_charges": [],
+          "by_volume": {
+            "1": {
+              "total_seconds": 516.9300712454937,
+              "amortized_seconds_per_object": 516.9300712454937
+            },
+            "10": {
+              "total_seconds": 817.3491801959937,
+              "amortized_seconds_per_object": 81.73491801959936
+            },
+            "100": {
+              "total_seconds": 3821.5402697009936,
+              "amortized_seconds_per_object": 38.215402697009935
+            },
+            "1000": {
+              "total_seconds": 33863.45116475099,
+              "amortized_seconds_per_object": 33.86345116475099
+            }
+          }
+        },
+        "B40": {
+          "setup_status": "unknown",
+          "setup_seconds": null,
+          "query_seconds_per_object": 56.735203923499995,
+          "unknown_charges": [
+            "gamma_seconds"
+          ],
+          "by_volume": {
+            "1": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "10": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "100": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            },
+            "1000": {
+              "total_seconds": null,
+              "amortized_seconds_per_object": null
+            }
+          }
+        }
+      },
+      "c20_vs_b40": {
+        "shared_charges_cancelled": [],
+        "steady_query_saving_seconds": 23.355302928999993,
+        "first_integer_with_durable_saving": null,
+        "last_integer_with_temporary_saving": null,
+        "strict_criterion": "setup_C20 + N*time_C20 < setup_B40 + N*time_B40, N >= 1",
+        "status": "unknown_setup",
+        "incremental_setup_seconds": null
+      }
+    }
+  },
+  "scope": "single method deployment with known class; model startup omitted as shared, measured query includes actual reference transfer; null denotes unknown"
+}

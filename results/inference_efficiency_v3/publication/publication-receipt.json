@@ -1,0 +1,29 @@
+{
+  "input_sha256": {
+    "latency.csv": "a439d72782cfb772fce68f842977a336b8b76d9bd3b928a4ae92a31002dea00a",
+    "budgets.json": "b50501241930d5729adc022d992b9a011515ae2ec24e8f067f36110bf5588e01",
+    "timings.json": "6ef5ed8bc81a4f935edb9b29e01d01cce0868482bd8d7088adb077845bad17bc",
+    "costs.json": "cbff1e70e259336b8c0cfb1c8820a7a21be3ba0f6aceefb8ee05d2869edc547e",
+    "diagnostics.json": "c7989e8a1308c54e1d8988ba48ca9c3f6eff5102234cebf7565a902fa6cb592c",
+    "warmups.json": "6646a13ad1c4406a4d695598d945320e6e6c8b8eddb8584823fd8729fabf17f6",
+    "bank-bindings.json": "1f3a850962f5be1898f50969be5e957966009838740c6a0a2a91ad11173655de",
+    "bank-gate-bindings.json": "0f53aef6d313ee709a230443f5c0032fc5921ce88b8abf3ff9c52d91b1c7795c"
+  },
+  "figures": {
+    "accuracy_latency": "MEASURED_TIMING_AND_HISTORICAL_AP",
+    "diagnostic_stages": "MEASURED_TEN_CLASS_CELLS",
+    "amortization": "COMPLETE_TEN_CLASS_METHODS:C20"
+  },
+  "output_sha256": {
+    "amortization-frozen-configuration.json": "86a8b8ead93c9b5d26d2bbbb79dcb7300c83b364904bf55b3d8439475d76ace7",
+    "amortization.json": "6afc4aade55a31356ae542146ec23325af9a9cd4c249934a8ecef09a653dcf3a",
+    "excluded-warmup-seconds.json": "96cb0b2e2a90edebab54d166a57978edddbe25594a7c8617cfda75d0edb2d8ca",
+    "figure-1-accuracy-latency.svg": "bf5aa2d08e638f3e254f18e9b60e67892fd101d0fee254759ad7637a78030260",
+    "figure-2-stage-diagnostics.svg": "c6a841baca191bea97a452266be311f26ed1198c592893416aefa751de3bbc86",
+    "figure-3-bank-and-amortized.svg": "99121b60206a55556e2098f530bb023587726550805865177f7a9cc5b7e407ee",
+    "historical-ap.json": "255a5ae3474826df9c06a01c7d74448f223bacb58db6cde23e579ff6f2b541a5",
+    "independent-audit.json": "940a2181c9c6cad97df9115357b99e836f234ae7975a13f21c9309cd70bdd034",
+    "normalized-setup.json": "461dfc2fe7e881f1da07c280db95b4d7fc6de4eb3cee1f6f7c244f5109dcffdb",
+    "split-stage-seconds.json": "ba75c701e892434e066a1ca1dc47af32548a89ede79b7d1cadd2c015ef8a4ac2"
+  }
+}

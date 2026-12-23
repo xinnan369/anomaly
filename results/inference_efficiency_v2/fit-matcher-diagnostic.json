@@ -1,0 +1,76 @@
+{
+  "label": "V2 failed-fit isolation only, no RGB encode and no development",
+  "category": "Bird",
+  "view": 0,
+  "phases": [
+    {
+      "phase": 0,
+      "fp16_bank_payload_matches_historical": true,
+      "full18_loo_vs_fit_archive": {
+        "lamp_max_abs": 0.0,
+        "grid_mean_max_abs": 0.0
+      },
+      "frozen_v2_sentinel_vs_full18_loo": {
+        "lamp_max_abs": 3.0994415283203125E-06,
+        "grid_mean_max_abs": 8.810311555862427E-07
+      },
+      "sentinel_only_reference_columns_preserved_vs_full18_loo": {
+        "lamp_max_abs": 3.0994415283203125E-06,
+        "grid_mean_max_abs": 8.810311555862427E-07
+      },
+      "passes_frozen_fit_lamp_gate": false
+    },
+    {
+      "phase": 1,
+      "fp16_bank_payload_matches_historical": true,
+      "full18_loo_vs_fit_archive": {
+        "lamp_max_abs": 0.0,
+        "grid_mean_max_abs": 0.0
+      },
+      "frozen_v2_sentinel_vs_full18_loo": {
+        "lamp_max_abs": 3.5762786865234375E-06,
+        "grid_mean_max_abs": 9.98377799987793E-07
+      },
+      "sentinel_only_reference_columns_preserved_vs_full18_loo": {
+        "lamp_max_abs": 3.5762786865234375E-06,
+        "grid_mean_max_abs": 9.98377799987793E-07
+      },
+      "passes_frozen_fit_lamp_gate": false
+    },
+    {
+      "phase": 2,
+      "fp16_bank_payload_matches_historical": true,
+      "full18_loo_vs_fit_archive": {
+        "lamp_max_abs": 0.0,
+        "grid_mean_max_abs": 0.0
+      },
+      "frozen_v2_sentinel_vs_full18_loo": {
+        "lamp_max_abs": 3.5762786865234375E-06,
+        "grid_mean_max_abs": 8.21426510810852E-07
+      },
+      "sentinel_only_reference_columns_preserved_vs_full18_loo": {
+        "lamp_max_abs": 3.5762786865234375E-06,
+        "grid_mean_max_abs": 8.21426510810852E-07
+      },
+      "passes_frozen_fit_lamp_gate": false
+    },
+    {
+      "phase": 3,
+      "fp16_bank_payload_matches_historical": true,
+      "full18_loo_vs_fit_archive": {
+        "lamp_max_abs": 0.0,
+        "grid_mean_max_abs": 0.0
+      },
+      "frozen_v2_sentinel_vs_full18_loo": {
+        "lamp_max_abs": 3.6954879760742188E-06,
+        "grid_mean_max_abs": 8.456408977508545E-07
+      },
+      "sentinel_only_reference_columns_preserved_vs_full18_loo": {
+        "lamp_max_abs": 3.6954879760742188E-06,
+        "grid_mean_max_abs": 8.456408977508545E-07
+      },
+      "passes_frozen_fit_lamp_gate": false
+    }
+  ],
+  "first_failed_phase": 0
+}

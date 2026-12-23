@@ -1,0 +1,26 @@
+{
+  "decision": "BLOCKED_NUMERIC",
+  "phase": "normal_correctness_gate",
+  "primary_timing": "NOT_RUN",
+  "formal_rows": 0,
+  "expected_formal_rows": 1475,
+  "gate_checks_completed": 1,
+  "expected_gate_checks": 50,
+  "gate_exit": 1,
+  "first_failure": {
+    "category": "Bird",
+    "method": "A"
+  },
+  "gate_started_utc": "2026-12-22T02:23:17Z",
+  "gate_exit_utc": "2026-12-22T02:32:27Z",
+  "gate_sha": "f6538eb7f857d380d6590a7450ee58c5c7c1ca16",
+  "fit_sha": "519125b609173d0c69bca34a6669b955cb619e3d",
+  "synthetic_unittests_passed": 21,
+  "independent_audit_self_test": "PASS",
+  "limits": {
+    "distance_and_native": 0.000002,
+    "pixel": 0.00001
+  },
+  "diagnostic_scope": "Bird view 0 pairing of normal development inputs for correctness only",
+  "no_calibration_or_test": true
+}

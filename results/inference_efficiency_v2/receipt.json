@@ -1,0 +1,26 @@
+{
+  "decision": "BLOCKED_NUMERIC_FIT",
+  "v1_archive": "ebe2eaf64f43262df655db4d566d76a8738b8fe1",
+  "v2_freeze": "33fafc08901bab8d089345ab72aef7233c11a2bd",
+  "fit_exit": 1,
+  "fit_first_failed": {
+    "category": "Bird",
+    "view": 0,
+    "method": "B40",
+    "phase": "O",
+    "layer": "per_lamp_match",
+    "observed": 0.0000030994415283203125,
+    "tolerance": 0.000002
+  },
+  "fit_reference_inputs_encoded": 720,
+  "fit_encoder_batches": 36,
+  "fit_private_B40_bytes": 1097349632,
+  "synthetic_tests": 35,
+  "development_gate": "NOT_RUN",
+  "development_rows": 0,
+  "timing": "NOT_RUN",
+  "timing_rows": 0,
+  "registered_timing_rows": 1475,
+  "retained_baseline": "P",
+  "no_calibration_or_test": true
+}
