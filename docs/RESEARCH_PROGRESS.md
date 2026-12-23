@@ -70,3 +70,7 @@ GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B
 ## TASK-023：来源与共同覆盖核实
 
 基于固定父线小表复核 699 件、8,388 视角。保存 ViT-B 逐类和风险证据；INP-Former 原版 10 类，Dinomaly 原版 9 类，稳定版 Doll 另列。S/14 和另外两种主流方法无新预测；未重开旧 E3。[共同类别主表](../results/backbones_baselines/archive/common_support.csv) · [报告](../reports/TASK-023-BACKBONES-BASELINES.md)。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+ViT-S 的 probe、fit、calibration、development 已完成；480 个参考库逐字节复核、三项正常风险门通过。[正常阶段证据](../results/backbones_baselines/normal-gate-audit.json)。已见预测/评分及新基线均未启动。

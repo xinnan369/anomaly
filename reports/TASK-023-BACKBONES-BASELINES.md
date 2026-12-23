@@ -57,3 +57,19 @@ Dinomaly/Doll 原版失败留 NA；其独立稳定版 Doll AP=23.52040%，绝不
 此前的“未取得权重”已由[本机离线核验回执](../results/backbones_baselines/local-s-weights-preflight.json)更新。主实验的 ViT-S/14 reg4 与 AnomalyDINO 用的无寄存器 ViT-S 长度和冻结的完整候选 SHA-256 均匹配；PatchCore 的 WR50 V1 长度和官方文件名的 SHA 前八位匹配，实测全哈希见回执，不当作官方公布的全哈希。三项合计 314,798,392 字节，由负责人提供，执行端未下载。此前跳过的 CPU 合成用例[已单独通过](../results/backbones_baselines/local-torch-cpu-supplement.json)，不等同于真实 GPU 数据验证。
 
 原机已有 CUDA；在历史项目、模型缓存和清单位置，未确认冻结版本的干净 DINOv2 源码及带独立可信摘要的 fit、calibration、development 单角色原图清单。历史解释器也未装真实运行器要求的 psutil。历史特征库哈希不是逐帧 PNG 哈希，不能拿自建清单自证。即使有模型文件也不打开混合元数据、原图、测试标签或掩膜；正式 probe、建库、校准、开发和已见评价均未启动，未占用评价次数。两种主流基线还缺冻结口径的作者实现一致性桥接；不将权重到位记为新增模型结果。P 不变。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+**ViT-S/14-reg4 的正常探针、建库、校准和开发均通过；尚未做已见缺陷预测或评分。** P 保留。这次结果只支持正常风险门放行，不证明 Pixel AP、非劣、跨骨干定位收益或独立数据集泛化。
+
+| 已冻结的正常开发门（C20 相对 P） | 实测 | 通过条件 |
+|---|---:|---:|
+| 八连通域总数 | 835 / 1,020，比例 0.81863 | ≤1.10 |
+| 报警面积差（百分点） | +0.00850，95% 区间 [−0.00821, +0.02874] | 上界 ≤+0.10 |
+| 报警件率差（百分点） | −3.33333，95% 区间 [−8.33333, 0.00000] | 上界 ≤+5.00 |
+
+59 件正常开发品，按类等权；同件配对，类内重抽 10,000 次，seed 420122。180/60/59 个正常 fit/校准/开发身份互斥，共核对 35,880 个 RGB 槽位。另独立核对 10 个类建库文件和 480 个 FP16 银行的全部字节（含 NPY 头 65,841,008,640 B），以及 10 套校准切点与同一私有冻结件的绑定。相对历史 B 骨干，120 个类×视角中 51 个改变了灯对；按五个无序灯对与历史集合的交集计，600 对中有 190 对不同。该差异不是定位效果。
+
+[版本化正常冻结锚点](../results/backbones_baselines/normal-freeze.json) · [独立核验与实际资源](../results/backbones_baselines/normal-gate-audit.json) · [逐类正常风险](../results/backbones_baselines/normal-development-class.csv) · [冻结前只读复核脚本](../results/backbones_baselines/audit-normal-freeze.py)。脚本只读带独立摘要的正常 job/handoff、正常回执和特征库，不读 RGB、测试清单、标签、掩膜或预测。正式独立验收尚未给出，未合并。
+
+[仅正常数据的容量预测](../results/backbones_baselines/seen-capacity-forecast-normal-only.json)：按各类正常 RGB 字节数外推，一份完整 699 件输入约 107.53 GiB，两份约 215.06 GiB，均非实际 seen 大小；六组预测数组另需 9.41 GiB 净载荷。已见阶段及两个主流基线本次均未启动。

@@ -6,3 +6,13 @@
 - [结论报告](../../reports/TASK-023-BACKBONES-BASELINES.md) · [源/输出 SHA](archive/manifest.json) · [历史独立核查](archive/checks.json)
 - [类×方法覆盖](archive/coverage.csv) · [同覆盖交集](archive/common_support.csv) · [历史效应与区间](archive/ap_effect_macro.csv) · [删一类](archive/ap_leave_one.csv) · [误报](archive/risk_macro.csv) · [7/14 px 风险](archive/near_class.csv)
 - [运行及隔离说明](runbook.md)。所有文件位置均相对仓库；离线私有角色/原图/掩膜、机密清单与完整预测留在仓外。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+[版本化锚点](normal-freeze.json)、[四阶段及 480 个库核验](normal-gate-audit.json)、[逐类风险](normal-development-class.csv)、[仅用正常数据估算的容量](seen-capacity-forecast-normal-only.json)。原 `stage-status.json` 保留为最初交付快照；以本补记更新 S 的正常状态。已见预测、标签和评分均未开启。
+
+冻结前的独立复核只读，需经授权的本地四阶段正常封印；绝不把私有角色清单、身份或原图上传。示例：
+
+```bash
+python -B results/backbones_baselines/audit-normal-freeze.py --repo . --job "$JOB" --job-sha256 "$JOB_SHA" --handoff "$HANDOFF" --handoff-sha256 "$HANDOFF_SHA"
+```

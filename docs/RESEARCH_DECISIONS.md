@@ -276,3 +276,7 @@ TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态�
 ## TASK-023：限制跨骨干推断
 
 历史已见 M²AD 上，C20 比 R20 的像素逼近 MSE 比为 0.76723，但 AP 差只有 +0.00901 pp（95% 跨零）；这不是定位优势，也不是时延。S-reg4 缺少合规权重和正常冻结，交互/泛化均未定；保留 P。[效应表](../results/backbones_baselines/archive/ap_effect_macro.csv)。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+TASK-023 仅正常风险门通过，见[分项](../reports/TASK-023-BACKBONES-BASELINES.md)。保留 P，不据此宣称新骨干定位收益或推理加速。

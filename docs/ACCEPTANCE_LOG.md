@@ -122,3 +122,7 @@
 ## TASK-023 独立提交，待验收
 
 状态为 PARTIAL / BLOCKED_ASSETS，非负责人验收或合并。65 项测试中 64 通过、1 项真 PyTorch 核验证因环境缺失跳过；历史独立审计核对 68 个源和 19 个产物。无新增真实评价尝试。[证据与局限](../reports/TASK-023-BACKBONES-BASELINES.md)。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+这是执行侧正常门和封印[自检](../results/backbones_baselines/normal-gate-audit.json)，不是外部独立验收：四项正常阶段 PASS，尚无已见预测或评分，未合并。

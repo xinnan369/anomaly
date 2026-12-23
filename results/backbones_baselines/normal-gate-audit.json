@@ -1,0 +1,113 @@
+{
+  "audit_did_not_open_raw_RGB_masks_or_test_indexes": true,
+  "bank_audit": {
+    "all_480_shape_dtype_model_producer_and_gamma_checks": true,
+    "calibration_cut_sets_matched_to_freeze": 10,
+    "class_fit_file_hashes_verified": 10,
+    "classes": 10,
+    "fp16_payload_bytes": 65840947200,
+    "full_bank_files_independently_rehashed": 480,
+    "phases_per_view": 4,
+    "physical_bytes_including_numpy_headers": 65841008640,
+    "views_per_class": 12
+  },
+  "fit_pairing_vs_historical_B": {
+    "changed_class_views_of_120": 51,
+    "changed_pair_positions_of_600": 190
+  },
+  "normal_development": {
+    "C20_domains": 835,
+    "C20_minus_P_alarmed_object_percentage_points": [
+      -3.333333333333333,
+      -8.333333333333334,
+      0
+    ],
+    "C20_minus_P_area_percentage_points": [
+      0.008496758078231293,
+      -0.008207443133503403,
+      0.028737856633538835
+    ],
+    "C20_to_P_domains_ratio": 0.8186274509803921,
+    "P_domains": 1020,
+    "classes": 10,
+    "interval": "two-sided ordinary 95%; P and C20 on the same normal specimens, classes equally weighted",
+    "limits": {
+      "alarmed_object_difference_upper_pp_max": 5,
+      "area_difference_upper_pp_max": 0.1,
+      "domains_ratio_max": 1.1
+    },
+    "objects": 59,
+    "paired_within_class_replicates": 10000,
+    "seed": 420122,
+    "verdict": "PASS"
+  },
+  "normal_key_and_role_binding": {
+    "normal_populations_pairwise_disjoint": true,
+    "probe_reuses_only_fit": true,
+    "same_private_key_commitment": true,
+    "specimens": {
+      "calibration": 60,
+      "development": 59,
+      "fit": 180
+    },
+    "verified_normal_slots": {
+      "calibration": 7200,
+      "development": 7080,
+      "fit": 21600
+    }
+  },
+  "normal_stage_status": {
+    "calibration": "PASS",
+    "development": "PASS",
+    "fit": "PASS",
+    "probe": "PASS"
+  },
+  "primary_effects": "NOT_ESTIMATED",
+  "private_freeze_sha256": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee",
+  "private_stage_receipt_sha256": {
+    "cal": "914b5ede32b37cdee92480c33f5d7b04f512ea3ffbc007a5c83733063948387d",
+    "dev": "60c02ffa63da94cc4dbdeb1075eee0d88c3d85d0862b7eac0797a63a7f29b9fd",
+    "fit": "ae80d805830efe927fd14259206443eec0183d915006b26bdb72bb1b732319d3",
+    "probe": "27a09f5bd49e8b5b0ac99a335daaa2a1baa6936496bdafb9dc6d0cf94987b82a"
+  },
+  "producer_commit_sha": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+  "retained_baseline": "P",
+  "schema": "task023-normal-gate-audit-v1",
+  "seen_prediction_or_scoring_at_freeze": "NOT_RUN; no prediction/labels-pack/score directory in this run; private normal job enumerates normal roles only.",
+  "source_kind": "Measured ViT-S/14-reg4 normal-only probe, fit, calibration and development; not an abnormal/seen performance result.",
+  "stage_resources": {
+    "calibration": {
+      "online_speed_claim": false,
+      "peak_cuda_allocated_bytes": 494158848,
+      "peak_observed_rss_bytes": 1181970432,
+      "physical_query_or_bank_encodings": 28800,
+      "rgb_decodes": 7200,
+      "wall_s": 3534.460356405
+    },
+    "development": {
+      "online_speed_claim": false,
+      "peak_cuda_allocated_bytes": 494158848,
+      "peak_observed_rss_bytes": 1188864000,
+      "physical_query_or_bank_encodings": 28320,
+      "rgb_decodes": 7080,
+      "wall_s": 3064.3627459219997
+    },
+    "fit": {
+      "online_speed_claim": false,
+      "peak_cuda_allocated_bytes": 494158848,
+      "peak_observed_rss_bytes": 1460686848,
+      "physical_query_or_bank_encodings": 86400,
+      "rgb_decodes": 21600,
+      "wall_s": 2933.883439608
+    },
+    "probe": {
+      "online_speed_claim": false,
+      "peak_cuda_allocated_bytes": 494158848,
+      "peak_observed_rss_bytes": 1831043072,
+      "physical_query_or_bank_encodings": 800,
+      "rgb_decodes": 200,
+      "wall_s": 24.701664812
+    }
+  }
+}

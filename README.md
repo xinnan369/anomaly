@@ -69,3 +69,7 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 ## TASK-023：跨骨干与主流方法对照
 
 历史 ViT-B 重算及同覆盖官方基线完成；ViT-S/14-reg4 正常与已见评价均未启动，不能宣称跨骨干有效。保留 P。[研究报告](reports/TASK-023-BACKBONES-BASELINES.md) · [可复核证据](results/backbones_baselines/README.md)。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+TASK-023 的 ViT-S 正常阶段已通过并[归档](reports/TASK-023-BACKBONES-BASELINES.md)：59 件正常开发品，C20/P 连通域 835/1,020，其余两项正常风险门也通过。尚无新缺陷评价；P 不变。

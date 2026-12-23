@@ -72,3 +72,7 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 ## TASK-023 独立分支交付
 
 按 [#71 冻结快照](TASK-023.md) 从已验收 020 基点分出，本项仅交付可独立复核部分：历史 B 及两个具有同口径档案的主流方法；S/14、PatchCore、AnomalyDINO 的真实部分前置条件未满足。[阻塞条件和恢复顺序](../results/backbones_baselines/runbook.md)。不改变任何共行任务状态。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+#71 的四个正常阶段已封存，见[版本化正常冻结](../results/backbones_baselines/normal-freeze.json)。本补记不启动 seen 或基线，不扩大原授权；仍按原 #71 一次性评价和预测/标签分离规则执行，不改 P。
