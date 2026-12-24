@@ -1,0 +1,106 @@
+{
+  "broadcast_reference_count_each": 18,
+  "data_source": "six deterministic arithmetic RGB PNGs generated in a new temporary directory, removed after input validation",
+  "features_by_phase": {
+    "D": [
+      6,
+      31,
+      31,
+      768
+    ],
+    "H": [
+      6,
+      32,
+      31,
+      768
+    ],
+    "O": [
+      6,
+      32,
+      32,
+      768
+    ],
+    "V": [
+      6,
+      31,
+      32,
+      768
+    ]
+  },
+  "ff_plus_render_and_metric_seconds": 21.571349,
+  "generated_png_count": 6,
+  "generated_query_encodings": 24,
+  "generated_reference_encodings": 24,
+  "gpu_after_phase_freeMiB_util": [
+    [
+      20775,
+      3
+    ],
+    [
+      20775,
+      3
+    ],
+    [
+      20775,
+      3
+    ],
+    [
+      20775,
+      3
+    ]
+  ],
+  "gpu_initial_freeMiB_util": [
+    [
+      22246,
+      15
+    ],
+    [
+      22242,
+      16
+    ],
+    [
+      22246,
+      14
+    ]
+  ],
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "measured_ff_query_seconds": 0.953831,
+  "mem_fraction_cap": 0.125,
+  "owner_upstream": "a606aa0e1614f23dad70da26430dd66095192141",
+  "packages": {
+    "adeval": "1.1.0",
+    "numpy": "1.26.4",
+    "pillow": "10.4.0",
+    "scipy": "1.13.0",
+    "torch": "2.2.2",
+    "torchvision": "0.17.2"
+  },
+  "preserves_synthetic_A6_area": true,
+  "private_test_specimens": 0,
+  "protected_implementation": "7bb7b45beeed80689a6a74751a0d9d2b4564d903",
+  "public_test_specimens": 0,
+  "pytorch_peak_allocated_MiB": 1384.64,
+  "pytorch_peak_reserved_MiB": 2116.0,
+  "real_fit_or_scoring": false,
+  "real_member_payload_reads": 0,
+  "real_normal_specimens": 0,
+  "repo_commit_at_run": "5ca93dfc4626964d21a380ef2f81bdd2f2f0ef94",
+  "scientific_conclusion": "NOT_TESTED",
+  "scored_maps_shape": [
+    34,
+    224,
+    224
+  ],
+  "six_shapes_source_width_height": [
+    320,
+    256
+  ],
+  "status": "PASS_BOUNDED_SYNTHETIC_CUDA_ONLY",
+  "test_authorization_consumed": false,
+  "timings_scope": "single synthetic shared-device integration canary, unrepresentative fake banks; NOT a real normal-data resource preflight, exclusive timing or runtime estimate",
+  "torch_cuda": "12.1",
+  "toy_ADEval": "OK",
+  "utc": "2026-12-24T15:32:03.334415+00:00",
+  "weight_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "wsl_process_peak_rss_MiB": 1268.77
+}

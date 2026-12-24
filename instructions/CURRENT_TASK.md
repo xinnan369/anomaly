@@ -72,3 +72,5 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 ## TASK-022 · Eyecandies 六光照迁移
 
 本段仅登记 #70 独立分支。协议和实现已冻结，实际正常资产与回执缺失；不得从本分支访问公开测试、重开其他任务或挤占在测设备。 [独立报告](../reports/TASK-022-EYECANDIES.md)。
+
+2026-12-24 进展：十包运输核验及[本机合成 CUDA 联调](../reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)已完成。正式资产绑定仍未完成；先完成正常冻结，再开启唯一一次公开评价。

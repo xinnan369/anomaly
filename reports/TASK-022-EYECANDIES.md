@@ -46,3 +46,5 @@
 ## 采购交接补充
 
 [不可执行的十包草案](../results/eyecandies_transfer/download-plan.draft.json) · [签名前核验与磁盘修正](../results/eyecandies_transfer/ACQUISITION.md)。源码核实不允许先取未知文件再倒填 SHA；Google 带查询的入口和 HTML 确认页不等于可签的二进制 Range 源。已核作者公开论文、发布页、代码许可、正式软件 Release 和既有下载问题；无公开可核的独立数据使用条件、数据修订与十包可信摘要。未替负责人签名，未对外联系，未新增数据传输或实验。
+
+2026-12-24 续查：[十包已在本机、正常队列目录预演](TASK-022-CPU-PREPARATION.md)；[RTX 3090 合成 CUDA 联调与来源核验](TASK-022-LOCAL-CUDA-PREFLIGHT.md)。真实冻结未启动；公开测试仍为 0/500。此前“零传输/未实跑 CUDA”描述相应早期阶段。

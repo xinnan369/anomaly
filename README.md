@@ -69,3 +69,5 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 ## TASK-022 · Eyecandies 六光照迁移
 
 六照明合成迁移已提交独立代码冻结与 CPU 合成核验。尚无已核实的 Eyecandies 十类缓存/下载审批，公开队列 0/500，未评定位性能。 [独立报告](reports/TASK-022-EYECANDIES.md)。
+
+2026-12-24 补充：[十包运输核验](reports/TASK-022-CPU-PREPARATION.md)及[本机合成 CUDA 联调](reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)已完成。真实队列仍为 0/500，未改变 P。
