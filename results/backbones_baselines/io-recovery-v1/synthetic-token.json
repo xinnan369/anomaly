@@ -1,0 +1,40 @@
+{
+  "all_in_actor_checks": 100,
+  "end": "2026-12-24T10:09:07.987389+00:00",
+  "legacy_joint_checks": 69,
+  "legacy_joint_receipt_sha256": "9c058cc0e76d3d88e46e81e3cda458aaad1662eec833849b3e62bda9e6fd4d3e",
+  "legacy_published_producer": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "normal_files_unchanged": 495,
+  "old_runtime_sha256": "47ab7747c368a43245624c0d8a9f00cda2dc0d1a7727d9889f257afb309477c4",
+  "original_incident_comment": 8028865410,
+  "original_scientific_attempts_created_by_synthetics": 0,
+  "owner_authorization_comment": 8028946023,
+  "postflight_checks": 8,
+  "postflight_passed": true,
+  "private_original_receipt_sha256": "e4ada1901e80aac3fe8e7f5914ec827eef7595e9e75a6f3ae5d21e6783369df1",
+  "raw_test_rgb_or_labels_opened": false,
+  "recovery_scope_checks": 29,
+  "runtime_manifest": {
+    "intake": "0d72348904ffd58133ef12dfa7a002fba255c2e95a88fe1702bc393949681030",
+    "joint_probe": "893df3c05d3c4928c8533879dde5ea232248816e3a883ac5cc6d2a98a8256ae4",
+    "namespace": "5cdd69dfe9e84b2724958699036de3c698002ab786c92fad422b3cad46566e94",
+    "proc_alias": "6717337d65c969a3e6bbd5aab597f0ff3f8206ee76257c606860ec3aa9707214",
+    "projection": "f5f7e80e139951d3a9eda384cbb1eb2cda6933b0a0111b76e1d1a7a0fc64d585",
+    "state_fuse": "79565297d90ab578725f4ee4ca5d6ff9946dafd8b35abdf408154118b71b8888",
+    "thread_comm": "a238f70e3159ab3ae30d5671c6e1aaf720a631e0a265e89a7b9ff27d7450e201",
+    "unit": "4b5038956448480fab2a8c047c6ae29943e52fb8190f423ef2c6a6bc5c40be17",
+    "worker": "8f633f2fa7535e4eeb4c33fc978a11f0317faabd64acbb2e031a3f515282bc9d",
+    "wrapper": "093f7745e5dc4c5b51e5945ce20967dfc1dfcda3429190447e8145b6d02cfa2f"
+  },
+  "same_readonly_physical_drive_rejoin_used": true,
+  "schema": "task023-owner-io-recovery-synthetic-joint-v1",
+  "scoring_started": false,
+  "start": "2026-12-24T10:08:14.796912+00:00",
+  "status": "SYNTHETIC_JOINT_PASS",
+  "synthetic_shared_gpu": {
+    "free_MiB": 15651,
+    "index": 0,
+    "total_MiB": 24576,
+    "utilization_percent": 51
+  }
+}
