@@ -1,0 +1,13 @@
+{
+  "frozen_predict_sha256": "1729b3410f490985f75dee3665b1a33e68a1bbb165d18b1852931eedb4073566",
+  "frozen_session_sha256": "8edd0c2a82b0586fe298046c61d9f0d2afe8d4b4fa6956bd669041b6b6cddbff",
+  "headroom_MiB": 4096,
+  "module_sha256": {
+    "__init__.py": "827c59c08b2160dbf4386eb912544eab470d86a652c2fbedec8071948c92c1ff",
+    "policy.py": "338c342f7c993300f753079d35d8afcf96ca376e246b055b48a8dff0ba188c3f",
+    "predict.py": "764081fe66269f607999c57716ca0f44675fdd455f1ad33e07e99e8a8e2817e6"
+  },
+  "schema": "task023-shared-gpu-v1",
+  "scientific_producer_commit_sha": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "timing_claim": false
+}
