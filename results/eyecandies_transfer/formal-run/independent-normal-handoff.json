@@ -1,0 +1,23 @@
+{
+  "actual_formal_artifacts": 63,
+  "bank_samefile_links": 40,
+  "code": "c3fc7402dfb075713cfcab077b57a4611e453253",
+  "cuda_started": false,
+  "formal_receipt_file_sha256": "2841a7c5fc3d789e644d578b69bacf313ecc6d9497a3ec9f1f418d82141397b6",
+  "normal_bank_headers_verified_in_handoff": 40,
+  "normal_identity_count": 11000,
+  "normal_sha256": "7507c90c3a0d3daa4d922ae8ae9947c90bf93b38dcf1908df1b01434eb504344",
+  "prior_artifacts": 73,
+  "private_payload_reads": 0,
+  "prospective_prediction_seconds": 3600.0,
+  "public_payload_reads": 0,
+  "release_digest": "df7208b596c4f362bc8cb1ed56cfa6a784387599799529326868cadd94691737",
+  "role_counts": [
+    180,
+    500,
+    500
+  ],
+  "source_limitations": "owner-approved pinned snapshot, not publisher-certified; unknown prior exposure",
+  "state_id": "50efda56acd670ed1ad819817c9be8683a6cde815b8ef233c162888d344adfe7",
+  "status": "PASS_INDEPENDENT_REAL_FORMAL_NORMAL_HANDOFF_NO_PUBLIC_READ"
+}

@@ -1,0 +1,141 @@
+{
+  "archives": {
+    "CandyCane": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "66ac74c9a3e60648395594d55058c625fb8dc720016983b60cf4e68415476f1c",
+      "size_bytes": 2401843200,
+      "source": {
+        "kind": "previous_independent_copy_from_author_official_source",
+        "viewer": "https://drive.google.com/file/d/1OI0Jh5tUj98j3ihFXCXf7EW2qSpeaTSY/view"
+      }
+    },
+    "ChocolateCookie": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "8070c912a45083be79407fd3f241ebab0f7f933b757a96f837bfd87c5de4d26c",
+      "size_bytes": 2803148800,
+      "source": {
+        "kind": "previous_independent_copy_from_author_official_source",
+        "viewer": "https://drive.google.com/file/d/1PEvIXZOcxuDMBo4iuCsUVDN63jisg0QN/view"
+      }
+    },
+    "ChocolatePraline": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "dfda3b6bed41ccbcd7b3593f7cab893c7c3a49a3e81a79a01cde2c148955150f",
+      "size_bytes": 2748620800,
+      "source": {
+        "archive": "ChocolatePraline.tar",
+        "kind": "fixed_third_party_mirror",
+        "repository": "https://huggingface.co/datasets/myzhaozzz/Eyecandies",
+        "revision": "c0195f89b43f3e1ddb73633619920606f5d63759"
+      }
+    },
+    "Confetto": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "f4b30ab23bab5a9cc36df20c38b2b174040469d3ca0341b00fd60bbcb2848392",
+      "size_bytes": 2566348800,
+      "source": {
+        "archive": "Confetto.tar",
+        "kind": "fixed_third_party_mirror",
+        "repository": "https://huggingface.co/datasets/myzhaozzz/Eyecandies",
+        "revision": "c0195f89b43f3e1ddb73633619920606f5d63759"
+      }
+    },
+    "GummyBear": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "d0ba4d61c8da2b12bb49a2e6e6cd1ca3d04661b6da0bce41cfcddc80140fe68d",
+      "size_bytes": 2886205440,
+      "source": {
+        "archive": "GummyBear.tar",
+        "kind": "fixed_third_party_mirror",
+        "repository": "https://huggingface.co/datasets/myzhaozzz/Eyecandies",
+        "revision": "c0195f89b43f3e1ddb73633619920606f5d63759"
+      }
+    },
+    "HazelnutTruffle": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "dac3afb0090fe7b011b3b7fa7b85a5c2d63bcf954c63c427f65a632f671d3550",
+      "size_bytes": 3562772480,
+      "source": {
+        "archive": "HazelnutTruffle.tar",
+        "kind": "fixed_third_party_mirror",
+        "repository": "https://huggingface.co/datasets/myzhaozzz/Eyecandies",
+        "revision": "c0195f89b43f3e1ddb73633619920606f5d63759"
+      }
+    },
+    "LicoriceSandwich": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "d06c1cb5cbbf28d12276cf75fe306541c4f2e83b5b0ba7484fb01fc7ee025958",
+      "size_bytes": 2821570560,
+      "source": {
+        "archive": "LicoriceSandwich.tar",
+        "kind": "fixed_third_party_mirror",
+        "repository": "https://huggingface.co/datasets/myzhaozzz/Eyecandies",
+        "revision": "c0195f89b43f3e1ddb73633619920606f5d63759"
+      }
+    },
+    "Lollipop": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "2596ffb70882406b78e372f0e3dd7f19e7686a83833e833565e8211379bd40a8",
+      "size_bytes": 2396805120,
+      "source": {
+        "archive": "Lollipop.tar",
+        "kind": "fixed_third_party_mirror",
+        "repository": "https://huggingface.co/datasets/myzhaozzz/Eyecandies",
+        "revision": "c0195f89b43f3e1ddb73633619920606f5d63759"
+      }
+    },
+    "Marshmallow": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "8363bb917e91c399ea79da7e53551197a4b1c93a32a17a5fc520889886969ab9",
+      "size_bytes": 2518374400,
+      "source": {
+        "archive": "Marshmallow.tar",
+        "kind": "fixed_third_party_mirror",
+        "repository": "https://huggingface.co/datasets/myzhaozzz/Eyecandies",
+        "revision": "c0195f89b43f3e1ddb73633619920606f5d63759"
+      }
+    },
+    "PeppermintCandy": {
+      "extraction_verified": true,
+      "extraction_verified_scope": "normal RGB extraction/readback and fresh normal hardlink custody verified; public RGB and labels are separately gated after committed normal freeze",
+      "publisher_sha_or_mirror_byte_equivalence_proven": false,
+      "sha256": "499523d5800c5add427a8efe84e94b59462766fa861c7bea00226faf28bde940",
+      "size_bytes": 2480097280,
+      "source": {
+        "archive": "PeppermintCandy.tar",
+        "kind": "fixed_third_party_mirror",
+        "repository": "https://huggingface.co/datasets/myzhaozzz/Eyecandies",
+        "revision": "c0195f89b43f3e1ddb73633619920606f5d63759"
+      }
+    }
+  },
+  "dataset": "Eyecandies",
+  "integrity_record": {
+    "authorization_sha256": "bce9ef996962d7dfcb980260b3f5cda2109b76999bf94d3020cc1070029e6cd8",
+    "independent_normal_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+    "normal_root_sha256": "1c979c4bf44d7b77bd802c28db1e972f8cc2ba2d0e65e3d88815a687e2acc4da",
+    "previous_extraction_sha256": "13317969cf03369978d6c3d607c06f3da66a8bd2428a41d46cc3b0f5318c8730",
+    "source_limitations": "eight mirrored files not independently shown byte equal to author originals; labels exposure unknown; no new transfer, publisher/digital-signature claim absent"
+  },
+  "public_test_exposure": "unknown",
+  "rights_record": "Author project/download page invites research use and citation. Owner 2026-12-25 12:27:13 Asia/Shanghai approved this fixed-source non-redistributive scientific exception; no separate general dataset license or publisher verification is asserted.",
+  "version": "owner-approved exact content-addressed archive snapshot: eight pinned mirror objects + two independently acquired author-source copies"
+}
