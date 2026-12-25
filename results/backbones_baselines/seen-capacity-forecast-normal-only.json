@@ -1,0 +1,16 @@
+{
+  "estimated_one_full_seen_RGB_copy_bytes": 115458609844,
+  "estimated_two_copies_bytes": 230917219688,
+  "existing_normal_bank_payload_bytes": 65840947200,
+  "forecast_is_not_measurement": true,
+  "fused_boolean_masks_bytes": 420876288,
+  "known_seen_RGB_slots": 83880,
+  "known_seen_specimens": 699,
+  "normal_slot_bytes": 49390795328,
+  "notes": "Normal-only per-class extrapolation is not an exact size nor authorization to access the cohort. Add file headers, staging and scoring scratch. Private RGB and masks, individual IDs, paths and raw manifests are never published.",
+  "operational_reserve_bytes": 8589934592,
+  "planned_physical_phase_encodings": 335520,
+  "schema": "task023-capacity-planning-normal-only-v1",
+  "six_prediction_maps_bytes": 10101030912,
+  "source_of_forecast": "per-class mean bytes/normal slot, reweighted to preregistered class sizes, no seen input queried"
+}

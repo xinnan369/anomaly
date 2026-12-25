@@ -1,0 +1,19 @@
+{
+  "derived_sha256": "70215cb0e795885cebf0f0852cb682e6bcba7a7fae523ec900b0b171184c2aa1",
+  "diff_sha256": "6b22e3757534cd234c57c6e417412854cea11c2c4db9a1c03bd94187d57999ec",
+  "original_frozen_scoring_unchanged": true,
+  "original_slot_validator_pixel_resize_index_gate_and_output_body_byte_exact": true,
+  "real_label_preparations": 0,
+  "schema": "task023-labelprep-sharing-minimal-diff-v1",
+  "shared_contract_sha256": "43046ec74dd38a970987db9833887145435bf110d98775ff9918dfc25e2b90c8",
+  "source_sha256": "9382f9cda38e6d42882b052752efb87d0b3faf3e18edcdbd309e89d478025e12",
+  "whitelisted_transformations": [
+    "external-absolute-imports",
+    "add-independently-pinned-sharing-sidecar",
+    "init-native-reference-vetting",
+    "replace-global-path-rejection-with-only-declared-native-view",
+    "all-sharing-declarations-must-be-consumed",
+    "sidecar-cli-arguments",
+    "pass-sidecar-cli"
+  ]
+}

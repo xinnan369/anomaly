@@ -1,0 +1,99 @@
+{
+  "task": "TASK-023",
+  "issue": 71,
+  "parent": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "base_branch": "research/task-020-pairing-attribution",
+  "branch": "research/task-023-backbones-baselines",
+  "model": "dinov2_vits14_reg",
+  "model_code": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "weight": "dinov2_vits14_reg4_pretrain.pth",
+  "weight_bytes": 88291785,
+  "weight_sha256": "f433177089a681826f849f194ece3bb48f4d63fb38d32fc837e3dc7a4e5641fb",
+  "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+  "classes": [
+    "Bird",
+    "Car",
+    "Cube",
+    "Dice",
+    "Doll",
+    "Holder",
+    "Motor",
+    "Ring",
+    "Teapot",
+    "Tube"
+  ],
+  "roles": {
+    "fit": 180,
+    "calibration": 60,
+    "development": 59,
+    "seen-rgb": 699
+  },
+  "native_size": 448,
+  "eval_size": 224,
+  "layer_1_based": 8,
+  "cls": 1,
+  "reg": 4,
+  "dim": 384,
+  "patch": 14,
+  "pixels_shift": 7,
+  "search_radius": 2,
+  "phases": [
+    "O",
+    "H",
+    "V",
+    "D"
+  ],
+  "methods": {
+    "A": 10,
+    "B": 20,
+    "P": 20,
+    "C20": 20,
+    "R20": 20,
+    "B40": 40
+  },
+  "design_seed": 420190,
+  "risk_seed": 420122,
+  "ap_seed": 420232,
+  "draws": 10000,
+  "ci": [
+    0.95,
+    0.975
+  ],
+  "same_budget_pp": 0.2,
+  "min_positive_classes": 7,
+  "ni_margin_pp": -0.2,
+  "raw_gate": "all specimens, not conditioned on rejection",
+  "normal_risk": {
+    "max_CC_ratio": 1.1,
+    "pixel_hi_pp": 0.1,
+    "objects_hi_pp": 5
+  },
+  "attempts": 1,
+  "raw_export": false,
+  "compute_plan": {
+    "query_rows": 2,
+    "min_free_disk_gib": 30,
+    "reserve_disk_gib": 8,
+    "probe_safety_factor": 1.5,
+    "purpose": "operational limits, not scientific gates; independent task disjoint device and storage during formal timing",
+    "stage_cap_hours": {
+      "probe": 4,
+      "fit": 48,
+      "calibration": 24,
+      "development": 24,
+      "seen-rgb": 168,
+      "score": 24
+    },
+    "forecast_per_stage_max_hours_is_operational_not_effect_gate": true
+  },
+  "primary_freeze_artifact": "results/backbones_baselines/producer.json",
+  "comparison": {
+    "B": "TASK-019 sealed author reproduction; no new B scores or B draw intervals",
+    "S": "TASK-023 requires own fit and normal freeze",
+    "PatchCore": "WR50 V1 layer2/layer3, upstream 10% approx greedy, seed0, n_neighbors=1; per view/lamp fit all18; lock explicit full-frame 224 projection rather than center crop (controlled adaptation); no score without adapter verification",
+    "AnomalyDINO": "default one shot/one seed (0), per class one first fit identity after PCG64(0) permutation shared by every view/lamp, last nonregister ViT-S/14, 448, agnostic, L2_normalized k1, author reference rotations + PCA logic, one build; controlled ten-lamp averaging not original",
+    "INP-Former": "P2 same-mask seed42 frozen 002/005; original 10",
+    "Dinomaly": "P2 original 9 + Doll original failed, stabilized Doll separate",
+    "M2AD": "Synergy/Invariant are protocols; CDO,RD++,MSFlow from primary Table 2 literature-only where no comparable archived predictions; no end-to-end retraining"
+  }
+}

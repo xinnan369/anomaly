@@ -1,0 +1,12 @@
+{
+  "schema": "task023a-public-delivery-pure-fixture-v1",
+  "status": "PASS",
+  "actual_data": false,
+  "scenarios": [
+    "both verified scopes, missing AUPRO",
+    "single N scope, missing AUPRO"
+  ],
+  "assertions": 28,
+  "interpreted": "toy fixtures only; not evidence of a real label or score",
+  "first_invocation": "a guessed optional interpreter path was absent on host (no program execution); verified installed project interpreter passed both fixtures"
+}

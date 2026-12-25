@@ -1,0 +1,22 @@
+{
+  "INP_009A_parity_classes": 10,
+  "M234_groups": 120,
+  "ViT_S_archive": "NA",
+  "archive_new_test_attempts": 0,
+  "cohort": {
+    "abnormal": 499,
+    "normal": 200,
+    "objects": 699,
+    "positive": 88383,
+    "regions": 5681,
+    "tiny": 5645,
+    "views": 8388
+  },
+  "note": "Historical scores only. B fixed point Bcal. No new bootstrap or cross-backbone interaction.",
+  "original_Dinomaly_classes": 9,
+  "original_INP_classes": 10,
+  "parent": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "regression_pairs": 100,
+  "stabilized_Doll_classes": 1,
+  "status": "ARCHIVE_ONLY_PASS"
+}

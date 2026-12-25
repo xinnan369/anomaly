@@ -117,3 +117,29 @@
 ### TASK-020 · #66 · 待独立验收
 
 [第七次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6451362801)确认 TASK-019 单次 E3、保留 GO_PHASE_EFFICIENCY_EXPLORATORY 和 P；[ENV 有限例外](https://github.com/xinnan369/anomaly/pull/65#pullrequestreview-6430756118)止于环境工具。#66 独立授权封存小表复算，未消耗新 E3 授权，不是独立确认。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+
+## TASK-023 独立提交，待验收
+
+状态为 PARTIAL / BLOCKED_ASSETS，非负责人验收或合并。65 项测试中 64 通过、1 项真 PyTorch 核验证因环境缺失跳过；历史独立审计核对 68 个源和 19 个产物。无新增真实评价尝试。[证据与局限](../reports/TASK-023-BACKBONES-BASELINES.md)。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+这是执行侧正常门和封印[自检](../results/backbones_baselines/normal-gate-audit.json)，不是外部独立验收：四项正常阶段 PASS，尚无已见预测或评分，未合并。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+这是执行侧对[公开脱敏保管回执](../results/backbones_baselines/seen-rgb-isolation-and-capacity.json)的归档，不是独立验收通过。两次合成前置检查均未进入隔离 Python，0 次真实已见尝试；S 缺陷效果留空。
+
+## TASK-023 终态补记（2026-12-25，等待独立最终验收）
+
+负责人已通过正常阶段、十类预测保管与恢复、独立 §2 评分前修订；全 60 数组再在实际独立受限配置完整验证，原65＋新版25＋独立45＋新版三角色111合成/回归通过。真实独立元数据计划也通过。源物化唯一尝试首个原生文件未满足冻结精确二值集合；0 文件/0 字节物化，stop 回执与空输出独立复核。正式标签准备/评分均 0，未作历史像素或总体量真实比较，ViT-S 无指标。**终态 PARTIAL / BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY，非性能验收或合并。** [全证据](../reports/TASK-023-BACKBONES-BASELINES.md)。
+
+
+## TASK-023 灰度兼容后的单次终态（2026-12-25）
+
+按[独立审查](https://github.com/xinnan369/anomaly/pull/73#issuecomment-8058375155)独立通过原 65、共享 25、旧独立 45（原 v1；新 v2 不声称旧掩膜函数逐字相同）、新灰度 17、三角色 123 以及真实原字节角色校验。正式唯一 labelprep 返回 1，证明文件说明 BLOCKED_MASK_SEMANTICS_MISMATCH；独立同次见证见[最新状态](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)。真实输出与固定历史三项总体量不符，停止全部新评分，正式score 0/1；不是性能验收。此条为执行交付及独立证据引用，不冒充负责人签名；保持原 PR 草稿，不合并。
+
+## 2026-12-25 · 原 PR #73 的 TASK-023A 独立事后交付（等待项目负责人验收）
+
+新任务保管 1/1、H/N 各 10 类通过；唯一新评分 1/1 已完成，独立数值终检复算全部 120 向量、12 方法宏区间、10 配对对照与两项差中差，未重新评分。[完整报告](../reports/TASK-023A-MASK-SENSITIVITY.md) · [保管/评分准入](../results/task023a_mask_sensitivity/audit/score-admission.json) · [数值独立终检](../results/task023a_mask_sensitivity/audit/independent-final-numeric.json)。原 #71 仍为 PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH，正式 score 0/1；本次独立事后评分 1/1，保留 P。 保持原 PR 草稿，不代表项目负责人签字，不自动合并。

@@ -1,0 +1,36 @@
+{
+  "authorization_comment": 8028946023,
+  "authorization_sha256": "7200a22d65b1b6d339f78aa94016d57dad2420f54d29cbf304bfb1f5627f168c",
+  "entry_sha256": "8f633f2fa7535e4eeb4c33fc978a11f0317faabd64acbb2e031a3f515282bc9d",
+  "evidence_sha256": "018a1c9e4f98652dab45ac3316e1a119f4cd50d726c61f91b8adcb377a4f0127",
+  "first_five_recomputed": false,
+  "job_sha256": "9ab919f8751c983116d2406b8837b7847c1176489c8129dd391d78ac7ebd182f",
+  "new_classes": [
+    "Holder",
+    "Motor",
+    "Ring",
+    "Teapot",
+    "Tube"
+  ],
+  "normal_freeze_sha256": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee",
+  "old_failure_retained": true,
+  "old_failure_sha256": "1121f5a20498e0774d6d8576ebad3686ed32fe56f7b28cf4c3bdd9c7f3fdfeea",
+  "original_attempt_sha256": "9f1232ac9261369403a3793b1d793a7ac8a431e8343371191e697c829d9fc7cf",
+  "original_runtime_sha256": "47ab7747c368a43245624c0d8a9f00cda2dc0d1a7727d9889f257afb309477c4",
+  "producer_commit_sha": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "retained_classes": [
+    "Bird",
+    "Car",
+    "Cube",
+    "Dice",
+    "Doll"
+  ],
+  "revalidation_sha256": "1311759dee6c718d4f213bffbae9dac80dec0bc8db799f9369c3b0c77641e33e",
+  "schema": "task023-physical-io-recovery-v1",
+  "scientific_attempts_total": 1,
+  "sequence": 1,
+  "source_catalog_sha256": "8ec39b50a4af341ff1c3f0f216b9738c6d017e5b936ddc2d9f7e07b6b629a1b8",
+  "source_proof_sha256": "8a9c8ee2cc885126fafcfbb0d8113bd96b60700781aa9558b56fb96451c9b7c0",
+  "started": "2026-12-24T14:21:27.801948+00:00",
+  "status": "RECOVERY_CONSUMED"
+}

@@ -1,5 +1,7 @@
 # 执行报告
 
+**2026-12-25 · [TASK-023A（#74）双口径事后补评已完成，待独立验收](TASK-023A-MASK-SENSITIVITY.md)。** 120/120 单元一次封存，独立重算通过；同一批 699 件 ViT-S 封存预测，H/N 下 C20 相对同预算 B 的宏 Pixel AP 分别 +0.3071/+0.3524 pp，各 9/10 类改善；两口径的 C20−B40 均达到 −0.20 pp 非劣界但点估计略低。两项差中差的校正区间均含零，不证明等价。 原 #71 仍为 PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH，正式 score 0/1；本次独立事后评分 1/1，保留 P。
+
 **2026-12-21 · [TASK-019 E3 单次评价](TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
 
 任务报告按 `TASK-<编号>-REPORT.md` 命名。报告记录任务范围、结果、证据与阻塞，并注明实际使用的命令、环境、参数和随机种子。不适用的字段注明原因。
@@ -63,3 +65,25 @@
 [TASK-019 E1–E2](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [配对风险](../results/complementary_phases/normal-v1/development/risk.json)。TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。
 
 - [TASK-020 · 配对采样与误报来源机制研究](TASK-020-PAIRING-ATTRIBUTION.md)
+
+
+## TASK-023：M²AD 跨骨干与公平性
+
+[TASK-023 报告](TASK-023-BACKBONES-BASELINES.md)：B 档案与覆盖交集通过复核，S 正式阶段未运行，跨骨干结论未定。原版 Dinomaly/Doll 持续留空。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+[TASK-023 正常冻结与分项风险](TASK-023-BACKBONES-BASELINES.md)：S 的正常开发已通过；非缺陷定位结果、非独立验收。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+[TASK-023 分项报告](TASK-023-BACKBONES-BASELINES.md)：正常门通过；真实已见定位未运行，隔离前置阻塞。历史原版 INP-Former 10/10、Dinomaly 9/10；PatchCore/AnomalyDINO 均为未测。
+
+## TASK-023 终态报告补记（2026-12-25）
+
+[TASK-023 · 互补采样跨骨干终态](TASK-023-BACKBONES-BASELINES.md)：ViT-S 正常四阶段及十类真实预测独立审计通过，独立原生标注源首件格式门禁阻塞，0/5,080 文件物化。正式 labelprep/score 皆未运行；AP、非劣、交互及新增基线结果仍 NA，非模型负结果，保留 P。独立完整状态与失败证据均在原 PR #73，等待独立最终验收。
+
+
+## TASK-023 最新终态（2026-12-25）
+
+[原报告](TASK-023-BACKBONES-BASELINES.md)追加灰度兼容后唯一真实标签准备的终态，独立源与输出侧证据见[最新状态](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)。正式尝试1/1；历史总体量门失败，score0/1、所有新指标仍 NA；保留 P，非性能负结果。原先二值门阻塞为历史快照。

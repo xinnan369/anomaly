@@ -1,0 +1,142 @@
+{
+  "schema": "task023-terminal-stage-status-native-gray-v2",
+  "task": "TASK-023",
+  "status": "PARTIAL_BLOCKED_MASK_SEMANTICS_MISMATCH",
+  "owner_delegated_review": "https://github.com/xinnan369/anomaly/pull/73#issuecomment-8058375155",
+  "old_terminal_status_retained": "../../terminal-stage-status.json",
+  "producer": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "freeze_sha256": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee",
+  "retained_baseline": "P",
+  "normal": {
+    "status": "PASS",
+    "stages": [
+      "probe",
+      "fit",
+      "calibration",
+      "development"
+    ],
+    "reference_banks": 480
+  },
+  "prediction": {
+    "status": "PASS_INDEPENDENT_COMPLETE_PREDICTION_CUSTODY",
+    "n": 699,
+    "views": 8388,
+    "classes": 10,
+    "methods": 6,
+    "arrays": 60,
+    "bytes": 10101038592,
+    "attempts": 1,
+    "recovery_events": 1,
+    "first_five_recomputed": 0,
+    "new_prediction_attempts": 0,
+    "prior_failure_retained": true,
+    "read_only_projection_sha256": "ce92dc48d75bd361223c713ab26b5c5702a07f9565be8d8a532a38423a275061"
+  },
+  "label_source": {
+    "status": "PASS_NATIVE_ROLE_ADMISSION_V2",
+    "native_files": 5080,
+    "bytes": 16969333,
+    "shared_slots": 50800,
+    "nomask_slots": 33080,
+    "original_mode": "L",
+    "native_format_audit_sha256": "47dbf16451467bae2d94d3b5b6abea0a5a5e8911b7b8ddafcb7c7ba67a5cb25e",
+    "role_receipt_sha256": "9c28b640843e8ccd0b9db552d37922ffcaeee51fea74a337880ac63ff0a9def4",
+    "native_staging_attempts_under_revised_gate": 1,
+    "prior_binary_source_stage_failure_retained": true,
+    "one_copy_original_bytes_each": true
+  },
+  "gray_compatibility": {
+    "derivative": "699463367330d80420b9afe4f64628acadba3ff7a973126cb07365c529715cfc",
+    "frozen_producer_scorer_unchanged": true,
+    "original_regression_65": 65,
+    "shared_regression_25": 25,
+    "independent_old_v1_regression_45": 45,
+    "new_gray_17": 17,
+    "actual_three_role_synthetic_123": 123,
+    "independent_final_gate_sha256": "2bfdb55d8add24c6f705ff48de38c227db2b7cb3f70846c5309815352c43fa7e"
+  },
+  "labelprep": {
+    "status": "BLOCKED_MASK_SEMANTICS_MISMATCH",
+    "attempts": 1,
+    "allowed_attempts": 1,
+    "claim_sha256": "41113e4bcf5047cfaa2820d1f4ac976cda76cdf812e970c0280d1c32c9368c33",
+    "start_utc": "2026-12-25T06:53:02.211627+00:00",
+    "end_utc": "2026-12-25T07:01:23.856660+00:00",
+    "returncode": 1,
+    "seconds": 501.645033,
+    "terminal_sha256": "5ac583237395278293f1c077343c1177b84430c4dfd8d60b6b957ecf05e8f781",
+    "proof_sha256": "8d040b313ee506875edda6eeec28d21ec1d254a44772acabc55df2ff32e0a50d",
+    "stderr_sha256": "811cc518e273035b631022e8200423a09f3f02a4ff53c89829147ed96f23bee8",
+    "terminal_error": "ValueError: mask semantics mismatch: frozen historical population",
+    "normalized_actual": {
+      "objects": 699,
+      "normal": 200,
+      "abnormal": 499,
+      "views": 8388,
+      "positive": 282328,
+      "regions": 10174,
+      "tiny": 10048
+    },
+    "frozen_historical": {
+      "objects": 699,
+      "normal": 200,
+      "abnormal": 499,
+      "views": 8388,
+      "positive": 88383,
+      "regions": 5681,
+      "tiny": 5645
+    },
+    "completed_locked_classes": 10,
+    "labels_manifest_generated": false,
+    "retry_authorized": false
+  },
+  "independent_witness": {
+    "status": "BLOCKED_MASK_SEMANTICS_MISMATCH",
+    "source_commit_sealed_before_formal_output_contents_read": true,
+    "source_witness_delayed_due_to_disconnect": true,
+    "source_and_output_execution_returncodes": [
+      0,
+      0
+    ],
+    "source_commit_sha256": "a7a1b18cf087747fdc91e4e26b804795074edadb3e2f2d41ad124b3dd74457ad",
+    "source_terminal_sha256": "a1afd649132402560bfba3f499e5a9ad7f04eea723c8d791faacaeb3698e3214",
+    "output_audit_sha256": "eeff1aa8a86dc7ce96d82eb340cd29abf400cf978c4e0ec216837d048e9d0934",
+    "output_terminal_sha256": "de8c433aca20c281ffe4be86f9feaa10a37f030831beb2880551919b349dc3d6",
+    "source_class_raw_sha_and_ordered_per_view_chains_equal": 10,
+    "source_views_covered": 8388,
+    "historical_class_raw_sha_equal": 0,
+    "historical_population_all_equal": false,
+    "formal_opaque_label_order_status": "NOT_AVAILABLE_NO_SEALED_LABEL_MANIFEST",
+    "new_formal_attempts": 0,
+    "new_score_attempts": 0
+  },
+  "score": {
+    "attempts": 0,
+    "allowed_attempts": 1,
+    "score_authorized": false,
+    "available_method_class_results": 0,
+    "all_new_ViT_S_metrics": "NA_NO_SCORE",
+    "C20_B": "NOT_EVALUATED",
+    "C20_B40": "NOT_EVALUATED",
+    "C20_R20": null,
+    "C20_P": null,
+    "P_A": null,
+    "cross_backbone_interaction": "NA_NO_PAIRED_S_SCORES",
+    "historical_ViT_B": "PASS_ARCHIVE_ONLY_NO_REEVALUATION",
+    "INP_Former": "HISTORICAL_10_CLASSES",
+    "Dinomaly": "HISTORICAL_9_CLASSES_ORIGINAL_DOLL_FAILED",
+    "PatchCore": "BLOCKED_AUTHOR_BRIDGE_NO_RESULT",
+    "AnomalyDINO": "BLOCKED_AUTHOR_BRIDGE_NO_RESULT"
+  },
+  "aupro": {
+    "status": "PASS_SYNTHETIC_ONLY_NO_REAL_SCORE",
+    "derivative_sha256": "c47090d1785d4704c5c1a96565dbfe3b6540ec2fa6d48e9f41330526057b7537",
+    "review_sha256": "8ad207826000b11e3accc2ee1a1a358016a5c9a73fddce425fb45723b2d380d7",
+    "frozen_wrong_63hex_retained": true,
+    "fixture_attempts": 1,
+    "real_score_attempts": 0,
+    "value": null
+  },
+  "decision": "Stop and preserve original prediction and both source stages. Label target semantics not reproduced; not a scientific localization score/negative result. No changes to mask thresholds, interpolation, historical hashes, counts, scientific code, or prior sealed outputs; no retry/score/other baseline/new task/merge. Any retrospective historical-protocol study must be separately reviewed as a distinct study, not a blind confirmation.",
+  "publication_decision_or_merge": false
+}

@@ -1,0 +1,107 @@
+{
+  "schema": "task023-offline-weight-and-preflight-v1",
+  "task": "TASK-023",
+  "as_of_utc": "2026-12-23T05:52:41.189507+00:00",
+  "issue": 71,
+  "base_commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "producer_commit": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "inspected_head": "5c1a9b36cc41d2d385ec92f2a47d15bd1e34b6bd",
+  "scope": "offline metadata preflight, not a normal-data probe or real evaluation",
+  "owner_supplied_S_reg4": {
+    "filename": "dinov2_vits14_reg4_pretrain.pth",
+    "bytes": 88291785,
+    "sha256": "f433177089a681826f849f194ece3bb48f4d63fb38d32fc837e3dc7a4e5641fb",
+    "exact_frozen_match": true
+  },
+  "runtime": {
+    "python": "3.11.11",
+    "torch": "2.2.2+cu121",
+    "cuda_build": "12.1",
+    "cuda_available": true,
+    "historical_python_discoverable_packages": {
+      "psutil": false,
+      "torchvision": true,
+      "scipy": true,
+      "adeval": true,
+      "PIL": true,
+      "faiss": false,
+      "timm": true
+    },
+    "other_project_runtime_with_local_psutil_count": 0,
+    "os_package_python_psutil_visible_on_disk": false,
+    "gpu_model": "NVIDIA GeForce RTX 3090",
+    "compute_query_completed": true,
+    "other_gpu_compute_rows_at_check": 0,
+    "historical_formal_timing_exit_zero": true
+  },
+  "storage": {
+    "required_work_gib_excludes_role_copies": 80.726479,
+    "host_work_volume_free_gib": 269.46,
+    "check": "filesystem free at observation time; no allocation or performance inference"
+  },
+  "model_source": {
+    "required_git_sha": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "exact_clean_checkouts_in_scoped_inventory": 0,
+    "matching_git_objects_in_scoped_candidate_code_trees": 0,
+    "historical_vendor_or_unversioned_code_not_substituted": true
+  },
+  "normal_rgb_authority": {
+    "role_images_required": {
+      "fit": 21600,
+      "calibration": 7200,
+      "development": 7080
+    },
+    "required_schema": "task023-role-source-v1 or already validated corresponding per-role catalog/proof with independently pinned authority and source RGB hashes",
+    "scoped_source_manifests": {
+      "fit": 0,
+      "calibration": 0,
+      "development": 0
+    },
+    "scoped_catalogs": {
+      "fit": 0,
+      "calibration": 0,
+      "development": 0
+    },
+    "scoped_proofs": {
+      "fit": 0,
+      "calibration": 0,
+      "development": 0
+    },
+    "scope_note": "Searched project/metadata-related locations on the historical host, not all private storage. Filenames and identity-level records are not evidence of provenance; the original raw pixels, labels, masks and mixed metadata were not opened."
+  },
+  "per_stage": {
+    "normal_probe": "NOT_RUN",
+    "fit": "NOT_RUN",
+    "calibration": "NOT_RUN",
+    "development": "NOT_RUN",
+    "seen_prediction": "NOT_RUN",
+    "seen_scoring": "NOT_RUN"
+  },
+  "new_execution_attempts": 0,
+  "evaluation_attempts": 0,
+  "raw_inputs_opened": 0,
+  "new_asset_download_bytes": 0,
+  "retained_baseline": "P",
+  "baseline_weight_receipts": {
+    "dinov2_vits14_pretrain.pth": {
+      "bytes": 88283115,
+      "expected_length_match": true,
+      "local_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "frozen_candidate_full_sha256_matches": true,
+      "official_filename_hash_prefix_matches": null,
+      "not_official_full_hash_claim": true
+    },
+    "wide_resnet50_2-95faca4d.pth": {
+      "bytes": 138223492,
+      "expected_length_match": true,
+      "local_sha256": "95faca4d11227dddf8633dbb5ff6c8a9003c1aa5b8945c73834b8007b10950b8",
+      "frozen_candidate_full_sha256_matches": null,
+      "official_filename_hash_prefix_matches": true,
+      "not_official_full_hash_claim": true
+    }
+  },
+  "baseline_native_bridge_status": "BLOCKED: original implementation parity not verified; synthetic adapter is not a registered production baseline.",
+  "native_baseline_evaluations": 0,
+  "decision": "BLOCKED_BEFORE_NORMAL_PROBE",
+  "existing_legacy_split_note": "Historical feature/archive order digests alone do not attest to release PNG byte identity."
+}

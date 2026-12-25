@@ -1,0 +1,3 @@
+mask,category,method,endpoint,status,reason
+H only,ALL,ViT-B vs ViT-S,cross-backbone interaction CI,NA_DIFFERENT_BOOTSTRAP_ROWS,archived B seed 420123 vs S seed 420232; not the same resamples
+N,ALL,ViT-B,all N metrics,NOT_AUTHORIZED,no B/N run; no attribution of B/H versus S/N to backbone

@@ -1,5 +1,7 @@
 # VICAD-Syn
 
+**2026-12-25 · [TASK-023A（#74）双口径事后补评已完成，待独立验收](reports/TASK-023A-MASK-SENSITIVITY.md)。** 同一批 699 件 ViT-S 封存预测，H/N 下 C20 相对同预算 B 的宏 Pixel AP 分别 +0.3071/+0.3524 pp，各 9/10 类改善；两口径的 C20−B40 均达到 −0.20 pp 非劣界但点估计略低。两项差中差的校正区间均含零，不证明等价。 原 #71 仍为 PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH，正式 score 0/1；本次独立事后评分 1/1，保留 P。 [主差与差中差表](results/task023a_mask_sensitivity/tables/contrasts-and-did.csv)。
+
 **2026-12-21 · [TASK-019 E3 单次评价](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
 
 VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项目拟使用 M²AD 数据集，重点审计并研究 M²AD-Synergy 协议。Car、Cube、Doll、Ring 是第一阶段候选类别，类别名称、可用样本与数据设置以官方发布为准。
@@ -64,3 +66,25 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 - [研究决策](docs/RESEARCH_DECISIONS.md)
 - [验收记录](docs/ACCEPTANCE_LOG.md)
 - [执行报告目录](reports/README.md)
+
+
+## TASK-023：跨骨干与主流方法对照
+
+历史 ViT-B 重算及同覆盖官方基线完成；ViT-S/14-reg4 正常与已见评价均未启动，不能宣称跨骨干有效。保留 P。[研究报告](reports/TASK-023-BACKBONES-BASELINES.md) · [可复核证据](results/backbones_baselines/README.md)。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+TASK-023 的 ViT-S 正常阶段已通过并[归档](reports/TASK-023-BACKBONES-BASELINES.md)：59 件正常开发品，C20/P 连通域 835/1,020，其余两项正常风险门也通过。尚无新缺陷评价；P 不变。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+TASK-023 已确认正常风险通过，但真实已见预测在输入隔离检查前置门停止（真实尝试为零），两项新增主流方法亦缺原生桥接。[报告及证据](reports/TASK-023-BACKBONES-BASELINES.md)。不是负性能结论，保留 P。
+
+## TASK-023 终态补记（2026-12-25）
+
+ViT-S 正常四阶段及全部十类真实已见预测已完成，699 件、8,388 视角、60 个数组独立审计 PASS。原一次预测＋一次获准物理断盘恢复，旧五类未重算。独立标注元数据计划通过，但首个真实原生标注文件在冻结二值来源检查失败，0/5,080 原件物化，其余未知；正式标签准备和评分仍为 0，状态 **PARTIAL / BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY**。不能声称新骨干定位收益或科学负结果；P 保留。以[终态报告](reports/TASK-023-BACKBONES-BASELINES.md)和[状态索引](results/backbones_baselines/terminal-stage-status.json)更新本页此前阶段快照。未改其他任务、未合并。
+
+
+## TASK-023 最新终态：历史掩膜口径未复现（2026-12-25）
+
+**PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH。** 先前的二值源阻塞已经在负责人委托的独立审查下解决为最小灰度兼容；5,080 个原生文件的原字节角色已独立核验，唯一正式标签准备运行 1/1，在预登记历史总体量门停止。实际正像素 282,328、八连通域 10,174、tiny 10,048，历史为 88,383、5,681、5,645。不是定位性能结果；ViT-S 十类预测封存保持，评分 0/1、所有新指标 NA，保留 P。独立源/输出两侧 10/10 类逐视角链与正式像素 SHA 全部相符，历史为 0/10；正式标签清单缺失，opaque/标签顺序未证。以[最新终态](results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)和[报告](reports/TASK-023-BACKBONES-BASELINES.md)为准，前面记录为历史阶段快照。未重试、不改 NEAREST/OR、阈值或统计口径，不合并。

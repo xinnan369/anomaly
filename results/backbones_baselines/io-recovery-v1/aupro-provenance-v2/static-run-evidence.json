@@ -1,0 +1,12 @@
+{
+  "actor_sha256": "722333e2f866c9a5bb74f34d160f91468f3933cc986a4fa7bf2746dd79443577",
+  "cuda_fixture_launched": false,
+  "first_static_failure": "ModuleNotFoundError: tools (only isolated mock actor import path)",
+  "first_static_stderr_sha256": "c70994b2d85d66c5b04ff8d4f713e2a039674adb40272de82a4f3139f2bbddd8",
+  "launcher_sha256": "8514e7d4a680735fff3c63deabe4ff9b62f120c5835564d21c5b0d83ab680d7c",
+  "real_score_attempts": 0,
+  "runtime_sha256": "8e18c2ee9d84570f9ee93502b3341e338202d35247ddccc21317930cc776ede1",
+  "static_pass_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "static_receipt_sha256": "418db5338ea2c6d521852e6e03337b6246cf5726da67654021498e09cb5a7025",
+  "trusted_start_sha256": "d748bb1f43b35b073be0814f18abcd60bc0bff758050befd5aa15a7922b3dd2b"
+}

@@ -1,0 +1,37 @@
+metric,kind,value,ordinary_lo95,ordinary_hi95,interval_source
+A_to_B40_background_MSE,realized,7.970643141615402e-05,,,NA
+A_to_B40_edge_MSE,realized,4.473106187082826e-05,,,NA
+A_to_B40_positive_MSE,realized,0.0018979830144397777,,,NA
+A_to_B40_tail_MSE,realized,0.0017509216318577915,,,NA
+B40_to_B40_background_MSE,realized,0.0,,,NA
+B40_to_B40_edge_MSE,realized,0.0,,,NA
+B40_to_B40_node_MSE,realized,0.0,,,NA
+B40_to_B40_pixel_MSE,realized,0.0,,,NA
+B40_to_B40_positive_MSE,realized,0.0,,,NA
+B40_to_B40_tail_MSE,realized,0.0,,,NA
+B_to_B40_background_MSE,realized,9.738338976856256e-06,,,NA
+B_to_B40_edge_MSE,realized,5.437253246323152e-06,,,NA
+B_to_B40_pixel_MSE,realized,9.768168162671698e-06,,,NA
+B_to_B40_positive_MSE,realized,0.00020894198670424856,,,NA
+B_to_B40_tail_MSE,realized,0.00019061833667683738,,,NA
+C20/R20,realized,0.7588302709211276,0.7559442428376382,0.7616602347701502,020 archived paired
+C20_to_B40_background_MSE,realized,1.4791402031227905e-06,,,NA
+C20_to_B40_edge_MSE,realized,1.0217312971399131e-06,,,NA
+C20_to_B40_node_MSE,realized,1.8972501215257032e-06,,,NA
+C20_to_B40_pixel_MSE,realized,1.481615626701569e-06,,,NA
+C20_to_B40_positive_MSE,realized,1.6360046557767443e-05,,,NA
+C20_to_B40_tail_MSE,realized,1.2760751458216495e-05,,,NA
+E_C/E_R,expected,0.7577842947113055,0.7564772990863229,0.7590968486379078,020 archived paired
+E_C/[(E_H+E_V)/2],expected,0.6116240939477323,0.60981560661536,0.6134053053003582,020 archived paired
+M_C/M_B,realized,0.15167794022664854,0.1499502639072519,0.15340636435393773,020 archived paired
+P_to_B40_background_MSE,realized,1.2999312687045727e-05,,,NA
+P_to_B40_edge_MSE,realized,7.577856507699495e-06,,,NA
+P_to_B40_positive_MSE,realized,0.0008065885698056953,,,NA
+P_to_B40_tail_MSE,realized,0.00035109065933136417,,,NA
+R20_to_B40_background_MSE,realized,1.92745504676678e-06,,,NA
+R20_to_B40_edge_MSE,realized,1.1058493538164615e-06,,,NA
+R20_to_B40_node_MSE,realized,2.5002298856932424e-06,,,NA
+R20_to_B40_pixel_MSE,realized,1.9311339086819846e-06,,,NA
+R20_to_B40_positive_MSE,realized,2.3460706798231913e-05,,,NA
+R20_to_B40_tail_MSE,realized,1.8962825228003877e-05,,,NA
+pixel_C20/pixel_R20,realized,0.7672257320119165,0.7642613337223807,0.7701662257972162,020 archived paired

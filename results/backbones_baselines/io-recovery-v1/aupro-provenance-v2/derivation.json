@@ -1,0 +1,10 @@
+{
+  "actual_data_opened": false,
+  "code_only_files": 160,
+  "corrected_expected_sha256": "5056d259e6fafea530a54b24b93e24ebbd89b36eab037e60c26dd9ad5bcd7f3d",
+  "derived_sha256": "c47090d1785d4704c5c1a96565dbfe3b6540ec2fa6d48e9f41330526057b7537",
+  "frozen_scoring_sha256": "ab4d705c472dea6d2e2ba6dfaeb9544c80781b8e87868e8cf4bbae9d625a27b1",
+  "namespace_sha256": "8e18c2ee9d84570f9ee93502b3341e338202d35247ddccc21317930cc776ede1",
+  "old_expected": "5056d259e6fafea530a54b4b93e24ebbd89b36eab037e60c26dd9ad5bcd7f3d",
+  "source_manifest_sha256": "230ede084219b446c20b3dc2a0932f8f47fb126080a3b863cd3e75d09973ea3a"
+}

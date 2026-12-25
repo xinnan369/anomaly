@@ -1,0 +1,16 @@
+{
+  "existing_test_attempts": 0,
+  "freeze_sha256": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee",
+  "private_state_root_sha256": "e5d7260b1e56407c223f11427e05126e518f18179a0f44641cc56ec89456a3a1",
+  "producer_commit_sha": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "receipt_sha256": {
+    "cal": "914b5ede32b37cdee92480c33f5d7b04f512ea3ffbc007a5c83733063948387d",
+    "dev": "60c02ffa63da94cc4dbdeb1075eee0d88c3d85d0862b7eac0797a63a7f29b9fd",
+    "fit": "ae80d805830efe927fd14259206443eec0183d915006b26bdb72bb1b732319d3",
+    "probe": "27a09f5bd49e8b5b0ac99a335daaa2a1baa6936496bdafb9dc6d0cf94987b82a"
+  },
+  "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+  "schema": "task023-public-normal-freeze-v1",
+  "seen_inputs_opened": false,
+  "verdict": "PASS"
+}

@@ -1,5 +1,7 @@
 # 当前任务
 
+**当前（2026-12-25）：TASK-023A（#74）双口径事后补评已完成，待独立验收。** [任务快照](TASK-023A.md) · [完整报告](../reports/TASK-023A-MASK-SENSITIVITY.md) · [独立复算](../results/task023a_mask_sensitivity/audit/independent-final-numeric.json)。原 #71 仍为 PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH，正式 score 0/1；本次独立事后评分 1/1，保留 P。 不重开原评分、不重跑模型、不追加基线；停在原 PR #73，等待项目负责人验收，不合并。以下为历次状态。
+
 **TASK-020（#66）已按授权交付，只做封存小表事后复算，等待独立验收。** [协议](TASK-020.md) · [报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。不得重跑任何旧阶段、合并或启动 TASK-021。
 
 **历史：TASK-019 E3 已完成唯一一次执行，授权已用。** GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，已获第七次独立验收；#66 仅授权事后分析。 [回执](../results/complementary_phases/e3-v1/receipt.json) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)。不得重跑、合并草稿 PR #63。
@@ -67,3 +69,25 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 **TASK-017。** STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 [恢复登记](TASK-017-RECOVERY.md) · [协议](TASK-017.md) · [报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md)。ACCEPTED · [验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807)，不合并，不启动后续。
 
 **TASK-018 历史结论。** 首次 BLOCKED_BASELINE_REGRESSION，唯一恢复授权已用尽。恢复后 fit 和校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN，保留 P。[#61 最终验收](https://github.com/xinnan369/anomaly/pull/61#pullrequestreview-6427546371)为 ACCEPTED_WITH_CLARIFICATIONS，含[核心算法验证](../reports/TASK-018-CORE-VALIDATION.md)。[协议](TASK-018.md) · [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [恢复记录](TASK-018-RECOVERY.md)。不重开 TASK-018。
+
+
+## TASK-023 独立分支交付
+
+按 [#71 冻结快照](TASK-023.md) 从已验收 020 基点分出，本项仅交付可独立复核部分：历史 B 及两个具有同口径档案的主流方法；S/14、PatchCore、AnomalyDINO 的真实部分前置条件未满足。[阻塞条件和恢复顺序](../results/backbones_baselines/runbook.md)。不改变任何共行任务状态。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+#71 的四个正常阶段已封存，见[版本化正常冻结](../results/backbones_baselines/normal-freeze.json)。本补记不启动 seen 或基线，不扩大原授权；仍按原 #71 一次性评价和预测/标签分离规则执行，不改 P。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+#71 的已见队列不得由此记录启动：两项合成隔离检查均失败，未进入真实预测或评分。冻结方案、原结果与其他任务均不变。[执行侧交付和下一轮验收条件](../results/backbones_baselines/baseline-remediation.md)。
+
+## TASK-023 终态补记（2026-12-25）
+
+[#71](https://github.com/xinnan369/anomaly/issues/71) 的 S-reg4 正常链和完整十类真实预测均独立验收；旧完整五类与恢复五类共 699 件/8,388 视角、60 个数组，唯一科学预测 1、恢复事件 1、旧五类重算 0。按负责人 [review](https://github.com/xinnan369/anomaly/pull/73#pullrequestreview-6504378725) 的评分前修订/权限验证和独立来源元数据计划均通过。真实原生标注源唯一前置尝试遇首个文件非二值条件，零物化；**BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY**，不启动 formal labelprep/score（0/1、0/1）。其余5079源未知，不改口径、不复跑、不推理、不清理原封存，P 保留。等待本 PR 独立验收；非其他任务新授权。[终态状态](../results/backbones_baselines/terminal-stage-status.json)。
+
+
+## TASK-023 最新停止指令（2026-12-25）
+
+遵守[独立验收补充授权](https://github.com/xinnan369/anomaly/pull/73#issuecomment-8058375155)：全 5,080 原件格式审计及只读角色通过，灰度 L 编码兼容独立验证通过。唯一正式 labelprep 1/1 已消耗，历史掩膜核对未通过；**BLOCKED_MASK_SEMANTICS_MISMATCH**，formal score 0/1，严禁评分、重试、重新预测、修改阈值/插值或替代历史标签。本次记录仅指 #71，保留 P、原预测及失败证据，等待独立验收，不启动其他基线/任务。以[最新终态索引](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)为准。

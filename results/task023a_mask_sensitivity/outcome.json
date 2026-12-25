@@ -1,0 +1,1037 @@
+{
+  "P_A_area": {
+    "Bird": {
+      "A_alarm_pixels": 946166,
+      "P_alarm_pixels": 946166,
+      "matches": 70,
+      "max_abs_pixel_delta": 0,
+      "objects": 70,
+      "status": "PASS"
+    },
+    "Car": {
+      "A_alarm_pixels": 323481,
+      "P_alarm_pixels": 323481,
+      "matches": 70,
+      "max_abs_pixel_delta": 0,
+      "objects": 70,
+      "status": "PASS"
+    },
+    "Cube": {
+      "A_alarm_pixels": 412258,
+      "P_alarm_pixels": 412258,
+      "matches": 70,
+      "max_abs_pixel_delta": 0,
+      "objects": 70,
+      "status": "PASS"
+    },
+    "Dice": {
+      "A_alarm_pixels": 362226,
+      "P_alarm_pixels": 362226,
+      "matches": 70,
+      "max_abs_pixel_delta": 0,
+      "objects": 70,
+      "status": "PASS"
+    },
+    "Doll": {
+      "A_alarm_pixels": 219251,
+      "P_alarm_pixels": 219251,
+      "matches": 70,
+      "max_abs_pixel_delta": 0,
+      "objects": 70,
+      "status": "PASS"
+    },
+    "Holder": {
+      "A_alarm_pixels": 1634863,
+      "P_alarm_pixels": 1634863,
+      "matches": 69,
+      "max_abs_pixel_delta": 0,
+      "objects": 69,
+      "status": "PASS"
+    },
+    "Motor": {
+      "A_alarm_pixels": 14401,
+      "P_alarm_pixels": 14401,
+      "matches": 70,
+      "max_abs_pixel_delta": 0,
+      "objects": 70,
+      "status": "PASS"
+    },
+    "Ring": {
+      "A_alarm_pixels": 197837,
+      "P_alarm_pixels": 197837,
+      "matches": 70,
+      "max_abs_pixel_delta": 0,
+      "objects": 70,
+      "status": "PASS"
+    },
+    "Teapot": {
+      "A_alarm_pixels": 490846,
+      "P_alarm_pixels": 490846,
+      "matches": 70,
+      "max_abs_pixel_delta": 0,
+      "objects": 70,
+      "status": "PASS"
+    },
+    "Tube": {
+      "A_alarm_pixels": 707648,
+      "P_alarm_pixels": 707648,
+      "matches": 70,
+      "max_abs_pixel_delta": 0,
+      "objects": 70,
+      "status": "PASS"
+    }
+  },
+  "attempt": 1,
+  "aupro_preflight": {
+    "fixture_sha256": "e150a7b6c88f2bc8931274fcb32a02d2ecc74d664b38573cc539137fbf1fa518",
+    "helpers": {
+      "e3_ledger.py": "b97831dcaa810466d3d7dd6bc63915ba9d9a8227730d870b2b8e3d10691fce1c",
+      "p2_metrics.py": "5aa333a22f9bb94afe521bf0238a025f1b83217d6a59d1d85e0d2b34d8c45b11",
+      "phase_evidence.py": "73ecb5d42adfda13172e7c5f7c1b155be3f2581fcc2aa35c3541eae83374e015",
+      "phase_revised_metrics.py": "3e4b315e3127a24de3c6b521915b0c2e9b054f7c1f86860c288b2ab1e15727a3",
+      "phase_revision.py": "5056d259e6fafea530a54b24b93e24ebbd89b36eab037e60c26dd9ad5bcd7f3d",
+      "stable_e0.py": "632c95646958a21e9e3a61cb378fcb4da09f8286d5c086c8556656c7e8b721c7"
+    },
+    "runtime": {
+      "adeval": "1.1.0",
+      "cuda": "12.1",
+      "numpy": "1.26.4",
+      "python": "3.11.11",
+      "scipy": "1.13.0",
+      "torch": "2.2.2+cu121"
+    },
+    "sources": {
+      "adeval.cuda_mem_effic": "e3856c8396b8db65856eef98a03eef484b1ad69ba5058b2fe3d78dd558b96c70",
+      "adeval.iterative": "5374cf03b63bb90d03b97424b6ab6bb8988ca9d3e1b37c10ca83eb758531f060",
+      "adeval.iterative_cuda": "f28bb1d579efa6c6cf6ca4ef71eb272b115fb130b122b5b594ff9c82c0f2e898",
+      "adeval.mem_effic": "4bd0db96f6feec1a5b166e0101e56c955e13aae08875dc3b352515bde82a5b0c"
+    },
+    "status": "PASS",
+    "synthetic_cases": [
+      {
+        "corrected": false,
+        "hist05": 0.6666666666666666,
+        "raw30": 0.6666666666666666,
+        "stable30": 0.6666666666666666
+      },
+      {
+        "corrected": true,
+        "hist05": 0.0,
+        "raw30": "nan",
+        "stable30": 0.0
+      },
+      {
+        "corrected": false,
+        "hist05": 1.0,
+        "raw30": 1.0,
+        "stable30": 1.0
+      }
+    ]
+  },
+  "available": [
+    "H",
+    "N"
+  ],
+  "mask_comparison": {
+    "Bird": {
+      "H_only": 0,
+      "N_only": 12454,
+      "different_views": 455,
+      "empty_H_nonempty_N": 198,
+      "empty_N_nonempty_H": 0,
+      "intersection": 7324,
+      "symmetric_difference": 12454,
+      "tiny_delta_N_minus_H": 713,
+      "union": 19778
+    },
+    "Car": {
+      "H_only": 0,
+      "N_only": 12077,
+      "different_views": 485,
+      "empty_H_nonempty_N": 276,
+      "empty_N_nonempty_H": 0,
+      "intersection": 4285,
+      "symmetric_difference": 12077,
+      "tiny_delta_N_minus_H": 760,
+      "union": 16362
+    },
+    "Cube": {
+      "H_only": 0,
+      "N_only": 32737,
+      "different_views": 553,
+      "empty_H_nonempty_N": 228,
+      "empty_N_nonempty_H": 0,
+      "intersection": 7783,
+      "symmetric_difference": 32737,
+      "tiny_delta_N_minus_H": 504,
+      "union": 40520
+    },
+    "Dice": {
+      "H_only": 0,
+      "N_only": 32454,
+      "different_views": 449,
+      "empty_H_nonempty_N": 34,
+      "empty_N_nonempty_H": 0,
+      "intersection": 11220,
+      "symmetric_difference": 32454,
+      "tiny_delta_N_minus_H": -677,
+      "union": 43674
+    },
+    "Doll": {
+      "H_only": 0,
+      "N_only": 27486,
+      "different_views": 501,
+      "empty_H_nonempty_N": 110,
+      "empty_N_nonempty_H": 0,
+      "intersection": 33933,
+      "symmetric_difference": 27486,
+      "tiny_delta_N_minus_H": 452,
+      "union": 61419
+    },
+    "Holder": {
+      "H_only": 0,
+      "N_only": 19604,
+      "different_views": 477,
+      "empty_H_nonempty_N": 265,
+      "empty_N_nonempty_H": 0,
+      "intersection": 1333,
+      "symmetric_difference": 19604,
+      "tiny_delta_N_minus_H": 1272,
+      "union": 20937
+    },
+    "Motor": {
+      "H_only": 0,
+      "N_only": 17995,
+      "different_views": 600,
+      "empty_H_nonempty_N": 108,
+      "empty_N_nonempty_H": 0,
+      "intersection": 11349,
+      "symmetric_difference": 17995,
+      "tiny_delta_N_minus_H": 212,
+      "union": 29344
+    },
+    "Ring": {
+      "H_only": 0,
+      "N_only": 14356,
+      "different_views": 548,
+      "empty_H_nonempty_N": 236,
+      "empty_N_nonempty_H": 0,
+      "intersection": 1038,
+      "symmetric_difference": 14356,
+      "tiny_delta_N_minus_H": 544,
+      "union": 15394
+    },
+    "Teapot": {
+      "H_only": 0,
+      "N_only": 9096,
+      "different_views": 506,
+      "empty_H_nonempty_N": 268,
+      "empty_N_nonempty_H": 0,
+      "intersection": 4725,
+      "symmetric_difference": 9096,
+      "tiny_delta_N_minus_H": 492,
+      "union": 13821
+    },
+    "Tube": {
+      "H_only": 0,
+      "N_only": 15686,
+      "different_views": 504,
+      "empty_H_nonempty_N": 95,
+      "empty_N_nonempty_H": 0,
+      "intersection": 5393,
+      "symmetric_difference": 15686,
+      "tiny_delta_N_minus_H": 131,
+      "union": 21079
+    }
+  },
+  "new_model_calls": 0,
+  "ordinary_rows": 10000,
+  "original_score_attempts": 0,
+  "point_rows": 1,
+  "populations": {
+    "H": {
+      "Bird": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 10,
+        "empty_views": 583,
+        "n": 70,
+        "normal": 20,
+        "positive": 7324,
+        "regions": 331,
+        "tiny": 326,
+        "views": 840
+      },
+      "Car": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 24,
+        "empty_views": 631,
+        "n": 70,
+        "normal": 20,
+        "positive": 4285,
+        "regions": 268,
+        "tiny": 268,
+        "views": 840
+      },
+      "Cube": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 515,
+        "n": 70,
+        "normal": 20,
+        "positive": 7783,
+        "regions": 638,
+        "tiny": 634,
+        "views": 840
+      },
+      "Dice": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 425,
+        "n": 70,
+        "normal": 20,
+        "positive": 11220,
+        "regions": 1301,
+        "tiny": 1301,
+        "views": 840
+      },
+      "Doll": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 449,
+        "n": 70,
+        "normal": 20,
+        "positive": 33933,
+        "regions": 568,
+        "tiny": 541,
+        "views": 840
+      },
+      "Holder": {
+        "abnormal": 49,
+        "empty_abnormal_specimens": 19,
+        "empty_views": 616,
+        "n": 69,
+        "normal": 20,
+        "positive": 1333,
+        "regions": 265,
+        "tiny": 265,
+        "views": 828
+      },
+      "Motor": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 2,
+        "empty_views": 348,
+        "n": 70,
+        "normal": 20,
+        "positive": 11349,
+        "regions": 806,
+        "tiny": 806,
+        "views": 840
+      },
+      "Ring": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 1,
+        "empty_views": 528,
+        "n": 70,
+        "normal": 20,
+        "positive": 1038,
+        "regions": 453,
+        "tiny": 453,
+        "views": 840
+      },
+      "Teapot": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 12,
+        "empty_views": 602,
+        "n": 70,
+        "normal": 20,
+        "positive": 4725,
+        "regions": 320,
+        "tiny": 320,
+        "views": 840
+      },
+      "Tube": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 431,
+        "n": 70,
+        "normal": 20,
+        "positive": 5393,
+        "regions": 731,
+        "tiny": 731,
+        "views": 840
+      }
+    },
+    "N": {
+      "Bird": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 385,
+        "n": 70,
+        "normal": 20,
+        "positive": 19778,
+        "regions": 1050,
+        "tiny": 1039,
+        "views": 840
+      },
+      "Car": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 355,
+        "n": 70,
+        "normal": 20,
+        "positive": 16362,
+        "regions": 1028,
+        "tiny": 1028,
+        "views": 840
+      },
+      "Cube": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 287,
+        "n": 70,
+        "normal": 20,
+        "positive": 40520,
+        "regions": 1150,
+        "tiny": 1138,
+        "views": 840
+      },
+      "Dice": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 391,
+        "n": 70,
+        "normal": 20,
+        "positive": 43674,
+        "regions": 645,
+        "tiny": 624,
+        "views": 840
+      },
+      "Doll": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 339,
+        "n": 70,
+        "normal": 20,
+        "positive": 61419,
+        "regions": 1072,
+        "tiny": 993,
+        "views": 840
+      },
+      "Holder": {
+        "abnormal": 49,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 351,
+        "n": 69,
+        "normal": 20,
+        "positive": 20937,
+        "regions": 1537,
+        "tiny": 1537,
+        "views": 828
+      },
+      "Motor": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 240,
+        "n": 70,
+        "normal": 20,
+        "positive": 29344,
+        "regions": 1021,
+        "tiny": 1018,
+        "views": 840
+      },
+      "Ring": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 292,
+        "n": 70,
+        "normal": 20,
+        "positive": 15394,
+        "regions": 997,
+        "tiny": 997,
+        "views": 840
+      },
+      "Teapot": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 334,
+        "n": 70,
+        "normal": 20,
+        "positive": 13821,
+        "regions": 812,
+        "tiny": 812,
+        "views": 840
+      },
+      "Tube": {
+        "abnormal": 50,
+        "empty_abnormal_specimens": 0,
+        "empty_views": 336,
+        "n": 70,
+        "normal": 20,
+        "positive": 21079,
+        "regions": 862,
+        "tiny": 862,
+        "views": 840
+      }
+    }
+  },
+  "schema": "task023a-condensed-public-outcome-v1",
+  "scope": "POST_HOC only; never reopens #71",
+  "sealed_full_outcome_sha256": "100e8c1ae22e65dd6b5739d35e2e18e3090e578996745c5823ebb6dc0338244b",
+  "seed": 420232,
+  "status": "SCORED",
+  "summary": {
+    "difference_in_differences": {
+      "(C20-B)N-(C20-B)H": {
+        "adjusted97_5": [
+          -0.043019112456736744,
+          0.11476806306969248
+        ],
+        "leave_one_pp": {
+          "Bird": 0.08217646640197399,
+          "Car": 0.05046130411598866,
+          "Cube": 0.056458594086234645,
+          "Dice": 0.05382837308327204,
+          "Doll": 0.04773782239758121,
+          "Holder": 0.054302520051034614,
+          "Motor": 0.0462031908288133,
+          "Ring": -0.035406091109703525,
+          "Teapot": 0.04818362446212516,
+          "Tube": 0.0488759922550592
+        },
+        "ordinary95": [
+          -0.030919109583332032,
+          0.10638522940606376
+        ],
+        "per_class_pp": {
+          "Bird": -0.2867664010453866,
+          "Car": -0.0013299404715186314,
+          "Cube": -0.05530555020373251,
+          "Dice": -0.03163356117706906,
+          "Doll": 0.023181394994148397,
+          "Holder": -0.03590088388693222,
+          "Motor": 0.0369930791130596,
+          "Ring": 0.771476616559711,
+          "Teapot": 0.019169176413252886,
+          "Tube": 0.012937866276846455
+        },
+        "point_pp": 0.04528217965723793,
+        "positive_classes": 5
+      },
+      "(C20-B40)N-(C20-B40)H": {
+        "adjusted97_5": [
+          -0.015793269151240238,
+          0.026439314440092662
+        ],
+        "leave_one_pp": {
+          "Bird": 0.011945910672304244,
+          "Car": 0.00753540027488695,
+          "Cube": 0.008679669610779574,
+          "Dice": -0.01054212316652208,
+          "Doll": 0.005865204135031138,
+          "Holder": 0.007702125216089675,
+          "Motor": 0.0019665099215163593,
+          "Ring": 0.012442439055700602,
+          "Teapot": 0.007175863307601106,
+          "Tube": 0.0065440751808152715
+        },
+        "ordinary95": [
+          -0.012424977216096842,
+          0.02370755287759713
+        ],
+        "per_class_pp": {
+          "Bird": -0.04819812184253536,
+          "Car": -0.008503528265779714,
+          "Cube": -0.018801952288813317,
+          "Dice": 0.15419418270690155,
+          "Doll": 0.006528236992922598,
+          "Holder": -0.010004052736604235,
+          "Motor": 0.04161648491455561,
+          "Ring": -0.05266687729310257,
+          "Teapot": -0.00526769556020712,
+          "Tube": 0.00041839758086539836
+        },
+        "point_pp": 0.005931507420820284,
+        "positive_classes": 4
+      }
+    },
+    "masks": {
+      "H": {
+        "macro_methods": {
+          "A": {
+            "AP": 0.12271906785392606,
+            "ordinary95": [
+              0.10646710833283987,
+              0.144577174682887
+            ]
+          },
+          "B": {
+            "AP": 0.14325901067061902,
+            "ordinary95": [
+              0.12580510038756262,
+              0.16927709005800606
+            ]
+          },
+          "B40": {
+            "AP": 0.1466573760800713,
+            "ordinary95": [
+              0.12904303856551114,
+              0.17343087930967732
+            ]
+          },
+          "C20": {
+            "AP": 0.14632970849282084,
+            "ordinary95": [
+              0.12870562087373433,
+              0.17301367426040734
+            ]
+          },
+          "P": {
+            "AP": 0.14306291138589275,
+            "ordinary95": [
+              0.12575805396505607,
+              0.16792425221365895
+            ]
+          },
+          "R20": {
+            "AP": 0.14642111445297765,
+            "ordinary95": [
+              0.12880011982099954,
+              0.17321484614720384
+            ]
+          }
+        },
+        "paired_contrasts": {
+          "C20-B": {
+            "adjusted97_5": [
+              0.21566297273582125,
+              0.4682697928038373
+            ],
+            "criteria": {
+              "adjusted_lower_positive": true,
+              "point_at_least_0.20": true,
+              "seven_positive_classes": true
+            },
+            "leave_one_pp": {
+              "Bird": 0.2833171311267829,
+              "Car": 0.31047232710752665,
+              "Cube": 0.3283255818101852,
+              "Dice": 0.31253153183606086,
+              "Doll": 0.3273921612694109,
+              "Holder": 0.34185516328706894,
+              "Motor": 0.2614402366833798,
+              "Ring": 0.3143780274399375,
+              "Teapot": 0.25261608230540505,
+              "Tube": 0.3383695793360321
+            },
+            "ordinary95": [
+              0.22951754821524561,
+              0.4485286297680351
+            ],
+            "per_class_pp": {
+              "Bird": 0.5208436420607434,
+              "Car": 0.2764468782340504,
+              "Cube": 0.11576758591012315,
+              "Dice": 0.25791403567724247,
+              "Doll": 0.12416837077709186,
+              "Holder": -0.005998647381830896,
+              "Motor": 0.7177356920513717,
+              "Ring": 0.24129557524235276,
+              "Teapot": 0.7971530814531447,
+              "Tube": 0.02537160817750045
+            },
+            "point_pp": 0.307069782220179,
+            "positive_classes": 9,
+            "verdict": "PASS"
+          },
+          "C20-B40": {
+            "adjusted97_5": [
+              -0.06854469964649589,
+              0.002912590678730969
+            ],
+            "criteria": {
+              "adjusted_lower_above_minus_0.20": true
+            },
+            "leave_one_pp": {
+              "Bird": -0.04195880763237907,
+              "Car": -0.03378804383231304,
+              "Cube": -0.044313977716907815,
+              "Dice": -0.012444937502618705,
+              "Doll": -0.03326329408822442,
+              "Holder": -0.03817834428419542,
+              "Motor": -0.026337856922267987,
+              "Ring": -0.038577444910186456,
+              "Teapot": -0.02274605374541949,
+              "Tube": -0.03605882661594167
+            },
+            "ordinary95": [
+              -0.06406684664678287,
+              -0.0023036866713629454
+            ],
+            "per_class_pp": {
+              "Bird": 0.049961681440957584,
+              "Car": -0.02357519275963671,
+              "Cube": 0.07115821220171625,
+              "Dice": -0.21566314972688572,
+              "Doll": -0.0282979404564343,
+              "Holder": 0.015937511307304725,
+              "Motor": -0.09062687495004218,
+              "Ring": 0.01952941694122398,
+              "Teapot": -0.12295310354167865,
+              "Tube": -0.0031381477069790387
+            },
+            "point_pp": -0.032766758725045406,
+            "positive_classes": 4,
+            "verdict": "PASS"
+          },
+          "C20-P": {
+            "adjusted97_5": null,
+            "leave_one_pp": {
+              "Bird": 0.25420712220980596,
+              "Car": 0.31254524910172105,
+              "Cube": 0.38381979450668147,
+              "Dice": 0.3633534485674266,
+              "Doll": 0.3583879523477594,
+              "Holder": 0.4442438303335987,
+              "Motor": 0.23596017547512682,
+              "Ring": 0.3563682949990271,
+              "Teapot": 0.17737634632342925,
+              "Tube": 0.3805348930634944
+            },
+            "ordinary95": [
+              0.1528791114708842,
+              0.6677694246388206
+            ],
+            "per_class_pp": {
+              "Bird": 0.9789330070398172,
+              "Car": 0.4538898650125814,
+              "Cube": -0.1875810436320624,
+              "Dice": -0.0033839301787685905,
+              "Doll": 0.04130553579823615,
+              "Holder": -0.7313973660743177,
+              "Motor": 1.143155527651929,
+              "Ring": 0.05948245193682679,
+              "Teapot": 1.6704099900172076,
+              "Tube": -0.15801693064337874
+            },
+            "point_pp": 0.3266797106928071,
+            "positive_classes": 6,
+            "verdict": "DESCRIPTIVE"
+          },
+          "C20-R20": {
+            "adjusted97_5": null,
+            "leave_one_pp": {
+              "Bird": -0.005354643244803378,
+              "Car": -0.008894702181241231,
+              "Cube": -0.023101949121775177,
+              "Dice": 0.008486628296352472,
+              "Doll": -0.008935445849894658,
+              "Holder": -0.010039671041044411,
+              "Motor": -0.006934068903899013,
+              "Ring": -0.010550871715584581,
+              "Teapot": -0.016410280497452114,
+              "Tube": -0.009670955897475457
+            },
+            "ordinary95": [
+              -0.05758564289025168,
+              0.03183392386986463
+            ],
+            "per_class_pp": {
+              "Bird": -0.04321417095358715,
+              "Car": -0.011353640525646469,
+              "Cube": 0.11651158193915906,
+              "Dice": -0.1677856148239898,
+              "Doll": -0.010986947507765632,
+              "Holder": -0.0010489207874178619,
+              "Motor": -0.02899934002172644,
+              "Ring": 0.003551885283443676,
+              "Teapot": 0.056286564320251475,
+              "Tube": -0.00436735707953842
+            },
+            "point_pp": -0.009140596015681754,
+            "positive_classes": 3,
+            "verdict": "DESCRIPTIVE"
+          },
+          "P-A": {
+            "adjusted97_5": null,
+            "leave_one_pp": {
+              "Bird": 2.0741050832086714,
+              "Car": 2.0478405428676836,
+              "Cube": 2.143218858728528,
+              "Dice": 1.950829507511365,
+              "Doll": 2.14812668444492,
+              "Holder": 2.149375337534225,
+              "Motor": 1.8519690940250433,
+              "Ring": 2.151059230972878,
+              "Teapot": 1.6329945804164179,
+              "Tube": 2.194324612256977
+            },
+            "ordinary95": [
+              1.8344659085956094,
+              2.4502015867494675
+            ],
+            "per_class_pp": {
+              "Bird": 1.6768977830886669,
+              "Car": 1.9132786461575582,
+              "Cube": 1.0548738034099558,
+              "Dice": 2.786377964364423,
+              "Doll": 1.0107033719624292,
+              "Holder": 0.9994654941586856,
+              "Motor": 3.676121685741321,
+              "Ring": 0.984310453210805,
+              "Teapot": 5.646892308218951,
+              "Tube": 0.5949220216539159
+            },
+            "point_pp": 2.0343843531966708,
+            "positive_classes": 10,
+            "verdict": "DESCRIPTIVE"
+          }
+        }
+      },
+      "N": {
+        "macro_methods": {
+          "A": {
+            "AP": 0.20109321480532882,
+            "ordinary95": [
+              0.18446066456205648,
+              0.2231800842851735
+            ]
+          },
+          "B": {
+            "AP": 0.2280733413632358,
+            "ordinary95": [
+              0.2103899676592495,
+              0.25350360872849814
+            ]
+          },
+          "B40": {
+            "AP": 0.2318652134950522,
+            "ordinary95": [
+              0.2139250030256589,
+              0.25795388377680806
+            ]
+          },
+          "C20": {
+            "AP": 0.23159686098200996,
+            "ordinary95": [
+              0.21367124237632737,
+              0.2576836810955922
+            ]
+          },
+          "P": {
+            "AP": 0.2305268401672033,
+            "ordinary95": [
+              0.2129722491236305,
+              0.2552388195173848
+            ]
+          },
+          "R20": {
+            "AP": 0.2316089671067995,
+            "ordinary95": [
+              0.2136854560261499,
+              0.2577398956876247
+            ]
+          }
+        },
+        "paired_contrasts": {
+          "C20-B": {
+            "adjusted97_5": [
+              0.26372681673874027,
+              0.48405389091853435
+            ],
+            "criteria": {
+              "adjusted_lower_positive": true,
+              "point_at_least_0.20": true,
+              "seven_positive_classes": true
+            },
+            "leave_one_pp": {
+              "Bird": 0.36549359752875693,
+              "Car": 0.3609336312235153,
+              "Cube": 0.38478417589641983,
+              "Dice": 0.36635990491933285,
+              "Doll": 0.37512998366699213,
+              "Holder": 0.39615768333810364,
+              "Motor": 0.3076434275121931,
+              "Ring": 0.2789719363302339,
+              "Teapot": 0.3007997067675302,
+              "Tube": 0.3872455715910914
+            },
+            "ordinary95": [
+              0.27686741239158114,
+              0.47257579260873644
+            ],
+            "per_class_pp": {
+              "Bird": 0.23407724101535687,
+              "Car": 0.27511693776253177,
+              "Cube": 0.06046203570639064,
+              "Dice": 0.2262804745001734,
+              "Doll": 0.14734976577124026,
+              "Holder": -0.04189953126876311,
+              "Motor": 0.7547287711644313,
+              "Ring": 1.0127721918020638,
+              "Teapot": 0.8163222578663976,
+              "Tube": 0.0383094744543469
+            },
+            "point_pp": 0.35235196187741696,
+            "positive_classes": 9,
+            "verdict": "PASS"
+          },
+          "C20-B40": {
+            "adjusted97_5": [
+              -0.05263731240882147,
+              -0.0016994367853189714
+            ],
+            "criteria": {
+              "adjusted_lower_above_minus_0.20": true
+            },
+            "leave_one_pp": {
+              "Bird": -0.030012896960074826,
+              "Car": -0.026252643557426087,
+              "Cube": -0.03563430810612824,
+              "Dice": -0.022987060669140785,
+              "Doll": -0.027398089953193278,
+              "Holder": -0.030476219068105746,
+              "Motor": -0.024371347000751626,
+              "Ring": -0.026135005854485846,
+              "Teapot": -0.015570190437818383,
+              "Tube": -0.0295147514351264
+            },
+            "ordinary95": [
+              -0.049574642134890864,
+              -0.005233053234313027
+            ],
+            "per_class_pp": {
+              "Bird": 0.0017635595984222263,
+              "Car": -0.03207872102541642,
+              "Cube": 0.052356259912902936,
+              "Dice": -0.061468967019984166,
+              "Doll": -0.021769703463511703,
+              "Holder": 0.005933458570700489,
+              "Motor": -0.04901039003548657,
+              "Ring": -0.03313746035187859,
+              "Teapot": -0.12822079910188577,
+              "Tube": -0.0027197501261136403
+            },
+            "point_pp": -0.02683525130422512,
+            "positive_classes": 3,
+            "verdict": "PASS"
+          },
+          "C20-P": {
+            "adjusted97_5": null,
+            "leave_one_pp": {
+              "Bird": 0.08290534669948128,
+              "Car": 0.10872531900284849,
+              "Cube": 0.1935490100786758,
+              "Dice": 0.137907097340615,
+              "Doll": 0.11175612059551063,
+              "Holder": 0.18929535108822548,
+              "Motor": 0.005840535651289237,
+              "Ring": 0.08889280272141403,
+              "Teapot": -0.013563954969622587,
+              "Tube": 0.1647131865982925
+            },
+            "ordinary95": [
+              -0.04398096688104829,
+              0.3945231115342876
+            ],
+            "per_class_pp": {
+              "Bird": 0.32387269451139844,
+              "Car": 0.09149294378109352,
+              "Cube": -0.6719202759013526,
+              "Dice": -0.17114306125880496,
+              "Doll": 0.06421572944713405,
+              "Holder": -0.6336373449872992,
+              "Motor": 1.0174559939451266,
+              "Ring": 0.2699855903140036,
+              "Teapot": 1.192096409533333,
+              "Tube": -0.4123978645779028
+            },
+            "point_pp": 0.10700208148067299,
+            "positive_classes": 6,
+            "verdict": "DESCRIPTIVE"
+          },
+          "C20-R20": {
+            "adjusted97_5": null,
+            "leave_one_pp": {
+              "Bird": 0.004618225973037256,
+              "Car": 0.0009093319685267596,
+              "Cube": -0.010792098296932685,
+              "Dice": 0.0030866324328710257,
+              "Doll": -0.0019321556093103277,
+              "Holder": -0.0019427432896694673,
+              "Motor": 0.0008552189087523051,
+              "Ring": 0.003924476831492866,
+              "Teapot": -0.009686974145676732,
+              "Tube": -0.001146039562638368
+            },
+            "ordinary95": [
+              -0.03618667931327937,
+              0.029691566243297916
+            ],
+            "per_class_pp": {
+              "Bird": -0.053670158546882674,
+              "Car": -0.020290112506288205,
+              "Cube": 0.0850227598828468,
+              "Dice": -0.0398858166853866,
+              "Doll": 0.005283275694245582,
+              "Holder": 0.005378564817477838,
+              "Motor": -0.019803094968318113,
+              "Ring": -0.04742641627298316,
+              "Teapot": 0.07507664252154322,
+              "Tube": -0.0017917687258020565
+            },
+            "point_pp": -0.0012106124789547368,
+            "positive_classes": 4,
+            "verdict": "DESCRIPTIVE"
+          },
+          "P-A": {
+            "adjusted97_5": null,
+            "leave_one_pp": {
+              "Bird": 3.1475619615216903,
+              "Car": 3.004362616423519,
+              "Cube": 3.0672542028584973,
+              "Dice": 3.0072658502073937,
+              "Doll": 3.144832172650887,
+              "Holder": 3.1782372110533665,
+              "Motor": 2.803226836199093,
+              "Ring": 2.534645687987433,
+              "Teapot": 2.4082555155723386,
+              "Tube": 3.1379833074001917
+            },
+            "ordinary95": [
+              2.7279691662748973,
+              3.309813494316628
+            ],
+            "per_class_pp": {
+              "Bird": 1.1055677081791961,
+              "Car": 2.39436181406274,
+              "Cube": 1.8283375361479366,
+              "Dice": 2.368232710007867,
+              "Doll": 1.1301358080164277,
+              "Holder": 0.8294904623941085,
+              "Motor": 4.204583836082571,
+              "Ring": 6.621814169987511,
+              "Teapot": 7.759325721723364,
+              "Tube": 1.1917755952726872
+            },
+            "point_pp": 2.943362536187441,
+            "positive_classes": 10,
+            "verdict": "DESCRIPTIVE"
+          }
+        }
+      }
+    }
+  },
+  "terminal_sha256": "bd19d95fbe1ea1e6d5ead64337483646f296b8e1ae8ea2d2838a8b3a3a8933f2",
+  "weight_sha256": {
+    "Bird": "e3c4121e39c096963ce2c085f873f7db442dc70e3708af5244402dcf67abfcb0",
+    "Car": "d3479572c60d6f90df18b6b7c2ef03b8c9048d50f2428988dc88fd674ba5a534",
+    "Cube": "d5b152f058c49e9af03580b553028f19e35c9afa1b79c974d51b4a86c6420456",
+    "Dice": "54872b1cadefc8f51a300ef042c55ad64eb75f909179d7c1d13bf621f05665c4",
+    "Doll": "3e25d5f926c60d4c4cf4439ee7ca4dd5f27d83f6fc8609c6f1f91d72c31942b6",
+    "Holder": "54e63f3888fcbdc4732754971d531acc7514f75693e78c491669a38aff065135",
+    "Motor": "cd53a79f61c9a25072049d1d5ffad06a099772cc35f2c3b1ddc73d9e9190b12a",
+    "Ring": "610b92728cab45bdfdd07985c4dc9fd8ee392b8218fffe9281f5ff12247ac40f",
+    "Teapot": "ff0da15d3d85d69aa33f46c3c12ff1558aae404205911a10dd50cfea8fe30740",
+    "Tube": "709ea49e969885097fc3733fd7fa8f5c933e8904c123b28b6467d979adbadbe5"
+  }
+}

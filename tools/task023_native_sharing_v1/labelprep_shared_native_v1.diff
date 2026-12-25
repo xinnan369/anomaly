@@ -1,0 +1,70 @@
+--- frozen/tools/task023/labelprep.py
++++ external/labelprep_shared_native_v1.py
+@@ -18,9 +18,10 @@
+ import numpy as np
+ from PIL import Image
+ 
+-from . import common, roles, score
+-from .common import CL, CFG, digest, order_hash, require, safehex, save
+-from .scoring import population
++from tools.task023 import common, roles, score
++from tools.task023.common import CL, CFG, digest, order_hash, require, safehex, save
++from tools.task023.scoring import population
++from native_shared_contract import NativeSharing
+ 
+ SOURCE_SCHEMA = 'task023-label-source-v1'
+ ROLE = 'seen-eval-scoring-only'
+@@ -98,7 +99,7 @@
+ 
+ 
+ def prepare(freeze,freeze_sha,index,index_sha,source_root,source_manifest,
+-            source_manifest_sha,task_secret_path,out):
++            source_manifest_sha,task_secret_path,out,sharing_manifest,sharing_manifest_sha):
+     # Both gates happen before any label-side source/root/path/key read.
+     p,f,idx=_bind_index(freeze,freeze_sha,index,index_sha)
+     require(safehex(source_manifest_sha),'BLOCKED: no pinned seen-eval authority')
+@@ -117,7 +118,7 @@
+     roles._keys(doc['classes'],CL)
+     key=roles._read_file(key_path)
+     require(len(key)==32,'private task key must be 32 bytes')
+-    paths=set()
++    sharing=NativeSharing(root,output,manifest_path,source_manifest_sha,sharing_manifest,sharing_manifest_sha,key_path)
+     pseudonyms={}
+     ys={}
+     for c in CL:
+@@ -135,10 +136,7 @@
+             opaque.append(hmac.new(key,('TASK-023\0'+c+'\0'+x).encode(),hashlib.sha256).hexdigest())
+             require(type(r['label']) is int and r['label'] in (0,1),'specimen label is not binary')
+             y.append(r['label'])
+-            for rec in _records(r['frames']):
+-                if rec['kind']=='mask':
+-                    require(rec['path'] not in paths,'duplicate source mask path')
+-                    paths.add(rec['path'])
++            sharing.consume(c,x,list(_records(r['frames'])))
+         require(len(set(originals))==len(originals) and
+                 digest('\n'.join(originals).encode())==order_hash('seen-rgb',c),
+                 'historical ordered identity mismatch')
+@@ -147,6 +145,7 @@
+         pseudonyms[c]=opaque
+         ys[c]=y
+ 
++    sharing.finish()
+     output.mkdir(mode=0o700)
+     proof_path=output/'proof.json'
+     proof={'schema':PROOF_SCHEMA,'status':'STARTED','freeze_sha256':freeze_sha,
+@@ -209,11 +208,13 @@
+ def main():
+     parser=argparse.ArgumentParser(description=__doc__)
+     for k in ('freeze','freeze-sha256','index','index-sha256','source-root',
+-              'source-manifest','source-manifest-sha256','task-secret-path','out'):
++              'source-manifest','source-manifest-sha256','task-secret-path','out',
++              'sharing-manifest','sharing-manifest-sha256'):
+         parser.add_argument('--'+k,required=True)
+     a=parser.parse_args()
+     proof=prepare(a.freeze,a.freeze_sha256,a.index,a.index_sha256,a.source_root,
+-                  a.source_manifest,a.source_manifest_sha256,a.task_secret_path,a.out)
++                  a.source_manifest,a.source_manifest_sha256,a.task_secret_path,a.out,
++                  a.sharing_manifest,a.sharing_manifest_sha256)
+     # Deidentified hash/status only. Do not log source paths or labels.
+     print(proof['status'],proof['label_manifest_sha256'])
+ 

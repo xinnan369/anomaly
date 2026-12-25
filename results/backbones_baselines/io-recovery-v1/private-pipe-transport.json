@@ -1,0 +1,12 @@
+{
+  "existing_operator_source_sha256": "38aecefb95a6328fffb01a8b01ad2384c4aaa15e2ed4c7945ac540e6435cc309",
+  "positive_mock_only": true,
+  "real_rgb_labels_masks_or_scores": false,
+  "recovery_events": 0,
+  "scientific_attempts": 0,
+  "status": "PASS_EXACT_OPERATOR_PRIVATE_PIPE_TRANSPORT",
+  "stderr_fifo": true,
+  "stdin_null": true,
+  "stdout_fifo": true,
+  "utc": "2026-12-24T10:14:27.786298+00:00"
+}

@@ -1,0 +1,372 @@
+{
+  "task": "TASK-023A",
+  "issue": 74,
+  "comment": 8062618719,
+  "study": "separate retrospective study; both H and N post hoc",
+  "base": "d2227f3ebcc266bcbfd7f2fe990d2aeb84591877",
+  "branch": "research/task-023-backbones-baselines",
+  "entrypoints": {
+    "old_labelprep": "closed_used_1/1",
+    "old_score": "closed_unused_0/1",
+    "new_labelprep": 1,
+    "new_score": 1,
+    "new_inference": 0
+  },
+  "seed": 420232,
+  "draws": 10000,
+  "rng": "numpy SeedSequence(420232).spawn(10), sorted classes; Generator(PCG64(child)); original multinomial label 0 then label 1; point row all ones; all methods, masks and views share row",
+  "classes": [
+    "Bird",
+    "Car",
+    "Cube",
+    "Dice",
+    "Doll",
+    "Holder",
+    "Motor",
+    "Ring",
+    "Teapot",
+    "Tube"
+  ],
+  "methods": [
+    "A",
+    "B",
+    "P",
+    "C20",
+    "R20",
+    "B40"
+  ],
+  "geometry": [
+    12,
+    224,
+    224
+  ],
+  "expected": {
+    "objects": 699,
+    "normal": 200,
+    "abnormal": 499,
+    "views": 8388,
+    "classes": 10,
+    "arrays": 60,
+    "array_bytes": 10101038592,
+    "source_files": 5080,
+    "source_bytes": 16969333,
+    "view_order_bindings": 120,
+    "shared_slots": 50800,
+    "nomask_slots": 33080
+  },
+  "H": "L8>0 to uint8 0/255; Pillow BILINEAR to 224x224; ==255; within-view OR",
+  "N": "same L8>0; Pillow NEAREST to 224x224; nonzero; within-view OR; existing locked arrays",
+  "historical": {
+    "Bird": {
+      "mask_sha256": "c71450888140266bbd20b5eceefa9f7c851ec4a57eee49e000e51139b2fb8b8d",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 7324,
+      "regions": 331,
+      "tiny": 326
+    },
+    "Car": {
+      "mask_sha256": "bd630edb22160af103f6f2b51a2ebc91288fc17012de989db81f209970765579",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 4285,
+      "regions": 268,
+      "tiny": 268
+    },
+    "Cube": {
+      "mask_sha256": "ad9a697fcb694c4753239adac692616e0e21d3c18de3d3e5b1d657cc59919bfd",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 7783,
+      "regions": 638,
+      "tiny": 634
+    },
+    "Dice": {
+      "mask_sha256": "94327ef790e42c584ffadeba9e010f16ca9ffc55f85f65994d2792b6bb8523b7",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 11220,
+      "regions": 1301,
+      "tiny": 1301
+    },
+    "Doll": {
+      "mask_sha256": "d6eefc68867f9e992c2f3a80c5c682e8dc958f4ad923e972904882745c61806f",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 33933,
+      "regions": 568,
+      "tiny": 541
+    },
+    "Holder": {
+      "mask_sha256": "814e92bf39b9fd16d3dbbe57f625198e906190bd27b804d69dbfd2b88074bbfe",
+      "objects": 69,
+      "views": 828,
+      "normal": 20,
+      "abnormal": 49,
+      "positive": 1333,
+      "regions": 265,
+      "tiny": 265
+    },
+    "Motor": {
+      "mask_sha256": "bbc2a3cd31b916b8a6845d50d5c9b0dfca11dd3aebe091540a411a9b7df74e27",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 11349,
+      "regions": 806,
+      "tiny": 806
+    },
+    "Ring": {
+      "mask_sha256": "917628b3f94f21a38bf30c3263a53276ba29d65f99823b2cfabd1c59ce926011",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 1038,
+      "regions": 453,
+      "tiny": 453
+    },
+    "Teapot": {
+      "mask_sha256": "4e18e45202a8aecb68333d4f385acf49228f1181d54735de8d6e05b4623c1212",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 4725,
+      "regions": 320,
+      "tiny": 320
+    },
+    "Tube": {
+      "mask_sha256": "2fcd18920784eb5911d5afa38dc4bc270ba5ddffd94d593906ccbcb1ebd1a42c",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 5393,
+      "regions": 731,
+      "tiny": 731
+    }
+  },
+  "nearest": {
+    "Bird": {
+      "mask_sha256": "a28602ecd4899fe8edb56767746f1a33b6baf450b20384b9ecf40224f23c6142",
+      "npy_file_sha256": "80d6116f31ffa956a8f4e70eba38d301274ccd8c135297194d1c1c69722d3d03",
+      "objects": 70,
+      "ordered_view_hash_chain_sha256": "0b3670f0b3dd929276c6423dbf3918391145bb58510e0bee8fae89b47b2fb4f5",
+      "positive": 19778,
+      "regions": 1050,
+      "tiny": 1039,
+      "views": 840
+    },
+    "Car": {
+      "mask_sha256": "a41b67d3c3928cf56ea59af25762390b22dd564bee7d0823bf9a1b1df254ecbd",
+      "npy_file_sha256": "e7a146413aa09bf2c173c5f8d2e76f37b9f123687982b85d8398b9712ed17bff",
+      "objects": 70,
+      "ordered_view_hash_chain_sha256": "64d2e59c3fb5cb02cbcc70573f9d7a026b717fb53ae4de929c6c3e816ba2f48f",
+      "positive": 16362,
+      "regions": 1028,
+      "tiny": 1028,
+      "views": 840
+    },
+    "Cube": {
+      "mask_sha256": "b26bac3fa2d8c934a152d67e9ca4e461ba1905839ae5c0d0b4376860c6bbbd5c",
+      "npy_file_sha256": "0f2a73fdcff83d90439252a548df41bdd267e103357efb9c2d9c1a7a76c8c086",
+      "objects": 70,
+      "ordered_view_hash_chain_sha256": "d3e0ba5c1fc84e41b6546aad2b86d5d0788d536a9b3a9fd11c245e26f0e2e9a2",
+      "positive": 40520,
+      "regions": 1150,
+      "tiny": 1138,
+      "views": 840
+    },
+    "Dice": {
+      "mask_sha256": "fd4654669279fbbcf14e0d4b068b527537d97582891c2bba57c6ffdb2e11434f",
+      "npy_file_sha256": "89e8ce4e7eac27a1fb33848ee9ede3bcbca5a06bea35594dbd6e77730b233524",
+      "objects": 70,
+      "ordered_view_hash_chain_sha256": "b6c68db1622aa9b0315dab2f84635d2a5efea3254744e69e33a7b68e5d481a92",
+      "positive": 43674,
+      "regions": 645,
+      "tiny": 624,
+      "views": 840
+    },
+    "Doll": {
+      "mask_sha256": "2ad459911045b777ddcb25b794a9b89ef77dea0fb91f151b3dce44bc70753cb9",
+      "npy_file_sha256": "798f99c94eab84a57ae6c7f6b1f9fa1dc21a35e3d6c09094f9b359d26860a6ec",
+      "objects": 70,
+      "ordered_view_hash_chain_sha256": "0341c8ad5a9178879e29e3116ec0ee2ee92415f4cc4262566ad17f9165e4bcba",
+      "positive": 61419,
+      "regions": 1072,
+      "tiny": 993,
+      "views": 840
+    },
+    "Holder": {
+      "mask_sha256": "6dfc6d6e4243fccb5add3094d4d116cc9b8689778f7ebf4334f088005d6791c0",
+      "npy_file_sha256": "e66f5e1960677a3eee221aa7682809911a1cdfbc1ded6e8ad36d174d3dfe40c7",
+      "objects": 69,
+      "ordered_view_hash_chain_sha256": "cb268a05e97413afeea4a5374f532bc9e0da82cbd3f93761a6d4e59ab48c88ed",
+      "positive": 20937,
+      "regions": 1537,
+      "tiny": 1537,
+      "views": 828
+    },
+    "Motor": {
+      "mask_sha256": "e6fd66d743ff3d8769b4bd61928f556936cfacac2ab3184dfcf707a36e143fd7",
+      "npy_file_sha256": "503892039e2223cfab952e69996dedb57484cb452b627957848c4dd4a2b5917b",
+      "objects": 70,
+      "ordered_view_hash_chain_sha256": "6c33375ca806aef044045f4edead60fcd1698eab436b81c74790b901061cca5d",
+      "positive": 29344,
+      "regions": 1021,
+      "tiny": 1018,
+      "views": 840
+    },
+    "Ring": {
+      "mask_sha256": "f3709d4aba00ee44514651bdbf7a7d27553022f656b58fbc272c74936803626d",
+      "npy_file_sha256": "d7f38119c6120ad96564235bfe168f92f34c3488494c2e06496e35c3bea784ec",
+      "objects": 70,
+      "ordered_view_hash_chain_sha256": "3ef988ce66e5bcdaf902edf65a18f2f597683669440fbee1c18ae365dfeddc51",
+      "positive": 15394,
+      "regions": 997,
+      "tiny": 997,
+      "views": 840
+    },
+    "Teapot": {
+      "mask_sha256": "9fc1b45567f5ca47d8293205e778318e877659023af62f6007915ade7a10e64d",
+      "npy_file_sha256": "37fbdb2b4ce4a33e4e7890c238d9f180ac0873f8364460eb86af5af1e93d26ff",
+      "objects": 70,
+      "ordered_view_hash_chain_sha256": "0c5e37de64b155602f4a27a460211d2cab587662c5bc8a752d984a2750cec36e",
+      "positive": 13821,
+      "regions": 812,
+      "tiny": 812,
+      "views": 840
+    },
+    "Tube": {
+      "mask_sha256": "73d6c0d266296c6a36b842099bab2baedd2202078a8fda89750ee564a0b6ad32",
+      "npy_file_sha256": "f5d1e7ccc7b3a8344c702c6f755843fcb432d94d904e8bb6ad78911c96f54c7f",
+      "objects": 70,
+      "ordered_view_hash_chain_sha256": "bddb0f872cf9f8206ca277f720a2cb937855b96ec50077887a9b0922f7f4e48a",
+      "positive": 21079,
+      "regions": 862,
+      "tiny": 862,
+      "views": 840
+    }
+  },
+  "prediction_seals": {
+    "Bird": {
+      "class_seal_sha256": "2f4a8a7e41cdc1a3236c096af9c8fafc1b84195ee923cf6972ab87d37ed8e225",
+      "diagnostics_sha256": "99c964e388493b4685ff5d3920baf3fa41ef7e5f779ba27f623ca589e3dbf39d",
+      "methods": 6,
+      "origin": "historical_read_only",
+      "relative_class_dir": "Bird",
+      "runtime_seal_sha256": "0260cafaeb72c100c86fad607e0bf4201fa7b3783ac9f0f9001cf09a7cded1c6"
+    },
+    "Car": {
+      "class_seal_sha256": "5f7791cf6ea443274e42db02889628d1862aee0b89d7229275606edd9ecf7b1d",
+      "diagnostics_sha256": "3cf58c569099e4288941750bf23e606dc55dc9bebec23784c78d13ab951d99e5",
+      "methods": 6,
+      "origin": "historical_read_only",
+      "relative_class_dir": "Car",
+      "runtime_seal_sha256": "5342a4f666993ea5d63c74174d36ed51346ccbb9ad9f89b6394f30c6aa6ea23f"
+    },
+    "Cube": {
+      "class_seal_sha256": "c872ac32a8dbc256154a20842be33e59feb6a21b23841259450edd84f5ea4a44",
+      "diagnostics_sha256": "5021db392e3222bc49e10be6c174e14488e2ad5da76cdf6dbcceaf16bcd64995",
+      "methods": 6,
+      "origin": "historical_read_only",
+      "relative_class_dir": "Cube",
+      "runtime_seal_sha256": "a0b2f67959527c6c0463454ebfbe07361b8b486b7a28aa878d3a874bcdbf1304"
+    },
+    "Dice": {
+      "class_seal_sha256": "c1504a7296aacb977bd75c01135595c9a30b470761b9dce3d565b05c9d0f03cc",
+      "diagnostics_sha256": "f10723595c8b569d39dc30a020669ffa8903ac92af759d68e70f04ad80ffa272",
+      "methods": 6,
+      "origin": "historical_read_only",
+      "relative_class_dir": "Dice",
+      "runtime_seal_sha256": "93f9e3fccc253767f92f36a0b548c5f49edf7dd56c91eff50039590660459d1f"
+    },
+    "Doll": {
+      "class_seal_sha256": "a9a1b138fa3db5aa21ec6617320ccfb263e2ddf55b9e05be619826b627ecd824",
+      "diagnostics_sha256": "913c9883e86febc815d1181d4cf0f6d0c95f236d72faaee97687d5dcb33f1e25",
+      "methods": 6,
+      "origin": "historical_read_only",
+      "relative_class_dir": "Doll",
+      "runtime_seal_sha256": "9e121e0684dc53fffb9605b8771f9488521d8d34cb590ede962d7411f53739d6"
+    },
+    "Holder": {
+      "class_seal_sha256": "1951582fce0f8a235418f8df21cbd9a2308fb66867ae8c221bf6c2eb089f781e",
+      "diagnostics_sha256": "7e494124667c8e58ecb3a2cb66d9d5aaf50fb6e76a2d630af89a9c33ffcfe921",
+      "methods": 6,
+      "origin": "recovery_event_1",
+      "relative_class_dir": "Holder",
+      "runtime_seal_sha256": "645ba67dc3a9c820096761a22e612e88d671a31e2204439bd86875024a4bcb72"
+    },
+    "Motor": {
+      "class_seal_sha256": "f909b180d09fd547f3482cf62e6817ef55b9a136571e7da303910458a3cbe809",
+      "diagnostics_sha256": "68523f521d7a18b946b1d2eb28f9f5afa7ba69aa84cec373eb2469fab5bf4da2",
+      "methods": 6,
+      "origin": "recovery_event_1",
+      "relative_class_dir": "Motor",
+      "runtime_seal_sha256": "c0aba9d0c8da7c4b51b4028fa31c149a3201477e5193c7e6276e7c10529a8f51"
+    },
+    "Ring": {
+      "class_seal_sha256": "a2de1812632e9c9220a6be854c4c85134535d3b241cf06e9e83b20c7a722513a",
+      "diagnostics_sha256": "93844820bf74d01394fbb9b45164176c651e1ead9b1fe7a30f2e7a7a9f3a49d7",
+      "methods": 6,
+      "origin": "recovery_event_1",
+      "relative_class_dir": "Ring",
+      "runtime_seal_sha256": "de7efd3c95b56db1321d344f04188c3e3218f164772fecf5a23fa9366ce43ad0"
+    },
+    "Teapot": {
+      "class_seal_sha256": "ad0436fa8cada1c62030c4b608f14c1947a5296e6e46acbc833ab0c2509748ba",
+      "diagnostics_sha256": "17cbc3352b2bffadf56fc0aa293009196d3a947cefd197510a135432c8afa051",
+      "methods": 6,
+      "origin": "recovery_event_1",
+      "relative_class_dir": "Teapot",
+      "runtime_seal_sha256": "06909f680f4785ad2a0d14366a1e6b1d93c03425e95ab308b7d217c52c0e2218"
+    },
+    "Tube": {
+      "class_seal_sha256": "59dc744547d5e05182f49b0e219c560336538e3f763f949e51778ac23d1c5b54",
+      "diagnostics_sha256": "643ee5684b97fa67b852f97bd5748986aadad4a166e10bf303c92ffd0cf6100c",
+      "methods": 6,
+      "origin": "recovery_event_1",
+      "relative_class_dir": "Tube",
+      "runtime_seal_sha256": "78d022b865b1f29ac1bf6b92f45a2663f6904bdef4457d77f91606fae8eb9651"
+    }
+  },
+  "hashes": {
+    "index": "2a5d5777d487b8e045c3ab55cfed50a2aa4358709173829ae53ad0c0e8b778d1",
+    "freeze": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee",
+    "producer": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+    "projection": "b0168b8ab9d0aad3f94ddb95e72348813be3b4385c42a4556732e1ed3efa0f4c",
+    "ten_class_prediction_audit": "113edcb6381ce04bd549122426198290dc81bcb57f3d719acf266938e9e5cb6c",
+    "code_only_manifest": "230ede084219b446c20b3dc2a0932f8f47fb126080a3b863cd3e75d09973ea3a",
+    "frozen_score": "1003c9a9ed5f5166dacf846fa1462c6a06589c2ecf6bf1aa835406c2a2ce92f6",
+    "aupro_provenance_scoring": "c47090d1785d4704c5c1a96565dbfe3b6540ec2fa6d48e9f41330526057b7537",
+    "actual_N_audit": "eeff1aa8a86dc7ce96d82eb340cd29abf400cf978c4e0ec216837d048e9d0934"
+  },
+  "primary": [
+    "C20-B",
+    "C20-B40"
+  ],
+  "descriptive": [
+    "C20-R20",
+    "C20-P",
+    "P-A"
+  ],
+  "DID": "[(C20-control)N - (C20-control)H] by paired row; controls B/B40 form separate family",
+  "interval": "linear quantiles 2.5/97.5, 1.25/98.75 for each family of two",
+  "success": "C20-B >=+0.20 pp, adjusted lower >0, >=7/10 positive; C20-B40 adjusted lower >-0.20 pp; independent verdict per endpoint",
+  "auc": "Pinned official source/runtime and point histogram integration of #71; historical .05, official raw .30. Undefined/failed endpoints retain NA/reason. No endpoint retries.",
+  "resources": "class-streaming; regular host CPU with modest BLAS threads; shared GPU optional for validated official metric only; no timing claim; preserve one terminal attempt; if unavailable return NA endpoint with reason",
+  "comparison": "ViT-B H archived points only; no ViT-B rerun, no cross-backbone interaction without same IDs and resamples; same dataset not independent replication",
+  "release": "Only approved aggregate tables, figures and sanitized receipts; never publish arrays/masks/identifiers/full resamples. Draft #73, no merge."
+}

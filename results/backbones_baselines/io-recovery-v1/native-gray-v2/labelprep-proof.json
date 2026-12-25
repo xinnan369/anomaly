@@ -1,0 +1,38 @@
+{
+  "eval_geometry": [
+    224,
+    224
+  ],
+  "expected_population": {
+    "abnormal": 499,
+    "n": 699,
+    "normal": 200,
+    "positive": 88383,
+    "regions": 5681,
+    "tiny": 5645,
+    "views": 8388
+  },
+  "freeze_sha256": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee",
+  "fusion": "per-lamp resize then binary OR",
+  "mask_resize": "nearest",
+  "nearest_backend": "Pillow.Image.Resampling.NEAREST",
+  "population": {
+    "abnormal": 499,
+    "n": 699,
+    "normal": 200,
+    "positive": 282328,
+    "regions": 10174,
+    "tiny": 10048,
+    "views": 8388
+  },
+  "prediction_index_sha256": "2a5d5777d487b8e045c3ab55cfed50a2aa4358709173829ae53ad0c0e8b778d1",
+  "producer_commit_sha": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "schema": "task023-label-preparation-v1",
+  "source_geometry": [
+    1024,
+    1024
+  ],
+  "source_manifest_sha256": "2a04100ac37b2259262253636863e0b231b9bfee3575bb25fd98b82b6347132c",
+  "status": "BLOCKED_MASK_SEMANTICS_MISMATCH",
+  "task_key_commitment_sha256": "fcec3c84455be6069c1868241356f87ce6cb2d0e060f7bd9c224d3761559bff8"
+}

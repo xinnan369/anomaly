@@ -1,0 +1,12 @@
+{
+  "actor_configuration_sha256": "792cb5dda6f37e818fb53ab7c446c2ae6c3776fac4b69fa299d0c2b57683ec13",
+  "actual_data_opened": false,
+  "cuda_fixture_only_attempts": 1,
+  "launcher_configuration_sha256": "28fdc4a75671e1ae98fdbedd6ea82493760324aef5f47d12c09a53d7d8b2ab4b",
+  "raw_official_fixture_sha256": "e150a7b6c88f2bc8931274fcb32a02d2ecc74d664b38573cc539137fbf1fa518",
+  "real_score_attempts": 0,
+  "scoring_authorized": false,
+  "status": "PASS_SYNTHETIC_ONLY",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "063ecd5f58bdb9f79e14ca063a95225c86e1e9d8611c1b3ec1a42f5e251c6fb8"
+}

@@ -1,0 +1,64 @@
+{
+  "computed": {
+    "Holder": {
+      "class_seal_sha256": "1951582fce0f8a235418f8df21cbd9a2308fb66867ae8c221bf6c2eb089f781e",
+      "methods": 6,
+      "runtime_seal_sha256": "645ba67dc3a9c820096761a22e612e88d671a31e2204439bd86875024a4bcb72"
+    },
+    "Motor": {
+      "class_seal_sha256": "f909b180d09fd547f3482cf62e6817ef55b9a136571e7da303910458a3cbe809",
+      "methods": 6,
+      "runtime_seal_sha256": "c0aba9d0c8da7c4b51b4028fa31c149a3201477e5193c7e6276e7c10529a8f51"
+    },
+    "Ring": {
+      "class_seal_sha256": "a2de1812632e9c9220a6be854c4c85134535d3b241cf06e9e83b20c7a722513a",
+      "methods": 6,
+      "runtime_seal_sha256": "de7efd3c95b56db1321d344f04188c3e3218f164772fecf5a23fa9366ce43ad0"
+    },
+    "Teapot": {
+      "class_seal_sha256": "ad0436fa8cada1c62030c4b608f14c1947a5296e6e46acbc833ab0c2509748ba",
+      "methods": 6,
+      "runtime_seal_sha256": "06909f680f4785ad2a0d14366a1e6b1d93c03425e95ab308b7d217c52c0e2218"
+    },
+    "Tube": {
+      "class_seal_sha256": "59dc744547d5e05182f49b0e219c560336538e3f763f949e51778ac23d1c5b54",
+      "methods": 6,
+      "runtime_seal_sha256": "78d022b865b1f29ac1bf6b92f45a2663f6904bdef4457d77f91606fae8eb9651"
+    }
+  },
+  "labels_or_scores": false,
+  "old_attempt_sha256": "9f1232ac9261369403a3793b1d793a7ac8a431e8343371191e697c829d9fc7cf",
+  "old_failure_sha256": "1121f5a20498e0774d6d8576ebad3686ed32fe56f7b28cf4c3bdd9c7f3fdfeea",
+  "original_evidence_sha256": "018a1c9e4f98652dab45ac3316e1a119f4cd50d726c61f91b8adcb377a4f0127",
+  "recovery_event_sha256": "03927eff6d064b48a5f344a72d2b1d6ca74f853a9ddda3c45b59751c4a99dc14",
+  "resource_sha256": "ef1149ff5c1f6fd7b2230dcde6993633bbbd24425ef0136c6f915f30f07f6020",
+  "retained": {
+    "Bird": {
+      "class_seal_sha256": "2f4a8a7e41cdc1a3236c096af9c8fafc1b84195ee923cf6972ab87d37ed8e225",
+      "methods": 6,
+      "runtime_seal_sha256": "0260cafaeb72c100c86fad607e0bf4201fa7b3783ac9f0f9001cf09a7cded1c6"
+    },
+    "Car": {
+      "class_seal_sha256": "5f7791cf6ea443274e42db02889628d1862aee0b89d7229275606edd9ecf7b1d",
+      "methods": 6,
+      "runtime_seal_sha256": "5342a4f666993ea5d63c74174d36ed51346ccbb9ad9f89b6394f30c6aa6ea23f"
+    },
+    "Cube": {
+      "class_seal_sha256": "c872ac32a8dbc256154a20842be33e59feb6a21b23841259450edd84f5ea4a44",
+      "methods": 6,
+      "runtime_seal_sha256": "a0b2f67959527c6c0463454ebfbe07361b8b486b7a28aa878d3a874bcdbf1304"
+    },
+    "Dice": {
+      "class_seal_sha256": "c1504a7296aacb977bd75c01135595c9a30b470761b9dce3d565b05c9d0f03cc",
+      "methods": 6,
+      "runtime_seal_sha256": "93f9e3fccc253767f92f36a0b548c5f49edf7dd56c91eff50039590660459d1f"
+    },
+    "Doll": {
+      "class_seal_sha256": "a9a1b138fa3db5aa21ec6617320ccfb263e2ddf55b9e05be619826b627ecd824",
+      "methods": 6,
+      "runtime_seal_sha256": "9e121e0684dc53fffb9605b8771f9488521d8d34cb590ede962d7411f53739d6"
+    }
+  },
+  "schema": "task023-physical-io-recovery-v1",
+  "status": "FIVE_SUFFIX_SEALS_PENDING_INDEPENDENT_TEN_CLASS_AUDIT"
+}

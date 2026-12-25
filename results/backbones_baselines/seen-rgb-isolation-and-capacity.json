@@ -1,0 +1,66 @@
+{
+  "canaries": [
+    {
+      "attempt": 1,
+      "completed": "Synthetic exFAT file creation, readback and read-only attribute operations completed. These are not proof of access controls.",
+      "error_excerpt": "wrong fs type, bad option",
+      "exit_code": 1,
+      "operation": "Bind the OS runtime tree /usr into an unprivileged private mount namespace.",
+      "real_data_opens": 0,
+      "receipt_sha256": "9976f1daa4c8ea205ecdaa79b09c42b3677904c0905d7d6836fa008c2924fdcf",
+      "result": "The mount failed before the isolated Python process was entered.",
+      "scientific_attempts": 0
+    },
+    {
+      "attempt": 2,
+      "completed": "Narrow runtime, isolated output and single catalog-root binds completed prior to the failed final remount.",
+      "error_excerpt": "mount point not mounted or bad option",
+      "exit_code": 1,
+      "operation": "Use individually allowlisted runtime components, then remount the synthetic root read-only.",
+      "real_data_opens": 0,
+      "receipt_sha256": "0b371acf5070e3ee2e9cb073f1a72398468980dc917deb40ab59497bed72351d",
+      "result": "The narrower bind stage completed; the final root remount failed before the isolated Python process was entered.",
+      "scientific_attempts": 0
+    }
+  ],
+  "capacity": {
+    "basis": "Two-pass metadata-only check against independently bound historical role order and sealed RGB byte inventories. File allocation rounds every permitted file to the specified cluster size. No real copy was performed; these are calculated requirements, not disk writes or timing results.",
+    "both_copies_logical_bytes": 230573213138,
+    "both_copies_rounded_file_allocation_bytes": 243075002368,
+    "catalog_exfat_cluster_bytes": 262144,
+    "catalog_exfat_rounded_file_allocation_bytes": 127616942080,
+    "catalog_free_at_planning_snapshot_bytes": 250460241920,
+    "catalog_margin_after_reservations_at_snapshot_bytes": 14395375616,
+    "distinct_bytes_one_role_catalog": 115286606569,
+    "distinct_rgb_digests": 83880,
+    "historical_role_order_view_seals_matched": 120,
+    "normal_role_identity_overlap": 0,
+    "objects": 699,
+    "rgb_slots": 83880,
+    "safety_floor_per_volume_bytes": 32212254720,
+    "separate_metadata_allowance_per_volume_bytes": 1073741824,
+    "source_free_at_planning_snapshot_bytes": 261809868800,
+    "source_margin_after_reservations_at_snapshot_bytes": 113065811968,
+    "source_ntfs_cluster_bytes": 4096,
+    "source_ntfs_rounded_file_allocation_bytes": 115458060288,
+    "total_bytes_one_role_source": 115286606569,
+    "unrelated_download_capacity_reserved_on_catalog_volume_bytes": 75161927680,
+    "views": 8388
+  },
+  "labels_or_masks_opened": false,
+  "normal_freeze_commit": "b9d8dcb66140570a44ea0ccd76200cc9c78bb22e",
+  "not_demonstrated": [
+    "isolated runtime can use the GPU with a tiny synthetic tensor",
+    "prediction process can read its sole catalog root but cannot write its RGB blobs",
+    "prediction process cannot read the original source, score-only material, or task secret",
+    "permitted output writes and resource checks work simultaneously with all denies"
+  ],
+  "producer": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "real_seen_prediction_started": false,
+  "real_seen_rgb_copied": false,
+  "schema": "task023-seen-rgb-isolation-and-capacity-sanitized-v1",
+  "scientific_seen_attempts": 0,
+  "scope": "Capacity passes conditionally at the planning snapshot; it cannot substitute for measured role isolation. Neither canary is an inference attempt, a localization result, or a performance benchmark.",
+  "scoring_started": false,
+  "status": "BLOCKED_SYNTHETIC_ISOLATION"
+}

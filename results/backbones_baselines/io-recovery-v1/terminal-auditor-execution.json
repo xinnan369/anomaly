@@ -1,0 +1,37 @@
+{
+  "schema": "task023-io-recovery-terminal-verifier-execution-v1",
+  "original_prediction_event_exit": {
+    "code": 0,
+    "stage": "EVENT_EXIT",
+    "stderr_sha256": "464f4201e28d7466ec803947b111a70818b191a36cfc81d2c0d4da969ec36dd1",
+    "stdout_sha256": "776491c93e43de74365c8e506698f70c2da47e741d0552d4b9ac1a67d9bf0747",
+    "utc": "2026-12-25T12:04:59.461051+08:00"
+  },
+  "original_supervisor_terminal_event": {
+    "error_type": "ValueError",
+    "stage": "STOP_RETAIN_EVIDENCE_NO_RETRY",
+    "utc": "2026-12-25T12:04:59.502457+08:00"
+  },
+  "original_supervisor_stderr_sha256": "2adf7c9e7a5e89f30c887ea171e063e5d1d1e9f7a52ead57e49ae54325a3a4ca",
+  "original_operator_events_sha256": "3d6a2585ddcb5810b9bd6b2c8d680051a35c5d89d04ea84e905d6d714a94be47",
+  "original_auditor_stderr_was_captured_but_not_persisted": true,
+  "original_auditor_failure_cause": "UNKNOWN; independent subprocess nonzero, not scientific prediction failure",
+  "separate_native_windows_audit_reproduction": {
+    "scientific_reexecution": false,
+    "stderr_exact": "This entry is disabled. Use the published private-pipe operator_v2.py only.",
+    "stderr_sha256": "f98e2127ab99e0abc5756136d40cb888f1bcc9b7e3eeb4bbc80b2fe7ab78c977",
+    "observation": "The sibling disabled legacy operator.py shadows the standard library operator in the Windows direct-script invocation. This observation does not prove the earlier WSL subprocess had the same cause."
+  },
+  "isolated_audit": {
+    "setup": "fresh directory containing only exact copies of published audit_ten.py and recovery_worker.py; original files and logs retained",
+    "audit_source_sha256": "4dcc2f3a951a3893ef7930cf5a39ce9c38a7086bb82a18c48d7ef8db09226d60",
+    "worker_source_sha256": "8f633f2fa7535e4eeb4c33fc978a11f0317faabd64acbb2e031a3f515282bc9d",
+    "receipt_sha256": "113edcb6381ce04bd549122426198290dc81bcb57f3d719acf266938e9e5cb6c",
+    "stdout_sha256": "876ccf9d556d77f589e8d0e46979e43de0a8551a80a2e4b4823ad027d0c43764",
+    "stdout_exact": "INDEPENDENT_TEN_CLASS_CUSTODY_PASS 113edcb6381ce04bd549122426198290dc81bcb57f3d719acf266938e9e5cb6c",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": "PASS_TEN_CLASS_PREDICTION_CUSTODY_ONLY",
+    "scientific_reexecution": false,
+    "labels_masks_or_scores": false
+  }
+}

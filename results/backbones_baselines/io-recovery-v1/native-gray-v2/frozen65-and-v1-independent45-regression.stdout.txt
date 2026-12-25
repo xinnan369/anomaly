@@ -1,0 +1,11 @@
+.............................................................
+----------------------------------------------------------------------
+Ran 61 tests in 25.664s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 1.939s
+
+OK
+{"axis_u16le_sha256": "5090a8d6b9ed42a9844d977c285c117341047f7d06c861f25071c085e97af30a", "checks_total": 45, "contract_sha256": "43046ec74dd38a970987db9833887145435bf110d98775ff9918dfc25e2b90c8", "derived_sha256": "70215cb0e795885cebf0f0852cb682e6bcba7a7fae523ec900b0b171184c2aa1", "diff_sha256": "6b22e3757534cd234c57c6e417412854cea11c2c4db9a1c03bd94187d57999ec", "frozen_sha256": "9382f9cda38e6d42882b052752efb87d0b3faf3e18edcdbd309e89d478025e12", "rational_center_disagreements_per_axis": 25, "runtime": ["3.11.11", "1.26.4", "1.13.0", "10.4.0"], "status": "PASS_SYNTHETIC_AND_STATIC_ONLY", "synthetic_lamp_calls": 240, "synthetic_population": {"abnormal": 1, "n": 2, "normal": 1, "positive": 393, "regions": 3, "tiny": 2, "views": 24}}

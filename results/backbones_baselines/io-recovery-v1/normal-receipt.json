@@ -1,0 +1,16 @@
+{
+  "class_fit_records": 10,
+  "end": "2026-12-24T10:09:50.984234+00:00",
+  "freeze_and_receipts": 5,
+  "labels_masks_opened": false,
+  "normal_bank_bytes": 65841008640,
+  "normal_banks": 480,
+  "normal_freeze_sha256": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee",
+  "prediction_started": false,
+  "producer_commit_sha": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "schema": "task023-io-recovery-normal-intake-v1",
+  "start": "2026-12-24T10:08:46.527939+00:00",
+  "status": "PASS_NORMAL_495",
+  "total_files": 495,
+  "typed_content_digest_sha256": "f8d3ecca5f3ad492ce4de24a7bc4dce0c0451ed4baa35ef4f054fa7174b89ccb"
+}

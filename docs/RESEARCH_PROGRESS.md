@@ -65,3 +65,29 @@ GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B
 ### TASK-020 · #66
 
 完成一次已见数据的事后小表复算、独立审计和三幅矢量图。未访问原始测试资产，不追加 attempt，不启动 TASK-021。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+
+## TASK-023：来源与共同覆盖核实
+
+基于固定父线小表复核 699 件、8,388 视角。保存 ViT-B 逐类和风险证据；INP-Former 原版 10 类，Dinomaly 原版 9 类，稳定版 Doll 另列。S/14 和另外两种主流方法无新预测；未重开旧 E3。[共同类别主表](../results/backbones_baselines/archive/common_support.csv) · [报告](../reports/TASK-023-BACKBONES-BASELINES.md)。
+
+## TASK-023 正常冻结补记（2026-12-23）
+
+ViT-S 的 probe、fit、calibration、development 已完成；480 个参考库逐字节复核、三项正常风险门通过。[正常阶段证据](../results/backbones_baselines/normal-gate-audit.json)。已见预测/评分及新基线均未启动。
+
+## TASK-023 已见隔离阻塞补记（2026-12-23）
+
+已核验 699 件的角色元数据和容量；进程只读边界未证成，没有复制已见 RGB 或开启标签。两项基线的冻结来源、缺失依赖及独立核验门列入[整改清单](../results/backbones_baselines/baseline-remediation.md)。
+
+## TASK-023 终态进度（2026-12-25）
+
+S 正常四阶段 PASS；一次科学预测、一次断盘限定恢复、先前五类不重算，十类 699 件/8,388 视角、60 个数组保管与独立只读检查完成。评分前原生共享兼容版本、正常/双来源/三角色权限和独立逐槽元数据计划均通过；5,080 原生视角文件计划中首个源触发冻结非二值门，正式物化0、labelprep0/1、score0/1。未测标签后指标按 NA。终态 **PARTIAL / BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY**。[当前类别×方法覆盖](../results/backbones_baselines/io-recovery-v1/terminal-method-class-coverage.csv) · [终态索引](../results/backbones_baselines/terminal-stage-status.json)。
+
+
+## TASK-023 最新进度（2026-12-25）
+
+全十类预测及正常阶段依旧独立 PASS；原物理断盘恢复仅一次，先前五类未重算。后续5,080/5,080灰度源实际只读准入，唯一正式 labelprep 运行 501.645 秒后在历史总体量门终止，十类输出均只读保留，labels.json 未产生。正式标签准备1/1、score0/1，所有新分数及跨骨干交互 NA，**PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH**。见[正式终态及独立见证](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)，不重试、不合并。
+
+## 2026-12-25 · TASK-023A（#74）双口径事后补评已完成，待独立验收
+
+原 PR #73 同分支从 d2227f3 追加；未重跑或改写原试验。新保管 1/1、独立双包审计通过；699 件、8,388 视角、H/N 两套受控真值；评分 1/1、120/120 单元、复算 PASS，模型调用 0。同一批 699 件 ViT-S 封存预测，H/N 下 C20 相对同预算 B 的宏 Pixel AP 分别 +0.3071/+0.3524 pp，各 9/10 类改善；两口径的 C20−B40 均达到 −0.20 pp 非劣界但点估计略低。两项差中差的校正区间均含零，不证明等价。 [完整报告](../reports/TASK-023A-MASK-SENSITIVITY.md) · [独立终检](../results/task023a_mask_sensitivity/audit/independent-final-numeric.json)。
