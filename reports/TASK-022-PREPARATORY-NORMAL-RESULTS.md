@@ -65,3 +65,5 @@ python -B results/eyecandies_transfer/preparatory-normal/independent_audit.py --
 ```
 
 原冻结 `normal.py`、`predict.py`、`score.py` 与正式 `status.json` 快照未改变；没有可使其公开预测守门器通过的正式 `normal-freeze.json`。要推进至唯一公开500件评价，须先补来源/版本可信证据（或明确的科学例外），对正式ADEval边界等问题独立验收，并核验预备状态可合法转入同一数据与代码绑定的正式回执；不隐瞒不确定来源、不重复消耗已见测试。待独立验收，不自合并。
+
+续查：[正式评分边界/正常工件交接静态审计](TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)已完成。已知官方定义零的实现缺陷及正规资产交接条件明确，仍未开放500件唯一评价。

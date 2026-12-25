@@ -280,3 +280,5 @@ TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态�
 2026-12-24：本机合成联调不替代正常资源探针，不为真实数据许可、版本、定位收益或时延背书；保持原科学冻结。[证据与限制](../reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)。
 
 2026-12-25：保留P，来源受限正常阶段允许本地研究；冻结科学算法和正式测试门均未改变。[实测、独立I/O和ADEval限制](../reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)。
+
+2026-12-25：正式ADEval定义零与未定义端点分开；不改变保护指标或用缺失区域端点抹除AP。正常银行可审查正规复用，正式资产与回执门不变。[最小修订建议](../reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)。

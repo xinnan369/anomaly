@@ -73,3 +73,5 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 2026-12-24 补充：[十包运输核验](reports/TASK-022-CPU-PREPARATION.md)及[本机合成 CUDA 联调](reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)已完成。真实队列仍为 0/500，未改变 P。
 
 2026-12-25：[十类180/500/500正常预备研究实测及独立核对](reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)完成；来源受限，正式公开测试仍0/500。
+
+2026-12-25 续查：[正式区域评分边界/正常工件交接静态审计](reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)完成。正式零积分边界需独立审查，正式公测仍0/500。

@@ -126,3 +126,5 @@
 2026-12-24 补充执行证据：[本机 RTX 3090 合成联调](../reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)与原入口 36/36 通过；不是独立验收、正常数据冻结或真实测试结果。
 
 2026-12-25：[正常-only预备执行与独立核算](../reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)完成。此为执行证据，不是负责人独立验收；ADEval零分母仅正常合成压测fixture修补，正式公测未启。
+
+2026-12-25：[正式评分边界/交接审计](../reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)执行证据补充：原36/36合成单测通过，ADEval定义零的已知缺陷仍未修；未生成正式回执，不是独立验收。

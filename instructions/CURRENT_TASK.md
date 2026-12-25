@@ -76,3 +76,5 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 2026-12-24 进展：十包运输核验及[本机合成 CUDA 联调](../reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)已完成。正式资产绑定仍未完成；先完成正常冻结，再开启唯一一次公开评价。
 
 2026-12-25：[十类正常预备阶段180/500/500](../reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)完成；不签发正式正常冻结，不开启公开500件评价，等待来源核验及正式评分边界审查。
+
+2026-12-25 续查：[合成正式评分边界与正常工件只读交接](../reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)通过。正式正常冻结尚缺，保持公测封闭；只提交最小修订建议供独立审查。
