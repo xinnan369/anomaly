@@ -1,5 +1,7 @@
 # 当前任务
 
+**当前（2026-12-25）：TASK-023A（#74）双口径事后补评已完成，待独立验收。** [任务快照](TASK-023A.md) · [完整报告](../reports/TASK-023A-MASK-SENSITIVITY.md) · [独立复算](../results/task023a_mask_sensitivity/audit/independent-final-numeric.json)。原 #71 仍为 PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH，正式 score 0/1；本次独立事后评分 1/1，保留 P。 不重开原评分、不重跑模型、不追加基线；停在原 PR #73，等待项目负责人验收，不合并。以下为历次状态。
+
 **TASK-020（#66）已按授权交付，只做封存小表事后复算，等待独立验收。** [协议](TASK-020.md) · [报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。不得重跑任何旧阶段、合并或启动 TASK-021。
 
 **历史：TASK-019 E3 已完成唯一一次执行，授权已用。** GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，已获第七次独立验收；#66 仅授权事后分析。 [回执](../results/complementary_phases/e3-v1/receipt.json) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)。不得重跑、合并草稿 PR #63。

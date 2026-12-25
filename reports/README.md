@@ -1,5 +1,7 @@
 # 执行报告
 
+**2026-12-25 · [TASK-023A（#74）双口径事后补评已完成，待独立验收](TASK-023A-MASK-SENSITIVITY.md)。** 120/120 单元一次封存，独立重算通过；同一批 699 件 ViT-S 封存预测，H/N 下 C20 相对同预算 B 的宏 Pixel AP 分别 +0.3071/+0.3524 pp，各 9/10 类改善；两口径的 C20−B40 均达到 −0.20 pp 非劣界但点估计略低。两项差中差的校正区间均含零，不证明等价。 原 #71 仍为 PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH，正式 score 0/1；本次独立事后评分 1/1，保留 P。
+
 **2026-12-21 · [TASK-019 E3 单次评价](TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
 
 任务报告按 `TASK-<编号>-REPORT.md` 命名。报告记录任务范围、结果、证据与阻塞，并注明实际使用的命令、环境、参数和随机种子。不适用的字段注明原因。

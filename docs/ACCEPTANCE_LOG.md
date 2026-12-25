@@ -139,3 +139,7 @@
 ## TASK-023 灰度兼容后的单次终态（2026-12-25）
 
 按[独立审查](https://github.com/xinnan369/anomaly/pull/73#issuecomment-8058375155)独立通过原 65、共享 25、旧独立 45（原 v1；新 v2 不声称旧掩膜函数逐字相同）、新灰度 17、三角色 123 以及真实原字节角色校验。正式唯一 labelprep 返回 1，证明文件说明 BLOCKED_MASK_SEMANTICS_MISMATCH；独立同次见证见[最新状态](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)。真实输出与固定历史三项总体量不符，停止全部新评分，正式score 0/1；不是性能验收。此条为执行交付及独立证据引用，不冒充负责人签名；保持原 PR 草稿，不合并。
+
+## 2026-12-25 · 原 PR #73 的 TASK-023A 独立事后交付（等待项目负责人验收）
+
+新任务保管 1/1、H/N 各 10 类通过；唯一新评分 1/1 已完成，独立数值终检复算全部 120 向量、12 方法宏区间、10 配对对照与两项差中差，未重新评分。[完整报告](../reports/TASK-023A-MASK-SENSITIVITY.md) · [保管/评分准入](../results/task023a_mask_sensitivity/audit/score-admission.json) · [数值独立终检](../results/task023a_mask_sensitivity/audit/independent-final-numeric.json)。原 #71 仍为 PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH，正式 score 0/1；本次独立事后评分 1/1，保留 P。 保持原 PR 草稿，不代表项目负责人签字，不自动合并。

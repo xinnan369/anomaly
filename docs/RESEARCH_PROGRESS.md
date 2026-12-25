@@ -87,3 +87,7 @@ S 正常四阶段 PASS；一次科学预测、一次断盘限定恢复、先前�
 ## TASK-023 最新进度（2026-12-25）
 
 全十类预测及正常阶段依旧独立 PASS；原物理断盘恢复仅一次，先前五类未重算。后续5,080/5,080灰度源实际只读准入，唯一正式 labelprep 运行 501.645 秒后在历史总体量门终止，十类输出均只读保留，labels.json 未产生。正式标签准备1/1、score0/1，所有新分数及跨骨干交互 NA，**PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH**。见[正式终态及独立见证](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)，不重试、不合并。
+
+## 2026-12-25 · TASK-023A（#74）双口径事后补评已完成，待独立验收
+
+原 PR #73 同分支从 d2227f3 追加；未重跑或改写原试验。新保管 1/1、独立双包审计通过；699 件、8,388 视角、H/N 两套受控真值；评分 1/1、120/120 单元、复算 PASS，模型调用 0。同一批 699 件 ViT-S 封存预测，H/N 下 C20 相对同预算 B 的宏 Pixel AP 分别 +0.3071/+0.3524 pp，各 9/10 类改善；两口径的 C20−B40 均达到 −0.20 pp 非劣界但点估计略低。两项差中差的校正区间均含零，不证明等价。 [完整报告](../reports/TASK-023A-MASK-SENSITIVITY.md) · [独立终检](../results/task023a_mask_sensitivity/audit/independent-final-numeric.json)。

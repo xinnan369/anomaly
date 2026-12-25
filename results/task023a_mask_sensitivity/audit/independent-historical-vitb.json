@@ -1,0 +1,72 @@
+{
+  "schema": "task023a-independent-historical-vitb-H-v1",
+  "status": "PASS",
+  "public_archive_source_commit": "d2227f3ebcc266bcbfd7f2fe990d2aeb84591877",
+  "archive_file_git_blob_sha1": {
+    "results/backbones_baselines/archive/cohort.csv": "17b4b1711d17d9bfc598e7e786cf90730dcc2cb7",
+    "results/backbones_baselines/archive/ap_effect_class.csv": "6276f9af569f8da4171298c64c09dd153f534ee6",
+    "results/backbones_baselines/archive/ap_effect_macro.csv": "1deeb0acf61927b816094c4782f95f6173f61f7a",
+    "results/backbones_baselines/archive/ap_leave_one.csv": "682bd908fad35bb2dc28fa7eaaf4e0cf27e8aea7",
+    "results/backbones_baselines/archive/checks.json": "2255bb9cb3037dafc5c90795b6c6daabc92bdcf1"
+  },
+  "cohort": {
+    "objects": 699,
+    "normal": 200,
+    "abnormal": 499,
+    "views": 8388,
+    "positive": 88383,
+    "regions": 5681,
+    "tiny": 5645
+  },
+  "numeric_rows_check_count": 55,
+  "numeric_rows_mismatched": 0,
+  "tolerance_absolute_pp": 4e-14,
+  "macro_and_leave_one_check": {
+    "macro_point_and_sign_counts": 5,
+    "leave_one_class_means": 50
+  },
+  "recomputed": {
+    "C20-B": {
+      "point_pp": 0.3294807423083662,
+      "positive_classes": 8,
+      "negative_classes": 2,
+      "maximum_reported_macro_delta_abs_pp": 0,
+      "maximum_reported_leave_one_delta_abs_pp": 0
+    },
+    "C20-B40": {
+      "point_pp": 0.00039409957971603404,
+      "positive_classes": 5,
+      "negative_classes": 5,
+      "maximum_reported_macro_delta_abs_pp": 0,
+      "maximum_reported_leave_one_delta_abs_pp": 0
+    },
+    "C20-R20": {
+      "point_pp": 0.009009998308338396,
+      "positive_classes": 5,
+      "negative_classes": 5,
+      "maximum_reported_macro_delta_abs_pp": 0,
+      "maximum_reported_leave_one_delta_abs_pp": 0
+    },
+    "C20-P": {
+      "point_pp": 0.16166021596315364,
+      "positive_classes": 5,
+      "negative_classes": 5,
+      "maximum_reported_macro_delta_abs_pp": 0,
+      "maximum_reported_leave_one_delta_abs_pp": 0
+    },
+    "P-A": {
+      "point_pp": 2.1917843415143756,
+      "positive_classes": 10,
+      "negative_classes": 0,
+      "maximum_reported_macro_delta_abs_pp": 0,
+      "maximum_reported_leave_one_delta_abs_pp": 4.440892098500626e-16
+    }
+  },
+  "archive_seed_420123_and_original_families_preserved": true,
+  "new_ViTS_seed": 420232,
+  "independent_cross_backbone_interval": "NOT_SUPPORTED_DIFFERENT_BOOTSTRAP_ROWS",
+  "comparison_scope": "archived ViT-B/H and new ViT-S/H points only; same visible cohort by counts, class populations, original order pins and mask definition; no new ViT-B processing, no independent dataset confirmation",
+  "raw_data_reads": 0,
+  "new_bootstrap_rows_generated": 0,
+  "original_or_new_scores_recomputed": 0
+}
