@@ -1,0 +1,67 @@
+WSL CPU-only; original 42 tests PASS; new 7 tests PASS. First combined wrapper had a shell status-capture syntax error after both actual suites passed. Final original suite passed. Final added-suite first run exposed a missing synthetic-only dummy complete hash after adding post-run byte revalidation; fixture corrected, production entry unchanged, corrected synthetic run exited 0. No real labels/RGB/predictions opened.
+test_014_rounding_reference (test_design.Design.test_014_rounding_reference) ... ok
+test_bad_values_and_shape (test_design.Design.test_bad_values_and_shape) ... ok
+test_deploy_bounded (test_design.Design.test_deploy_bounded) ... ok
+test_every_design_identity (test_design.Design.test_every_design_identity) ... ok
+test_exact_families (test_design.Design.test_exact_families) ... ok
+test_flip (test_design.Design.test_flip) ... ok
+test_independent_rng_selection (test_design.Design.test_independent_rng_selection) ... ok
+test_nonfinite_selected_wrong_order (test_design.Design.test_nonfinite_selected_wrong_order) ... ok
+test_query_sets_and_count (test_design.Design.test_query_sets_and_count) ... ok
+test_ties_constant_single_lamp (test_design.Design.test_ties_constant_single_lamp) ... ok
+test_transfer_ties (test_design.Design.test_transfer_ties) ... ok
+test_two_expected_Qs (test_design.Design.test_two_expected_Qs) ... ok
+test_bad_histogram_not_corrected (test_formal_revision.FormalRevision.test_bad_histogram_not_corrected) ... ok
+test_defined_zero_and_nonzero_preserve_AP (test_formal_revision.FormalRevision.test_defined_zero_and_nonzero_preserve_AP) ... ok
+test_role_binding_and_extra_files (test_formal_revision.FormalRevision.test_role_binding_and_extra_files) ... ok
+test_stage_denies_absent_committed_freeze (test_formal_revision.FormalRevision.test_stage_denies_absent_committed_freeze) ... ok
+test_synthetic_tar_rgb_whitelist_then_label_whitelist (test_formal_revision.FormalRevision.test_synthetic_tar_rgb_whitelist_then_label_whitelist) ... CUSTODY rgb CandyCane: 50 specimens, 202817 bytes, 0.02s
+CUSTODY labels CandyCane: 50 specimens, 33100 bytes, 0.02s
+ok
+test_unrelated_nonfinite_and_undefined (test_formal_revision.FormalRevision.test_unrelated_nonfinite_and_undefined) ... ok
+test_aupro_missing_does_not_invent (test_score.Statistics.test_aupro_missing_does_not_invent) ... ok
+test_empty_undefined (test_score.Statistics.test_empty_undefined) ... ok
+test_higher_quantiles (test_score.Statistics.test_higher_quantiles) ... ok
+test_large_key_boundary (test_score.Statistics.test_large_key_boundary) ... ok
+test_main_gates_units_and_leave_one (test_score.Statistics.test_main_gates_units_and_leave_one) ... ok
+test_official_format_and_vanishing_mask (test_score.Statistics.test_official_format_and_vanishing_mask) ... ok
+test_quantile_levels (test_score.Statistics.test_quantile_levels) ... ok
+test_threshold_strict_recall_grouped (test_score.Statistics.test_threshold_strict_recall_grouped) ... ok
+test_ties_and_repeated_whole_items (test_score.Statistics.test_ties_and_repeated_whole_items) ... ok
+test_tiny_strict196 (test_score.Statistics.test_tiny_strict196) ... ok
+test_unscored_wrong_label (test_score.Statistics.test_unscored_wrong_label) ... ok
+test_whole_object_bootstrap_and_streams (test_score.Statistics.test_whole_object_bootstrap_and_streams) ... ok
+test_allowlist_and_canonical_duplicate (test_seals.Gates.test_allowlist_and_canonical_duplicate) ... ok
+test_changed_version_partial_seal (test_seals.Gates.test_changed_version_partial_seal) ... ok
+test_deny_private_and_aux_names (test_seals.Gates.test_deny_private_and_aux_names) ... ok
+test_incomplete_arm (test_seals.Gates.test_incomplete_arm) ... ok
+test_links_cannot_escape (test_seals.Gates.test_links_cannot_escape) ... ok
+test_no_overwrites_private_identity_digests (test_seals.Gates.test_no_overwrites_private_identity_digests) ... ok
+test_predict_stops_before_RGB_on_unsealed_attempt (test_seals.Gates.test_predict_stops_before_RGB_on_unsealed_attempt) ... ok
+test_real_native_queries_only_requested_groups (test_seals.Gates.test_real_native_queries_only_requested_groups) ... ok
+test_release_missing_integrity (test_seals.Gates.test_release_missing_integrity) ... ok
+test_same_size_wrong_light_rejected (test_seals.Gates.test_same_size_wrong_light_rejected) ... ok
+test_score_fails_before_any_label_on_incomplete_seal (test_seals.Gates.test_score_fails_before_any_label_on_incomplete_seal) ... ok
+test_state_is_not_asset_or_repo (test_seals.Gates.test_state_is_not_asset_or_repo) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 27.651s
+
+OK
+test_bootstrap_actual_strata_exact_existing_child_streams (tools.task022_posthoc.test_recovery.Recovery.test_bootstrap_actual_strata_exact_existing_child_streams) ... ok
+test_expected_three_cases_and_other_classes_forbidden (tools.task022_posthoc.test_recovery.Recovery.test_expected_three_cases_and_other_classes_forbidden) ... ok
+test_full_draw_mapping_and_independent_two_gates (tools.task022_posthoc.test_recovery.Recovery.test_full_draw_mapping_and_independent_two_gates) ... ok
+test_no_extra_difference_or_incorrect_count (tools.task022_posthoc.test_recovery.Recovery.test_no_extra_difference_or_incorrect_count) ... ok
+test_original_label_parity_and_byte_binding (tools.task022_posthoc.test_recovery.Recovery.test_original_label_parity_and_byte_binding) ... ok
+test_scope_attempt_and_label_preflight_blocks_all_map_opens (tools.task022_posthoc.test_recovery.Recovery.test_scope_attempt_and_label_preflight_blocks_all_map_opens) ... ALL ORIGINAL PREDICTION BYTE SEALS VERIFIED; PREFLIGHT THREE LABEL CLASSES
+LABEL PREFLIGHT BLOCKED ChocolateCookie
+LABEL PREFLIGHT BLOCKED GummyBear
+LABEL PREFLIGHT BLOCKED Lollipop
+PARTIAL 7 / 10
+ok
+test_scoring_arithmetic_body_ast_unchanged (tools.task022_posthoc.test_recovery.Recovery.test_scoring_arithmetic_body_ast_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.373s
+
+OK
