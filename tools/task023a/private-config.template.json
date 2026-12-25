@@ -1,0 +1,17 @@
+{
+  "task_root": "<home>/task023a-score-v1",
+  "source_code_only": "<approved-160-file-source-root>",
+  "runtime_manifest": "<approved-code-manifest.json>",
+  "python": "<approved-isolated-venv>/bin/python",
+  "python_base": "<approved-python-3.11.11-base>",
+  "psutil": "<previously-verified-psutil-runtime>",
+  "helpers": {
+    "proc_alias": "<frozen-native-proc-helper>",
+    "thread_comm": "<frozen-thread-comm-helper>"
+  },
+  "trusted_starter": "<audited-trusted_start_v2.py>",
+  "namespace_template": "<audited-synthetic_namespace_v2.py>",
+  "projection": "<accepted-private-projection.json>",
+  "fixture_marker": "<new-private-task-root>/synthetic-marker",
+  "label_pack": "<independently-frozen-sanitized-label-pack-only>"
+}

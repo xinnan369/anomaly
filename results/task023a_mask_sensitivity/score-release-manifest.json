@@ -1,0 +1,17 @@
+{
+  "schema": "task023a-score-program-release-v1",
+  "task": "TASK-023A",
+  "base": "d2227f3ebcc266bcbfd7f2fe990d2aeb84591877",
+  "issue": 74,
+  "program_sha256": {
+    "metrics.py": "cd0803964eba53070196ccfd8c42eba765811a09f3139f0e5331a944fe89ccb1",
+    "actor.py": "210d4c90d171a193edaddeeb1072b68a523990c00f02d51258ad56b57afe0b18",
+    "launch.py": "1d17ddcac9200760b1d4962f91eda38effd867d7e527f1cf186a16db16d73b29",
+    "namespace.py": "387da9556c167729ba1daa7d990d1fac91f439d2f53fe1e4737f07b29db7436f",
+    "test_score.py": "8641eca4c93993d2749e0165a95ef0241114538f0096e224552d0262feb01bd9",
+    "protocol.json": "3919786edb64918af5bafa30acd67f78e92f2cf8fad5c51aeb29a9c36f2a7cb3"
+  },
+  "private_config_sha256": "a4d2d74d8c2c26dc2be17a67b91a83fdc6c9913f812cec884ed962f54e2c4776",
+  "one_formal_score": true,
+  "original_task_reopened": false
+}
