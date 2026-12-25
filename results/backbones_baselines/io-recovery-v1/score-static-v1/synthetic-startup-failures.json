@@ -1,0 +1,41 @@
+{
+  "schema": "task023-score-isolation-synthetic-startup-failures-v1",
+  "failed": [
+    {
+      "case": "v1a",
+      "phase": "synthetic namespace before actor",
+      "reason": "wide system directory bind rejected",
+      "stderr_sha256": "5f8141bea6a7f0eb2f50247d4a61c20640ac147461d557a01ebe8bff34d3b1e9",
+      "scientific_attempts": 0,
+      "actor_stdout_empty": true,
+      "source_sha256": {
+        "synthetic_score_scope.py": "6431313edeeb8eaa43e683ab00ea4402965c9774c45cf2c3c1e32339d61825ee"
+      }
+    },
+    {
+      "case": "v1b",
+      "phase": "synthetic namespace before actor",
+      "reason": "unnecessary touch on readonly existing placeholder rejected",
+      "stderr_sha256": "eb74ec1e60c4f21d1a2af9e8d306672a5547ae7bc73c8b91ed6137c5912fe5bd",
+      "scientific_attempts": 0,
+      "actor_stdout_empty": true,
+      "source_sha256": {
+        "synthetic_score_scope_v2.py": "4a5d263c11885bb0a1e060fecfa43ccf98eb938b04eeb3bb01ca5e580600fef8"
+      }
+    },
+    {
+      "case": "v1c",
+      "phase": "synthetic namespace before actor",
+      "reason": "private root remount command rejected",
+      "stderr_sha256": "dde22b87f7908303fad79fffe4fca74d1889472ce6e6e06872e8409d0a24dad6",
+      "scientific_attempts": 0,
+      "actor_stdout_empty": true,
+      "source_sha256": {
+        "synthetic_score_scope_v3.py": "e9ee0c13730ef41bff2642a56221f0646676f1ea1a1a79f60c39715e59c86f79"
+      }
+    }
+  ],
+  "retained": true,
+  "subsequent_joint_synthetic_status": "PASS",
+  "new_real_score_attempts": 0
+}

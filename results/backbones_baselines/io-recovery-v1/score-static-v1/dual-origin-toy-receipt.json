@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "exact_five_old_five_recovered",
+    "wrong_origin",
+    "wrong_runtime_seal",
+    "wrong_class_seal",
+    "missing_class",
+    "frozen_predictor_verifier_exact_60_arrays",
+    "frozen_verifier_rejects_changed_array",
+    "frozen_verifier_rejects_changed_index_hash",
+    "old_partial_never_projected"
+  ],
+  "diagnostics_stub": true,
+  "frozen_score_module_sha256": "1003c9a9ed5f5166dacf846fa1462c6a06589c2ecf6bf1aa835406c2a2ce92f6",
+  "geometry_stub": [
+    2,
+    12,
+    2,
+    2
+  ],
+  "new_scientific_predictions": 0,
+  "real_prediction_or_labels_opened": false,
+  "score_attempts": 0,
+  "status": "PASS_SYNTHETIC_ONLY"
+}
