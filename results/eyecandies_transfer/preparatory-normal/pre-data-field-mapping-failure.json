@@ -1,0 +1,6 @@
+{
+  "correction": "v3 mapped actual recorded size_bytes/evidence_type fields; original TAR hashes and frozen selection unchanged",
+  "original_stderr_sha256": "5c87de30c575b31cbf174630f0185b12c425c421be401f0f284b6db07c610f05",
+  "reason": "initial extraction adapter accessed bytes key rather than locally recorded size_bytes; stopped before job directory creation and any archive data opening",
+  "status": "PRE_DATA_EXIT"
+}

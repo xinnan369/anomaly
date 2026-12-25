@@ -124,3 +124,5 @@
 交付待独立验收；不是已接受或已合并。36 个合成回归通过、零真实样本，不构成两个 AP 主问题的验收或正负结论。 [独立报告](../reports/TASK-022-EYECANDIES.md)。
 
 2026-12-24 补充执行证据：[本机 RTX 3090 合成联调](../reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)与原入口 36/36 通过；不是独立验收、正常数据冻结或真实测试结果。
+
+2026-12-25：[正常-only预备执行与独立核算](../reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)完成。此为执行证据，不是负责人独立验收；ADEval零分母仅正常合成压测fixture修补，正式公测未启。

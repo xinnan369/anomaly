@@ -1,0 +1,366 @@
+{
+  "P12_exact_A6_area_all_calibration_and_development": true,
+  "actual_test_payloads_opened": 0,
+  "class_rows": [
+    {
+      "bank_seconds": 24.26,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.19100765306122447,
+        "B12": 0.19889987244897958,
+        "B24": 0.2106983418367347,
+        "C12": 0.20591517857142858,
+        "P12": 0.19100765306122447,
+        "R12": 0.2155612244897959
+      },
+      "category": "CandyCane",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.16258769132653061,
+        "B12": 0.1686065051020408,
+        "B24": 0.18526785714285715,
+        "C12": 0.17924904336734693,
+        "P12": 0.16258769132653061,
+        "R12": 0.1884167729591837
+      },
+      "expected_Q_ratio": 0.9692132144411525,
+      "mean_query_s": 1.0428649355407105,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 29,
+        "B12": 23,
+        "B24": 20,
+        "C12": 21,
+        "P12": 29,
+        "R12": 20
+      },
+      "normal_expected_C": 5.542782358450569e-06,
+      "normal_expected_R": 5.7188472834086696e-06,
+      "peak_allocated_mib": 1688.71
+    },
+    {
+      "bank_seconds": 22.0516023819946,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.25864955357142855,
+        "B12": 0.20758928571428573,
+        "B24": 0.20934311224489796,
+        "C12": 0.217952806122449,
+        "P12": 0.25864955357142855,
+        "R12": 0.21815210459183673
+      },
+      "category": "ChocolateCookie",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.287547831632653,
+        "B12": 0.2541454081632653,
+        "B24": 0.2680165816326531,
+        "C12": 0.26339285714285715,
+        "P12": 0.287547831632653,
+        "R12": 0.28140943877551017
+      },
+      "expected_Q_ratio": 0.9463966917774872,
+      "mean_query_s": 1.0460142561001704,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 46,
+        "B12": 35,
+        "B24": 26,
+        "C12": 27,
+        "P12": 46,
+        "R12": 27
+      },
+      "normal_expected_C": 3.4947065797598343e-06,
+      "normal_expected_R": 3.6926445433745185e-06,
+      "peak_allocated_mib": 1384.64
+    },
+    {
+      "bank_seconds": 21.531591337989084,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.2740353954081633,
+        "B12": 0.24709024234693877,
+        "B24": 0.263313137755102,
+        "C12": 0.2662627551020408,
+        "P12": 0.2740353954081633,
+        "R12": 0.25809151785714285
+      },
+      "category": "ChocolatePraline",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.41908482142857145,
+        "B12": 0.3680245535714286,
+        "B24": 0.3729272959183674,
+        "C12": 0.3775111607142857,
+        "P12": 0.41908482142857145,
+        "R12": 0.360969387755102
+      },
+      "expected_Q_ratio": 0.957896429102107,
+      "mean_query_s": 1.0616511558911588,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 41,
+        "B12": 34,
+        "B24": 33,
+        "C12": 33,
+        "P12": 41,
+        "R12": 33
+      },
+      "normal_expected_C": 5.985182272710683e-06,
+      "normal_expected_R": 6.2482561693240135e-06,
+      "peak_allocated_mib": 1384.86
+    },
+    {
+      "bank_seconds": 22.944320968992542,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.1970264668367347,
+        "B12": 0.20268654336734693,
+        "B24": 0.21568080357142858,
+        "C12": 0.22245695153061223,
+        "P12": 0.1970264668367347,
+        "R12": 0.21675701530612246
+      },
+      "category": "Confetto",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.189453125,
+        "B12": 0.2068718112244898,
+        "B24": 0.22548628826530612,
+        "C12": 0.23489317602040818,
+        "P12": 0.189453125,
+        "R12": 0.23194355867346939
+      },
+      "expected_Q_ratio": 0.9724592367635292,
+      "mean_query_s": 1.0870689277496421,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 44,
+        "B12": 38,
+        "B24": 38,
+        "C12": 37,
+        "P12": 44,
+        "R12": 39
+      },
+      "normal_expected_C": 2.5666057337946284e-06,
+      "normal_expected_R": 2.6392939022684654e-06,
+      "peak_allocated_mib": 1384.86
+    },
+    {
+      "bank_seconds": 24.277295455001877,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.28730867346938777,
+        "B12": 0.292171556122449,
+        "B24": 0.2674585459183673,
+        "C12": 0.2778220663265306,
+        "P12": 0.28730867346938777,
+        "R12": 0.2735570790816327
+      },
+      "category": "GummyBear",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.3254942602040816,
+        "B12": 0.3556281887755102,
+        "B24": 0.32900191326530615,
+        "C12": 0.3289620535714286,
+        "P12": 0.3254942602040816,
+        "R12": 0.3276466836734694
+      },
+      "expected_Q_ratio": 0.9799057268996214,
+      "mean_query_s": 1.0922837423604506,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 43,
+        "B12": 41,
+        "B24": 40,
+        "C12": 41,
+        "P12": 43,
+        "R12": 41
+      },
+      "normal_expected_C": 6.841689746737952e-06,
+      "normal_expected_R": 6.9819877146598145e-06,
+      "peak_allocated_mib": 1384.86
+    },
+    {
+      "bank_seconds": 21.98047722100455,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.33302774234693877,
+        "B12": 0.30691964285714285,
+        "B24": 0.3082748724489796,
+        "C12": 0.3656728316326531,
+        "P12": 0.33302774234693877,
+        "R12": 0.33147321428571425
+      },
+      "category": "HazelnutTruffle",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.3626833545918367,
+        "B12": 0.34992825255102045,
+        "B24": 0.3294005102040816,
+        "C12": 0.38456632653061223,
+        "P12": 0.3626833545918367,
+        "R12": 0.34267378826530615
+      },
+      "expected_Q_ratio": 0.9700491648670081,
+      "mean_query_s": 1.1449973209697055,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 49,
+        "B12": 49,
+        "B24": 47,
+        "C12": 48,
+        "P12": 49,
+        "R12": 47
+      },
+      "normal_expected_C": 1.1218700903287155e-05,
+      "normal_expected_R": 1.1565084853018988e-05,
+      "peak_allocated_mib": 1384.86
+    },
+    {
+      "bank_seconds": 24.12028375499358,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.20583545918367346,
+        "B12": 0.19634885204081634,
+        "B24": 0.19363839285714285,
+        "C12": 0.197265625,
+        "P12": 0.20583545918367346,
+        "R12": 0.197265625
+      },
+      "category": "LicoriceSandwich",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.14389349489795916,
+        "B12": 0.12161192602040817,
+        "B24": 0.11730707908163265,
+        "C12": 0.12001753826530613,
+        "P12": 0.14389349489795916,
+        "R12": 0.12001753826530613
+      },
+      "expected_Q_ratio": 0.974601261106738,
+      "mean_query_s": 1.135558008170483,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 30,
+        "B12": 25,
+        "B24": 20,
+        "C12": 22,
+        "P12": 30,
+        "R12": 22
+      },
+      "normal_expected_C": 5.3478101590105015e-06,
+      "normal_expected_R": 5.487177548834314e-06,
+      "peak_allocated_mib": 1384.86
+    },
+    {
+      "bank_seconds": 27.005978387998766,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.0896843112244898,
+        "B12": 0.0858577806122449,
+        "B24": 0.08673469387755102,
+        "C12": 0.08717315051020409,
+        "P12": 0.0896843112244898,
+        "R12": 0.08717315051020409
+      },
+      "category": "Lollipop",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.214046556122449,
+        "B12": 0.2083466198979592,
+        "B24": 0.21281090561224492,
+        "C12": 0.2140864158163265,
+        "P12": 0.214046556122449,
+        "R12": 0.2140864158163265
+      },
+      "expected_Q_ratio": 0.9820880940624646,
+      "mean_query_s": 1.230809708579909,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 7,
+        "B12": 7,
+        "B24": 7,
+        "C12": 7,
+        "P12": 7,
+        "R12": 7
+      },
+      "normal_expected_C": 6.7573926317157e-06,
+      "normal_expected_R": 6.880637971857852e-06,
+      "peak_allocated_mib": 1384.86
+    },
+    {
+      "bank_seconds": 28.45553874199686,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.18753985969387754,
+        "B12": 0.2129703443877551,
+        "B24": 0.20029496173469388,
+        "C12": 0.19240274234693877,
+        "P12": 0.18753985969387754,
+        "R12": 0.19834183673469388
+      },
+      "category": "Marshmallow",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.09697863520408163,
+        "B12": 0.1095344387755102,
+        "B24": 0.09893176020408162,
+        "C12": 0.09251434948979592,
+        "P12": 0.09697863520408163,
+        "R12": 0.0971779336734694
+      },
+      "expected_Q_ratio": 0.9618266152979085,
+      "mean_query_s": 1.2288888553601283,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 20,
+        "B12": 18,
+        "B24": 13,
+        "C12": 12,
+        "P12": 20,
+        "R12": 14
+      },
+      "normal_expected_C": 2.30854085151024e-06,
+      "normal_expected_R": 2.400163204877847e-06,
+      "peak_allocated_mib": 1384.86
+    },
+    {
+      "bank_seconds": 26.23086957600026,
+      "calibration_mean_pixel_alarm_pct": {
+        "A6": 0.19316007653061223,
+        "B12": 0.18463010204081634,
+        "B24": 0.1669323979591837,
+        "C12": 0.16183035714285715,
+        "P12": 0.19316007653061223,
+        "R12": 0.17362882653061223
+      },
+      "category": "PeppermintCandy",
+      "development_mean_pixel_alarm_pct": {
+        "A6": 0.20826690051020408,
+        "B12": 0.20176977040816327,
+        "B24": 0.1842315051020408,
+        "C12": 0.18459024234693877,
+        "P12": 0.20826690051020408,
+        "R12": 0.18973214285714285
+      },
+      "expected_Q_ratio": 0.974584874728936,
+      "mean_query_s": 1.1482919178792508,
+      "normal_dev_specimens_with_any_alarm": {
+        "A6": 28,
+        "B12": 24,
+        "B24": 17,
+        "C12": 17,
+        "P12": 28,
+        "R12": 22
+      },
+      "normal_expected_C": 3.0615673649521085e-06,
+      "normal_expected_R": 3.141406607406698e-06,
+      "peak_allocated_mib": 1384.86
+    }
+  ],
+  "elapsed_seconds": 7.15,
+  "independent_summation_max_Q_ulp": 2.0,
+  "macro_calibration_pixel_alarm_pct": {
+    "A6": 0.22172751913265304,
+    "B12": 0.21351642219387754,
+    "B24": 0.21223692602040817,
+    "C12": 0.21947544642857145,
+    "P12": 0.22172751913265304,
+    "R12": 0.21700015943877551
+  },
+  "macro_development_pixel_alarm_pct": {
+    "A6": 0.24100366709183674,
+    "B12": 0.23444674744897961,
+    "B24": 0.23233816964285717,
+    "C12": 0.2379783163265306,
+    "P12": 0.24100366709183674,
+    "R12": 0.23540736607142856
+  },
+  "matching_optimal_and_rng_verified_classes": 10,
+  "normal_calibration": 500,
+  "normal_cohort_identity_files_verified": 66000,
+  "normal_development": 500,
+  "normal_mean_C_over_R": 0.9702217822303457,
+  "normal_reference": 180,
+  "rounding_note": "Explicit left-to-right accumulator reproduces frozen Python 3.11 summation bit exactly; independent compensated math.fsum compared in ulp. Initial native Python 3.13 built-in sum differs by 1 ulp for CandyCane Q_R.",
+  "scope": "normal-only source-limited evidence, no public evaluation or formal normal freeze",
+  "status": "PASS_PREPARATORY_NORMAL_RUN_INDEPENDENT_AUDIT",
+  "threshold_higher_recomputed_classes": 10,
+  "utc": "2026-12-25T01:33:19.545440+00:00",
+  "verified_artifacts": 73
+}

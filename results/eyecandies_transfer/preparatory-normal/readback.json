@@ -1,0 +1,64 @@
+{
+  "all_hashes_match": true,
+  "bytes": 16332784079,
+  "classes": {
+    "CandyCane": {
+      "bytes": 1533820329,
+      "files": 6600,
+      "private_manifest_sha256": "e3a9b134508d95f37fbcc4d24a6532acd152570d9e914b6cfa42bc089b5706cd"
+    },
+    "ChocolateCookie": {
+      "bytes": 1616798187,
+      "files": 6600,
+      "private_manifest_sha256": "f6b2557720db2f61f93cbd211bec1a0191147067c51175b04653eba799f9c335"
+    },
+    "ChocolatePraline": {
+      "bytes": 1621654844,
+      "files": 6600,
+      "private_manifest_sha256": "84a863ecc1365f3ae27f407bee3116e13b793b6f718cfe4395ae6bde1700fe06"
+    },
+    "Confetto": {
+      "bytes": 1536036190,
+      "files": 6600,
+      "private_manifest_sha256": "883347e7c3f17dbeffb0c07c594bc474858bde206fa84a0dd38794cab8f25222"
+    },
+    "GummyBear": {
+      "bytes": 1764532236,
+      "files": 6600,
+      "private_manifest_sha256": "e17cddc4c5c954708ac1ace914ca8f206a21c7d0d9baefced2a4520c5567294d"
+    },
+    "HazelnutTruffle": {
+      "bytes": 2087158442,
+      "files": 6600,
+      "private_manifest_sha256": "fd5731cda31c48ee74afbc3b41da44fdd68c6b6a4aa817a4306c1ea767aee0a1"
+    },
+    "LicoriceSandwich": {
+      "bytes": 1670805984,
+      "files": 6600,
+      "private_manifest_sha256": "09c68bc2106d2a16701c876312f8a89a9ff76ebcbe98382ff3ce8979e20bbb69"
+    },
+    "Lollipop": {
+      "bytes": 1498926210,
+      "files": 6600,
+      "private_manifest_sha256": "476479380294507325c6e394bab1c6996ef6dfabf8f8c6e83778a2998f9aae9d"
+    },
+    "Marshmallow": {
+      "bytes": 1471822607,
+      "files": 6600,
+      "private_manifest_sha256": "34b8f0145f765abe82b5a55bbd2b93e29375efb406e4811d98f0540484829cc7"
+    },
+    "PeppermintCandy": {
+      "bytes": 1531229050,
+      "files": 6600,
+      "private_manifest_sha256": "945652cca5ca65ead4bee26a1ee70760b4be03c6904911b7ca16f1aa860078cf"
+    }
+  },
+  "extraction_sha256": "13317969cf03369978d6c3d607c06f3da66a8bd2428a41d46cc3b0f5318c8730",
+  "normal_files": 66000,
+  "normal_specimens": 11000,
+  "private_manifests_digest": "86d9ebb8fea792bf321f843df145fb612f398deaa0dcf46ffc4514df1e895e7a",
+  "seconds": 442.64,
+  "status": "PASS_ALL_NORMAL_RGB_READBACK",
+  "test_members_opened": 0,
+  "utc": "2026-12-25T01:05:34.596457+00:00"
+}

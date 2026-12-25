@@ -70,3 +70,5 @@
 六观测处理、逐类缺失项、编码预算与审批清单已归档；两个 AP 主对照未检验，不作非劣或真实工业外推。 [独立报告](TASK-022-EYECANDIES.md)。
 
 续查：[十包 CPU 准备](TASK-022-CPU-PREPARATION.md) · [冻结程序本机 CUDA 联调](TASK-022-LOCAL-CUDA-PREFLIGHT.md)。合成通过不构成六光照定位结果。
+
+[TASK-022：十类正常预备研究、独立复算与正式公测缺项](TASK-022-PREPARATORY-NORMAL-RESULTS.md)。

@@ -1,0 +1,14 @@
+{
+  "status": "PASS_SYNTHETIC_ZERO_DENOMINATOR_REPRODUCTION_AND_CONSTRUCTIVE_PROBE",
+  "synthetic_only": true,
+  "zero_region_failure": "BLOCKED_IMPLEMENTATION official ADEval curve integral mismatch",
+  "official_zero_finite": false,
+  "zero_reference": 0.0,
+  "zero_histogram_integral": 0.0,
+  "first_positive_fixture": "one artificial positive at deterministic flat argmax (fixed first-index tie rule); this is a backend canary, no real labels",
+  "constructive_official_finite": true,
+  "constructive_abs_difference": 0.0,
+  "constructive_metric_status": "OK",
+  "formulas_changed": false,
+  "formal_scoring_gate_unchanged": true
+}

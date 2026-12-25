@@ -1,0 +1,185 @@
+{
+  "classes": {
+    "CandyCane": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "020db4197ad4ac4344834bd1fbc553825d6dff0bb6a1b48d1a43162ecf03f464"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "2db89daf7e852092cbc4fa000cc583b63622a5df58f7b4ef18ad5b1104b38763"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "e9aae2e40fb82c0a4e6868509508f71ddafda37ea14793ee7547097d6946bf70"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "26ff36ab719c24bf58668de25cceb65d322ba0502fe24f49fa7a5fd32408bcc8"
+      }
+    },
+    "ChocolateCookie": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "c8fd37417ff77f303564e341f1bbecc16fa853171e60526275bf945baef53750"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "1908c1a8a7b801e871a56deb078375f9791c928801b39e7ab08477f189678446"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "54c213f9dcfac87584ddf7730cbfbe186acf8c63a7c944a7c4823cd3ea97d6d0"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "78f372d6d1cf47fd88077e3308ef9c58e052437e949849d2f645d81568a649cf"
+      }
+    },
+    "ChocolatePraline": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "a78efd38bb4542e343f08fc2ae29a27b59ea9ec23ab03e8af1e83ea660a50aca"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "c6a097fa138763001fe5c36fefcc7f0b5f23c040541e3e1c70faede7adddf194"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "7147d491caa17191ab58e9144c86b5ddc74827eea0d60a586562bb105bfbf850"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "8fb43ffce9a5d84761116e57b53609174cbf01890f43081cb205524ee07f2025"
+      }
+    },
+    "Confetto": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "69320ebc2d8e33fce554fea4604e9826bfc34898c39c62a3f6f5e431a53e4596"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "0387f7e5ac1da382f5b9ce4415083d1acfe74cfa78e7947958789a53d162c9c9"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "80e0e23cfc040b26c9fade4951a17d6631abc1ce97303f2e400f6689710f8edf"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "bef952bbe197637ea9b6b6aaab58f6b593ba8c710a57356ef9ebcd04d160f917"
+      }
+    },
+    "GummyBear": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "4780b39b946b7f80a5f8d6130979f69e9720a3d71307c2231b4e116684b68d93"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "37a40f4995274e629d785c9b3f745536f1b9c031f050314ec0eacec5f8bfdf2a"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "98c4f56b677b061e8700611b1b6fb33ad5994a9403ea5a7d3a9bdae8dc962cd8"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "f93dbde8238d24fa672853da08f0806a1b97bff5640d5fa76099ec05b1970089"
+      }
+    },
+    "HazelnutTruffle": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "14ba5cc14f1dee8fda82205fa89828aaa323298268a943ff9279a0d5e4e350ba"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "79b8b9c8f94e032e94ad8930f2e0c0ca58ba1168778672ce5f8117097726fa47"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "8875e34d0954c42ad9adcb73d7af26530d1e0358bf7d9caae16f10abaf2647f3"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "e8f7c151a627e215040556cf36f2761b40965e258763234cd9228a554ce27083"
+      }
+    },
+    "LicoriceSandwich": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "61943fae17f5da19b349c4ff3aa598a3733afe780991e8f22885db61600ee204"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "ea721a3ce56420d4dd753e1a06498006ccea50d863c3fe4bd9420a81608cbd86"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "e66d5abf7f142a2b408f8c5cdf4f9c2b82ac288b927456b91637200d609d2047"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "8531fb00ccb2d1e85cff520f73b449339ef79107223c195d21b9c6744107f5da"
+      }
+    },
+    "Lollipop": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "eef792a3cfe81259ca4faf89a2f676eab550677a41b212438ffcb56b85dbb9f4"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "87d2d647e9b1d3ef461780fc83805ad66b0ea25d5d0fde6f289685ab89a88706"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "a43382d0f8dc3ffe29a363090a480b297b2660cd3e3af5c542d38759e76a992d"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "7902a0b0e2d32b780307f3a17980d8464de3b457b5e12105dd32e13d14c18090"
+      }
+    },
+    "Marshmallow": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "a5eb85f214658007fbaa072de96e103a15f7e65470bf7f2d5a3e24d8abadc867"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "f05ffd031bf651b19a074b4bdd23cb7bcb9a529d972cef728e0b73c89992f9b9"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "8240431f5e309e84fff972d6b990a3306b1fbf8364e61464192f9d2f70a9a4b3"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "392192afcbd6be03e3912788b9835b6ee1c5b5069ecb9f343fe0f404ad5c9310"
+      }
+    },
+    "PeppermintCandy": {
+      "D": {
+        "bytes": 159418496,
+        "sha256": "1c69581a4131c7d4614389f8bd003f839ae7eab83253a49db1de2d67b99d0a07"
+      },
+      "H": {
+        "bytes": 164561024,
+        "sha256": "256a830a29d2336b93b41bd38e100e4ab844c5bade445b69841c3b30276eaf13"
+      },
+      "O": {
+        "bytes": 169869440,
+        "sha256": "dfacb826ef5c3d3ec7749d6a1ab529e40d4b120d7f6cbf7fbe8bf9fcd1fc477d"
+      },
+      "V": {
+        "bytes": 164561024,
+        "sha256": "b21e3ace21707eafb3152b0f80d27dcb515e9604c09f4eeafb34bda5b4c6e50b"
+      }
+    }
+  },
+  "scope": "40 normal-only provisional banks retained outside repository"
+}
