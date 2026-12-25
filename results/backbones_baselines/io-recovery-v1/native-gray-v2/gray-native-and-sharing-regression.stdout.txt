@@ -1,0 +1,55 @@
+ACTUAL PILLOW 10.4.0 NUMPY 1.26.4
+test_RGBA_bad_alpha_rejected (__main__.Gray.test_RGBA_bad_alpha_rejected) ... ok
+test_RGBA_binary_legacy_pass (__main__.Gray.test_RGBA_binary_legacy_pass) ... ok
+test_RGBA_gray_nonbinary_rejected (__main__.Gray.test_RGBA_gray_nonbinary_rejected) ... ok
+test_RGB_nongray_rejected (__main__.Gray.test_RGB_nongray_rejected) ... ok
+test_all_256_native_values_and_actual_coords (__main__.Gray.test_all_256_native_values_and_actual_coords) ... ok
+test_binary_native_equivalence (__main__.Gray.test_binary_native_equivalence) ... ok
+test_gray_RGB_legacy_binary_pass (__main__.Gray.test_gray_RGB_legacy_binary_pass) ... ok
+test_gray_RGB_nonbinary_rejected (__main__.Gray.test_gray_RGB_nonbinary_rejected) ... ok
+test_legacy_hash_size_rejected (__main__.Gray.test_legacy_hash_size_rejected) ... ok
+test_mode_1_legacy_pass (__main__.Gray.test_mode_1_legacy_pass) ... ok
+test_mode_I16_rejected (__main__.Gray.test_mode_I16_rejected) ... ok
+test_mode_P_rejected (__main__.Gray.test_mode_P_rejected) ... ok
+test_multiframe_rejected (__main__.Gray.test_multiframe_rejected) ... ok
+test_no_mask_preserved (__main__.Gray.test_no_mask_preserved) ... ok
+test_ten_lamp_actual_prepare_195_196 (__main__.Gray.test_ten_lamp_actual_prepare_195_196) ... ok
+test_tiny_positive_values_not_thresholded (__main__.Gray.test_tiny_positive_values_not_thresholded) ... ok
+test_wrong_geometry_rejected (__main__.Gray.test_wrong_geometry_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.804s
+
+OK
+ACTUAL PILLOW 10.4.0 NUMPY 1.26.4
+test_actual_prepare_every_lamp_and_proof (__main__.TestNative.test_actual_prepare_every_lamp_and_proof) ... ok
+test_cross_class_repeated_original (__main__.TestNative.test_cross_class_repeated_original) ... ok
+test_cross_object_repeated_original (__main__.TestNative.test_cross_object_repeated_original) ... ok
+test_cross_view_repeated_original (__main__.TestNative.test_cross_view_repeated_original) ... ok
+test_declaration_lamp_or_geom_invalid (__main__.TestNative.test_declaration_lamp_or_geom_invalid) ... ok
+test_declared_mask_with_noMask (__main__.TestNative.test_declared_mask_with_noMask) ... ok
+test_declared_native_and_full_Nomask (__main__.TestNative.test_declared_native_and_full_Nomask) ... ok
+test_distinct_origins_identical_content_allowed (__main__.TestNative.test_distinct_origins_identical_content_allowed) ... ok
+test_duplicate_or_wrong_lamp (__main__.TestNative.test_duplicate_or_wrong_lamp) ... ok
+test_exact_actual_nearest_grid (__main__.TestNative.test_exact_actual_nearest_grid) ... MEASURED_AXIS_SHA256 5090a8d6b9ed42a9844d977c285c117341047f7d06c861f25071c085e97af30a IDEAL_TIE_DIFFERENCES 25
+ok
+test_exact_boundary_components (__main__.TestNative.test_exact_boundary_components) ... ok
+test_existing_gate_before_source (__main__.TestNative.test_existing_gate_before_source) ... ok
+test_inconsistent_reference_fields (__main__.TestNative.test_inconsistent_reference_fields) ... ok
+test_missing_lamp (__main__.TestNative.test_missing_lamp) ... ok
+test_mixed_NoMask (__main__.TestNative.test_mixed_NoMask) ... ok
+test_physical_alias_different_path (__main__.TestNative.test_physical_alias_different_path) ... ok
+test_sidecar_digest_and_manifest_binding (__main__.TestNative.test_sidecar_digest_and_manifest_binding) ... ok
+test_source_bytes_pinned_in_original_mask (__main__.TestNative.test_source_bytes_pinned_in_original_mask) ... ok
+test_symlink_guard_preserved (__main__.TestNative.test_symlink_guard_preserved) ... ok
+test_traversal_guard_preserved (__main__.TestNative.test_traversal_guard_preserved) ... ok
+test_undeclared_native_mask (__main__.TestNative.test_undeclared_native_mask) ... ok
+test_unused_declaration (__main__.TestNative.test_unused_declaration) ... ok
+test_wrong_object_or_class_declaration (__main__.TestNative.test_wrong_object_or_class_declaration) ... ok
+test_wrong_source_declaration (__main__.TestNative.test_wrong_source_declaration) ... ok
+test_wrong_view_coordinate (__main__.TestNative.test_wrong_view_coordinate) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.589s
+
+OK

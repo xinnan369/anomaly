@@ -1,0 +1,18 @@
+{
+  "accepted_shared_v1_sha256": "70215cb0e795885cebf0f0852cb682e6bcba7a7fae523ec900b0b171184c2aa1",
+  "all_other_functions_byte_exact": true,
+  "derived_sha256": "699463367330d80420b9afe4f64628acadba3ff7a973126cb07365c529715cfc",
+  "diff_sha256": "262f3747ee04059b807f85c2452dd64a1411ebf7d34fa134128cd8ad95d42887",
+  "frozen_producer": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "original_a_ne_zero_and_Pillow_NEAREST_byte_exact": true,
+  "original_labelprep_sha256": "9382f9cda38e6d42882b052752efb87d0b3faf3e18edcdbd309e89d478025e12",
+  "owner_delegated_review_comment": 8058375155,
+  "real_labelprep_attempts": 0,
+  "real_scores": 0,
+  "schema": "task023-native-gray-minimal-derivation-v2",
+  "shared_contract_unchanged_sha256": "43046ec74dd38a970987db9833887145435bf110d98775ff9918dfc25e2b90c8",
+  "whitelisted_changes": [
+    "exact-native-L-unsigned-8-bit-2D-1024-only",
+    "retain-old-discrete-guard-for-every-other-mode"
+  ]
+}
