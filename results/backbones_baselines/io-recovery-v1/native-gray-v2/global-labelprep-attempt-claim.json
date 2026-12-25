@@ -1,0 +1,12 @@
+{
+  "admission_sha256": "2bfdb55d8add24c6f705ff48de38c227db2b7cb3f70846c5309815352c43fa7e",
+  "attempt": 1,
+  "delegated_review_comment": 8058375155,
+  "index_sha256": "2a5d5777d487b8e045c3ab55cfed50a2aa4358709173829ae53ad0c0e8b778d1",
+  "owner_review": 6504378725,
+  "projection_sha256": "b0168b8ab9d0aad3f94ddb95e72348813be3b4385c42a4556732e1ed3efa0f4c",
+  "public_code_commit": "baf8b133a2a68b06764bf339abe3929536a6292d",
+  "role": "labelprep",
+  "schema": "task023-score-once-claim-v1",
+  "utc": "2026-12-25T06:53:02.187501+00:00"
+}
