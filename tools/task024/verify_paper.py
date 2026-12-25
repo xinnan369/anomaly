@@ -44,14 +44,14 @@ def validate(root,check_manifest=False):
     eq(tim["bootstrap_seed"],420211);eq(tim["bootstrap_draws"],10000);assert tim["objects"]==59
     bib=(paper/"references.bib").read_text("utf-8");keys=set(re.findall(r'@\w+\{\s*([^,\s]+),',bib));tex='\n'.join(x.read_text('utf-8') for x in [paper/'main.tex',*sorted((paper/'sections').glob('*.tex'))]);cited={k.strip() for group in re.findall(r'\\cite\{([^}]+)\}',tex) for k in group.split(',')}
     assert keys==cited and len(keys)==25,(keys-cited,cited-keys)
-    files=re.findall(r"\\figfile\{(figures/[^}]+)\}",tex);assert len(set(files))==6
+    files=re.findall(r"\\figfile\{(figures/[^}]+)\}",tex);assert len(set(files))==7
     for name in files:
         assert (paper/name).is_file() and (paper/name).with_suffix('.svg').is_file()
         assert len(PdfReader(paper/name).pages)==1
     for match in re.findall(r"\\input\{([^}]+)\}",tex):assert (paper/(match+'.tex')).is_file(),match
     pdf=PdfReader(paper/"main.pdf");txt='\n'.join(pg.extract_text() or "" for pg in pdf.pages)
     assert len(pdf.pages)>=6 and len(txt)>15000 and "??" not in txt and "undefined" not in txt.lower()
-    for key in ("Complementary patch","Discussion","Conclusion","References","Declarations"):assert key.lower() in txt.lower(),key
+    for key in ("Budgeted multi-illumination","Discussion","Conclusion","References","Declarations"):assert key.lower() in txt.lower(),key
     manifest=readcsv(evidence/"manuscript-sources.csv");assert len(manifest)==23 and len(set((r['commit'],r['path']) for r in manifest))==23
     for r in manifest:
         assert re.fullmatch(r'[a-f0-9]{64}',r['sha256']) and re.fullmatch(r'[a-f0-9]{40}',r['commit']) and re.fullmatch(r'[a-f0-9]{40}',r['git_blob'])

@@ -1,0 +1,51 @@
+{
+  "source_sha256": {
+    "leave-one-class-out.csv": "eb64147bd06bfc5c1b39d2de5c10056c85847596330aa41ca4148dbcb0b44fcb",
+    "stage-diagnostics-seconds.csv": "ff207032f3f6201b89dede86ae5af5455911cfcccaf57b28901dc5693aefc1cb",
+    "audit.json": "03cabf5037aff08078708843451a3457897185cb374bd2660d0935609d48289b"
+  },
+  "class_saving_pct": [
+    41.165451631215724,
+    44.56001736692193
+  ],
+  "leave_one_out_pct": [
+    42.58312913947295,
+    42.959035577584416
+  ],
+  "stage_keys": [
+    "io",
+    "preprocess",
+    "transfer",
+    "encode",
+    "reference",
+    "match",
+    "fusion",
+    "sort"
+  ],
+  "stage_probe_means": {
+    "C20": [
+      5.5172905938,
+      0.6787677473,
+      0.0723484613,
+      3.0955803364,
+      21.3778729127,
+      3.1510768596000003,
+      0.0222135798,
+      0.0
+    ],
+    "B40": [
+      5.5431861733,
+      0.8212072294,
+      0.1383643312,
+      6.0637070314,
+      42.115536942999995,
+      4.045153772,
+      0.0059085487,
+      0.0
+    ]
+  },
+  "output_sha256": {
+    ".pdf": "7e27db110be7f7fad42af942d42ae6deed2648af7ef866141d545ea7ddf60dd5",
+    ".svg": "b6674e841ce7ff06e0622e21dccbb975c7a97490f1114cbb56af86cea3bf045d"
+  }
+}

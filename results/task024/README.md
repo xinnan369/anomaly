@@ -13,3 +13,7 @@
 源 commit 按原始分支固定，所有提取限于已获准的公开小表、代码、记录与文献；未读原始身份、权重、完整预测、原始图像或未授权实验。SHA-256 对文件原始字节计算，Git blob 是另一种标识，不混用。附属清单覆盖各自组件；顶层清单列出本次所有提交的新/改文件，不自列。数据、代码和发表历史各有不同的可验证边界：公开聚合表不能独立重做像素级评分；几种共享相同标注/队列的结果不算独立样本。工程完成和课题验收/投稿是不同状态。
 
 [独立稿件复核](independent-review.md)：核验最终 PDF、页边界、计时原表、主表数字与类别交集。作图长表的 canonical C20/B40 是跨库统一键；在 Eyecandies 行分别指实际 C12/B24（display_method 为实际方法），不得把六灯方案误报成 20/40 次编码。
+
+## R1 revision
+
+[Efficiency emphasis and qualitative evidence gap](revision-q3/README.md). The earlier independent-review and paper-qa files are receipts for the immutable original PDF (parent commit); they are not checks of the new PDF. See revision-q3 for the additional figure provenance and final revision-specific QA. No original experiment has been rerun.

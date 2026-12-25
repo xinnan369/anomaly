@@ -22,3 +22,7 @@ python -B tools/task024/verify_paper.py .
 第一条使用隔离临时目录执行 pdfLaTeX → BibTeX → pdfLaTeX → pdfLaTeX，拒绝未解析的交叉引用、BibTeX 警告及越界盒；可用 `--workdir <仓外目录>` 保留日志。亦可在本目录手动用已有编译工具按同样四步运行（MiKTeX 可加 `--disable-installer`）。不同 TeX 发行版、字体版本或 PDF 元数据可能改变字节，不自动更新正式 SHA 清单。第二条需已有 pypdf。若只阅读或审稿，不需安装任何软件。
 
 复现 013 的 63²→224² 读出时请使用冻结的 \`miispr_math.pixels\`：它保留偶数节点 32² 锚点并双线性读出细分残差，不是对 63² 直接作一次普通插值；这与已停用的相位残差拼接方案是两回事。
+
+## R1 efficiency-focused revision
+
+[Revision notes and evidence boundaries](../../results/task024/revision-q3/README.md). The previous PDF and its independent verification remain anchored to the immutable parent. The current PDF adds a seventh vector figure built from archived aggregate timing diagnostics; all original figures, tables, references and methods are retained. Regenerate it with python -B tools/task024/generate_cost_detail.py before the offline manuscript build. Actual matched score-map/GT panels are not yet available for release.
