@@ -1,0 +1,23 @@
+{
+  "status": "INDEPENDENT_PRE_DATA_GATE_APPROVED_SINGLE_CPU_ATTEMPT",
+  "approved_commit": "9310ddd302771cc391fc90b1bae3bba4dedf8f02",
+  "original_commit": "88ae5b1f9ff2eb2aa8b2af595d27284f044b25f7",
+  "reviewer_verdict": "PASS_INDEPENDENT_PRE_DATA_POSTHOC_STATIC_GATE",
+  "review_summary_sha256": "9fae1bf95408d3bb24b7fa57043288dea57a24dc9bfbc953ca44518dc2194bb6",
+  "review_authority": "owner delegated Dot independent review 2026-12-25 14:04 Beijing; reviewer and root approved exact commit; not owner cryptographic signature",
+  "review_url": "https://github.com/xinnan369/anomaly/pull/72#issuecomment-8057987970",
+  "recovery_entry_sha256": "4f11cbaedf42fd7557e5687c1e18c3fe7a68d0db08a422bb24b1b6c808e24fc0",
+  "binding_sha256": "02434a2c63b90293dc269b241e8083379760b02ba762e5c131d81f709e771e8a",
+  "synthetic_log_sha256": "5802c048d162f3aea809ffeb34301adec5ba38e20c3aa6047597f82c3018c529",
+  "synthetic_tests": "42 original + 7 new PASS",
+  "scope": [
+    "ChocolateCookie",
+    "GummyBear",
+    "Lollipop"
+  ],
+  "reuse_original_seven_scores_and_draws": true,
+  "new_encodings": 0,
+  "CPU_only": true,
+  "started_utc": "2026-12-25T06:20:34.2174242Z",
+  "command": "CUDA_VISIBLE_DEVICES= OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 PYTHONDONTWRITEBYTECODE=1 python -m tools.task022_posthoc.recovery --job <existing-formal-job> --approved-commit 9310ddd302771cc391fc90b1bae3bba4dedf8f02"
+}

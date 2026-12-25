@@ -132,3 +132,7 @@
 2026-12-25 所有者直接确认三项继续授权，见[授权](../instructions/TASK-022-FORMAL-AUTHORIZATION.md)；不冒称 GitHub 独立评审。42项合成测试通过；正式公测尚未开启。
 
 2026-12-25 [TASK-022 正式评价执行与独立工件复核](../reports/TASK-022-FORMAL-EYECANDIES-RESULTS.md)完成，PARTIAL；非负责人GitHub独立验收；原PR待验。
+
+
+## TASK-022 · 2026-12-25 同一固定快照事后补评（原冻结结果仍 PARTIAL）
+原 [#70](https://github.com/xinnan369/anomaly/issues/70) 与原 [PR #72](https://github.com/xinnan369/anomaly/pull/72)：已接受原 500 件预测与七类评分/失败留证；经负责人委托的[独立验收及限定补评](https://github.com/xinnan369/anomaly/pull/72#issuecomment-8057987970)，仅 CPU 补评原缺失三类，原预测、七类分数和配对 draws 原字节保留。事后同一已见快照 10/10 类、500 件（260 正常/240 异常）；原数值判据 C12−B12 +0.30179 pp，97.5% 校正区间 [0.05413, 0.57382]、7/10 正向，C12−B24 −0.04134 pp，校正区间 [−0.16076, 0.06752]，两项事后数值门 PASS。原正式预登记实验仍为 PARTIAL，保留 P；非新盲测、非实测加速，也不证明最优配对优于随机平衡。已单独提交 [事后补评报告](../reports/TASK-022-POSTHOC-SNAPSHOT-RESULTS.md)；独立验收已复核数值，原 draft PR 不合并。

@@ -1,0 +1,13 @@
+{
+  "status": "CPU_POSTHOC_PROCESS_EXITED",
+  "approved_commit": "9310ddd302771cc391fc90b1bae3bba4dedf8f02",
+  "exit_code": 0,
+  "started_utc": "2026-12-25T06:20:34.2174242Z",
+  "ended_utc": "2026-12-25T06:24:20.5718342Z",
+  "duration_seconds": 226.35441,
+  "launch_sha256": "6efb368e493405e1740ea59744c311904643c56f260d62526a56e18a451e7433",
+  "score_stdout_sha256": "66bb46e3039af8ac71736ed314ce9c048b1d28715a4de3335eb9a552f9cec6f9",
+  "score_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary_sha256": "e28468ab4bf02a27e383a0916b1f6a17cf78955a20d2a950dacbe6b722bb8ccb",
+  "summary_exists": true
+}

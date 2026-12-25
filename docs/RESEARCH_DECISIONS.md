@@ -286,3 +286,7 @@ TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态�
 2026-12-25：负责人批准固定来源受限科学例外、严格有定义零截段的数学边界处理及既有正常银行正规映射；科学方法和正式唯一公开闸门不变。[授权范围](../instructions/TASK-022-FORMAL-AUTHORIZATION.md)。
 
 2026-12-25 保留P，按[正式唯一公开评价](../reports/TASK-022-FORMAL-EYECANDIES-RESULTS.md)分别报同预算与非劣冻结裁决，来源受限、无重复测试、不合并。
+
+
+## TASK-022 · 2026-12-25 同一固定快照事后补评（原冻结结果仍 PARTIAL）
+原 [#70](https://github.com/xinnan369/anomaly/issues/70) 与原 [PR #72](https://github.com/xinnan369/anomaly/pull/72)：已接受原 500 件预测与七类评分/失败留证；经负责人委托的[独立验收及限定补评](https://github.com/xinnan369/anomaly/pull/72#issuecomment-8057987970)，仅 CPU 补评原缺失三类，原预测、七类分数和配对 draws 原字节保留。事后同一已见快照 10/10 类、500 件（260 正常/240 异常）；原数值判据 C12−B12 +0.30179 pp，97.5% 校正区间 [0.05413, 0.57382]、7/10 正向，C12−B24 −0.04134 pp，校正区间 [−0.16076, 0.06752]，两项事后数值门 PASS。原正式预登记实验仍为 PARTIAL，保留 P；非新盲测、非实测加速，也不证明最优配对优于随机平衡。已单独提交 [事后补评报告](../reports/TASK-022-POSTHOC-SNAPSHOT-RESULTS.md)；独立验收已复核数值，原 draft PR 不合并。

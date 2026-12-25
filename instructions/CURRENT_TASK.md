@@ -84,3 +84,7 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 [真实已核正式正常冻结](../reports/TASK-022-FORMAL-NORMAL-FREEZE.md)已完成，下一步只按冻结授权 RGB 预测；标签仅在十类prediction封存、进程退出后开放。
 
 2026-12-25 [TASK-022 正式公开一次评价](../reports/TASK-022-FORMAL-EYECANDIES-RESULTS.md) 已消耗，500/500预测，350/500评分；PARTIAL。不得重跑或合并。
+
+
+## TASK-022 · 2026-12-25 同一固定快照事后补评（原冻结结果仍 PARTIAL）
+原 [#70](https://github.com/xinnan369/anomaly/issues/70) 与原 [PR #72](https://github.com/xinnan369/anomaly/pull/72)：已接受原 500 件预测与七类评分/失败留证；经负责人委托的[独立验收及限定补评](https://github.com/xinnan369/anomaly/pull/72#issuecomment-8057987970)，仅 CPU 补评原缺失三类，原预测、七类分数和配对 draws 原字节保留。事后同一已见快照 10/10 类、500 件（260 正常/240 异常）；原数值判据 C12−B12 +0.30179 pp，97.5% 校正区间 [0.05413, 0.57382]、7/10 正向，C12−B24 −0.04134 pp，校正区间 [−0.16076, 0.06752]，两项事后数值门 PASS。原正式预登记实验仍为 PARTIAL，保留 P；非新盲测、非实测加速，也不证明最优配对优于随机平衡。已单独提交 [事后补评报告](../reports/TASK-022-POSTHOC-SNAPSHOT-RESULTS.md)；独立验收已复核数值，原 draft PR 不合并。
