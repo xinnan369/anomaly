@@ -1,0 +1,28 @@
+{
+  "schema": "task023-frozen-original-regression-completion-v1",
+  "original_tests": 65,
+  "pass_in_restricted_producer_source_view": 62,
+  "missing_archive_dependencies": 3,
+  "exact_pinned_public_archive_regression": {
+    "original_tests_run": 4,
+    "pass": 4,
+    "three_prior_missing_tests_pass": true,
+    "repeated_numeric_test_pass": true,
+    "public_archive_receipt": {
+      "status": "PASS_PUBLIC_ARCHIVE_BYTES",
+      "parent": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+      "archive_ref": "7f2f699c7aa3148b0a4c91474643d1e13b885aaf",
+      "outputs_verified": 19,
+      "parent_sources_verified": 68,
+      "bytes": 6945193,
+      "manifest_sha256": "0791991c08f87ef5e18afb308da8369ece0f027b3fa7f7810545745683ff5376",
+      "source_code_sha256": "29e07444f833a5e4b2b5fb1f98f413e2bc69da106fbb76ed7a8b55f68a6276fe",
+      "test_code_sha256": "3ebda78053bc714f1ebe21cfb90f703187f1865dd8e43dab4db840bd58ddc377",
+      "no_private_data": true
+    },
+    "network_during_tests": false,
+    "original_repository_modified": false
+  },
+  "unique_total_original_regressions_passed": 65,
+  "new_prediction_labelprep_score_attempts": 0
+}
