@@ -128,3 +128,5 @@
 2026-12-25：[正常-only预备执行与独立核算](../reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)完成。此为执行证据，不是负责人独立验收；ADEval零分母仅正常合成压测fixture修补，正式公测未启。
 
 2026-12-25：[正式评分边界/交接审计](../reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)执行证据补充：原36/36合成单测通过，ADEval定义零的已知缺陷仍未修；未生成正式回执，不是独立验收。
+
+2026-12-25 所有者直接确认三项继续授权，见[授权](../instructions/TASK-022-FORMAL-AUTHORIZATION.md)；不冒称 GitHub 独立评审。42项合成测试通过；正式公测尚未开启。

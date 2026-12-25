@@ -3,8 +3,13 @@
   "protocol_commit": "7bb7b45beeed80689a6a74751a0d9d2b4564d903",
   "parent": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
   "issue": "https://github.com/xinnan369/anomaly/issues/70",
-  "normal_freeze_status": "NOT_RUN: no verified data; this is the implementation freeze, not a normal-data receipt",
+  "normal_freeze_status": "Original pre-data freeze; authorized revised code fixed before public payload; actual formal normal receipt must follow separately",
   "public_test_images_opened": 0,
   "public_test_labels_opened": 0,
-  "private_test_images_opened": 0
+  "private_test_images_opened": 0,
+  "approved_revision_commit": "c3fc7402dfb075713cfcab077b57a4611e453253",
+  "revision_parent": "8e4207d47e4d1c858cb97e8d421c8bc91f9b01d0",
+  "owner_authorization": "instructions/TASK-022-FORMAL-AUTHORIZATION.md",
+  "approved_revision_pre_public_synthetic_tests": 42,
+  "formal_public_payloads_opened_at_revision": 0
 }

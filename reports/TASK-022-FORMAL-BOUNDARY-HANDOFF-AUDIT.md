@@ -67,3 +67,5 @@ python -B results/eyecandies_transfer/formal-static-preflight/verify_preparatory
 ```
 
 本轮无正式冻结/公测授权、无真实定位性能、无 B12-C12 或 B24-C12 公测检验。已尽当前可核实的准备，待独立验收确认最小评分边界修订与可复用正常资产绑定，再严格执行唯一公开预测和评分。保留 P，原 PR 草稿、不合并。
+
+2026-12-25 12:27负责人确认三项继续授权，见[授权](../instructions/TASK-022-FORMAL-AUTHORIZATION.md)；最小修订及42项合成测试通过，详情[预公开准备证据](../results/eyecandies_transfer/formal-run/pre-public-preparation.json)。此处静态审计历史结论保留。

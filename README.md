@@ -75,3 +75,5 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 2026-12-25：[十类180/500/500正常预备研究实测及独立核对](reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)完成；来源受限，正式公开测试仍0/500。
 
 2026-12-25 续查：[正式区域评分边界/正常工件交接静态审计](reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)完成。正式零积分边界需独立审查，正式公测仍0/500。
+
+2026-12-25 12:27负责人授权固定来源例外、最窄区域零截段及正常工件正规复用；[正式继续授权](instructions/TASK-022-FORMAL-AUTHORIZATION.md)与[正式冻结修订](results/eyecandies_transfer/freeze.json)。公开评价在正式正常回执之前仍封闭。

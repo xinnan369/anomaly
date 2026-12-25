@@ -74,3 +74,5 @@
 [TASK-022：十类正常预备研究、独立复算与正式公测缺项](TASK-022-PREPARATORY-NORMAL-RESULTS.md)。
 
 [TASK-022：正式ADEval边界及正常工件交接静态审计](TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)。
+
+[TASK-022 负责人正式继续授权](../instructions/TASK-022-FORMAL-AUTHORIZATION.md)及[预公开修订证据](../results/eyecandies_transfer/formal-run/pre-public-preparation.json)。
