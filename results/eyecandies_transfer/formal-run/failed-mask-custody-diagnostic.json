@@ -1,0 +1,55 @@
+{
+  "RGB_reads": 0,
+  "classes": {
+    "ChocolateCookie": {
+      "abnormal_objects": 25,
+      "combined_empty_abnormal_objects": 0,
+      "combined_only_foreground_pixels": 1354,
+      "component_union_only_foreground_pixels": 0,
+      "disagreed_abnormal_objects": 2,
+      "disagreed_normal_objects": 0,
+      "inspected_objects": 50,
+      "normal_nonempty_combined_objects": 0,
+      "normal_nonempty_union_objects": 0,
+      "normal_objects": 25,
+      "original_frozen_failure": "OFFICIAL_LABEL_OR_MASK_UNION_MISMATCH",
+      "union_mismatch_objects": 2
+    },
+    "GummyBear": {
+      "abnormal_objects": 24,
+      "combined_empty_abnormal_objects": 0,
+      "combined_only_foreground_pixels": 0,
+      "component_union_only_foreground_pixels": 0,
+      "disagreed_abnormal_objects": 0,
+      "disagreed_normal_objects": 0,
+      "inspected_objects": 50,
+      "normal_nonempty_combined_objects": 0,
+      "normal_nonempty_union_objects": 0,
+      "normal_objects": 26,
+      "original_frozen_failure": "OFFICIAL_METADATA_COUNTS_NOT_25_25",
+      "union_mismatch_objects": 0
+    },
+    "Lollipop": {
+      "abnormal_objects": 16,
+      "combined_empty_abnormal_objects": 0,
+      "combined_only_foreground_pixels": 0,
+      "component_union_only_foreground_pixels": 0,
+      "disagreed_abnormal_objects": 0,
+      "disagreed_normal_objects": 0,
+      "inspected_objects": 50,
+      "normal_nonempty_combined_objects": 0,
+      "normal_nonempty_union_objects": 0,
+      "normal_objects": 34,
+      "original_frozen_failure": "OFFICIAL_METADATA_COUNTS_NOT_25_25",
+      "union_mismatch_objects": 0
+    }
+  },
+  "failed_classes_investigated": 3,
+  "models_called": 0,
+  "no_mask_changes": true,
+  "no_rescoring": true,
+  "no_sample_or_threshold_selection": true,
+  "prediction_map_reads": 0,
+  "score_summary_sha256": "1f4685fed1a92c259c7b2c678c0468fdbb4379fb497cbb48fd7ee34ecb06d04d",
+  "status": "POST_SCORE_FAILED_MASK_INTEGRITY_ONLY"
+}

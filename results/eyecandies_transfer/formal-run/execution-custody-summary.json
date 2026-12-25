@@ -1,0 +1,146 @@
+{
+  "actual_prediction_encodings": 12000,
+  "all_predicted": 500,
+  "controller_code_sha256": {
+    "launch_formal_prediction.ps1": "154df120453ea755a6aabc66aec5d6a71f6c053df0adebf80e6d28c1c846f64f",
+    "run_post_prediction_roles.ps1": "732295ae1386234f98866d8cc252e1322ec6736f47dff04f21a6fadfaf19dc04",
+    "run_post_prediction_roles_v2.ps1": "7fcbb1440dab3b27950689fe6831e430d7821ceb0caa2a94bf3a711759540c62",
+    "run_post_prediction_roles_v3.ps1": "97f10b753eacd038b8132839eaa06964a5f8176849aeb6bcc5e4d5b1d7cb34ae"
+  },
+  "independent_orchestration_faults": [
+    {
+      "cause": "PowerShell H helper shadowed by Get-History; stopped before archive audit/labels/scoring; repaired helper only",
+      "original_log_sha256": "46518ad428b0362b5142ca5e6ebe18f00472ba00d2b38d2b189aaf2bda974400",
+      "original_status_sha256": "acfc19814a129b65852dcb5f0a5e6638fed665ac1879eef20e33bbca728f737d",
+      "stage": "post-prediction wait/exit precheck"
+    },
+    {
+      "cause": "PowerShell bare true in auxiliary exit receipt; original archive audit output already proven PASS and actual exit0 checked by control branch; repaired auxiliary receipt only",
+      "original_log_sha256": "6ba584544705c5020291b085b934edcb323bd7459425cbe458dbe7945202be56",
+      "original_status_sha256": "304383b0e8bf9312884d93e78fc754f1a0bac8a17f4f151280a300b39c20eabf",
+      "stage": "after successful archive audit before label stage"
+    },
+    {
+      "cause": "remaining H helper call shadowed by Get-History when writing summary exit evidence; score summary complete, OS exact code not captured; no rerun, independent numeric audit and truthful recovery evidence",
+      "original_log_sha256": "157dc426cafb9e4405a7bbf429734046e465a10317a17a7656078747e29d92cd",
+      "original_status_sha256": "f712990a5ba0d580c034d62e1414907e25df620ef1dc39a6abfe33b20df4de14",
+      "stage": "after completed independent CPU score main and WaitForExit"
+    }
+  ],
+  "labels": {
+    "completed_prediction_sha256": "d6230e6a4b82a715fb2dd91cf25626483995062447d88d3fa45d65dd86defcc9",
+    "custody_sha256": "7b9f77192f1da97ae940082600f91518b37a31d3034f764b2759cfadbce38830",
+    "label_members": 3000,
+    "payload_bytes": 2910645,
+    "private_payloads_extracted": 0,
+    "public_items": 500,
+    "seconds": 20.77
+  },
+  "prediction_classes": [
+    {
+      "actual_query_encodings": 1200,
+      "category": "CandyCane",
+      "duration_seconds": 94.113118942,
+      "objects": 50,
+      "seal_sha256": "54dec9c22e83126d2b3e963261bee286e5bc0dc5c5f1fc0f6de85ec3e83dd7dc"
+    },
+    {
+      "actual_query_encodings": 1200,
+      "category": "ChocolateCookie",
+      "duration_seconds": 86.48268662799998,
+      "objects": 50,
+      "seal_sha256": "a0c1502886d6b0b4221c8f53fbe05e89d969a1173a29870f7950f7d2949ed7b9"
+    },
+    {
+      "actual_query_encodings": 1200,
+      "category": "ChocolatePraline",
+      "duration_seconds": 88.54104846800001,
+      "objects": 50,
+      "seal_sha256": "e079e4a178b6d7ab11c5eccd018d18a7b25f2e1eb3adea2d794d0061c9fd0edf"
+    },
+    {
+      "actual_query_encodings": 1200,
+      "category": "Confetto",
+      "duration_seconds": 86.29542454900002,
+      "objects": 50,
+      "seal_sha256": "8d6d4cf09efc9dcfd28b299e2439e94ec21e0e37e6fda2074d9336e4eaa48f91"
+    },
+    {
+      "actual_query_encodings": 1200,
+      "category": "GummyBear",
+      "duration_seconds": 83.69395325300002,
+      "objects": 50,
+      "seal_sha256": "9d9c79c28cfacc880d0187d11459dce062e3ab1511cc6aa536cfb48cc8b542b4"
+    },
+    {
+      "actual_query_encodings": 1200,
+      "category": "HazelnutTruffle",
+      "duration_seconds": 82.80675896799994,
+      "objects": 50,
+      "seal_sha256": "524ad8950b8850b1fa409a7f43eeac21c1b625b5dc9ec6eedf938baa374bcd6d"
+    },
+    {
+      "actual_query_encodings": 1200,
+      "category": "LicoriceSandwich",
+      "duration_seconds": 79.13414444,
+      "objects": 50,
+      "seal_sha256": "3864a7788e4f81ee099941f6f6d07aea0e00739c4f2dba713ee1fa15c80b200c"
+    },
+    {
+      "actual_query_encodings": 1200,
+      "category": "Lollipop",
+      "duration_seconds": 73.33764735800003,
+      "objects": 50,
+      "seal_sha256": "980cda1ab02efc072d1108ed339fa5679ea611299546c649bce9352e95386131"
+    },
+    {
+      "actual_query_encodings": 1200,
+      "category": "Marshmallow",
+      "duration_seconds": 71.81439604699995,
+      "objects": 50,
+      "seal_sha256": "c4b44b89144802a97416f3c0d0637946fb39a3b7dcc389f62c29efd418b3112b"
+    },
+    {
+      "actual_query_encodings": 1200,
+      "category": "PeppermintCandy",
+      "duration_seconds": 72.28195882299997,
+      "objects": 50,
+      "seal_sha256": "34f5edffb81b8b3dae8d7d1a4220aecac79cc89c4007c7571a75b6308f0e25de"
+    }
+  ],
+  "publication_line_ending_normalization": {
+    "archive-audit-exit-recovered.json": {
+      "normalized_public_sha256": "c6b15f8f363762f02a8143158c9937b40ff5a783c3d4a4642be5b105a1954754",
+      "only_line_endings_normalized": true,
+      "original_copy_sha256": "7e05a24233b22c9e67d50690b24d374d2232d3d0d2b79517c633a57588fde8dc"
+    },
+    "label-custody-exit.json": {
+      "normalized_public_sha256": "d5274aadd6e397c88559796cdcc7d9196110e71818ebbe96fd6c6c68c0b513ff",
+      "only_line_endings_normalized": true,
+      "original_copy_sha256": "28f01227e982260f38476b524a28f4863d5486a6e53a4f253a2f782dc7af5aec"
+    },
+    "prediction-process-exit.json": {
+      "normalized_public_sha256": "fbd07b0905410a782eea00808ae272fc84965e565d75e6e0e4984b75a2c4bb1a",
+      "only_line_endings_normalized": true,
+      "original_copy_sha256": "7682929cec89815b7e6fa848410b2ae08866a38448074222b3f77bc7939be8b9"
+    },
+    "score-completion-evidence.json": {
+      "normalized_public_sha256": "52fbd88cfcad241115dae6009cf2aea1c0a61751f6e83dab3100067224dedfeb",
+      "only_line_endings_normalized": true,
+      "original_copy_sha256": "a0d4f036b51be4c2626e50c5f0afe7edcf4fbbd61a7b5b425ae76ef60e7a38af"
+    }
+  },
+  "rgb": {
+    "archive_sha_matches": 10,
+    "custody_sha256": "60061a36a460eeb2a54a10be2ef676704414ae819f16732589660817e021d397",
+    "label_payloads_extracted": 0,
+    "payload_bytes": 742970252,
+    "private_payloads_extracted": 0,
+    "public_items": 500,
+    "rgb_count": 3000,
+    "seconds": 36.93
+  },
+  "score_summary_failure_strings_sanitized": true,
+  "score_summary_original_sha256": "1f4685fed1a92c259c7b2c678c0468fdbb4379fb497cbb48fd7ee34ecb06d04d",
+  "status": "FORMAL_SINGLE_PREDICTION_AND_SEPARATE_CPU_SCORING"
+}

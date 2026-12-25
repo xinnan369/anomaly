@@ -78,3 +78,5 @@
 [TASK-022 负责人正式继续授权](../instructions/TASK-022-FORMAL-AUTHORIZATION.md)及[预公开修订证据](../results/eyecandies_transfer/formal-run/pre-public-preparation.json)。
 
 [TASK-022 正式正常冻结公测前回执](TASK-022-FORMAL-NORMAL-FREEZE.md)。
+
+[TASK-022 Eyecandies 正式公开一次评价报告](TASK-022-FORMAL-EYECANDIES-RESULTS.md)。

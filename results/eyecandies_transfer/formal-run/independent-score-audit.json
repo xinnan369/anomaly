@@ -1,0 +1,62 @@
+{
+  "RGB_reads": 0,
+  "actual_public_predictions": 500,
+  "actual_query_encodings": 12000,
+  "actual_score_status": "PARTIAL",
+  "actual_scored_specimens": 350,
+  "all_score_numeric_aggregates_exact": true,
+  "covered_class_count": 7,
+  "draws_recalculated_or_resampled": false,
+  "fixed_paired_draw_count_per_class": 10000,
+  "label_custody_sha256": "7b9f77192f1da97ae940082600f91518b37a31d3034f764b2759cfadbce38830",
+  "label_private_samples_read": 0,
+  "label_reads": 0,
+  "model_calls": 0,
+  "optional_region_status_by_method": {
+    "A6": {
+      "blocked": 0,
+      "defined": 7,
+      "undefined": 0,
+      "zero_cut": 0
+    },
+    "B12": {
+      "blocked": 0,
+      "defined": 7,
+      "undefined": 0,
+      "zero_cut": 0
+    },
+    "B24": {
+      "blocked": 0,
+      "defined": 7,
+      "undefined": 0,
+      "zero_cut": 0
+    },
+    "C12": {
+      "blocked": 0,
+      "defined": 7,
+      "undefined": 0,
+      "zero_cut": 0
+    },
+    "P12": {
+      "blocked": 0,
+      "defined": 7,
+      "undefined": 0,
+      "zero_cut": 0
+    },
+    "R12": {
+      "blocked": 0,
+      "defined": 7,
+      "undefined": 0,
+      "zero_cut": 0
+    }
+  },
+  "prediction_complete_sha256": "d6230e6a4b82a715fb2dd91cf25626483995062447d88d3fa45d65dd86defcc9",
+  "prediction_map_reads": 0,
+  "rgb_custody_sha256": "60061a36a460eeb2a54a10be2ef676704414ae819f16732589660817e021d397",
+  "score_OS_exit_code": null,
+  "score_class_seals_verified": 7,
+  "score_main_completion_observed": true,
+  "source_limitations": "owner-approved pinned mirror/source snapshot, not publisher byte identity",
+  "status": "PASS_INDEPENDENT_SEALED_SCORE_AGGREGATE_RECOMPUTATION",
+  "summary_sha256": "1f4685fed1a92c259c7b2c678c0468fdbb4379fb497cbb48fd7ee34ecb06d04d"
+}

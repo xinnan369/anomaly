@@ -82,3 +82,5 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 2026-12-25 [负责人正式继续授权](TASK-022-FORMAL-AUTHORIZATION.md)与42项合成测试通过。修订冻结后先验证并提交正规正常回执，唯一公开500件RGB保管/预测和评分按原门分开。
 
 [真实已核正式正常冻结](../reports/TASK-022-FORMAL-NORMAL-FREEZE.md)已完成，下一步只按冻结授权 RGB 预测；标签仅在十类prediction封存、进程退出后开放。
+
+2026-12-25 [TASK-022 正式公开一次评价](../reports/TASK-022-FORMAL-EYECANDIES-RESULTS.md) 已消耗，500/500预测，350/500评分；PARTIAL。不得重跑或合并。

@@ -52,3 +52,5 @@
 2026-12-25：[十类正常阶段来源受限预备执行及复核](TASK-022-PREPARATORY-NORMAL-RESULTS.md)已完成180/500/500。原报告及status.json描述的是正式未执行快照；新证据不等同正式正常冻结/公测授权。
 
 2026-12-25 续查：[合成正式评分边界和正常工件交接审计](TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)完成；原冻结实现未改、正式正常回执缺失、公开0/500。
+
+2026-12-25 续查：[正式唯一评价及独立复核](TASK-022-FORMAL-EYECANDIES-RESULTS.md)。本早期status.json为历史未测快照，当前真实结果见正式报告/score-summary。

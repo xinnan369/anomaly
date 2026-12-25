@@ -1,0 +1,18 @@
+{
+  "actual_query_encodings": 12000,
+  "code": "c3fc7402dfb075713cfcab077b57a4611e453253",
+  "normal": "7507c90c3a0d3daa4d922ae8ae9947c90bf93b38dcf1908df1b01434eb504344",
+  "public_items": 500,
+  "seals": {
+    "CandyCane": "54dec9c22e83126d2b3e963261bee286e5bc0dc5c5f1fc0f6de85ec3e83dd7dc",
+    "ChocolateCookie": "a0c1502886d6b0b4221c8f53fbe05e89d969a1173a29870f7950f7d2949ed7b9",
+    "ChocolatePraline": "e079e4a178b6d7ab11c5eccd018d18a7b25f2e1eb3adea2d794d0061c9fd0edf",
+    "Confetto": "8d6d4cf09efc9dcfd28b299e2439e94ec21e0e37e6fda2074d9336e4eaa48f91",
+    "GummyBear": "9d9c79c28cfacc880d0187d11459dce062e3ab1511cc6aa536cfb48cc8b542b4",
+    "HazelnutTruffle": "524ad8950b8850b1fa409a7f43eeac21c1b625b5dc9ec6eedf938baa374bcd6d",
+    "LicoriceSandwich": "3864a7788e4f81ee099941f6f6d07aea0e00739c4f2dba713ee1fa15c80b200c",
+    "Lollipop": "980cda1ab02efc072d1108ed339fa5679ea611299546c649bce9352e95386131",
+    "Marshmallow": "c4b44b89144802a97416f3c0d0637946fb39a3b7dcc389f62c29efd418b3112b",
+    "PeppermintCandy": "34f5edffb81b8b3dae8d7d1a4220aecac79cc89c4007c7571a75b6308f0e25de"
+  }
+}
