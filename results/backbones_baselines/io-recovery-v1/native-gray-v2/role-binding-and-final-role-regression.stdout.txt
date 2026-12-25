@@ -1,0 +1,17 @@
+test_bad_independent_admission (__main__.T.test_bad_independent_admission) ... ok
+test_gate_manifest_wrong (__main__.T.test_gate_manifest_wrong) ... ok
+test_good_and_fixed_actual_refuses_toy (__main__.T.test_good_and_fixed_actual_refuses_toy) ... ok
+test_real_score_hard_disabled (__main__.T.test_real_score_hard_disabled) ... ok
+test_receipt_tamper_after_independent_pin (__main__.T.test_receipt_tamper_after_independent_pin) ... ok
+test_role_substitution_alias_writable (__main__.T.test_role_substitution_alias_writable) ... ok
+test_staging_wrong_counts_and_mode (__main__.T.test_staging_wrong_counts_and_mode) ... ok
+test_terminal_wrong_status_or_state (__main__.T.test_terminal_wrong_status_or_state) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.027s
+
+OK
+verify PASSED 40
+labelprep PASSED 42
+score PASSED 41
+ALL_ROLES_PASS c6fbddb02328246d467dcdc2fd071069543aca0086adf7d5c53d7f83950b2828

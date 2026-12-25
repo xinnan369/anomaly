@@ -1,0 +1,7 @@
+test_proof_and_label_manifest_locks (__main__.TestWitness.test_proof_and_label_manifest_locks) ... ok
+test_raw_bool_hash_boundary_and_file_lock (__main__.TestWitness.test_raw_bool_hash_boundary_and_file_lock) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.022s
+
+OK

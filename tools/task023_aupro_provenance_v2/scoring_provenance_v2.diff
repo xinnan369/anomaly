@@ -1,0 +1,20 @@
+--- frozen/scoring.py
++++ external/scoring_provenance_v2.py
+@@ -193,7 +193,7 @@
+     "stable_e0.py":"632c95646958a21e9e3a61cb378fcb4da09f8286d5c086c8556656c7e8b721c7",
+     "phase_revised_metrics.py":"3e4b315e3127a24de3c6b521915b0c2e9b054f7c1f86860c288b2ab1e15727a3",
+     "p2_metrics.py":"5aa333a22f9bb94afe521bf0238a025f1b83217d6a59d1d85e0d2b34d8c45b11",
+-    "phase_revision.py":"5056d259e6fafea530a54b4b93e24ebbd89b36eab037e60c26dd9ad5bcd7f3d",
++    "phase_revision.py":"5056d259e6fafea530a54b24b93e24ebbd89b36eab037e60c26dd9ad5bcd7f3d",
+     "phase_evidence.py":"73ecb5d42adfda13172e7c5f7c1b155be3f2581fcc2aa35c3541eae83374e015",
+     "e3_ledger.py":"b97831dcaa810466d3d7dd6bc63915ba9d9a8227730d870b2b8e3d10691fce1c",
+ }
+@@ -214,6 +214,8 @@
+                      torch=str(torch.__version__),cuda=torch.version.cuda,adeval=metadata.version("adeval"))
+         if runtime!=ADEVAL_RUNTIME or not torch.cuda.is_available():
+             raise ValueError("pinned runtime/CUDA mismatch")
++        if not all(len(v)==64 and all(c in "0123456789abcdef" for c in v) for v in (*ADEVAL_SOURCES.values(), *ADEVAL_HELPERS.values())):
++            raise ValueError("malformed pinned digest")
+         for module,expected in ADEVAL_SOURCES.items():
+             got=hashlib.sha256(Path(importlib.import_module(module).__file__).read_bytes()).hexdigest()
+             if got!=expected: raise ValueError("pinned official source mismatch")
