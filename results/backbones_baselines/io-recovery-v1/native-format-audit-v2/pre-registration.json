@@ -1,0 +1,180 @@
+{
+  "schema": "task023-native-format-audit-preregistered-v2",
+  "status": "PREREGISTERED_INDEPENDENT_ADMISSION_PASS_NO_REAL_READ",
+  "owner_review_comments": [
+    8057988240,
+    8057992021
+  ],
+  "prior_acceptance_commit": "603896958ea9aaf31ee1c475499a08cb11fc0077",
+  "source_authority": {
+    "original_ledger_sha256": "b473a5856a862a8fecb365d7caed5f17f1cfbc3900bccd3d21a86119b3cb4e37",
+    "label_source_sha256": "2a04100ac37b2259262253636863e0b231b9bfee3575bb25fd98b82b6347132c",
+    "sharing_manifest_sha256": "595fcad0bb0ace056504b2780cb8687ad920a1221d646712a8cb667e613939d8",
+    "plan_sha256": "d7ea242cc2174b2d037cad80608cd97f883c84da8eadb81d0aeaf71f4da84362",
+    "independent_plan_sha256": "48dc205b70dd69dba13372c1900f9015c927b1feb746d7c25926aa7783cc7f48",
+    "prior_zero_materialization_failure_sha256": "edf06c0cc79412ce636770e8a14cdb428724248bbc14346cd913fba793cf433c",
+    "limits": {
+      "unique_native_files": 5080,
+      "logical_bytes": 16969333,
+      "reference_slots": 50800,
+      "explicit_nomask": 33080
+    }
+  },
+  "upstream": {
+    "owner_repo": "hustCYQ/M2AD",
+    "commit": "a606aa0e1614f23dad70da26430dd66095192141",
+    "fixed_candidate": "grayscale_zero_background_positive_foreground",
+    "basis": {
+      "loader": {
+        "path": "data/ad_dataset.py",
+        "blob": "d7a6e5abbe19e21aa86bff3a26184d5b740c1235",
+        "lines": [
+          99,
+          105
+        ]
+      },
+      "metadata": {
+        "path": "data/gen_metadata/m2ad.py",
+        "blob": "f256cb98aadd5b41286a00c64abcd891ca372c67",
+        "lines": [
+          40,
+          53
+        ]
+      },
+      "target_config": {
+        "path": "configs/__base__/cfg_dataset_default.py",
+        "blob": "b014face62aa79184e7d8dfa8d0772b918146802",
+        "lines": [
+          37,
+          39
+        ]
+      },
+      "grayscale_loader": {
+        "path": "util/data.py",
+        "blob": "09719355b6bd2c0924a2936329820177b93d149d",
+        "lines": [
+          53,
+          61
+        ]
+      },
+      "historical_bilinear_not_equivalent": {
+        "path": "configs/benchmark/inpformer/inpformer_100e.py",
+        "blob": "7bd2173425dfd0df55eebf0f25b14f6ea6f48c5f",
+        "lines": [
+          84,
+          89
+        ]
+      }
+    },
+    "candidate_fixed_before_real_format_audit": true,
+    "real_value_domain_is_not_frontground_definition": true
+  },
+  "implementation": {
+    "initial_script_sha256": "8078bacb1407d16fbbc498ad8d8a9416730b3765cdde560463f0a73e923c2b97",
+    "final_private_exact_script_sha256": "9adb4259c69911396e75bd947ea599aef423e5d1ce1fd30c289efc2064ab5305",
+    "python": "3.11.11",
+    "python_executable_sha256": "0871d2800c2b47340030ce3b14819536d641b594a3f5c7daabcc34332dc5308b",
+    "pillow": "10.4.0",
+    "numpy": "1.26.4",
+    "mechanism": "rootless mount/user/network/PID namespace, per-file readonly bind, chroot, capabilities dropped and no_new_privs, no CUDA, only output directory writable",
+    "independent_gate_required": true,
+    "fixed_real_lane_and_scope_claim_and_namespace_entry": true,
+    "complete_only_aggregate": true,
+    "actual_preflight_real_role_or_files_not_opened": true,
+    "public_redacted_code_view": "native-format-audit-redacted.py.txt",
+    "actual_full_source_is_private_and_independently_verified": true,
+    "redacted_source_is_not_runnable_or_a_gate": true
+  },
+  "synthetic": {
+    "v1": {
+      "pass_terminal_sha256": "e9187054b9f2e7e39744044799effbbfacc1ddcb85b682e2603d896470b572b2",
+      "pass_receipt_sha256": "84f9503302dd19a676fa91be915296ecfac73950db1ee55d5851d9622f13c779",
+      "wrong_hash_terminal_sha256": "4343cc94f1062d6fa4206c305923d2a201664fed0a7dd7b49e6403989497cfe2",
+      "wrong_hash_receipt_sha256": "a2d9366ba6b789b979dc163c12c33bce8b56c6419758354d94fb73109c981aed"
+    },
+    "v2": {
+      "pass_terminal_sha256": "5a5e0457ad716b1ccab6e4d931c04206e79481f7fa04433558835ed51d02f434",
+      "pass_receipt_sha256": "9053b91421d66717384989f9fa4d099c359550a3ad94cf72ca2f2d0cbce78350",
+      "wrong_hash_terminal_sha256": "4420b47b9dd2acfd043678261e1126bd97253979e1576fb25eb91d5fa3352be1",
+      "wrong_hash_receipt_sha256": "ee06422d051ca01f5ecd66333ce703f6e2c8f5d6906b496734b6fc7add40ff5c",
+      "valid_toy": {
+        "files": 3,
+        "bytes": 4447,
+        "old_binary_pass": 2,
+        "old_binary_fail": 1,
+        "modes": [
+          "1",
+          "L",
+          "RGB"
+        ],
+        "aggregate_min": 0,
+        "aggregate_max": 255,
+        "aggregate_distinct_value_count": 4,
+        "readonly_write_replace_remove_denied": 3,
+        "forbidden_exists_unchanged_and_open_denied": 4
+      },
+      "wrong_hash_toy": {
+        "attempted_files": 2,
+        "bytes_read": 1311,
+        "verified_format_files": 1,
+        "failure_code": "FILE_FULL_SHA",
+        "aggregate": null,
+        "readonly_write_replace_remove_denied": 3,
+        "forbidden_exists_unchanged_and_open_denied": 4
+      }
+    }
+  },
+  "nonpixel_precheck": {
+    "formal_absence_paths": 8,
+    "formal_labelprep": 0,
+    "formal_score": 0,
+    "additional_predictions": 0,
+    "full_index_sha256": "2a5d5777d487b8e045c3ab55cfed50a2aa4358709173829ae53ad0c0e8b778d1",
+    "projection_config_sha256": "b0168b8ab9d0aad3f94ddb95e72348813be3b4385c42a4556732e1ed3efa0f4c",
+    "projection_receipt_sha256": "65c22d87aa0cf1607fdf2f61080cb3212a84d358e61a63312bbcb72fcef98ece",
+    "real_dual_audit_sha256": "ce92dc48d75bd361223c713ab26b5c5702a07f9565be8d8a532a38423a275061",
+    "old_independent_stop_sha256": "e98752db33d63160b62fb96a5224078e5362cb45aec0efca82818f377ed1070c",
+    "v1_real_lane_exists": false,
+    "v2_real_lane_exists": false,
+    "actual_label_pixel_access_from_new_audit": 0
+  },
+  "output_fields_on_success": [
+    "attempted_files",
+    "bytes_read",
+    "sha_verified_files",
+    "format_verified_files",
+    "mode_counts",
+    "legacy_binary_guard_pass",
+    "legacy_binary_guard_fail",
+    "global_raw_gray_min",
+    "global_raw_gray_max",
+    "global_raw_gray_distinct_values"
+  ],
+  "output_fields_on_stop": [
+    "attempted_files",
+    "bytes_read",
+    "sha_verified_files",
+    "format_verified_files",
+    "abstract_failure_code",
+    "aggregate=null"
+  ],
+  "scientific_scope": [
+    "no resize",
+    "no threshold trial",
+    "no materialization",
+    "no generated mask or label pack",
+    "no predictions",
+    "no metrics",
+    "no task key",
+    "no private source path or identity published"
+  ],
+  "independent_admission": {
+    "status": "PASS_NATIVE_FORMAT_AUDIT_ADMISSION",
+    "receipt_sha256": "ed51ac4504aede0e8d7f7586081df4e06bdceee7814056a5c501a7178b4c13a7",
+    "independent_reviewer_not_original_execution_role": true,
+    "approved_scope": "one bounded native-format read audit only",
+    "approved_script_sha256": "9adb4259c69911396e75bd947ea599aef423e5d1ce1fd30c289efc2064ab5305",
+    "formal_labelprep": false,
+    "formal_score": false
+  }
+}

@@ -1,0 +1,317 @@
+# PUBLIC REDACTED DISPLAY; not a runnable admission script. All site-specific
+# path constants/source-group names are replaced above; actual private bytes
+# SHA-256 9adb4259c69911396e75bd947ea599aef423e5d1ce1fd30c289efc2064ab5305
+# were independently verified. Guard/read logic unchanged.
+#!/usr/bin/env python3
+"""TASK-023 independent one-pass native-format audit, no resize, score or masks written."""
+import os,sys,stat,io,json,re,hashlib,subprocess,ctypes,time
+from pathlib import Path,PurePosixPath
+from collections import Counter
+BASE=Path('/REDACTED_AUDIT_ROOT')
+GATE=Path('/REDACTED_INDEPENDENT_GATE')
+CONTROL=Path('/REDACTED_SCORING_CONTROL')
+AUTH=Path('/REDACTED_NATIVE_AUTHORITY')
+GROOT=Path('/REDACTED_PRIOR_GATES')
+NATIVE=Path('/REDACTED_NATIVE_SOURCE')
+VENV=Path('/REDACTED_FROZEN_VENV')
+PYBASE=Path('/REDACTED_BASE_PYTHON')
+PY=VENV/'bin/python'
+PY_SHA='0871d2800c2b47340030ce3b14819536d641b594a3f5c7daabcc34332dc5308b'
+A_SHA='b473a5856a862a8fecb365d7caed5f17f1cfbc3900bccd3d21a86119b3cb4e37'
+B_SHA='2a04100ac37b2259262253636863e0b231b9bfee3575bb25fd98b82b6347132c'
+C_SHA='595fcad0bb0ace056504b2780cb8687ad920a1221d646712a8cb667e613939d8'
+PLAN_SHA='d7ea242cc2174b2d037cad80608cd97f883c84da8eadb81d0aeaf71f4da84362'
+REVIEW_SHA='48dc205b70dd69dba13372c1900f9015c927b1feb746d7c25926aa7783cc7f48'
+STOP_SHA='edf06c0cc79412ce636770e8a14cdb428724248bbc14346cd913fba793cf433c'
+N=5080; BUDGET=16969333
+REL='05abc5d03167354a7ef98541236b5c0bd00abadf'
+RMAP={c:('REDACTED_SOURCE_GROUP_A' if c=='Bird' else 'REDACTED_SOURCE_GROUP_B' if c in ('Car','Cube','Doll','Ring') else 'REDACTED_SOURCE_GROUP_C') for c in ('Bird','Car','Cube','Dice','Doll','Holder','Motor','Ring','Teapot','Tube')}
+class Stop(RuntimeError):pass
+def ck(x,m):
+    if not x:raise Stop(m)
+def sha(b):return hashlib.sha256(b).hexdigest()
+def h(p):return sha(Path(p).read_bytes())
+def j(p):return json.loads(Path(p).read_bytes())
+def pin(p,d):
+    b=Path(p).read_bytes();ck(sha(b)==d,'PIN_MISMATCH');return json.loads(b)
+def enc(v):return (json.dumps(v,sort_keys=True,separators=(',',':'))+'\n').encode()
+def save(p,v):
+    with Path(p).open('xb') as f:f.write(enc(v));f.flush();os.fsync(f.fileno())
+    Path(p).chmod(0o400);return h(p)
+def safe(s):
+    ck(type(s)is str and s and not any(ch in s for ch in ('\\',':','\x00','\r','\n')),'PATH_UNSAFE')
+    p=PurePosixPath(s)
+    ck(not p.is_absolute() and p.as_posix()==s and p.suffix=='.png' and '..' not in p.parts,'PATH_UNSAFE')
+    return str(p)
+def pathset(a,real):
+    ck(a['schema']=='task023-native-mask-original-relations-v1' and a['role']=='seen-eval-scoring-only' and a['release']==REL,'LEDGER_SCHEMA')
+    if real:ck(a['source_manifest_sha256']==B_SHA and a['sharing_manifest_sha256']==C_SHA,'LEDGER_PARENT')
+    out=[]; ids=set(); names=set()
+    for r in a['records']:
+        ck(set(r)=={'category','id','view_index','publication_root','native_path','role_path','sha256','bytes','geometry','lamps'},'LEDGER_ROW')
+        c=r['category'];name=safe(r['native_path']);rp=safe(r['role_path'])
+        ck(c in RMAP and r['publication_root']==RMAP[c] and PurePosixPath(name).parts[0]==c and rp==r['publication_root']+'/'+name,'SOURCE_RELATION')
+        ck(type(r['id'])is str and re.fullmatch('[0-9a-f]{64}',r['id']) and type(r['view_index'])is int and 0<=r['view_index']<12,'SOURCE_ID')
+        key=(c,r['id'],r['view_index'])
+        ck(key not in ids and rp not in names,'SOURCE_REUSE')
+        ck(type(r['bytes'])is int and 24<r['bytes']<=BUDGET and re.fullmatch('[0-9a-f]{64}',r['sha256']) and r['geometry']==[1024,1024] and r['lamps']==list(range(1,11)),'SOURCE_DECLARATION')
+        ids.add(key);names.add(rp);out.append((rp,r['bytes'],r['sha256']))
+    if real:ck(len(out)==N and sum(x[1]for x in out)==BUDGET,'SOURCE_BUDGET')
+    else:ck(0<len(out)<=8 and sum(x[1]for x in out)<BUDGET,'SYNTHETIC_BUDGET')
+    return out
+def canonical_file(root,rel,size):
+    p=root/rel;ck(root.resolve(strict=True)==root and p.resolve(strict=True)==p,'PHYSICAL_PATH')
+    for x in (p,*p.parents):
+        if x==root:break
+        ck(not x.is_symlink(),'PHYSICAL_SYMLINK')
+    s=p.lstat();ck(stat.S_ISREG(s.st_mode) and s.st_size==size and s.st_nlink==1,'PHYSICAL_SIZE_TYPE')
+    return p,s
+def fingerprint(s):return (s.st_dev,s.st_ino,s.st_size,s.st_mtime_ns,s.st_ctime_ns,s.st_nlink)
+def actor(mode,expected_ledger,nmax,bmax,claim,entry_sha):
+    """The only real PNG bytes are read here within per-file readonly chroot."""
+    import numpy as np
+    import PIL
+    from PIL import Image
+    cnt=Counter();seen=set();vals=set();modes=Counter();reason=None; total=0
+    try:
+        ck(sys.version.split()[0]=='3.11.11' and PIL.__version__=='10.4.0' and np.__version__=='1.26.4' and h(Path(sys.executable))==PY_SHA,'DEPENDENCY')
+        st={x:y.strip()for x,y in (line.split(':',1)for line in Path('/proc/self/status').read_text().splitlines()if ':' in line)}
+        ck(os.getpid()==1 and st['NoNewPrivs']=='1' and all(int(st[k],16)==0 for k in ('CapEff','CapPrm','CapInh','CapAmb','CapBnd')),'ROLE_CAPABILITY')
+        ck(bool(os.statvfs('/').f_flag&os.ST_RDONLY) and bool(os.statvfs('/native').f_flag&os.ST_RDONLY) and not bool(os.statvfs('/out').f_flag&os.ST_RDONLY),'ROLE_MOUNT')
+        ck(sorted(x for x in os.listdir('/proc/self/fd') if int(x)>2)==['3'],'ROLE_FD')
+        ck(os.environ.get('CUDA_VISIBLE_DEVICES')=='' and os.environ.get('HOME')=='/nonexistent','ROLE_ENV')
+        forbidden=('/mnt/e','/mnt/c','/mnt/d','/dev/dxg','/label-key','/prediction','/score','/forbidden-rgb','/forbidden-label','/forbidden-key','/forbidden-directory')
+        ck(not any(Path(p).exists() for p in forbidden),'ROLE_FORBIDDEN_VISIBLE')
+        for p0 in forbidden:
+            try: f=os.open(p0,os.O_RDONLY|os.O_CLOEXEC)
+            except OSError:pass
+            else:os.close(f);raise Stop('ROLE_FORBIDDEN_OPEN')
+        synthetic_isolation_tests=0
+        cp=pin('/claim.json',claim);ep=pin('/entry.json',entry_sha)
+        ck(cp['scope']==mode and cp['attempt']==1 and cp['script_sha256']==h('/audit.py') and ep['claim_sha256']==claim and ep['mode']==mode and ep['ledger_sha256']==expected_ledger and ep['file_limit']==nmax and ep['byte_limit']==bmax,'ROLE_CLAIM')
+        if mode=='real':ck(cp['admission_sha256']==ep['admission_sha256'] and nmax==N and bmax==BUDGET and expected_ledger==A_SHA,'ROLE_REAL_BIND')
+        else:
+            fc=j('/toy-forbidden.json')
+            ck(len(fc)==4,'TOY_FORBIDDEN_FIXTURE')
+            for fp in fc:
+                try:f=os.open(fp,os.O_RDONLY|os.O_CLOEXEC)
+                except OSError:pass
+                else:os.close(f);raise Stop('TOY_HOST_PATH_EXPOSED')
+        a=pin('/ledger.json',expected_ledger); rows=pathset(a,mode=='real')
+        identities=j('/mount-identities.json')
+        ck(len(rows)==nmax and sum(s for p,s,d in rows)==bmax and len(identities)==nmax,'READ_LIMIT')
+        expected={p for p,s,d in rows};found={str(p.relative_to('/native'))for p in Path('/native').rglob('*')if p.is_file()}
+        ck(found==expected,'ROLE_FILE_SET')
+        if mode=='toy':
+            toy=Path('/native')/rows[0][0]
+            for action in (lambda:os.open(toy,os.O_WRONLY|os.O_CLOEXEC),lambda:toy.unlink(),lambda:toy.rename(toy.with_suffix('.changed'))):
+                try: x=action()
+                except OSError:synthetic_isolation_tests+=1
+                else:
+                    if type(x)is int:os.close(x)
+                    raise Stop('TOY_NATIVE_MUTABLE')
+            ck(synthetic_isolation_tests==3,'TOY_SCOPE')
+        for ix,(rel,s,d) in enumerate(rows):
+            p=Path('/native')/rel
+            ck(bool(os.statvfs(p).f_flag&os.ST_RDONLY),'ROLE_NATIVE_WRITABLE')
+            # Actual read from each admitted open descriptor exactly once,
+            # no extra EOF byte, bounded by its historical size and total budget.
+            ck(cnt['attempted_files']<nmax and total+s<=bmax,'READ_LIMIT')
+            cnt['attempted_files']+=1
+            fd=os.open(p,os.O_RDONLY|os.O_NOFOLLOW|os.O_CLOEXEC)
+            try:
+                before=os.fstat(fd); ck(stat.S_ISREG(before.st_mode) and before.st_size==s and before.st_nlink==1,'FILE_TYPE_SIZE')
+                ck(list(fingerprint(before))==identities[ix] and (before.st_dev,before.st_ino)not in seen,'FILE_IDENTITY')
+                seen.add((before.st_dev,before.st_ino))
+                raw=bytearray()
+                while len(raw)<s:
+                    v=os.read(fd,min(s-len(raw),65536))
+                    total+=len(v)
+                    ck(bool(v)and total<=bmax,'READ_SHORT_OR_LIMIT')
+                    raw.extend(v)
+                after=os.fstat(fd);ck(fingerprint(before)==fingerprint(after),'FILE_CHANGED')
+            finally:os.close(fd)
+            ck(len(raw)==s and sha(raw)==d,'FILE_FULL_SHA')
+            cnt['sha_verified_files']+=1
+            ck(raw[:8]==b'\x89PNG\r\n\x1a\n','PNG_SIGNATURE')
+            with Image.open(io.BytesIO(raw)) as im:
+                ck(im.format=='PNG' and im.size==(1024,1024) and getattr(im,'n_frames',1)==1 and im.mode in ('1','L','RGB','RGBA'),'PNG_FORMAT')
+                mode0=im.mode; ar=np.asarray(im)
+                if ar.ndim==3:
+                    ck(ar.shape[-1]in(3,4) and ar.dtype==np.uint8 and np.array_equal(ar[:,:,0],ar[:,:,1]) and np.array_equal(ar[:,:,0],ar[:,:,2]),'PNG_CHANNELS')
+                    if ar.shape[-1]==4:ck(np.all(ar[:,:,3]==255),'PNG_ALPHA')
+                    ar=ar[:,:,0]
+                ck(ar.shape==(1024,1024) and ((mode0=='1' and ar.dtype==np.bool_)or(mode0!='1' and ar.dtype==np.uint8)),'PNG_SAMPLE_TYPE')
+                # Only source value vocabulary. No thresholding, foreground map,
+                # resizing or per-source measurement written anywhere.
+                v=set(map(int,np.unique(ar)));ck(v and all(0<=x<=255 for x in v),'VALUE_RANGE')
+                vals.update(v);modes[mode0]+=1
+                cnt['legacy_binary_pass' if v<={0,1,255}else 'legacy_binary_fail']+=1
+                cnt['format_verified_files']+=1
+        ck(cnt['attempted_files']==cnt['format_verified_files']==nmax and total==bmax,'INCOMPLETE')
+    except Stop as e:reason=str(e)
+    except BaseException:reason='GUARD_UNEXPECTED_OR_INTERRUPTED'
+    complete=reason is None
+    report=dict(schema='task023-native-format-audit-result-v1',scope=mode,status='COMPLETE_PENDING_INDEPENDENT_REVIEW' if complete else 'STOP_RETAINED',claim_sha256=claim,
+      files_limit=nmax,logical_bytes_limit=bmax,attempted_files=cnt['attempted_files'],bytes_read=total,sha_verified_files=cnt['sha_verified_files'],format_verified_files=cnt['format_verified_files'],
+      failure_code=reason,synthetic_readonly_mutation_tests_passed=(synthetic_isolation_tests if 'synthetic_isolation_tests' in locals() else 0),aggregate=(dict(mode_counts=dict(modes),legacy_binary_guard_pass=cnt['legacy_binary_pass'],legacy_binary_guard_fail=cnt['legacy_binary_fail'],raw_gray_value_min=min(vals),raw_gray_value_max=max(vals),raw_gray_distinct_values=len(vals)) if complete else None),
+      no_resize=True,no_threshold_trial=True,generated_masks=0,formal_labelprep=0,formal_score=0,source_files_written=0,gpu_used=False,actual_label_pixel_access=mode=='real')
+    digest=save('/out/format-receipt.json',report);print(digest,flush=True)
+    return 0 if complete else 3
+lib=ctypes.CDLL(None,use_errno=True)
+def mount(src,tgt,typ,flg,data=None):
+    def b(x):return None if x is None else os.fsencode(x)
+    ck(lib.mount(b(src),b(tgt),b(typ),ctypes.c_ulong(flg),b(data))==0,'MOUNT_FAILURE')
+def namespace(config,expected):
+    q=pin(config,expected);ck(os.getpid()==1 and os.getuid()==0,'NAMESPACE_CONTEXT')
+    mode=q['mode'];root=Path(q['root']);lane=root.parent;source=Path(q['src_root'])
+    ck(mode in ('real','toy')and root.resolve(strict=True)==root and lane.resolve(strict=True)==lane and Path(config)==lane/'scope.json' and lane.parent==BASE and lane.name in ('real-once','toy-pass','toy-hashfail'),'NAMESPACE_FIXED_SCOPE')
+    cp=pin(lane/'claim.json',q['claim_sha'])
+    ck(cp['scope']==mode and cp['script_sha256']==h(Path(__file__)) and cp['attempt']==1,'NAMESPACE_CLAIM')
+    if mode=='real':
+        ck(lane==BASE/'real-once' and source==NATIVE and q['ledger']==str(AUTH/'planned/native-original-ledger.json') and q['ledger_sha']==A_SHA and q['n']==N and q['bytes']==BUDGET and q['admission_sha256']==cp['admission_sha256'],'NAMESPACE_REAL_FIXED')
+        actual_precondition(GATE,q['admission_sha256'],cp['script_sha256'])
+    else:
+        ck(lane.name in ('toy-pass','toy-hashfail') and source==lane/'toy-native' and Path(q['ledger'])==lane/'toy-ledger.json' and cp['admission_sha256'] is None,'NAMESPACE_TOY_FIXED')
+    entry_sha=save(lane/'namespace-entry-once.json',dict(mode=mode,claim_sha256=q['claim_sha'],admission_sha256=cp['admission_sha256'],scope_sha256=expected,ledger_sha256=q['ledger_sha'],file_limit=q['n'],byte_limit=q['bytes']))
+    rows=pathset(pin(q['ledger'],q['ledger_sha']),mode=='real')
+    ck(len(rows)==q['n'] and sum(s for p,s,d in rows)==q['bytes'],'NAMESPACE_PLAN')
+    ck(not any(root.iterdir()),'NAMESPACE_ROOT_NOT_EMPTY')
+    mount(None,'/',None,16384|262144) # MS_REC | MS_PRIVATE
+    mount('tmpfs',root,'tmpfs',2|4,'mode=0755')
+    def at(p):return root/str(p).lstrip('/')
+    def bind(src,target=None,w=False,dev=False,exec_ok=False):
+        src=Path(src);dst=at(target or src);dst.parent.mkdir(parents=True,exist_ok=True)
+        if src.is_dir():dst.mkdir(exist_ok=True)
+        else:dst.touch(exist_ok=False)
+        mount(src,dst,None,4096)
+        if not dev:mount(None,dst,None,4096|32|(0 if w else 1)|2|4|(0 if exec_ok else 8))
+    for p in ('/bin','/lib','/lib64'):
+        o=Path(p)
+        if o.is_symlink():at(o).symlink_to(os.readlink(o))
+        elif o.exists():at(o).mkdir(exist_ok=True)
+    for p in ('/usr/lib/x86_64-linux-gnu','/usr/lib64','/usr/lib/locale','/usr/bin/setpriv'):
+        if Path(p).exists():bind(p,exec_ok=True)
+    for p in ('/etc/ld.so.cache','/etc/nsswitch.conf','/etc/passwd','/etc/group','/etc/os-release'):
+        if Path(p).is_file():bind(p)
+    for p in ('/dev/null','/dev/zero','/dev/random','/dev/urandom'):bind(p,dev=True)
+    at('/proc').mkdir();mount('proc',at('/proc'),'proc',2|4|8)
+    at('/tmp').mkdir();mount('tmpfs',at('/tmp'),'tmpfs',2|4|8,'mode=1777')
+    for p in (VENV/'pyvenv.cfg',VENV/'lib/python3.11/site-packages',PYBASE/'lib',VENV/'bin/python',VENV/'bin/python3',VENV/'bin/python3.11',PYBASE/'bin/python3.11'):
+        bind(p,exec_ok=True)
+    std=PYBASE/'lib/python3.11/site-packages'
+    if std.is_dir():
+        empty=at('/empty-base');empty.mkdir();mount(empty,at(std),None,4096);mount(None,at(std),None,4096|32|1|2|4|8)
+    bind(Path(__file__),'/audit.py');bind(q['ledger'],'/ledger.json');bind(lane/'evidence','/out',w=True)
+    bind(lane/'claim.json','/claim.json');bind(lane/'namespace-entry-once.json','/entry.json')
+    if mode=='toy':bind(lane/'toy-forbidden.json','/toy-forbidden.json')
+    seen=set();ids=[];at('/native').mkdir()
+    # Only these individually enumerated regular PNG pathnames are visible.
+    # Metadata lstat/path-resolution and bind do not read original image bytes.
+    for rel,s,d in rows:
+        p,st=canonical_file(source,rel,s)
+        ck((st.st_dev,st.st_ino)not in seen,'PHYSICAL_ALIAS')
+        seen.add((st.st_dev,st.st_ino));ids.append(list(fingerprint(st)))
+        bind(p,'/native/'+rel)
+    identity=at('/mount-identities.json');identity.write_bytes(enc(ids));identity.chmod(0o400)
+    class Attr(ctypes.Structure):
+        _fields_=[(n,ctypes.c_uint64)for n in ('attr_set','attr_clr','propagation','userns_fd')]
+    v=Attr(7,0,0,0)
+    ck(lib.syscall(442,-100,os.fsencode(root),0,ctypes.byref(v),ctypes.sizeof(v))==0,'MOUNT_ROOT_RO')
+    ck(bool(os.statvfs(root).f_flag&os.ST_RDONLY),'MOUNT_ROOT_RO')
+    os.chroot(root);os.chdir('/')
+    env={'PATH':'/usr/bin:/bin','HOME':'/nonexistent','LANG':'C.UTF-8','PYTHONNOUSERSITE':'1','PYTHONDONTWRITEBYTECODE':'1','OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','MKL_NUM_THREADS':'1','CUDA_VISIBLE_DEVICES':''}
+    os.execve('/usr/bin/setpriv',['setpriv','--no-new-privs','--bounding-set=-all','--inh-caps=-all','--ambient-caps=-all',str(PY),'-B','/audit.py','actor',mode,q['ledger_sha'],str(q['n']),str(q['bytes']),q['claim_sha'],entry_sha],env)
+def no_science_state():
+    pr=CONTROL/'score-shadow-control-v1'
+    summary={'projection_receipt_sha256':'65c22d87aa0cf1607fdf2f61080cb3212a84d358e61a63312bbcb72fcef98ece','projection_config_sha256':'b0168b8ab9d0aad3f94ddb95e72348813be3b4385c42a4556732e1ed3efa0f4c','real_dual_audit_sha256':'ce92dc48d75bd361223c713ab26b5c5702a07f9565be8d8a532a38423a275061','original_independent_stop_sha256':'e98752db33d63160b62fb96a5224078e5362cb45aec0efca82818f377ed1070c','full_prediction_index_sha256':'2a5d5777d487b8e045c3ab55cfed50a2aa4358709173829ae53ad0c0e8b778d1'}
+    z=pin(pr/'private-projection.json',summary['projection_config_sha256'])
+    receipt=pin(pr/'projection-receipt.json',summary['projection_receipt_sha256'])
+    ck(h(CONTROL/'independent-shared-audit-v1/real-dual-projection-audit.json')==summary['real_dual_audit_sha256'] and h(GROOT/'stopped-sources-v1/independent-source-stop.json')==summary['original_independent_stop_sha256'] and z['index_sha256']==receipt['index_sha256']==summary['full_prediction_index_sha256'],'OLD_PREDICTION_BIND')
+    roots=[Path(z['stage']),Path(z['logical_state']),Path(z['recovered']).parent]
+    ck(set(roots)=={CONTROL/'recovered-state',CONTROL/'scoring-shadow-physical-v1/task023-s-reg4-seen-v1',Path('/REDACTED_ORIGINAL_STATE')},'OLD_PROJECTION_ROOTS')
+    stops=[pr/'labelprep-attempt-claim.json',pr/'score-attempt-claim.json']+[x/n for x in roots for n in ('labels-pack','score')]
+    ck(len(set(stops))==8 and all(not x.exists() and not x.is_symlink()for x in stops),'SCIENCE_OUTPUT_OR_ATTEMPT_PRESENT')
+    ck(not any((GROOT/n).exists()for n in ('source-stage-review-v1','final-native-authority-v1','trusted-label-one-event-admission-v1')),'SCIENCE_ADMISSION_CHANGED')
+    summary.update(formal_absence_paths=8,formal_labelprep=0,formal_score=0,extra_predictions=0)
+    return summary
+def actual_precondition(gate_path,gate_sha,script_sha):
+    ck(gate_path==GATE and gate_path.resolve(strict=True)==GATE and gate_path.stat().st_mode&0o777==0o400 and gate_path.parent.stat().st_mode&0o777==0o500,'FIXED_REVIEW_GATE')
+    a=pin(gate_path,gate_sha)
+    ck(a['status']=='PASS_NATIVE_FORMAT_AUDIT_ADMISSION' and a['review_comment']==8057988240 and a['upstream_comment']==8057992021 and a['script_sha256']==script_sha and a['source_ledger_sha256']==A_SHA and a['independent_plan_review_sha256']==REVIEW_SHA and a['file_limit']==N and a['byte_limit']==BUDGET and a['upstream_decode']=='grayscale_zero_background_positive_foreground' and a['real_read_attempts_available']==1 and a['no_scientific_attempts'] is True,'INDEPENDENT_ADMISSION')
+    pin(AUTH/'planned/native-original-ledger.json',A_SHA)
+    pin(AUTH/'planned/labels-source.json',B_SHA)
+    pin(AUTH/'planned/native-sharing.json',C_SHA)
+    pin(AUTH/'planned/plan-receipt.json',PLAN_SHA)
+    pin(GROOT/'plan-review-scope-v1/evidence/independent-review.json',REVIEW_SHA)
+    stop=pin(AUTH/'staging/FAILED_RETAINED.json',STOP_SHA)
+    ck(stop['verified_files']==stop['verified_bytes']==0 and not any((AUTH/'source').iterdir()),'PRIOR_STOP_CHANGED')
+    ck(h(PY)==PY_SHA,'DEPENDENCY')
+    state=no_science_state()
+    for dirname,k in (('toy-pass','toy_pass_terminal_sha256'),('toy-hashfail','toy_fail_terminal_sha256')):
+        t=pin(BASE/dirname/'terminal.json',a[k]);ck(t['script_sha256']==script_sha and t['receipt_sha256'] is not None,'TOY_PIN')
+        tp=pin(BASE/dirname/'evidence/format-receipt.json',t['receipt_sha256'])
+        ck(tp['synthetic_readonly_mutation_tests_passed']==3 and ((dirname=='toy-pass' and tp['status']=='COMPLETE_PENDING_INDEPENDENT_REVIEW') or (dirname=='toy-hashfail' and tp['status']=='STOP_RETAINED' and tp['failure_code']=='FILE_FULL_SHA' and tp['aggregate'] is None)),'TOY_ADMISSION')
+    return state
+def toy_fixture(lane,kind):
+    import numpy as np
+    from PIL import Image
+    p=lane/'toy-native';p.mkdir();rr=[]
+    for i in range(3):
+        rel=f'REDACTED_SOURCE_GROUP_A/Bird/toy{i}.png';d=p/rel;d.parent.mkdir(parents=True,exist_ok=True)
+        a=np.zeros((1024,1024),np.uint8);a[i,i]=[1,7,255][i]
+        if i==0:im=Image.fromarray(a!=0)
+        elif i==1:im=Image.fromarray(a)
+        else:im=Image.fromarray(np.repeat(a[:,:,None],3,axis=2))
+        im.save(d);b=d.read_bytes()
+        rr.append(dict(category='Bird',id=('%064x'%i),view_index=0,publication_root='REDACTED_SOURCE_GROUP_A',native_path=f'Bird/toy{i}.png',role_path=rel,sha256=sha(b),bytes=len(b),geometry=[1024,1024],lamps=list(range(1,11))))
+    # Non-allowlisted fixtures are physically present, never mapped.
+    forbidden=[]
+    for name in ('forbidden-rgb','forbidden-label','forbidden-key','forbidden-directory'):
+        f=lane/name;f.write_text('known synthetic forbidden sentinel');forbidden.append(str(f))
+    save(lane/'toy-forbidden.json',forbidden)
+    ck(all(Path(x).is_file()for x in forbidden),'TOY_FORBIDDEN_MISSING')
+    if kind=='hashfail':rr[1]['sha256']='f'*64
+    l=lane/'toy-ledger.json';s=save(l,dict(schema='task023-native-mask-original-relations-v1',role='seen-eval-scoring-only',release=REL,records=rr))
+    return str(p),str(l),s,len(rr),sum(r['bytes']for r in rr)
+def launch(mode,args):
+    ck(mode in ('real','toy-pass','toy-hashfail'),'MODE')
+    script=Path(__file__).resolve();ss=h(script)
+    if mode=='real':
+        ck(len(args)==2,'CLI')
+        gate=Path(args[0]); gs=args[1];prior=actual_precondition(gate,gs,ss)
+        lane=BASE/'real-once';area='real';src=str(NATIVE);ledger=str(AUTH/'planned/native-original-ledger.json');ls=A_SHA;n=N;budget=BUDGET
+    else:
+        ck(not args,'CLI');lane=BASE/mode;area='toy';gs=None
+    lane.mkdir(mode=0o700,exist_ok=False) # durable create-once namespace/claim
+    (lane/'rootfs').mkdir(mode=0o700);(lane/'evidence').mkdir(mode=0o700)
+    claim=save(lane/'claim.json',dict(scope=area,mode=mode,script_sha256=ss,admission_sha256=gs,attempt=1,scientific_attempts=0))
+    if area=='toy':
+        src,ledger,ls,n,budget=toy_fixture(lane,mode[4:]); prior={x:h(x)for x in j(lane/'toy-forbidden.json')}
+    else:save(lane/'science-before.json',prior)
+    cfg=save(lane/'scope.json',dict(mode=area,root=str(lane/'rootfs'),src_root=src,ledger=ledger,ledger_sha=ls,n=n,bytes=budget,claim_sha=claim,admission_sha256=gs))
+    argv=['unshare','--user','--map-root-user','--mount','--net','--pid','--fork','--kill-child','--propagation','private','/usr/bin/python3','-B',str(script),'namespace',str(lane/'scope.json'),cfg]
+    with (lane/'stdout.log').open('xb')as out,(lane/'stderr.log').open('xb')as err:
+        r=subprocess.run(argv,stdin=subprocess.DEVNULL,stdout=out,stderr=err,env={'PATH':'/usr/bin:/bin','HOME':str(Path.home()),'LANG':'C.UTF-8'},close_fds=True)
+    for n0 in ('stdout.log','stderr.log'):(lane/n0).chmod(0o400)
+    rp=lane/'evidence/format-receipt.json'
+    # Same original absence/projection seals checked after isolation exits; no scientific array read.
+    state_ok=False; after_sha=None
+    try:
+        if mode=='real':
+            after=no_science_state();after_sha=save(lane/'science-after.json',after);state_ok=(prior==after)
+        else:
+            after={x:h(x)for x in j(lane/'toy-forbidden.json')};state_ok=(prior==after and len(after)==4)
+    except BaseException:state_ok=False
+    result=dict(scope=area,mode=mode,returncode=r.returncode,claim_sha256=claim,scope_sha256=cfg,script_sha256=ss,stdout_sha256=h(lane/'stdout.log'),stderr_sha256=h(lane/'stderr.log'),receipt_sha256=h(rp)if rp.is_file()else None,status='COMPLETE'if r.returncode==0 and rp.is_file() and state_ok else 'STOP_RETAINED_NO_RETRY',state_unchanged=state_ok,science_before_sha256=h(lane/'science-before.json') if mode=='real' else None,science_after_sha256=after_sha,namespace_entry_sha256=h(lane/'namespace-entry-once.json')if(lane/'namespace-entry-once.json').exists()else None,synthetic_forbidden_files_existed_and_unchanged=(4 if mode!='real' and state_ok else None))
+    print(save(lane/'terminal.json',result),result['status'],flush=True)
+    return r.returncode if state_ok else 4
+def main():
+    mode=sys.argv[1]
+    try:
+        if mode=='namespace':namespace(sys.argv[2],sys.argv[3]);return 1
+        if mode=='actor':return actor(sys.argv[2],sys.argv[3],int(sys.argv[4]),int(sys.argv[5]),sys.argv[6],sys.argv[7])
+        return launch(mode,sys.argv[2:])
+    except Stop as e:print(str(e),file=sys.stderr);return 2
+    except BaseException:print('GENERIC_STOP_RETAINED_NO_RETRY',file=sys.stderr);return 2
+if __name__=='__main__':sys.exit(main())
