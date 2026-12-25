@@ -134,3 +134,8 @@
 ## TASK-023 终态补记（2026-12-25，等待独立最终验收）
 
 负责人已通过正常阶段、十类预测保管与恢复、独立 §2 评分前修订；全 60 数组再在实际独立受限配置完整验证，原65＋新版25＋独立45＋新版三角色111合成/回归通过。真实独立元数据计划也通过。源物化唯一尝试首个原生文件未满足冻结精确二值集合；0 文件/0 字节物化，stop 回执与空输出独立复核。正式标签准备/评分均 0，未作历史像素或总体量真实比较，ViT-S 无指标。**终态 PARTIAL / BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY，非性能验收或合并。** [全证据](../reports/TASK-023-BACKBONES-BASELINES.md)。
+
+
+## TASK-023 灰度兼容后的单次终态（2026-12-25）
+
+按[独立审查](https://github.com/xinnan369/anomaly/pull/73#issuecomment-8058375155)独立通过原 65、共享 25、旧独立 45（原 v1；新 v2 不声称旧掩膜函数逐字相同）、新灰度 17、三角色 123 以及真实原字节角色校验。正式唯一 labelprep 返回 1，证明文件说明 BLOCKED_MASK_SEMANTICS_MISMATCH；独立同次见证见[最新状态](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)。真实输出与固定历史三项总体量不符，停止全部新评分，正式score 0/1；不是性能验收。此条为执行交付及独立证据引用，不冒充负责人签名；保持原 PR 草稿，不合并。

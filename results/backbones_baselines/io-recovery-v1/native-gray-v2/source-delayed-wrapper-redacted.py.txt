@@ -1,0 +1,30 @@
+# NON-EXECUTABLE REDACTED DISPLAY. Actual original SHA256: 517d4da46622edff5e411b2a07ecc8dd99ce21d8d69f5c23e5461872cedf6022
+# Literal user-root placeholders only; do not run this displayed copy.
+from pathlib import Path
+import runpy,hashlib,subprocess,os,sys,json,stat
+p=Path('${WSL_USER_HOME}/task023-gray-source-witness-code-v2/source_witness.py')
+sha='0124d1c0dea32135d6334e78b0cbf73d33dd3cb3f76f59b377724a3aa727c5a2'
+assert hashlib.sha256(p.read_bytes()).hexdigest()==sha
+q=runpy.run_path(str(p));BASE=q['BASE'];FORMAL=q['FORMAL'];CLAIM=q['CLAIM'];SOURCE=q['SOURCE'];HOST=q['HOST'];PIN=q['PIN'];h=q['h'];obj=q['obj'];save=q['save'];ck=q['ck']
+# Fixed scientific source witness remains byte-identical. This wrapper only admits delayed independent witness for the same already-exited formal claim, without reading actual output contents.
+ck(not BASE.exists(),'WITNESS_ATTEMPT_ALREADY_CONSUMED')
+docs={k:obj(v,PIN[k])for k,v in HOST.items()};q['pin_common'](docs)
+term=FORMAL/'terminal.json';td=h(term);t=obj(term,td)
+ck(t['claim_sha256']==PIN['formal-claim.json'] and t['role']=='labelprep' and t['labelprep_derivative_sha256']=='699463367330d80420b9afe4f64628acadba3ff7a973126cb07365c529715cfc' and t['new_prediction_attempts']==0,'TERMINAL_BIND')
+pr=CLAIM.parent/'private-projection.json';d=obj(pr,'b0168b8ab9d0aad3f94ddb95e72348813be3b4385c42a4556732e1ed3efa0f4c')
+pack=Path(d['stage'])/'labels-pack'
+# Only file existence/types/permission, not any output bytes or labels.
+def sealed(p):
+ try:s=p.lstat();return p.resolve(strict=True)==p and stat.S_ISREG(s.st_mode) and not(s.st_mode&0o222) and s.st_size>100
+ except OSError:return False
+ck(pack.is_dir()and any(sealed(pack/(c+'.npy'))for c in q['CL']),'NO_REAL_LOCKED_CLASS_OUTPUT')
+ck(not(CLAIM.parent/'score-attempt-claim.json').exists() and not(Path(d['stage'])/'score').exists(),'SCORE_EXISTS')
+ck(SOURCE.resolve(strict=True)==SOURCE and q['sha'](str(SOURCE).encode())==q['ROOT_SHA'] and stat.S_IMODE(SOURCE.lstat().st_mode)==0o500,'SOURCE_ROLE')
+BASE.mkdir(mode=0o700,exist_ok=False);(BASE/'rootfs').mkdir(mode=0o700);(BASE/'evidence').mkdir(mode=0o700)
+wc=save(BASE/'witness-claim.json',dict(scope='same-global-labelprep-source-witness-only',attempt=1,formal_claim_sha256=PIN['formal-claim.json'],formal_upstream_started_sha256=PIN['formal-started.json'],formal_terminal_sha256=td,role_admission_sha256=PIN['role-admission.json'],script_sha256=sha,formal_source_witness_only=True,delayed_due_to_desktop_disconnect=True,only_existing_formal_output_metadata_checked=True,actual_formal_output_contents_read=False,formal_prediction_or_score_attempts=0))
+argv=['unshare','--user','--map-root-user','--mount','--net','--pid','--fork','--kill-child','--propagation','private','/usr/bin/python3','-B',str(p),'namespace',sha,wc]
+with (BASE/'stdout.log').open('xb')as out,(BASE/'stderr.log').open('xb')as err:r=subprocess.run(argv,stdin=subprocess.DEVNULL,stdout=out,stderr=err,close_fds=True)
+for n in ('stdout.log','stderr.log'):(BASE/n).chmod(0o400)
+f=BASE/'evidence/source-commit.json'
+z=dict(schema='task023-same-claim-source-witness-terminal-v2',status='COMPLETE'if r.returncode==0 and f.is_file()else'STOP_RETAINED_NO_RETRY',returncode=r.returncode,script_sha256=sha,witness_claim_sha256=wc,formal_claim_sha256=PIN['formal-claim.json'],formal_terminal_sha256=td,delayed_due_to_desktop_disconnect=True,actual_formal_output_contents_read=False,source_commit_sha256=h(f)if f.is_file()else None,stdout_sha256=h(BASE/'stdout.log'),stderr_sha256=h(BASE/'stderr.log'),score_claim_present=(CLAIM.parent/'score-attempt-claim.json').exists())
+print(save(BASE/'terminal.json',z),z['status'],flush=True);sys.exit(r.returncode)

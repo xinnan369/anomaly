@@ -81,3 +81,8 @@ TASK-023 已确认正常风险通过，但真实已见预测在输入隔离检�
 ## TASK-023 终态补记（2026-12-25）
 
 ViT-S 正常四阶段及全部十类真实已见预测已完成，699 件、8,388 视角、60 个数组独立审计 PASS。原一次预测＋一次获准物理断盘恢复，旧五类未重算。独立标注元数据计划通过，但首个真实原生标注文件在冻结二值来源检查失败，0/5,080 原件物化，其余未知；正式标签准备和评分仍为 0，状态 **PARTIAL / BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY**。不能声称新骨干定位收益或科学负结果；P 保留。以[终态报告](reports/TASK-023-BACKBONES-BASELINES.md)和[状态索引](results/backbones_baselines/terminal-stage-status.json)更新本页此前阶段快照。未改其他任务、未合并。
+
+
+## TASK-023 最新终态：历史掩膜口径未复现（2026-12-25）
+
+**PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH。** 先前的二值源阻塞已经在负责人委托的独立审查下解决为最小灰度兼容；5,080 个原生文件的原字节角色已独立核验，唯一正式标签准备运行 1/1，在预登记历史总体量门停止。实际正像素 282,328、八连通域 10,174、tiny 10,048，历史为 88,383、5,681、5,645。不是定位性能结果；ViT-S 十类预测封存保持，评分 0/1、所有新指标 NA，保留 P。独立源/输出两侧 10/10 类逐视角链与正式像素 SHA 全部相符，历史为 0/10；正式标签清单缺失，opaque/标签顺序未证。以[最新终态](results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)和[报告](reports/TASK-023-BACKBONES-BASELINES.md)为准，前面记录为历史阶段快照。未重试、不改 NEAREST/OR、阈值或统计口径，不合并。

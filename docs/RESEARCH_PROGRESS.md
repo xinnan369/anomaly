@@ -82,3 +82,8 @@ ViT-S 的 probe、fit、calibration、development 已完成；480 个参考库�
 ## TASK-023 终态进度（2026-12-25）
 
 S 正常四阶段 PASS；一次科学预测、一次断盘限定恢复、先前五类不重算，十类 699 件/8,388 视角、60 个数组保管与独立只读检查完成。评分前原生共享兼容版本、正常/双来源/三角色权限和独立逐槽元数据计划均通过；5,080 原生视角文件计划中首个源触发冻结非二值门，正式物化0、labelprep0/1、score0/1。未测标签后指标按 NA。终态 **PARTIAL / BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY**。[当前类别×方法覆盖](../results/backbones_baselines/io-recovery-v1/terminal-method-class-coverage.csv) · [终态索引](../results/backbones_baselines/terminal-stage-status.json)。
+
+
+## TASK-023 最新进度（2026-12-25）
+
+全十类预测及正常阶段依旧独立 PASS；原物理断盘恢复仅一次，先前五类未重算。后续5,080/5,080灰度源实际只读准入，唯一正式 labelprep 运行 501.645 秒后在历史总体量门终止，十类输出均只读保留，labels.json 未产生。正式标签准备1/1、score0/1，所有新分数及跨骨干交互 NA，**PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH**。见[正式终态及独立见证](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)，不重试、不合并。

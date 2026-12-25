@@ -80,3 +80,8 @@
 ## TASK-023 终态报告补记（2026-12-25）
 
 [TASK-023 · 互补采样跨骨干终态](TASK-023-BACKBONES-BASELINES.md)：ViT-S 正常四阶段及十类真实预测独立审计通过，独立原生标注源首件格式门禁阻塞，0/5,080 文件物化。正式 labelprep/score 皆未运行；AP、非劣、交互及新增基线结果仍 NA，非模型负结果，保留 P。独立完整状态与失败证据均在原 PR #73，等待独立最终验收。
+
+
+## TASK-023 最新终态（2026-12-25）
+
+[原报告](TASK-023-BACKBONES-BASELINES.md)追加灰度兼容后唯一真实标签准备的终态，独立源与输出侧证据见[最新状态](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)。正式尝试1/1；历史总体量门失败，score0/1、所有新指标仍 NA；保留 P，非性能负结果。原先二值门阻塞为历史快照。

@@ -28,3 +28,8 @@ python -B results/backbones_baselines/audit-normal-freeze.py --repo . --job "$JO
 - [旧失败及唯一恢复](io-recovery-v1/README.md)、[十类预测保管审计](io-recovery-v1/ten-class-audit.json)、[实际评分角色完整只读核验](io-recovery-v1/native-sharing-v1/real-dual-projection-audit.json)。
 - [外部原生共享兼容与65原回归](io-recovery-v1/native-sharing-v1/README.md)、[独立源元数据及真实首件格式停止](io-recovery-v1/native-label-authority-v1/README.md)、[源独立停止回执](io-recovery-v1/native-label-authority-v1/independent-source-stop.json)、[AUPRO固定摘要缺项](io-recovery-v1/native-sharing-v1/aupro-capability-static.json)。
 - 复核：在既有固定公共小表仓可离线运行原历史回归，合成兼容测试见外置代码及命令；真实一次性操作器和来源准备不得为复核重启。保留所有私有证据，不上传标签/身份/模型/预测。原 [共同口径历史档案](archive/common_support.csv) 原样保留，正式标签准备及评分均未发生，保留 P。
+
+
+## TASK-023 最新终态（2026-12-25）
+
+**BLOCKED_MASK_SEMANTICS_MISMATCH**。原 `terminal-stage-status.json` 保持上一次二值来源阻塞的历史快照；当前以[最新机器可读状态](io-recovery-v1/native-gray-v2/latest-terminal-status.json)为准。灰度原字节角色、最小派生和独立权限验证均通过；唯一正式 labelprep 1/1 停止在历史总体量门，十类掩膜只读留存，独立见证结果见最新状态。原冻结 B 及两基线历史表不变；S 评分0/1、0/60 类×方法有新指标，所有跨骨干/新增基线 NA。需保存全部私有数据和失败记录，禁止重启正式入口。原 [正式开始/claim](io-recovery-v1/native-gray-v2/labelprep-started.json)、[正式终态](io-recovery-v1/native-gray-v2/labelprep-terminal.json)、[正式proof](io-recovery-v1/native-gray-v2/labelprep-proof.json)。

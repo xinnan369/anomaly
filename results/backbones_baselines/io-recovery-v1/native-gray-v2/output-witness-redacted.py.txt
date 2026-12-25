@@ -1,0 +1,160 @@
+# NON-EXECUTABLE REDACTED DISPLAY. Actual original SHA256: 40f80e6e85f88c11a1936d91a3994990141c6206df782c580f7d28b4812f5eb8
+# Literal user-root placeholders only; do not run this displayed copy.
+#!/usr/bin/env python3
+"""Independent same-claim locked output comparison; no source decoding, no prediction arrays, no scores."""
+import os,sys,stat,json,hashlib,ctypes,subprocess
+from pathlib import Path
+BASE=Path('${WSL_USER_HOME}/task023-gray-output-witness-v2once')
+C=Path('${WINDOWS_USER_MOUNT}/vicad-task-023-io-recovery-v1/score-shadow-control-v1')
+FORMAL=Path('${WSL_USER_HOME}/task023-gray-formal-labelprep-v2once')
+SRC=Path('${WSL_USER_HOME}/task023-gray-source-witness-v2once')
+G=Path('${WSL_USER_HOME}/task023-gray-labelprep-independent-v2/admission.json')
+VENV=Path('${WSL_USER_HOME}/.local/venvs/vicad-task-002-stage2'); PB=Path('${WSL_USER_HOME}/anaconda3/envs/yolov12'); PY=VENV/'bin/python'
+HIST=Path('${WINDOWS_USER_MOUNT}/vicad-task-023-io-recovery-v1/labelprep-compat-v1/historical_mask_pins.json')
+PROJ=C/'private-projection.json'; PACK=Path('${WINDOWS_USER_MOUNT}/vicad-task-023-io-recovery-v1/scoring-shadow-physical-v1/task023-s-reg4-seen-v1/labels-pack'); IDX=PACK.parent/'prediction/prediction-index.json'
+PIN={'source-commit.json':'a7a1b18cf087747fdc91e4e26b804795074edadb3e2f2d41ad124b3dd74457ad','source-terminal.json':'a1afd649132402560bfba3f499e5a9ad7f04eea723c8d791faacaeb3698e3214','formal-terminal.json':'5ac583237395278293f1c077343c1177b84430c4dfd8d60b6b957ecf05e8f781','formal-claim.json':'41113e4bcf5047cfaa2820d1f4ac976cda76cdf812e970c0280d1c32c9368c33','gate.json':'2bfdb55d8add24c6f705ff48de38c227db2b7cb3f70846c5309815352c43fa7e','historical.json':'161562f851d577f14ab7e3a7b8dc10a75d93bf91c4517a9d91fa5fd42e49fc46','index.json':'2a5d5777d487b8e045c3ab55cfed50a2aa4358709173829ae53ad0c0e8b778d1'}
+HOST={'source-commit.json':SRC/'evidence/source-commit.json','source-terminal.json':SRC/'terminal.json','formal-terminal.json':FORMAL/'terminal.json','formal-claim.json':C/'labelprep-attempt-claim.json','gate.json':G,'historical.json':HIST,'index.json':IDX}
+CL=('Bird','Car','Cube','Dice','Doll','Holder','Motor','Ring','Teapot','Tube'); K=('positive','regions','tiny'); OLD={'positive':88383,'regions':5681,'tiny':5645}
+class Stop(RuntimeError):pass
+def ck(z,m):
+ if not z:raise Stop(m)
+def sha(b):return hashlib.sha256(b).hexdigest()
+def h(p):return sha(Path(p).read_bytes())
+def enc(z):return (json.dumps(z,sort_keys=True,separators=(',',':'))+'\n').encode()
+def save(p,z):
+ with Path(p).open('xb')as f:f.write(enc(z));f.flush();os.fsync(f.fileno())
+ Path(p).chmod(0o400);return h(p)
+def obj(p,d):
+ b=Path(p).read_bytes();ck(sha(b)==d,'PIN_CHANGED')
+ def uniq(pairs):
+  ck(len(dict(pairs))==len(pairs),'JSON_DUPLICATE');return dict(pairs)
+ return json.loads(b,object_pairs_hook=uniq)
+def sealed(p):
+ try:
+  st=p.lstat();return p.resolve(strict=True)==p and stat.S_ISREG(st.st_mode) and not(st.st_mode&0o222)
+ except OSError:return False
+def common(d):
+ g=d['gate.json'];c=d['formal-claim.json'];t=d['formal-terminal.json'];s=d['source-commit.json'];z=d['source-terminal.json'];hi=d['historical.json'];i=d['index.json']
+ ck(g['status']=='PASS_LABEL_ROLE_ADMISSION' and g['root_approved_for_once'] is True and g['formal_score_authorized'] is False and c['attempt']==1 and c['role']=='labelprep' and c['admission_sha256']==PIN['gate.json'] and c['index_sha256']==g['index_sha256']==PIN['index.json'],'GATE')
+ ck(t['claim_sha256']==PIN['formal-claim.json'] and t['role']=='labelprep' and t['returncode']!=0 and t['status']=='STOP_RETAIN_EVIDENCE_NO_RETRY' and t['new_prediction_attempts']==0,'FORMAL_TERM')
+ ck(z['status']=='COMPLETE' and z['source_commit_sha256']==PIN['source-commit.json'] and z['formal_terminal_sha256']==PIN['formal-terminal.json'] and z['formal_claim_sha256']==s['formal_claim_sha256']==PIN['formal-claim.json'] and z['actual_formal_output_contents_read']is False and z['delayed_due_to_desktop_disconnect']is True,'SOURCE_TERM')
+ ck(s['status']=='SOURCE_HASH_COMMIT_COMPLETE'and s['role_admission_sha256']==g['native_role_admission_sha256'] and s['source_counts']==dict(files=5080,bytes=16969333,views=8388,objects=699,normal=200,abnormal=499,mask_lamp_slots=50800,nomask_slots=33080)and s['predictions_opened']==s['task_key_opened']==s['mask_files_written']==0,'SOURCE_COMMIT')
+ ck(hi['schema']=='task023-frozen-historical-mask-pins-v1' and hi['review_ref']=='7f2f699c7aa3148b0a4c91474643d1e13b885aaf' and set(hi['classes'])==set(s['source_classes'])==set(i['classes'])==set(CL) and {k:sum(x[k]for x in hi['classes'].values())for k in K}==OLD,'HISTORY')
+def fp(s):return(s.st_dev,s.st_ino,s.st_size,s.st_mtime_ns,s.st_ctime_ns,s.st_mode,s.st_nlink)
+def actor(ss,wc):
+ import numpy as np,scipy
+ from scipy.ndimage import label
+ err=None
+ try:
+  ck(h('/witness.py')==ss and h('/output-witness-claim.json')==wc,'CLAIM')
+  st=dict((k,v.strip())for k,v in(line.split(':',1)for line in Path('/proc/self/status').read_text().splitlines()if ':'in line))
+  ck(os.getpid()==1 and st['NoNewPrivs']=='1'and all(int(st[k],16)==0 for k in ('CapEff','CapPrm','CapInh','CapAmb','CapBnd'))and os.environ.get('CUDA_VISIBLE_DEVICES')=='' and np.__version__=='1.26.4'and scipy.__version__=='1.13.0' and sys.version.split()[0]=='3.11.11','ISOLATION')
+  ck(bool(os.statvfs('/').f_flag&os.ST_RDONLY)and bool(os.statvfs('/pack').f_flag&os.ST_RDONLY)and not bool(os.statvfs('/out').f_flag&os.ST_RDONLY),'MOUNTS')
+  ck(sorted(p for p in os.listdir('/proc/self/fd')if int(p)>2)==['3'],'FD')
+  for x in ('/mnt/e','/mnt/c','/mnt/d','/dev/dxg','/label-key','/prediction','/native','/source-role','/score'):
+   try:f=os.open(x,os.O_RDONLY|os.O_CLOEXEC)
+   except OSError:pass
+   else:os.close(f);raise Stop('FORBIDDEN_VISIBLE')
+  d={k:obj('/'+k,v)for k,v in PIN.items()};common(d)
+  g=d['gate.json'];s=d['source-commit.json'];hi=d['historical.json'];idx=d['index.json'];pack=Path('/pack')
+  ck(sealed(pack/'proof.json'),'UNSEALED_PROOF');proof=json.loads((pack/'proof.json').read_bytes())
+  ck(proof['source_manifest_sha256']==g['source_manifest_sha256']and proof['prediction_index_sha256']==g['index_sha256'] and proof['freeze_sha256']=='7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee' and proof['producer_commit_sha']=='37173f5525f5bb9803bf1966cf1b1c9630539337' and proof['task_key_commitment_sha256']==g['task_key_commitment_sha256'] and proof['mask_resize']=='nearest','PROOF_BIND')
+  rows={};allcounts={k:0 for k in K};objects=views=0;inodes=set()
+  for c in CL:
+   p=pack/(c+'.npy');want=hi['classes'][c];src=s['source_classes'][c]
+   if not sealed(p):rows[c]={'status':'UNSEALED_OR_ABSENT_NOT_READ'};continue
+   before=p.lstat();ident=(before.st_dev,before.st_ino);ck(ident not in inodes,'OUTPUT_ALIAS');inodes.add(ident)
+   a=np.load(p,mmap_mode='r',allow_pickle=False);n=69 if c=='Holder'else 70;shape=(n,12,224,224)
+   ck(a.shape==shape and a.dtype==np.bool_ and a.flags.c_contiguous and 0<a.offset<=4096 and before.st_size==a.offset+a.nbytes,'ARRAY_FORMAT')
+   rh=hashlib.sha256();vh=hashlib.sha256();fh=hashlib.sha256();cnt={k:0 for k in K}
+   with p.open('rb')as f:
+    headers=f.read(a.offset);ck(len(headers)==a.offset,'HEADER');fh.update(headers)
+   for specimen in a:
+    for view in specimen:
+     raw=view.tobytes(order='C');ck(len(raw)==224*224,'VIEW_SHAPE')
+     rh.update(raw);vh.update(hashlib.sha256(raw).digest());fh.update(raw)
+     pos=int(np.count_nonzero(view));cnt['positive']+=pos
+     if pos:
+      ll,nr=label(view,structure=np.ones((3,3),dtype=np.bool_));areas=np.bincount(ll.ravel())[1:]
+      cnt['regions']+=int(nr);cnt['tiny']+=int(np.sum(areas<196))
+   del a;ck(fp(before)==fp(p.lstat()),'OUTPUT_CHANGED_DURING_READ')
+   now=dict(objects=n,views=n*12,mask_sha256=rh.hexdigest(),ordered_view_hash_chain_sha256=vh.hexdigest(),npy_file_sha256=fh.hexdigest(),**cnt)
+   sm=all(now[k]==src[k]for k in ('objects','views','mask_sha256','ordered_view_hash_chain_sha256',*K))
+   hm=all(now[k]==want[k]for k in ('objects','mask_sha256',*K))
+   rows[c]=dict(status='COMPARED',actual=now,source_commit_match=sm,historical_match=hm,source_mask_sha256=src['mask_sha256'],source_ordered_view_hash_chain_sha256=src['ordered_view_hash_chain_sha256'],historical_mask_sha256=want['mask_sha256'],history_counts={k:want[k]for k in K},delta_to_historical={k:now[k]-want[k]for k in K})
+   for k in K:allcounts[k]+=cnt[k]
+   objects+=n;views+=n*12
+  all_complete=len(inodes)==10 and objects==699 and views==8388
+  sm=all_complete and all(x.get('source_commit_match',False)for x in rows.values())
+  hm=all_complete and all(x.get('historical_match',False)for x in rows.values())and allcounts==OLD
+  labels=pack/'labels.json';safe_labels=sealed(labels);order=False;label_hash=None
+  if safe_labels:
+   label_hash=h(labels);ld=json.loads(labels.read_bytes())
+   order=ld.get('prediction_index_sha256')==PIN['index.json']and ld.get('role')=='seen-eval-scoring-only'and set(ld['classes'])==set(CL) and all(ld['classes'][c]['ids']==idx['classes'][c]['ids']and set(ld['classes'][c]['labels'])=={0,1}and len(ld['classes'][c]['labels'])==hi['classes'][c]['objects']and ld['classes'][c]['labels'].count(0)==20 and ld['classes'][c]['masks']['sha256']==rows[c]['actual']['npy_file_sha256']for c in CL)
+  ls='VERIFIED'if order else ('MISMATCH'if safe_labels else 'NOT_AVAILABLE_UNSEALED_LABEL_MANIFEST'if labels.exists() else 'NOT_AVAILABLE_NO_SEALED_LABEL_MANIFEST')
+  expected_proof=dict(positive=proof.get('population',{}).get('positive'),regions=proof.get('population',{}).get('regions'),tiny=proof.get('population',{}).get('tiny'))
+  equal_proof=all_complete and all(expected_proof[k]==allcounts[k]for k in K)
+  passok=sm and hm and order and proof['status']=='PASS'and proof.get('label_manifest_sha256')==label_hash
+  r=dict(schema='task023-independent-same-claim-output-pixel-witness-v2',status='PASS_FROZEN_MASK_SEMANTICS'if passok else'BLOCKED_MASK_SEMANTICS_MISMATCH',formal_claim_sha256=PIN['formal-claim.json'],formal_terminal_sha256=PIN['formal-terminal.json'],formal_gate_sha256=PIN['gate.json'],source_commit_sha256=PIN['source-commit.json'],source_terminal_sha256=PIN['source-terminal.json'],source_commit_sealed_before_output_read=True,source_witness_delayed_due_to_desktop_disconnect=True,historical_pins_sha256=PIN['historical.json'],prediction_index_metadata_sha256=PIN['index.json'],script_sha256=ss,witness_claim_sha256=wc,formal_proof_sha256=h(pack/'proof.json'),formal_proof_status=proof['status'],formal_proof_population=expected_proof,proof_population_matches_independent_output=equal_proof,formal_manifest_sha256=label_hash,formal_opaque_label_order_verified=bool(order),formal_opaque_label_order_status=ls,completed_locked_classes=len(inodes),actual_objects=objects,actual_views=views,actual_totals=allcounts,expected_historical_totals=OLD,source_totals=s['totals'],all_ten_source_view_chains_and_raw_bytes_match=sm,source_matched_classes=sum(bool(x.get('source_commit_match',False))for x in rows.values()),historical_matched_classes=sum(bool(x.get('historical_match',False))for x in rows.values()),historical_population_all_equal=hm,classes=rows,eligible_for_separate_score_admission=passok,score_authorized=False,formal_labelprep_attempts_consumed=1,new_labelprep_attempts=0,new_score_attempts=0,raw_source_pixels_decoded=0,original_source_files_opened=0,task_key_opened=0,prediction_arrays_opened=0,new_mask_files_written=0)
+ except Stop as ex:err=str(ex)
+ except BaseException:err='UNEXPECTED_OR_INTERRUPTED'
+ if err is not None:r=dict(schema='task023-independent-same-claim-output-pixel-witness-v2',status='STOP_RETAINED_OUTPUT_WITNESS_FAILURE',failure_code=err,formal_claim_sha256=PIN['formal-claim.json'],formal_terminal_sha256=PIN['formal-terminal.json'],source_commit_sha256=PIN['source-commit.json'],score_authorized=False,new_score_attempts=0,new_labelprep_attempts=0)
+ print(save('/out/independent-output-audit.json',r),r['status'],flush=True);return 3 if err else 0
+lib=ctypes.CDLL(None,use_errno=True)
+def mnt(src,tgt,typ,flg,data=None):
+ def b(x):return None if x is None else os.fsencode(x)
+ ck(lib.mount(b(src),b(tgt),b(typ),ctypes.c_ulong(flg),b(data))==0,'MOUNT')
+def ns(ss,wc):
+ ck(os.getpid()==1 and os.getuid()==0 and h(Path(__file__))==ss and h(BASE/'output-witness-claim.json')==wc,'NS')
+ for k,p in HOST.items():ck(h(p)==PIN[k],'HOST_PIN')
+ root=BASE/'rootfs';ck(root.resolve(strict=True)==root and not any(root.iterdir()),'FRESH_ROOT')
+ mnt(None,'/',None,16384|262144);mnt('tmpfs',root,'tmpfs',2|4,'mode=0755')
+ def at(p):return root/str(p).lstrip('/')
+ def bind(src,target=None,w=False,dev=False,exec_ok=False):
+  src=Path(src);dst=at(target or src);dst.parent.mkdir(parents=True,exist_ok=True)
+  if src.is_dir():dst.mkdir(exist_ok=True)
+  else:dst.touch(exist_ok=False)
+  mnt(src,dst,None,4096)
+  if not dev:mnt(None,dst,None,4096|32|(0 if w else 1)|2|4|(0 if exec_ok else 8))
+ for p in ('/bin','/lib','/lib64'):
+  q=Path(p)
+  if q.is_symlink():at(q).symlink_to(os.readlink(q))
+  elif q.exists():at(q).mkdir(exist_ok=True)
+ for p in ('/usr/lib/x86_64-linux-gnu','/usr/lib64','/usr/lib/locale','/usr/bin/setpriv'):
+  if Path(p).exists():bind(p,exec_ok=True)
+ for p in ('/etc/ld.so.cache','/etc/nsswitch.conf','/etc/passwd','/etc/group','/etc/os-release'):
+  if Path(p).is_file():bind(p)
+ for p in ('/dev/null','/dev/zero','/dev/random','/dev/urandom'):bind(p,dev=True)
+ at('/proc').mkdir();mnt('proc',at('/proc'),'proc',2|4|8)
+ at('/tmp').mkdir();mnt('tmpfs',at('/tmp'),'tmpfs',2|4|8,'mode=1777')
+ for p in (VENV/'pyvenv.cfg',VENV/'lib/python3.11/site-packages',PB/'lib',VENV/'bin/python',VENV/'bin/python3',VENV/'bin/python3.11',PB/'bin/python3.11'):bind(p,exec_ok=True)
+ std=PB/'lib/python3.11/site-packages'
+ if std.is_dir():
+  empty=at('/empty-base');empty.mkdir();mnt(empty,at(std),None,4096);mnt(None,at(std),None,4096|32|1|2|4|8)
+ for k,p in HOST.items():bind(p,'/'+k)
+ bind(Path(__file__),'/witness.py');bind(BASE/'output-witness-claim.json','/output-witness-claim.json');bind(PACK,'/pack');bind(BASE/'evidence','/out',w=True)
+ class Attr(ctypes.Structure):_fields_=[(n,ctypes.c_uint64)for n in ('attr_set','attr_clr','propagation','userns_fd')]
+ v=Attr(7,0,0,0);ck(lib.syscall(442,-100,os.fsencode(root),0,ctypes.byref(v),ctypes.sizeof(v))==0,'ROOT_RO')
+ os.chroot(root);os.chdir('/')
+ env={'PATH':'/usr/bin:/bin','HOME':'/nonexistent','LANG':'C.UTF-8','PYTHONNOUSERSITE':'1','PYTHONDONTWRITEBYTECODE':'1','OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','MKL_NUM_THREADS':'1','CUDA_VISIBLE_DEVICES':''}
+ os.execve('/usr/bin/setpriv',['setpriv','--no-new-privs','--bounding-set=-all','--inh-caps=-all','--ambient-caps=-all',str(PY),'-B','/witness.py','actor',ss,wc],env)
+def main():
+ if len(sys.argv)==4 and sys.argv[1]=='actor':return actor(sys.argv[2],sys.argv[3])
+ if len(sys.argv)==4 and sys.argv[1]=='namespace':ns(sys.argv[2],sys.argv[3]);return 1
+ ck(len(sys.argv)==2 and sys.argv[1]=='once','CLI')
+ ss=h(Path(__file__));docs={k:obj(p,PIN[k])for k,p in HOST.items()};common(docs)
+ pr=obj(PROJ,'b0168b8ab9d0aad3f94ddb95e72348813be3b4385c42a4556732e1ed3efa0f4c')
+ ck(Path(pr['stage'])/'labels-pack'==PACK and IDX==Path(pr['stage'])/'prediction/prediction-index.json' and PACK.resolve(strict=True)==PACK and PACK.is_dir(),'PACK_PATH')
+ ck(not (C/'score-attempt-claim.json').exists()and not(PACK.parent/'score').exists(),'NO_SCORE')
+ ck(all(sealed(PACK/(c+'.npy'))for c in CL)and sealed(PACK/'proof.json'),'PACK_LOCK')
+ BASE.mkdir(mode=0o700,exist_ok=False);(BASE/'rootfs').mkdir(mode=0o700);(BASE/'evidence').mkdir(mode=0o700)
+ wc=save(BASE/'output-witness-claim.json',dict(attempt=1,formal_claim_sha256=PIN['formal-claim.json'],formal_terminal_sha256=PIN['formal-terminal.json'],source_commit_sha256=PIN['source-commit.json'],source_terminal_sha256=PIN['source-terminal.json'],script_sha256=ss,source_commit_sealed_first=True,new_scientific_attempts=0))
+ argv=['unshare','--user','--map-root-user','--mount','--net','--pid','--fork','--kill-child','--propagation','private','/usr/bin/python3','-B',str(Path(__file__)),'namespace',ss,wc]
+ with (BASE/'stdout.log').open('xb')as out,(BASE/'stderr.log').open('xb')as err:r=subprocess.run(argv,stdin=subprocess.DEVNULL,stdout=out,stderr=err,close_fds=True)
+ for n in ('stdout.log','stderr.log'):(BASE/n).chmod(0o400)
+ f=BASE/'evidence/independent-output-audit.json'
+ z=dict(schema='task023-same-claim-output-witness-terminal-v2',status='COMPLETE'if r.returncode==0 and f.is_file()else'STOP_RETAINED_NO_RETRY',returncode=r.returncode,script_sha256=ss,witness_claim_sha256=wc,formal_claim_sha256=PIN['formal-claim.json'],formal_terminal_sha256=PIN['formal-terminal.json'],source_commit_sha256=PIN['source-commit.json'],independent_output_audit_sha256=h(f)if f.is_file()else None,stdout_sha256=h(BASE/'stdout.log'),stderr_sha256=h(BASE/'stderr.log'),score_claim_present=(C/'score-attempt-claim.json').exists())
+ print(save(BASE/'terminal.json',z),z['status'],flush=True);return r.returncode
+if __name__=='__main__':
+ try:sys.exit(main())
+ except Stop as ex:print(str(ex),file=sys.stderr);sys.exit(2)

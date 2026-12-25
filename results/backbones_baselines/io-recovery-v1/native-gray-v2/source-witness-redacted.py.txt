@@ -1,0 +1,205 @@
+# NON-EXECUTABLE REDACTED DISPLAY. Actual original SHA256: 0124d1c0dea32135d6334e78b0cbf73d33dd3cb3f76f59b377724a3aa727c5a2
+# Literal user-root placeholders only; do not run this displayed copy.
+#!/usr/bin/env python3
+"""Independent same-claim source witness. Source-only copy input; aggregate hashes, no output masks."""
+import os,sys,stat,io,json,hashlib,ctypes,subprocess
+from pathlib import Path,PurePosixPath
+BASE=Path('${WSL_USER_HOME}/task023-gray-source-witness-v2once')
+A=Path('${WSL_USER_HOME}/task023-independent-label-native-v1/planned')
+SOURCE=Path('${WSL_USER_HOME}/task023-native-role-staging-v2/real-once/evidence/native-role')
+GATE=Path('${WSL_USER_HOME}/task023-gray-labelprep-independent-v2/admission.json')
+CLAIM=Path('${WINDOWS_USER_MOUNT}/vicad-task-023-io-recovery-v1/score-shadow-control-v1/labelprep-attempt-claim.json')
+FORMAL=Path('${WSL_USER_HOME}/task023-gray-formal-labelprep-v2once')
+ROLE=Path('${WSL_USER_HOME}/task023-native-role-target-review-v2/native-role-admission.json')
+VENV=Path('${WSL_USER_HOME}/.local/venvs/vicad-task-002-stage2')
+PYBASE=Path('${WSL_USER_HOME}/anaconda3/envs/yolov12'); PY=VENV/'bin/python'
+PSHA='0871d2800c2b47340030ce3b14819536d641b594a3f5c7daabcc34332dc5308b'
+PIN={
+ 'ledger.json':'b473a5856a862a8fecb365d7caed5f17f1cfbc3900bccd3d21a86119b3cb4e37',
+ 'source-manifest.json':'2a04100ac37b2259262253636863e0b231b9bfee3575bb25fd98b82b6347132c',
+ 'sharing.json':'595fcad0bb0ace056504b2780cb8687ad920a1221d646712a8cb667e613939d8',
+ 'gate.json':'2bfdb55d8add24c6f705ff48de38c227db2b7cb3f70846c5309815352c43fa7e',
+ 'formal-claim.json':'41113e4bcf5047cfaa2820d1f4ac976cda76cdf812e970c0280d1c32c9368c33',
+ 'formal-started.json':'dd4a863add419dbdf8649546b2f3f0fffe6c0f202af251399d20a900a07c1959',
+ 'role-admission.json':'9c28b640843e8ccd0b9db552d37922ffcaeee51fea74a337880ac63ff0a9def4'
+}
+HOST={'ledger.json':A/'native-original-ledger.json','source-manifest.json':A/'labels-source.json','sharing.json':A/'native-sharing.json',
+ 'gate.json':GATE,'formal-claim.json':CLAIM,'formal-started.json':FORMAL/'started.json','role-admission.json':ROLE}
+CL=('Bird','Car','Cube','Dice','Doll','Holder','Motor','Ring','Teapot','Tube'); N=5080; BYTES=16969333
+RELEASE='05abc5d03167354a7ef98541236b5c0bd00abadf'; ROLL='seen-eval-scoring-only'
+AX='5090a8d6b9ed42a9844d977c285c117341047f7d06c861f25071c085e97af30a'
+ROOT_SHA='ef6790ecbc2123dda4f0e592005cc7bce3e4a3c8bfe08566f309ab8b111cbc5f'
+class Stop(RuntimeError):pass
+def ck(z,m):
+ if not z:raise Stop(m)
+def sha(b):return hashlib.sha256(b).hexdigest()
+def h(p):return sha(Path(p).read_bytes())
+def enc(z):return (json.dumps(z,sort_keys=True,separators=(',',':'))+'\n').encode()
+def save(p,z):
+ with Path(p).open('xb') as f:f.write(enc(z));f.flush();os.fsync(f.fileno())
+ Path(p).chmod(0o400);return h(p)
+def obj(p,d):
+ b=Path(p).read_bytes();ck(sha(b)==d,'PIN_CHANGED')
+ def uniq(pairs):
+  ck(len(dict(pairs))==len(pairs),'JSON_DUPLICATE');return dict(pairs)
+ return json.loads(b,object_pairs_hook=uniq)
+def safe(s):
+ ck(type(s)is str and s and not any(c in s for c in ('\\',':','\x00','\r','\n')),'PATH_UNSAFE')
+ p=PurePosixPath(s);ck(not p.is_absolute() and p.as_posix()==s and '..' not in p.parts and p.suffix=='.png','PATH_UNSAFE');return s
+def meta(z,pathkey='path'):
+ return (safe(z[pathkey]),z['sha256'],z['bytes'],tuple(z['geometry']))
+def pin_common(docs):
+ g=docs['gate.json'];c=docs['formal-claim.json'];s=docs['formal-started.json'];r=docs['role-admission.json']
+ ck(g['status']=='PASS_LABEL_ROLE_ADMISSION' and g['root_approved_for_once'] is True and g['formal_score_authorized'] is False and g['gray_derivative_sha256']=='699463367330d80420b9afe4f64628acadba3ff7a973126cb07365c529715cfc','FORMAL_GATE')
+ ck(c['role']=='labelprep' and c['attempt']==1 and c['admission_sha256']==PIN['gate.json'] and c['public_code_commit']=='baf8b133a2a68b06764bf339abe3929536a6292d' and s['claim_sha256']==PIN['formal-claim.json'] and s['gray_derivative_sha256']==g['gray_derivative_sha256'] and s['scientific_prediction_attempts_created']==0,'SAME_CLAIM')
+ ck(r['status']=='PASS_NATIVE_ROLE_ADMISSION_V2' and r['role_root_sha256']==g['role_root_sha256']==ROOT_SHA and r['verified_native_files']==N and r['verified_native_bytes']==BYTES and r['role_root_readonly'] is True and r['formal_labelprep']==r['formal_score']==0,'SOURCE_ROLE')
+ ck(g['native_ledger_sha256']==r['native_ledger_sha256']==PIN['ledger.json'] and g['source_manifest_sha256']==r['source_manifest_sha256']==PIN['source-manifest.json'] and g['sharing_manifest_sha256']==r['sharing_manifest_sha256']==PIN['sharing.json'],'AUTHORITY_PIN')
+def pin_actor():
+ return {k:obj('/'+k,d) for k,d in PIN.items()}
+def actor(script_sha,witness_claim):
+ import numpy as np
+ from PIL import Image,__version__ as pillow
+ import scipy
+ from scipy.ndimage import label
+ reason=None;counts=dict(files=0,bytes=0,views=0,objects=0,normal=0,abnormal=0,mask_lamp_slots=0,nomask_slots=0)
+ try:
+  ck(sys.version.split()[0]=='3.11.11' and np.__version__=='1.26.4' and pillow=='10.4.0' and scipy.__version__=='1.13.0' and h(Path(sys.executable))==PSHA,'RUNTIME')
+  ck(h('/witness.py')==script_sha and h('/witness-claim.json')==witness_claim,'WITNESS_CLAIM')
+  st=dict((k,v.strip())for k,v in(line.split(':',1)for line in Path('/proc/self/status').read_text().splitlines()if ':'in line))
+  ck(os.getpid()==1 and st['NoNewPrivs']=='1' and all(int(st[k],16)==0 for k in ('CapEff','CapPrm','CapInh','CapAmb','CapBnd')) and os.environ.get('CUDA_VISIBLE_DEVICES')=='','ISOLATION')
+  ck(bool(os.statvfs('/').f_flag&os.ST_RDONLY) and bool(os.statvfs('/native').f_flag&os.ST_RDONLY) and not bool(os.statvfs('/out').f_flag&os.ST_RDONLY),'MOUNTS')
+  ck(sorted(p for p in os.listdir('/proc/self/fd')if int(p)>2)==['3'],'FD')
+  for x in ('/mnt/e','/mnt/c','/mnt/d','/dev/dxg','/label-key','/prediction','/score','/labels-pack','/original-data'):
+   try:f=os.open(x,os.O_RDONLY|os.O_CLOEXEC)
+   except OSError:pass
+   else:os.close(f);raise Stop('FORBIDDEN_SOURCE_VISIBLE')
+  docs=pin_actor();pin_common(docs)
+  ld,sd,sh=(docs[n]for n in ('ledger.json','source-manifest.json','sharing.json'))
+  ck(ld['schema']=='task023-native-mask-original-relations-v1' and ld['role']==sd['role']==sh['role']==ROLL and ld['release']==sd['release']==sh['release']==RELEASE and ld['source_manifest_sha256']==sh['source_manifest_sha256']==PIN['source-manifest.json'] and ld['sharing_manifest_sha256']==PIN['sharing.json'] and sd['schema']=='task023-label-source-v1' and sh['schema']=='task023-native-mask-sharing-v1' and set(sd['classes'])==set(CL),'MANIFEST')
+  ledger={};decl={};paths=set();sizes=0
+  for z in ld['records']:
+   key=(z['category'],z['id'],z['view_index']);m=meta(z,'role_path')
+   ck(key not in ledger and m[0].casefold()not in paths and z['lamps']==list(range(1,11)) and m[3]==(1024,1024),'LEDGER')
+   ledger[key]=m;paths.add(m[0].casefold());sizes+=m[2]
+  for z in sh['views']:
+   key=(z['category'],z['id'],z['view_index']);ck(key not in decl and z['lamps']==list(range(1,11)),'SHARE_DUP');decl[key]=meta(z)
+  ck(len(ledger)==len(decl)==N and sizes==BYTES and ledger==decl,'AUTHORITY_EXACT')
+  actual={str(p.relative_to('/native'))for p in Path('/native').rglob('*')if p.is_file()}
+  ck(actual=={z[0]for z in ledger.values()},'ROLE_PATHS')
+  # Independent coordinate witness (no real source touched yet). Actual Pillow uses a scalar stepping coordinate rule.
+  x=1024/224/2; ix=[]
+  for _ in range(224):ix.append(int(x));x+=1024/224
+  ix=np.asarray(ix);ck(sha(np.asarray(ix,dtype='<u2').tobytes())==AX,'NEAREST_AXIS')
+  artificial=np.fromfunction(lambda y,x:(y*17+x*31)%256,(1024,1024),dtype=int).astype(np.uint8)
+  direct=artificial[np.ix_(ix,ix)]>0
+  pixel=np.asarray(Image.fromarray((artificial>0).astype(np.uint8)*255).resize((224,224),Image.Resampling.NEAREST))!=0
+  ck(np.array_equal(direct,pixel),'PILLOW_COORD_WITNESS')
+  del artificial,direct,pixel
+  zero=np.zeros((224,224),dtype=np.bool_);zero_raw=zero.tobytes(order='C');zero_digest=hashlib.sha256(zero_raw).digest()
+  all_used=set();inodes=set();out={}
+  for c in CL:
+   items=sd['classes'][c];ck(len(items)==(69 if c=='Holder'else 70),'CLASS_OBJECT_COUNT')
+   hc=hashlib.sha256();hv=hashlib.sha256();n=norm=pos=regions=tiny=mask_views=0;seen_objects=set()
+   for item in items:
+    ck(set(item)=={'id','label','frames'} and type(item['label'])is int and item['label']in(0,1) and item['id']not in seen_objects and len(item['frames'])==12,'OBJECT')
+    seen_objects.add(item['id']);n+=1;norm+=1-item['label']
+    for v,row in enumerate(item['frames']):
+     ck(len(row)==10 and [(r['view_index'],r['lamp'])for r in row]==[(v,l)for l in range(1,11)],'SLOTS')
+     k=(c,item['id'],v);kinds={z['kind']for z in row}
+     if kinds=={'NoMask'}:
+      ck(k not in ledger and all(set(z)=={'view_index','lamp','kind'}for z in row),'NOMASK')
+      raw=zero_raw;md=zero_digest;counts['nomask_slots']+=10
+     else:
+      ck(kinds=={'mask'} and k in ledger and k not in all_used and all(set(z)=={'view_index','lamp','kind','path','sha256','bytes','geometry'}and meta(z)==ledger[k]for z in row),'SHARE')
+      all_used.add(k);name,ex,b,geom=ledger[k]
+      p=Path('/native')/name
+      ck(p.resolve(strict=True)==p and bool(os.statvfs(p).f_flag&os.ST_RDONLY) and counts['files']<N and counts['bytes']+b<=BYTES,'NATIVE_SCOPE')
+      fd=os.open(p,os.O_RDONLY|os.O_NOFOLLOW|os.O_CLOEXEC)
+      def fp(st):return(st.st_dev,st.st_ino,st.st_size,st.st_mtime_ns,st.st_ctime_ns,st.st_nlink,st.st_mode)
+      try:
+       st=os.fstat(fd);i=(st.st_dev,st.st_ino);ck(stat.S_ISREG(st.st_mode)and stat.S_IMODE(st.st_mode)==0o400 and st.st_size==b and st.st_nlink==1 and i not in inodes,'FILE_ID')
+       d=bytearray()
+       while len(d)<b:
+        chunk=os.read(fd,min(65536,b-len(d)));ck(len(chunk)>0,'FILE_SHORT');d.extend(chunk);counts['bytes']+=len(chunk)
+       ck(fp(st)==fp(os.fstat(fd))and sha(d)==ex,'FILE_SHA');inodes.add(i);counts['files']+=1
+      finally:os.close(fd)
+      with Image.open(io.BytesIO(d)) as im:
+       ck(im.format=='PNG' and im.mode=='L' and im.size==(1024,1024) and getattr(im,'n_frames',1)==1,'L_FORMAT');a=np.asarray(im)
+       ck(a.shape==(1024,1024)and a.dtype==np.uint8,'L_TYPE')
+       # All ten independently validated refs are byte-identical; OR of ten identical sampled masks equals this one sampling.
+       m=np.ascontiguousarray(a[np.ix_(ix,ix)]>0,dtype=np.bool_)
+      raw=m.tobytes(order='C');md=hashlib.sha256(raw).digest();pos+=int(np.count_nonzero(m))
+      # Do not use original label status to select a threshold or pixel map.
+      if item['label']==0:ck(not np.any(m),'NORMAL_POSITIVE')
+      ll,nr=label(m,structure=np.ones((3,3),dtype=np.bool_));areas=np.bincount(ll.ravel())[1:];regions+=int(nr);tiny+=int(np.sum(areas<196))
+      mask_views+=1;counts['mask_lamp_slots']+=10
+      del d,a,m,ll,areas
+     hc.update(raw);hv.update(md);counts['views']+=1
+   ck(norm==20,'CLASS_LABEL_COUNT')
+   out[c]=dict(objects=n,views=n*12,normal=norm,abnormal=n-norm,mask_views=mask_views,mask_sha256=hc.hexdigest(),ordered_view_hash_chain_sha256=hv.hexdigest(),positive=pos,regions=regions,tiny=tiny)
+   counts['objects']+=n;counts['normal']+=norm;counts['abnormal']+=n-norm
+  ck(all_used==set(ledger) and counts==dict(files=5080,bytes=16969333,views=8388,objects=699,normal=200,abnormal=499,mask_lamp_slots=50800,nomask_slots=33080),'TOTAL_SCOPE')
+ except Stop as e:reason=str(e)
+ except BaseException:reason='UNEXPECTED_OR_INTERRUPTED'
+ # No image, array, original identity or row-level digest emitted. Only per-class digest commitments of ordered raw pixels and view SHA.
+ report=dict(schema='task023-same-claim-independent-native-source-pixel-witness-v2',status='SOURCE_HASH_COMMIT_COMPLETE'if reason is None else'STOP_RETAINED',formal_claim_sha256=PIN['formal-claim.json'],formal_gate_sha256=PIN['gate.json'],formal_started_sha256=PIN['formal-started.json'],role_admission_sha256=PIN['role-admission.json'],role_root_sha256=ROOT_SHA,witness_claim_sha256=witness_claim,script_sha256=script_sha,source_counts=counts,failure_code=reason,source_classes=out if reason is None else None,coordinate_witness_axis_sha256=AX,source_definition='native L>0 sampled at fixed original Pillow NEAREST coordinates; OR of confirmed identical ten lamps',serialization='C-order bool raw bytes per view in authority specimen/view order; SHA256(concat(binary SHA256 of each view))',totals={k:sum(v[k]for v in out.values())for k in ('positive','regions','tiny')}if reason is None else None,original_E_files_opened=0,predictions_opened=0,task_key_opened=0,formal_labelprep_attempts_created=0,formal_scores_created=0,mask_files_written=0,threshold_trials=0,source_writes=0)
+ print(save('/out/source-commit.json',report),report['status'],flush=True)
+ return 0 if reason is None else 3
+lib=ctypes.CDLL(None,use_errno=True)
+def mnt(src,tgt,typ,flg,data=None):
+ def b(x):return None if x is None else os.fsencode(x)
+ ck(lib.mount(b(src),b(tgt),b(typ),ctypes.c_ulong(flg),b(data))==0,'MOUNT')
+def ns(script_sha,witness_claim):
+ ck(os.getpid()==1 and os.getuid()==0 and h(Path(__file__))==script_sha and h(BASE/'witness-claim.json')==witness_claim,'NAMESPACE')
+ root=BASE/'rootfs';ck(root.resolve(strict=True)==root and not any(root.iterdir()),'FRESH_ROOT')
+ for k,p in HOST.items():ck(h(p)==PIN[k],'HOST_PIN')
+ mnt(None,'/',None,16384|262144);mnt('tmpfs',root,'tmpfs',2|4,'mode=0755')
+ def at(p):return root/str(p).lstrip('/')
+ def bind(src,target=None,w=False,dev=False,exec_ok=False):
+  src=Path(src);dst=at(target or src);dst.parent.mkdir(parents=True,exist_ok=True)
+  if src.is_dir():dst.mkdir(exist_ok=True)
+  else:dst.touch(exist_ok=False)
+  mnt(src,dst,None,4096)
+  if not dev:mnt(None,dst,None,4096|32|(0 if w else 1)|2|4|(0 if exec_ok else 8))
+ for p in ('/bin','/lib','/lib64'):
+  q=Path(p)
+  if q.is_symlink():at(q).symlink_to(os.readlink(q))
+  elif q.exists():at(q).mkdir(exist_ok=True)
+ for p in ('/usr/lib/x86_64-linux-gnu','/usr/lib64','/usr/lib/locale','/usr/bin/setpriv'):
+  if Path(p).exists():bind(p,exec_ok=True)
+ for p in ('/etc/ld.so.cache','/etc/nsswitch.conf','/etc/passwd','/etc/group','/etc/os-release'):
+  if Path(p).is_file():bind(p)
+ for p in ('/dev/null','/dev/zero','/dev/random','/dev/urandom'):bind(p,dev=True)
+ at('/proc').mkdir();mnt('proc',at('/proc'),'proc',2|4|8)
+ at('/tmp').mkdir();mnt('tmpfs',at('/tmp'),'tmpfs',2|4|8,'mode=1777')
+ for p in (VENV/'pyvenv.cfg',VENV/'lib/python3.11/site-packages',PYBASE/'lib',VENV/'bin/python',VENV/'bin/python3',VENV/'bin/python3.11',PYBASE/'bin/python3.11'):bind(p,exec_ok=True)
+ std=PYBASE/'lib/python3.11/site-packages'
+ if std.is_dir():
+  empty=at('/empty-base');empty.mkdir();mnt(empty,at(std),None,4096);mnt(None,at(std),None,4096|32|1|2|4|8)
+ for k,p in HOST.items():bind(p,'/'+k)
+ bind(Path(__file__),'/witness.py');bind(BASE/'witness-claim.json','/witness-claim.json');bind(SOURCE,'/native');bind(BASE/'evidence','/out',w=True)
+ class Attr(ctypes.Structure):_fields_=[(n,ctypes.c_uint64)for n in ('attr_set','attr_clr','propagation','userns_fd')]
+ v=Attr(7,0,0,0);ck(lib.syscall(442,-100,os.fsencode(root),0,ctypes.byref(v),ctypes.sizeof(v))==0,'ROOT_RO')
+ os.chroot(root);os.chdir('/')
+ env={'PATH':'/usr/bin:/bin','HOME':'/nonexistent','LANG':'C.UTF-8','PYTHONNOUSERSITE':'1','PYTHONDONTWRITEBYTECODE':'1','OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','MKL_NUM_THREADS':'1','CUDA_VISIBLE_DEVICES':''}
+ os.execve('/usr/bin/setpriv',['setpriv','--no-new-privs','--bounding-set=-all','--inh-caps=-all','--ambient-caps=-all',str(PY),'-B','/witness.py','actor',script_sha,witness_claim],env)
+def main():
+ if len(sys.argv)==4 and sys.argv[1]=='actor':return actor(sys.argv[2],sys.argv[3])
+ if len(sys.argv)==4 and sys.argv[1]=='namespace':ns(sys.argv[2],sys.argv[3]);return 1
+ ck(len(sys.argv)==2 and sys.argv[1]=='once','CLI')
+ ss=h(Path(__file__)); docs={k:obj(p,PIN[k])for k,p in HOST.items()};pin_common(docs)
+ ck(SOURCE.resolve(strict=True)==SOURCE and sha(str(SOURCE).encode('utf-8'))==ROOT_SHA and stat.S_IMODE(SOURCE.lstat().st_mode)==0o500,'EXACT_SOURCE')
+ ck(not (CLAIM.parent/'score-attempt-claim.json').exists() and not (FORMAL/'terminal.json').exists(),'FORMAL_NOT_LIVE_OR_SCORE')
+ p=json.loads((FORMAL/'pid.json').read_bytes());pid=int(p['pid']);ck(Path('/proc/'+str(pid)).exists() and Path('/proc/'+str(pid)+'/comm').read_text().strip()=='unshare','REAL_FORMAL_PID')
+ BASE.mkdir(mode=0o700,exist_ok=False);(BASE/'rootfs').mkdir(mode=0o700);(BASE/'evidence').mkdir(mode=0o700)
+ wc=save(BASE/'witness-claim.json',dict(scope='same-global-labelprep-source-witness-only',attempt=1,formal_claim_sha256=PIN['formal-claim.json'],formal_upstream_started_sha256=PIN['formal-started.json'],role_admission_sha256=PIN['role-admission.json'],script_sha256=ss,formal_source_witness_only=True,formal_prediction_or_score_attempts=0))
+ argv=['unshare','--user','--map-root-user','--mount','--net','--pid','--fork','--kill-child','--propagation','private','/usr/bin/python3','-B',str(Path(__file__)),'namespace',ss,wc]
+ with (BASE/'stdout.log').open('xb')as out,(BASE/'stderr.log').open('xb')as err:
+  r=subprocess.run(argv,stdin=subprocess.DEVNULL,stdout=out,stderr=err,close_fds=True)
+ for n in ('stdout.log','stderr.log'):(BASE/n).chmod(0o400)
+ f=BASE/'evidence/source-commit.json'
+ z=dict(schema='task023-same-claim-source-witness-terminal-v2',status='COMPLETE'if r.returncode==0 and f.is_file()else'STOP_RETAINED_NO_RETRY',returncode=r.returncode,script_sha256=ss,witness_claim_sha256=wc,formal_claim_sha256=PIN['formal-claim.json'],source_commit_sha256=h(f)if f.is_file()else None,stdout_sha256=h(BASE/'stdout.log'),stderr_sha256=h(BASE/'stderr.log'),score_claim_present=(CLAIM.parent/'score-attempt-claim.json').exists())
+ print(save(BASE/'terminal.json',z),z['status'],flush=True);return r.returncode
+if __name__=='__main__':
+ try:sys.exit(main())
+ except Stop as e:print(str(e),file=sys.stderr);sys.exit(2)

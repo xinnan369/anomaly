@@ -138,3 +138,42 @@ B 为同一已见发布队列的不可变历史档案，不是新评价；S 已�
 冻结原 `ADEVAL_HELPERS` 中 `phase_revision.py` 目标 SHA-256 字符串仅 63 位；真实冻结 Git 对象 SHA-256 为64位，且无 CRLF。其余运行时与4个官方源码、5个帮助脚本哈希吻合。这一原固定哈希不可能通过，独立于 GPU 是否空闲。原得分器、固定摘要及帮助脚本均未改；不运行 CUDA fixture，不另选算法，不报告 ViT-S AUPRO。[原实现能力缺项](../results/backbones_baselines/io-recovery-v1/native-sharing-v1/aupro-capability-static.json)。本轮源标注停止导致所有真实 S 指标亦未评价。
 
 **停止与交付：** 只本轮授权的、独立可核实的预测完成、元数据计划与源门禁失败，已连同原版本、差异、模拟/实际验证和摘要归档。正式标签准备、评分未执行；S 不能下结论、不调整预计 88,383/5,681/5,645 历史总量、不能用旧融合掩膜或重复读取来绕过门禁。不重启其他任务，不重新预测、拟合或训练，不删除失败或私有封存、不合并。可复核的运行入口、独立检查、公共历史档案复验和状态见[终态机器可读索引](../results/backbones_baselines/terminal-stage-status.json)及原 PR #73；任何后续源口径改变只能另行独立审查和授权，不属于本轮完成。
+
+
+## 2026-12-25 · 原生灰度兼容后的唯一正式标签准备终态
+
+**PARTIAL / BLOCKED_MASK_SEMANTICS_MISMATCH。** 上一节属于先前首件二值门停止的历史快照。依负责人委托的[独立验收补充授权](https://github.com/xinnan369/anomaly/pull/73#issuecomment-8058375155)，原生来源格式准入后来通过，但正式标签准备没有复现冻结历史掩膜，多项科学门未满足，禁止评分。ViT-S 的正常门及十类预测封存仍 PASS，不能把标签定义差异归因于模型，不是 ViT-S 的性能负结果。原 PR #73 保持草稿、不合并；保留 P。
+
+### 1. 来源、最小兼容、单次尝试的区分
+
+- 先前唯一源角色物化失败及其零输出停止记录保留：不同于后续获准的只读格式诊断，不能合并计数。新格式审计覆盖完整 5,080 原件、16,969,333 B，全部原生单帧 1024² 8-bit L；完整 SHA/尺寸/物理唯一/通道/身份检查通过，旧精确二值集 0/1/255 为 0/5,080 通过，所有值并集 0–255（并不意味着单张拥有 256 种值）。[独立原件审计](../results/backbones_baselines/io-recovery-v1/native-format-audit-v2/real-audit.md)。
+- 独立预注册原作者 `convert('L')>0` 后仅派生原 native mode=L 且 uint8二维1024² 准入 0–255。原 v1 共享引用兼容、原冻结 37173f5 producer/scorer、通道/alpha/单帧/geometry、SHA/bytes、归属、NoMask、Pillow NEAREST、逐灯 OR、历史像素 SHA、总体量和度量完全未改。兼容派生固定 SHA **699463367330d80420b9afe4f64628acadba3ff7a973126cb07365c529715cfc**。原65、共享25、新17、原v1独立45、同配置角色123通过；旧 v1 掩膜函数逐字审查不冒称适用于新 v2，替换为双锚最小差异与新边界检查。独立源角色实物验真 5,080 个唯一文件，每原件一份原字节、无转换、50,800 槽共享，33,080 槽显式 NoMask，物理计数、校验、只读权限与身份绑定均通过。独立准入 SHA 9c28b640843e8ccd0b9db552d37922ffcaeee51fea74a337880ac63ff0a9def4。见[派生兼容](../results/backbones_baselines/io-recovery-v1/native-gray-v2/README.md)、[原字节角色](../results/backbones_baselines/io-recovery-v1/native-role-staging-v2/real-role-staging.md)。
+- 保管、准备、独立输出见证角色分离。在实际固定配置和原八处全局尝试/输出不存在门通过后，独立最终准入 SHA 2bfdb55d8add24c6f705ff48de38c227db2b7cb3f70846c5309815352c43fa7e，唯一正式 labelprep global claim SHA 41113e4bcf5047cfaa2820d1f4ac976cda76cdf812e970c0280d1c32c9368c33。北京时间 14:53:02.211627 启动，15:01:23.856660 退出 1（501.645秒），不是连接中断所致，terminal SHA 5ac583237395278293f1c077343c1177b84430c4dfd8d60b6b957ecf05e8f781，stderr SHA 811cc518e273035b631022e8200423a09f3f02a4ff53c89829147ed96f23bee8，最终实际异常 `ValueError: mask semantics mismatch: frozen historical population`。proof 原字节 SHA 8d040b313ee506875edda6eeec28d21ec1d254a44772acabc55df2ff32e0a50d，直接标明 BLOCKED_MASK_SEMANTICS_MISMATCH；十类数组及 proof 均已只读封存，未生成 labels.json，raw source/identity/key 和完整数组仅留本机私有角色，未上传。
+- [正式准入](../results/backbones_baselines/io-recovery-v1/native-gray-v2/formal-labelprep-admission.json) · [全局一次 claim](../results/backbones_baselines/io-recovery-v1/native-gray-v2/global-labelprep-attempt-claim.json) · [实际启动](../results/backbones_baselines/io-recovery-v1/native-gray-v2/labelprep-started.json) · [实际终态](../results/backbones_baselines/io-recovery-v1/native-gray-v2/labelprep-terminal.json) · [正式失败 proof](../results/backbones_baselines/io-recovery-v1/native-gray-v2/labelprep-proof.json)。
+
+### 2. 同一次掩膜结果（不是模型指标）
+
+| 预登记检查 | 冻结历史 | 唯一正式 labelprep：原 native L >0 / NEAREST / 逐灯 OR | 差异 |
+|---|---:|---:|---:|
+| 件数 | 699 | 699 | 0 |
+| 正常/异常件 | 200/499 | 200/499 | 0 |
+| 视角 | 8,388 | 8,388 | 0 |
+| 正像素 | 88,383 | 282,328 | +193,945 |
+| 八连通域 | 5,681 | 10,174 | +4,493 |
+| tiny | 5,645 | 10,048 | +4,403 |
+
+独立源侧先封存后对照已有正式输出；源侧和正式 proof 总体量完全一致。历史代码明确使用 BILINEAR 后 ==255，当前原冻结定义为 Pillow NEAREST、源灰度 >0、逐灯 OR；不同重采样与阈值口径本来不保证等价。当前证据不能单独量化插值与阈值各自原因，不把差异用于挑选新口径、不能修改历史总体量/原始 SHA、照抄旧融合掩膜、删样或重新标签准备。无重复科学尝试。
+
+独立源侧见证因桌面断联延后，但在首次读取正式输出内容前独立原字节封存源侧承诺，绑定同一次正式启动、claim 与终态；不冒称在正式运算前已见证。源侧仅在独立只读角色计算既定 NEAREST/逐灯 OR，不读取实际正式输出内容，不读取 E 原件、不读取密钥、不生成掩膜文件、不打开预测、不试阈值。源侧和输出侧见证各 exit 0，指见证执行完成，不指正式实验通过。
+- **8,388 视角完整性：** 两侧逐视角 SHA 再按对象/视角顺序串联为类内 SHA 链，10/10 类的链一致；每类所有 C-order bool 原像素 SHA 也一致。实测 699 件、8,388 视角，正像素与域计数完全一致于正式 proof；历史十类 C-order bool 像素 SHA **0/10** 匹配。
+- 正式标签清单 labels.json 不存在，正式 opaque ID/标签顺序独立验证为 `NOT_AVAILABLE_NO_SEALED_LABEL_MANIFEST`，**不是声称此顺序已验证或实际不匹配**；证据足以否定历史掩膜等价，但不构成评分准入。
+- 源侧独立承诺 SHA a7a1b18cf087747fdc91e4e26b804795074edadb3e2f2d41ad124b3dd74457ad；输出侧完整回执 SHA eeff1aa8a86dc7ce96d82eb340cd29abf400cf978c4e0ec216837d048e9d0934，[源侧](../results/backbones_baselines/io-recovery-v1/native-gray-v2/independent-source-commit.json) · [源侧终态](../results/backbones_baselines/io-recovery-v1/native-gray-v2/independent-source-terminal.json) · [实际输出独立逐类审计](../results/backbones_baselines/io-recovery-v1/native-gray-v2/independent-output-audit.json) · [输出侧终态](../results/backbones_baselines/io-recovery-v1/native-gray-v2/independent-output-terminal.json)。原独立 source witness/延迟 wrapper/output witness SHA 0124d1c0dea32135d6334e78b0cbf73d33dd3cb3f76f59b377724a3aa727c5a2 / 517d4da46622edff5e411b2a07ecc8dd99ce21d8d69f5c23e5461872cedf6022 / 40f80e6e85f88c11a1936d91a3994990141c6206df782c580f7d28b4812f5eb8；实际私有脚本不直接上传。所有聚合回执原字节发布，禁止逐件身份或哈希明细外泄。
+
+
+### 3. AUPRO 环境及分项最终状态
+
+历史63-hex摘要错误保留。依据同一审查 §3，外部 provenance 派生仅在固定 `phase_revision.py` 摘要补一字符“2”并增加完整64hex检查，其余冻结 scorer/helper/数学或官方源均不动。四官方源、六 helper、实际固定版本独立核验，唯一原 CUDA fixture 3 案例正常退出；[独立合成能力回执](../results/backbones_baselines/io-recovery-v1/aupro-provenance-v2/independent-aupro-capability-review-v2.json) SHA 8ad207826000b11e3accc2ee1a1a358016a5c9a73fddce425fb45723b2d380d7，仅 PASS_SYNTHETIC_ONLY，没有真实数据或指标，严格不替代失败标签门。既有官方 .30 非有限例维持原值。
+
+六方法 × 十类预测仍 60/60 独立 PASS；正式评分 **0/1，0/60 指标可用**，ViT-S C20−B/C20−B40 和普通95%/校正97.5%区间、AUPRO/AP、逐类风险、跨骨干交互均 NA / NOT_EVALUATED；原版 PatchCore/AnomalyDINO 未启动，作者桥接继续阻塞。旧 B 历史共同口径及 INP-Former 10类、Dinomaly 9类档案只作为历史证据，不新评分。不宣称跨骨干泛化、定位优劣或提速。原预测成功与断盘失败保留，原一次科学预测+一次恢复、新预测0、标签准备1/1、评分0/1；不重试、不扩大授权、不启动其他任务、不清理私有现场，不合并。以[最新终态索引](../results/backbones_baselines/io-recovery-v1/native-gray-v2/latest-terminal-status.json)为本轮结果。
+
+可复现性展示：三份独立 witness 实际源码的固定原SHA与去敏展示SHA分别登记在[代码清单](../results/backbones_baselines/io-recovery-v1/native-gray-v2/independent-witness-code-manifest.json)。展示版仅替换用户根路径并明确不可直接执行，不能冒充实际运行原字节。

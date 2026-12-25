@@ -1,0 +1,15 @@
+{
+  "schema": "task023-independent-witness-code-redacted-display-v2",
+  "actual_scripts_executed_original_sha256": {
+    "source-witness-redacted.py.txt": "0124d1c0dea32135d6334e78b0cbf73d33dd3cb3f76f59b377724a3aa727c5a2",
+    "source-delayed-wrapper-redacted.py.txt": "517d4da46622edff5e411b2a07ecc8dd99ce21d8d69f5c23e5461872cedf6022",
+    "output-witness-redacted.py.txt": "40f80e6e85f88c11a1936d91a3994990141c6206df782c580f7d28b4812f5eb8"
+  },
+  "nonexecuted_redacted_displays_sha256": {
+    "source-witness-redacted.py.txt": "669da125d5abd65bc1da07219b3bd18d20b9ee1a51e5169eae7551bd48075805",
+    "source-delayed-wrapper-redacted.py.txt": "fd115b1b6db0f95ec454f86ea441688a563495092ccf43b340c63cf3ac0dcfb4",
+    "output-witness-redacted.py.txt": "5a8baddc80addd3e079338f86e07f04e312115c5b66de1faa59bd8dc3710c763"
+  },
+  "redaction": "User-root path literal placeholders only, plus explicit non-executable display header. No private identities or raw keys, images or predictions published.",
+  "display_not_actual_runtime_bytes": true
+}
