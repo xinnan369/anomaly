@@ -1,0 +1,31 @@
+{
+  "schema": "task023-native-sharing-code-validation-v1",
+  "owner_review": 6504378725,
+  "derived_source_sha256": "70215cb0e795885cebf0f0852cb682e6bcba7a7fae523ec900b0b171184c2aa1",
+  "native_contract_sha256": "43046ec74dd38a970987db9833887145435bf110d98775ff9918dfc25e2b90c8",
+  "frozen_labelprep_sha256": "9382f9cda38e6d42882b052752efb87d0b3faf3e18edcdbd309e89d478025e12",
+  "frozen_score_sha256": "1003c9a9ed5f5166dacf846fa1462c6a06589c2ecf6bf1aa835406c2a2ce92f6",
+  "native_v2_fixture_checks": 25,
+  "first_round_fixture_failures": 3,
+  "pillow": "10.4.0",
+  "actual_axis_sha256": "5090a8d6b9ed42a9844d977c285c117341047f7d06c861f25071c085e97af30a",
+  "axis_points_exact": 448,
+  "integer_floor_axis_tie_mismatches_per_axis": 25,
+  "actual_derived_pipeline_lamp_calls": 240,
+  "shared_positive_view_lamp_reads": 10,
+  "boundary_195_196_correct": true,
+  "static_original_tests_at_narrow_view": {
+    "passed": 62,
+    "unavailable_public_history_dependencies": 3,
+    "total": 65
+  },
+  "independent_code_audit_checks": 45,
+  "independent_code_audit_sha256": "e3f4d9f482fcce153ed7d4efbafd2f8ab6ceed6a19b4fc771ba3010f2d812286",
+  "same_runtime_mock_role_checks": 111,
+  "same_runtime_receipt_sha256": "a866eb8c761ee2a50f371a41c80d3ae5a1bb5bdef5e3c1a5e6608b9befdd9dbe",
+  "same_runtime_harness_local_sha256": "bdec86ace2cfe8224f6a693630e80f93316ef85d3de2463d3ec7d6a9d2b7ed5d",
+  "mask_comparator_synthetic_checks": 4,
+  "actual_label_preparations": 0,
+  "actual_scores": 0,
+  "real_source_opened": false
+}

@@ -1,0 +1,110 @@
+{
+  "schema": "task023-frozen-historical-mask-pins-v1",
+  "review_ref": "7f2f699c7aa3148b0a4c91474643d1e13b885aaf",
+  "historical_parent": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "mask_definition": "numpy bool C-order raw bytes, identical historical object/view order, masks.tobytes(); no file header",
+  "mask_source": "results/st_nrc_real_defect/assets.json",
+  "cohort_source": "results/backbones_baselines/archive/cohort.csv",
+  "classes": {
+    "Bird": {
+      "mask_sha256": "c71450888140266bbd20b5eceefa9f7c851ec4a57eee49e000e51139b2fb8b8d",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 7324,
+      "regions": 331,
+      "tiny": 326
+    },
+    "Car": {
+      "mask_sha256": "bd630edb22160af103f6f2b51a2ebc91288fc17012de989db81f209970765579",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 4285,
+      "regions": 268,
+      "tiny": 268
+    },
+    "Cube": {
+      "mask_sha256": "ad9a697fcb694c4753239adac692616e0e21d3c18de3d3e5b1d657cc59919bfd",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 7783,
+      "regions": 638,
+      "tiny": 634
+    },
+    "Dice": {
+      "mask_sha256": "94327ef790e42c584ffadeba9e010f16ca9ffc55f85f65994d2792b6bb8523b7",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 11220,
+      "regions": 1301,
+      "tiny": 1301
+    },
+    "Doll": {
+      "mask_sha256": "d6eefc68867f9e992c2f3a80c5c682e8dc958f4ad923e972904882745c61806f",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 33933,
+      "regions": 568,
+      "tiny": 541
+    },
+    "Holder": {
+      "mask_sha256": "814e92bf39b9fd16d3dbbe57f625198e906190bd27b804d69dbfd2b88074bbfe",
+      "objects": 69,
+      "views": 828,
+      "normal": 20,
+      "abnormal": 49,
+      "positive": 1333,
+      "regions": 265,
+      "tiny": 265
+    },
+    "Motor": {
+      "mask_sha256": "bbc2a3cd31b916b8a6845d50d5c9b0dfca11dd3aebe091540a411a9b7df74e27",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 11349,
+      "regions": 806,
+      "tiny": 806
+    },
+    "Ring": {
+      "mask_sha256": "917628b3f94f21a38bf30c3263a53276ba29d65f99823b2cfabd1c59ce926011",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 1038,
+      "regions": 453,
+      "tiny": 453
+    },
+    "Teapot": {
+      "mask_sha256": "4e18e45202a8aecb68333d4f385acf49228f1181d54735de8d6e05b4623c1212",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 4725,
+      "regions": 320,
+      "tiny": 320
+    },
+    "Tube": {
+      "mask_sha256": "2fcd18920784eb5911d5afa38dc4bc270ba5ddffd94d593906ccbcb1ebd1a42c",
+      "objects": 70,
+      "views": 840,
+      "normal": 20,
+      "abnormal": 50,
+      "positive": 5393,
+      "regions": 731,
+      "tiny": 731
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "task023-frozen-aupro-capability-v1",
+  "original_runtime_match": true,
+  "runtime": {
+    "adeval": "1.1.0",
+    "cuda": "12.1",
+    "numpy": "1.26.4",
+    "python": "3.11.11",
+    "scipy": "1.13.0",
+    "torch": "2.2.2+cu121"
+  },
+  "official_files": {
+    "adeval.cuda_mem_effic": {
+      "exists": true,
+      "match": true
+    },
+    "adeval.iterative": {
+      "exists": true,
+      "match": true
+    },
+    "adeval.iterative_cuda": {
+      "exists": true,
+      "match": true
+    },
+    "adeval.mem_effic": {
+      "exists": true,
+      "match": true
+    }
+  },
+  "helper_files": {
+    "e3_ledger.py": {
+      "exists": true,
+      "match": true
+    },
+    "p2_metrics.py": {
+      "exists": true,
+      "match": true
+    },
+    "phase_evidence.py": {
+      "exists": true,
+      "match": true
+    },
+    "phase_revised_metrics.py": {
+      "exists": true,
+      "match": true
+    },
+    "phase_revision.py": {
+      "exists": true,
+      "match": false
+    },
+    "stable_e0.py": {
+      "exists": true,
+      "match": true
+    }
+  },
+  "immutable_frozen_helper": "tools/attribution/phase_revision.py",
+  "immutable_git_blob_sha1": "b72bcb16da84d990a80a5a5a7bee7b78692a7651",
+  "frozen_expected_sha256": "5056d259e6fafea530a54b4b93e24ebbd89b36eab037e60c26dd9ad5bcd7f3d",
+  "frozen_expected_digest_chars": 63,
+  "actual_sha256": "5056d259e6fafea530a54b24b93e24ebbd89b36eab037e60c26dd9ad5bcd7f3d",
+  "actual_digest_chars": 64,
+  "original_file_crlf_count": 0,
+  "actual_is_frozen_producer_blob": true,
+  "cpu_only_synthetic_capability": {
+    "python": "3.11.11",
+    "numpy": "1.26.4",
+    "scipy": "1.13.0",
+    "pillow": "10.4.0",
+    "torch": "2.2.2+cu121",
+    "cuda_available": false,
+    "official_aupro": {
+      "status": "BLOCKED_IMPLEMENTATION_UNVERIFIED",
+      "reason": "pinned runtime/CUDA mismatch"
+    },
+    "synthetic_no_data": true
+  },
+  "conclusion": "BLOCKED_IMPLEMENTATION_UNVERIFIED; malformed pinned helper digest cannot match any SHA-256, independent of CUDA availability. No GPU fixture, no corrected digest, no helper replacement, no fallback. AUPRO30/AUPRO05 remain missing under frozen score.",
+  "cuda_fixture_started": false
+}

@@ -1,0 +1,26 @@
+{
+  "frozen_caps_seconds": 86400,
+  "index_sha256": "2a5d5777d487b8e045c3ab55cfed50a2aa4358709173829ae53ad0c0e8b778d1",
+  "labels_masks_scores_opened": false,
+  "normal_freeze_sha256": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee",
+  "old_class_recomputations": 0,
+  "prediction_audit_sha256": "113edcb6381ce04bd549122426198290dc81bcb57f3d719acf266938e9e5cb6c",
+  "prediction_origins": {
+    "Bird": "historical_read_only",
+    "Car": "historical_read_only",
+    "Cube": "historical_read_only",
+    "Dice": "historical_read_only",
+    "Doll": "historical_read_only",
+    "Holder": "recovery_event_1",
+    "Motor": "recovery_event_1",
+    "Ring": "recovery_event_1",
+    "Teapot": "recovery_event_1",
+    "Tube": "recovery_event_1"
+  },
+  "projection_sha256": "b0168b8ab9d0aad3f94ddb95e72348813be3b4385c42a4556732e1ed3efa0f4c",
+  "published_prediction_audit_commit": "b45268c9b885991ec889cc78ac56191675ec35b5",
+  "schema": "task023-score-projection-receipt-v1",
+  "scientific_output_modified": false,
+  "source_catalog_sha256": "8ec39b50a4af341ff1c3f0f216b9738c6d017e5b936ddc2d9f7e07b6b629a1b8",
+  "status": "BUILT_METADATA_ONLY_NOT_LABELS_AUTHORIZED"
+}
