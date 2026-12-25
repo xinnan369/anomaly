@@ -1,0 +1,93 @@
+{
+  "cloud_environment_only": true,
+  "frozen_labelprep_git_blob": "9fda8f2aa300a399dedf20b178624d32c2cfe911",
+  "frozen_labelprep_sha256": "9382f9cda38e6d42882b052752efb87d0b3faf3e18edcdbd309e89d478025e12",
+  "frozen_producer": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "full_geometry_synthetic": {
+    "area195_and196_verified": true,
+    "asymmetric": true,
+    "explicit_empty": true,
+    "fused_synthetic_uint8_rowmajor_sha256": "19b1523415f09172ec191efc67e2fe5c6d58daa093726f388c2ef9b633ba03a0",
+    "geometry": [
+      1024,
+      224
+    ],
+    "guard_rejections": [
+      "mask is not binary",
+      "mask PNG geometry"
+    ],
+    "historical_bilinear_eq255_singleton_positive": 0,
+    "nearest_singleton_positive": 1,
+    "or_matches_reference": true,
+    "overlapping_and_disjoint": true,
+    "rational_center_inequalities_each_axis": 25,
+    "regions8": 9,
+    "scalar_reference_pass": true,
+    "synthetic_positive": 401,
+    "tiny_lt196": 8,
+    "visits_verified_in_order_separately": true,
+    "x_y_little_endian_uint16_sha256": "5090a8d6b9ed42a9844d977c285c117341047f7d06c861f25071c085e97af30a",
+    "xy_bitplanes": 20,
+    "xy_coordinate_assertions": 448
+  },
+  "harness_sha256": "4fbea9c186437796a9ac0e2901e8ecf3807a3e6d352049356fc838538124b4c4",
+  "lc_windows_resource_usage": false,
+  "numpy": "2.3.5",
+  "official_labelprep_invocations": 0,
+  "official_pack_published": false,
+  "original_datasets_read": 0,
+  "pillow": "13.0.0",
+  "public_fixture_git_blob": "64042325ab2599bff21a515e534938de3b2e9c3d",
+  "public_fixture_sha256": "255d8673a4cf416a8f8210615c1d5179aed2f05178a4f80d8f3e48cabb0f00ad",
+  "python": "3.12.16",
+  "real_authority_status": "NOT_CERTIFIED; preexisting source pins, custody attestation and actual real/local checks outstanding",
+  "registered_negative_guards": [
+    "test_pinned_authority",
+    "test_wrong_original_ids",
+    "test_prediction_incomplete_precedes_source",
+    "test_historical_population_blocks",
+    "test_wrong_lamp",
+    "test_unknown_gray_rejected",
+    "test_path_escape"
+  ],
+  "scale_arithmetic_fixture": {
+    "explicit_NoMask": 33080,
+    "native_keys": 5080,
+    "objects": 699,
+    "physical_scale_test": false,
+    "slots": 83880,
+    "synthetic_count_only": true,
+    "unique_role_slot_names": 50800,
+    "views": 8388
+  },
+  "schema": "task023-synthetic-label-authority-design-v1",
+  "scipy": "1.17.0",
+  "scoring_invocations": 0,
+  "status": "PASS_SYNTHETIC_ONLY",
+  "synthetic_role": {
+    "bad_staged_bytes": "staged size/digest",
+    "distinct_regular_inodes": 10,
+    "duplicate_or_missing_slot": "duplicate authority slot",
+    "expected_slot_visits": 40,
+    "explicit_no_mask": 30,
+    "fabricated_mask_on_explicit_negative": "explicit NoMask",
+    "frozen_labelprep_status": "PASS",
+    "identical_bytes_wrong_source_id": "native identity crosswalk",
+    "literal_repeated_native_path": "duplicate source mask path",
+    "native_masks": 1,
+    "order_verified": true,
+    "original_preserved": true,
+    "output_positive_pixels": 1,
+    "prepared_role_manifest_pinned_before_staging": true,
+    "slot_files": 10,
+    "source_inodes_shared": 0,
+    "synthetic_precommitments": {
+      "crosswalk": "4b354313c2530d186aa3a693510ceffcef4064c97e7aa9d663a8a7300ddd0738",
+      "native_ledger": "7df655790e211ecb506fab1c8f3ab00981acae2b884afdcee0b072c9f25e54e1",
+      "role_manifest": "87f064bab0d6f8fd212d30053920e23f010ebe8d9c9c6ad97909ada8d4ae0ea5"
+    },
+    "toy_gate_metadata_patched": true,
+    "two_object_test_fixture_only": true,
+    "unexpected_staged_file": "unexpected or missing staged file"
+  }
+}

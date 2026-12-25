@@ -1,0 +1,213 @@
+{
+  "schema": "task023-label-authority-historical-evidence-public-v1",
+  "real_role_authority": "NOT_SUPPLIED_OR_VERIFIED_IN_THIS_STATIC_AUDIT; no existing role-specific label manifest claimed",
+  "base_commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "release": "05abc5d03167354a7ef98541236b5c0bd00abadf",
+  "publisher_metadata_sha256": "7ac578bf7bef5148edccd318a55a73694eb9d216c87b7f9186a45e112ea27e43",
+  "historical_inventory_receipt": {
+    "sha256": "a5a2ece8f25b9cd670dc95572ba1ae556d844f8bc6e8bbd168f9bbe1cd1b265a",
+    "bytes": 4030
+  },
+  "per_class": {
+    "Bird": {
+      "indexed_files": {
+        "sha256": "fda395717afb067c3dd7222fd596c33f9a8c0705ec703679f23af01369b654fe",
+        "bytes": 1920789
+      },
+      "indexed_identity": {
+        "sha256": "05c82b993590a5c2edc44da64f0683ae431db15ddbf0214c984daf5e357d7dd8",
+        "bytes": 15331
+      },
+      "release_archive_sha256": "b5bb22a976440d8739e84724eb864b290f23eee053511ab47f8a4c200fabace7",
+      "release_archive_bytes": 15506344175,
+      "crc_receipt_sha256": "129783014903a0b6a8760af99ad775fed7607779b0dc59940f77fa6daef042e1"
+    },
+    "Car": {
+      "indexed_files": {
+        "sha256": "9bce347ed8963b68ddcf25db850a06f28ce6ddebcecc958b73b667e7d713f666",
+        "bytes": 1916836
+      },
+      "indexed_identity": {
+        "sha256": "b420848282c80b66650eabec6ed2734870352fc8cf8de6eb6de0bfa4c231fe60",
+        "bytes": 15331
+      },
+      "release_archive_sha256": "27e77cfe0faad99065489ce5c5a785a2450da771372997dc9cfca160e778af36",
+      "release_archive_bytes": 16318099753,
+      "crc_receipt_sha256": "ca8193de02f52658a8aa8ef1eef0ef5fbb9db6d4a60b41a68966f0e3835d45fc"
+    },
+    "Cube": {
+      "indexed_files": {
+        "sha256": "02f45d7a7a4d2ca7d729782644536d7dcbcc12e615a2305d3bd2cb23c8322501",
+        "bytes": 1949652
+      },
+      "indexed_identity": {
+        "sha256": "28c568548b9c091a5f024891a2c5c3c41362eb5cd29f99418a229045f0662b86",
+        "bytes": 15331
+      },
+      "release_archive_sha256": "72b5d96a1281c61d247771387b0a7bc66307c7d6e9c14112ae0553b5b89cafe7",
+      "release_archive_bytes": 17628365529,
+      "crc_receipt_sha256": "f63a7c7bb42a2b9e2fb1c965376bba5265aab2e5b813eac2d0ce3adbf7417c45"
+    },
+    "Dice": {
+      "indexed_files": {
+        "sha256": "9202c76cc3d1dbcd82bbf028e16ef7239ac234fa6b6b23535ac2e1184776b723",
+        "bytes": 1901900
+      },
+      "indexed_identity": {
+        "sha256": "a9f16c6988786a431b9b607bb9f4cf174cc39f73072c97a8a40a0a4fea74464b",
+        "bytes": 15184
+      },
+      "release_archive_sha256": "02aa9b6edda16bc408b654e362f8929a75923dd4bb6b7c7073cf91523346d263",
+      "release_archive_bytes": 16681648758,
+      "crc_receipt_sha256": "5fc85264e2ccd4cd8dd731d816060c38eb1336b613d683a6df99024db4e95911"
+    },
+    "Doll": {
+      "indexed_files": {
+        "sha256": "6761eab9c09a753bd4bd0e954889faf341e503ae11f6b23d127cae1eb2bb377e",
+        "bytes": 1938158
+      },
+      "indexed_identity": {
+        "sha256": "c5ed6cbcc69627f1aebb804d98dbc947282204c1095b12caaf6733740457f748",
+        "bytes": 15359
+      },
+      "release_archive_sha256": "1fd27c8aaf89d6bdde1d5061edcc5e45a5c8d7241c9d287402807a1985f8bcb3",
+      "release_archive_bytes": 16835932455,
+      "crc_receipt_sha256": "0e8097dd0c49834109f0c7fe737605fc21e9a451bed48c62e45e50c4d518f7bc"
+    },
+    "Holder": {
+      "indexed_files": {
+        "sha256": "99575039575449aa33ee94cb623ba61e1d1d271757d2ffca783be45bb72bd952",
+        "bytes": 1934286
+      },
+      "indexed_identity": {
+        "sha256": "ab088547531f854fd6120c1d3ab3e2604d5d3e894cc6882b64e7b84f2aa73a7b",
+        "bytes": 15174
+      },
+      "release_archive_sha256": "9d172110971844de022a253dc1f0012117af2c7f48e797056f11a8bdeed0eab3",
+      "release_archive_bytes": 17471748248,
+      "crc_receipt_sha256": "d3d0182c99eafe7147cc44c4ac4efcad9e139a1c14065a904b1793b0c8d54a2b"
+    },
+    "Motor": {
+      "indexed_files": {
+        "sha256": "54c85ec5a7b5e48196fcf353d37f97a55c4a07bbf017ec9ae345ce6378e7d009",
+        "bytes": 1968875
+      },
+      "indexed_identity": {
+        "sha256": "19ddc2934db01b94cf86e75ee690dfe5cd909aa34b87dc1a60e11abb70069b6d",
+        "bytes": 15284
+      },
+      "release_archive_sha256": "eeffdb29450b5ffc5cb9bbc85afa5010ee633eefb87c4515c0f20b74f93e3e0f",
+      "release_archive_bytes": 14955220087,
+      "crc_receipt_sha256": "96668abce274d7207689b573f55c83d40fbae8e3ac21e9e4f43cd99433fb80a2"
+    },
+    "Ring": {
+      "indexed_files": {
+        "sha256": "c4dced514ef5659c4f47b7b17cd42429b96f1b7ff708986ef555f49eb4d410b1",
+        "bytes": 1939205
+      },
+      "indexed_identity": {
+        "sha256": "b18082fa09702f8505b0661b8261b1c27b641b59e50afa2460e956b8576a8ab8",
+        "bytes": 15269
+      },
+      "release_archive_sha256": "20b2b0f12c338747208a914aa98e4f175eef7fa0e26de8eae0bc1f8ac7a27d7c",
+      "release_archive_bytes": 16564602406,
+      "crc_receipt_sha256": "a80641b4ca98f1432c66f3a1654f107d675d2f5723169b9d82baff54612c7cde"
+    },
+    "Teapot": {
+      "indexed_files": {
+        "sha256": "0eb8177abbe3ffac732af79bad3e7162917ba067a54e3397df33df8d0f32e8d9",
+        "bytes": 1949018
+      },
+      "indexed_identity": {
+        "sha256": "9a46c41edd32becb201e5427370ebec4b7bd46ccaa5ddf3067795b9331ba6fac",
+        "bytes": 15239
+      },
+      "release_archive_sha256": "a64815a83adcc40db75407a64fc1dd7a6882f76553953c67ce24c4abaeca5ac7",
+      "release_archive_bytes": 15758841927,
+      "crc_receipt_sha256": "e1458da014ffb28be07c4aa58106958d76db044fb0c11369a500b21e4f5d6ec2"
+    },
+    "Tube": {
+      "indexed_files": {
+        "sha256": "f63e87108f24c935a2c5413bb3635dd5f48e1dfee57381bea9489c124338eb88",
+        "bytes": 1935602
+      },
+      "indexed_identity": {
+        "sha256": "4ff47256c93c54229cea27d1ce2f2533b2f791eeeecf3d3ef99de066ce3b5609",
+        "bytes": 15331
+      },
+      "release_archive_sha256": "2cee61f6f72e24c9968995a657a76f0c2de525f854a7a48fb089c517513a1c9b",
+      "release_archive_bytes": 16709077850,
+      "crc_receipt_sha256": "5aec0cffc7c4609d2bacc81b0929e081e1f7038b0e0ff560c9f9fb0fb1f072cc"
+    }
+  },
+  "inventory_files_index_bytes": 19354321,
+  "historical_slot_accounting": {
+    "categories": 10,
+    "training_normal": 299,
+    "seen_normal": 200,
+    "seen_abnormal": 499,
+    "seen_objects": 699,
+    "views": 8388,
+    "annotated_views": 5080,
+    "native_mask_names": 5080,
+    "annotated_illumination_slots": 50800,
+    "explicit_no_mask_slots": 33080,
+    "multi_native_mask_views": 0,
+    "illumination_label_path_disagreements": 0,
+    "missing_files": 0,
+    "unexpected_files": 0,
+    "empty_files": 0,
+    "legacy_raw_masks_mismatched": 0,
+    "legacy_fused_missing": 0,
+    "legacy_fused_extra": 0,
+    "legacy_metadata_vs_nonempty_disagreements": 1820
+  },
+  "frozen_producer": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "references": {
+    "results/generalization_audit/external-hashes.json": {
+      "git_blob": "a1263f71cb2d1e4cfb4d33b110157857d6c9e242",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "results/generalization_audit/coverage.csv": {
+      "git_blob": "3e73efa2a1042eaae39988183d000d03d238701a",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "results/generalization_audit/mask-binding.json": {
+      "git_blob": "87d4ea39695abff7c612acc7025be3e209beda63",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "results/comprehensive_evaluation/evidence/resource-audit.json": {
+      "git_blob": "fb75403a158c8f1443e62839dbcb86418c2633cb",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "results/st_nrc_real_defect/assets.json": {
+      "git_blob": "15c5571033cd6418e4ce187fca5cfcc6e1425918",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "tools/attribution/generalization_masks.py": {
+      "git_blob": "35d270af2bbf5b821a81da28ad4050d38fec34e4",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "tools/attribution/generalization_inventory.py": {
+      "git_blob": "44bbe8f2eee8cca6d3e650b3f846d7b2ed3a554a",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "vicad_syn/data/manifest.py": {
+      "git_blob": "1e8e4c61e231b2fb5205b571006c70f78cd38b5a",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "tools/comprehensive/resources.py": {
+      "git_blob": "e76dae06f685f6688ac42b8e60d5858d41ed6439",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "tools/attribution/p2_evaluate.py": {
+      "git_blob": "80404a42d2688572fb54d1aa02916eb6d01fd44c",
+      "commit": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
+    },
+    "tools/task023/labelprep.py": {
+      "git_blob": "9fda8f2aa300a399dedf20b178624d32c2cfe911",
+      "commit": "37173f5525f5bb9803bf1966cf1b1c9630539337"
+    }
+  },
+  "scope": "All registry digests below are historical public evidence; native inventories, labels, manifests, source names and image bytes were not opened. No digest below endorses a newly prepared scoring authority."
+}
