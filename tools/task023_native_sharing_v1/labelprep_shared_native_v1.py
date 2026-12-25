@@ -61,7 +61,7 @@ def _records(frames):
 def _mask(root,rec):
     """Pinned PNG binary mask, explicit nearest-neighbor pixel-center sampling.
 
-    We commit to PIL NEAREST (same pixel-center coordinates) 1024��224 on each
+    We commit to PIL NEAREST (same pixel-center coordinates) 1024→224 on each
     lamp mask, then OR. There is intentionally no fallback interpolation,
     threshold search or post-failure alternate geometry.
     """

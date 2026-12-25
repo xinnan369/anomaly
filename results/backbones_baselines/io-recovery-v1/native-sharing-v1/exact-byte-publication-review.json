@@ -1,0 +1,37 @@
+{
+  "schema": "task023-published-exact-byte-integrity-review-v1",
+  "prior_public_commit": "99310e8ee17b23b35db0eacbda86c4f181d046c4",
+  "root_review": 6504378725,
+  "checked_raw_local_files": 42,
+  "checked_raw_wsl_receipts": 3,
+  "identical_before_correction": 44,
+  "mismatched_before_correction": 1,
+  "correction": {
+    "path": "tools/task023_native_sharing_v1/labelprep_shared_native_v1.py",
+    "prior_git_blob": "1f4ef62423aa5b1df262cf36d16978d961e02667",
+    "prior_sha256": "64552c4f19504c127eca48c9352a8a6921ee7031b393a8139daa41842f1c7881",
+    "expected_git_blob": "c84b997c67dea29e65028dbec5c9c93782caed19",
+    "expected_sha256": "70215cb0e795885cebf0f0852cb682e6bcba7a7fae523ec900b0b171184c2aa1",
+    "change": "one non-ASCII arrow in a docstring had been corrupted by text transport; original local scientific code and every test were unchanged. Commit uses exact original Base64 bytes and expected Git blob."
+  },
+  "actual_readonly_projection_audit": {
+    "status": "PASS_COMPLETE_READONLY_PREDICTIONS_NO_LABELS",
+    "sha256": "ce92dc48d75bd361223c713ab26b5c5702a07f9565be8d8a532a38423a275061",
+    "git_blob": "3521b2d1567b0f752bfb41dff53b11c2ae2f7d09",
+    "exit": 0,
+    "objects": 699,
+    "views": 8388,
+    "arrays": 60,
+    "array_bytes": 10101038592,
+    "elapsed_seconds": 674.462,
+    "source_labels_opened": false,
+    "new_label_preparations": 0,
+    "new_scores": 0
+  },
+  "intentional_public_portability_differences": [
+    "score static synthetic harness v4 uses command-line runtime paths",
+    "compat synthetic harness v5 uses command-line runtime paths",
+    "portable intake uses argument paths"
+  ],
+  "scientific_original_or_local_derivative_modified": false
+}
