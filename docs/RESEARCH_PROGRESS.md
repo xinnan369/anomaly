@@ -78,3 +78,7 @@ ViT-S 的 probe、fit、calibration、development 已完成；480 个参考库�
 ## TASK-023 已见隔离阻塞补记（2026-12-23）
 
 已核验 699 件的角色元数据和容量；进程只读边界未证成，没有复制已见 RGB 或开启标签。两项基线的冻结来源、缺失依赖及独立核验门列入[整改清单](../results/backbones_baselines/baseline-remediation.md)。
+
+## TASK-023 终态进度（2026-12-25）
+
+S 正常四阶段 PASS；一次科学预测、一次断盘限定恢复、先前五类不重算，十类 699 件/8,388 视角、60 个数组保管与独立只读检查完成。评分前原生共享兼容版本、正常/双来源/三角色权限和独立逐槽元数据计划均通过；5,080 原生视角文件计划中首个源触发冻结非二值门，正式物化0、labelprep0/1、score0/1。未测标签后指标按 NA。终态 **PARTIAL / BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY**。[当前类别×方法覆盖](../results/backbones_baselines/io-recovery-v1/terminal-method-class-coverage.csv) · [终态索引](../results/backbones_baselines/terminal-stage-status.json)。

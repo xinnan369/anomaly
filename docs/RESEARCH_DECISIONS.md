@@ -284,3 +284,7 @@ TASK-023 仅正常风险门通过，见[分项](../reports/TASK-023-BACKBONES-BA
 ## TASK-023 已见隔离阻塞补记（2026-12-23）
 
 [已见输入阻塞](../results/backbones_baselines/seen-rgb-isolation-and-capacity.json)不构成 S 骨干的科学负结果。PatchCore 与 AnomalyDINO 只能登记为未评估；无已审阅作者桥接和原生等价性回执，不用权重或演示回调补数。保留 P。
+
+## TASK-023 终态研究决策（2026-12-25）
+
+保留 P；独立通过的十类 S 预测与独立标注来源门禁失败须分开。首个原生源经文件完整性和几何检查后不满足冻结二值取值，只能停止在真实标注准备前，不外推其他5079原件、不换 BILINEAR、不改期望总体量、不替入旧融合掩膜、不再次预测/标签准备/评分。S 同预算收益、B40 非劣、跨骨干交互以及新增作者基线均 NA，不作为性能负例或正例。历史 B 与基线只在相同覆盖档案解释；冻结 ADEval 63位 helper SHA 缺陷另列 BLOCKED，绝不修/跳过。等待独立验收，不改其他任务。[终态报告](../reports/TASK-023-BACKBONES-BASELINES.md)。

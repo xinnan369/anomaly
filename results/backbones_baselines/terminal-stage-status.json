@@ -1,0 +1,137 @@
+{
+  "schema": "task023-terminal-stage-status-v1",
+  "task": "TASK-023",
+  "issue": "https://github.com/xinnan369/anomaly/issues/71",
+  "owner_review": "https://github.com/xinnan369/anomaly/pull/73#pullrequestreview-6504378725",
+  "verdict": "PARTIAL_BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY",
+  "producer_commit": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "normal_acceptance_commit": "b9d8dcb66140570a44ea0ccd76200cc9c78bb22e",
+  "normal_freeze_sha256": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee",
+  "retained_baseline": "P",
+  "normal": {
+    "status": "PASS",
+    "stages": [
+      "probe",
+      "fit",
+      "calibration",
+      "development"
+    ],
+    "fit_objects": 180,
+    "calibration_objects": 60,
+    "development_objects": 59,
+    "class_fit_count": 10,
+    "reference_banks": 480,
+    "reference_bank_bytes": 65841008640,
+    "normal_gate_connected_domains": {
+      "C20": 835,
+      "P": 1020,
+      "ratio": 0.8186274509803921
+    },
+    "normal_gate_alarm_area_pp": 0.0085,
+    "normal_gate_alarm_area_95": [
+      -0.00821,
+      0.02874
+    ],
+    "normal_gate_specimen_alarm_pp": -3.33333,
+    "normal_gate_specimen_alarm_95": [
+      -8.333,
+      0
+    ]
+  },
+  "seen_prediction": {
+    "status": "PASS_INDEPENDENT_COMPLETE_PREDICTION_CUSTODY",
+    "objects": 699,
+    "views": 8388,
+    "rgb_slots": 83880,
+    "reconnected_catalog_bytes": 115286606569,
+    "classes": 10,
+    "methods": 6,
+    "complete_arrays": 60,
+    "array_bytes": 10101038592,
+    "original_attempts": 1,
+    "authorized_recovery_events": 1,
+    "first_five_recomputed": 0,
+    "original_failed_attempt_retained": true,
+    "old_holder_partial_files_retained": 6,
+    "acceptance_audit_sha256": "113edcb6381ce04bd549122426198290dc81bcb57f3d719acf266938e9e5cb6c",
+    "read_only_scoring_role_audit_sha256": "ce92dc48d75bd361223c713ab26b5c5702a07f9565be8d8a532a38423a275061"
+  },
+  "preparation": {
+    "status": "INDEPENDENT_PASS_SECTION2",
+    "original_test_count": 65,
+    "original_tests_pass": 65,
+    "new_native_tests_pass": 25,
+    "independent_native_checks_pass": 45,
+    "same_runtime_role_checks_pass": 111,
+    "independent_admission_sha256": "f26c1fc164983745feb5c4dc2bd73dd97abc5e1ef5dff0bfba6bbffccc22ae40",
+    "external_derived_sha256": "70215cb0e795885cebf0f0852cb682e6bcba7a7fae523ec900b0b171184c2aa1",
+    "frozen_scorer_unchanged": true
+  },
+  "label_authority": {
+    "status": "BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY",
+    "phase": "independently planned native source staging, before formal label preparation",
+    "metadata_plan_status": "INDEPENDENT_PASS",
+    "objects": 699,
+    "normal": 200,
+    "abnormal": 499,
+    "views": 8388,
+    "slots": 83880,
+    "declared_shared_refs": 50800,
+    "declared_NoMask": 33080,
+    "unique_planned_native_originals": 5080,
+    "planned_native_bytes": 16969333,
+    "verified_native_files": 0,
+    "verified_native_bytes": 0,
+    "materialized_files": 0,
+    "staging_attempts": 1,
+    "first_native_objects_read": 1,
+    "first_native_full_sha_bytes_and_png_geometry_channel_passed": true,
+    "first_native_binary_0_1_255_guard_passed": false,
+    "other_native_objects_remaining_unknown": 5079,
+    "actual_outer_exit": 1,
+    "source_guard_observation": "native nonbinary; direct custodian terminal observation, not persisted in original failure JSON and not independently reread",
+    "failure_sha256": "edf06c0cc79412ce636770e8a14cdb428724248bbc14346cd913fba793cf433c",
+    "independent_stop_sha256": "e98752db33d63160b62fb96a5224078e5362cb45aec0efca82818f377ed1070c",
+    "real_nearest_or_masks_generated": false,
+    "real_historical_population_comparison": "NOT_RUN",
+    "real_historical_pixel_sha_comparison": "NOT_RUN",
+    "formal_labelprep_attempts": 0,
+    "allowed_formal_labelprep_attempts": 1,
+    "formal_score_attempts": 0,
+    "allowed_formal_score_attempts": 1
+  },
+  "scientific_outcomes": {
+    "ViT_S_C20_B": {
+      "status": "NOT_EVALUATED",
+      "delta_pp": null,
+      "ordinary95": null,
+      "adjusted97_5": null,
+      "positive_classes": null
+    },
+    "ViT_S_C20_B40": {
+      "status": "NOT_EVALUATED",
+      "delta_pp": null,
+      "ordinary95": null,
+      "adjusted97_5": null,
+      "positive_classes": null
+    },
+    "ViT_S_C20_R20": null,
+    "ViT_S_C20_P": null,
+    "ViT_S_P_A": null,
+    "ViT_S_metrics_risk_direction_and_bootstrap": "NA_NO_SCORE",
+    "cross_backbone_interaction": "NA_NO_PAIRED_S_SCORES",
+    "historical_ViT_B": "PASS_ARCHIVE_ONLY_NO_REEVALUATION",
+    "INP_Former_original": "HISTORICAL_10_CLASSES",
+    "Dinomaly_original": "HISTORICAL_9_CLASSES_DOLL_FAILED",
+    "PatchCore": "BLOCKED_AUTHOR_BRIDGE_NO_RESULT",
+    "AnomalyDINO": "BLOCKED_AUTHOR_BRIDGE_NO_RESULT",
+    "AUPRO30_AUPRO05": {
+      "status": "BLOCKED_IMPLEMENTATION_UNVERIFIED",
+      "value": null,
+      "reason": "Frozen phase_revision.py expected helper digest 63 hex characters, actual immutable digest 64. No CUDA fixture, no override and no alternative implementation."
+    }
+  },
+  "decision": "Retain P; stop and preserve. Failure is at one source authority binary format gate; not a predicted localization score or a negative scientific performance result. Do not infer anything about the remaining 5079 native files or a population/pixel mismatch under unseen NEAREST/OR.",
+  "publication_decision_or_merge": false,
+  "no_other_task_test_or_unpublished_results_opened": true
+}

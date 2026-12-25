@@ -77,3 +77,7 @@ TASK-023 的 ViT-S 正常阶段已通过并[归档](reports/TASK-023-BACKBONES-B
 ## TASK-023 已见隔离阻塞补记（2026-12-23）
 
 TASK-023 已确认正常风险通过，但真实已见预测在输入隔离检查前置门停止（真实尝试为零），两项新增主流方法亦缺原生桥接。[报告及证据](reports/TASK-023-BACKBONES-BASELINES.md)。不是负性能结论，保留 P。
+
+## TASK-023 终态补记（2026-12-25）
+
+ViT-S 正常四阶段及全部十类真实已见预测已完成，699 件、8,388 视角、60 个数组独立审计 PASS。原一次预测＋一次获准物理断盘恢复，旧五类未重算。独立标注元数据计划通过，但首个真实原生标注文件在冻结二值来源检查失败，0/5,080 原件物化，其余未知；正式标签准备和评分仍为 0，状态 **PARTIAL / BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY**。不能声称新骨干定位收益或科学负结果；P 保留。以[终态报告](reports/TASK-023-BACKBONES-BASELINES.md)和[状态索引](results/backbones_baselines/terminal-stage-status.json)更新本页此前阶段快照。未改其他任务、未合并。

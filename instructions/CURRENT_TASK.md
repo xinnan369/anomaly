@@ -80,3 +80,7 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 ## TASK-023 已见隔离阻塞补记（2026-12-23）
 
 #71 的已见队列不得由此记录启动：两项合成隔离检查均失败，未进入真实预测或评分。冻结方案、原结果与其他任务均不变。[执行侧交付和下一轮验收条件](../results/backbones_baselines/baseline-remediation.md)。
+
+## TASK-023 终态补记（2026-12-25）
+
+[#71](https://github.com/xinnan369/anomaly/issues/71) 的 S-reg4 正常链和完整十类真实预测均独立验收；旧完整五类与恢复五类共 699 件/8,388 视角、60 个数组，唯一科学预测 1、恢复事件 1、旧五类重算 0。按负责人 [review](https://github.com/xinnan369/anomaly/pull/73#pullrequestreview-6504378725) 的评分前修订/权限验证和独立来源元数据计划均通过。真实原生标注源唯一前置尝试遇首个文件非二值条件，零物化；**BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY**，不启动 formal labelprep/score（0/1、0/1）。其余5079源未知，不改口径、不复跑、不推理、不清理原封存，P 保留。等待本 PR 独立验收；非其他任务新授权。[终态状态](../results/backbones_baselines/terminal-stage-status.json)。

@@ -20,3 +20,11 @@ python -B results/backbones_baselines/audit-normal-freeze.py --repo . --job "$JO
 ## TASK-023 已见隔离阻塞补记（2026-12-23）
 
 [最新机器可读状态](post-freeze-status.json) · [保管方公开的原样回执](seen-rgb-isolation-and-capacity.json) · [两项基线的固定源码和独立验收清单](baseline-remediation.md)。S 已完成正常链；已见角色容量通过但隔离阻塞，0 次真实已见预测或评分。旧阶段文件保留。
+
+## TASK-023 终态索引（2026-12-25）
+
+**PARTIAL / BLOCKED_LABEL_AUTHORITY_NATIVE_NONBINARY。** 之前 `stage-status.json` 和 `post-freeze-status.json` 保留为对应阶段快照，以下是执行终态：
+- [当前终态机器可读状态](terminal-stage-status.json)、[新方法×类别预测/评分覆盖](io-recovery-v1/terminal-method-class-coverage.csv)、[两主对照及其他对照状态](io-recovery-v1/terminal-contrast-status.csv)。
+- [旧失败及唯一恢复](io-recovery-v1/README.md)、[十类预测保管审计](io-recovery-v1/ten-class-audit.json)、[实际评分角色完整只读核验](io-recovery-v1/native-sharing-v1/real-dual-projection-audit.json)。
+- [外部原生共享兼容与65原回归](io-recovery-v1/native-sharing-v1/README.md)、[独立源元数据及真实首件格式停止](io-recovery-v1/native-label-authority-v1/README.md)、[源独立停止回执](io-recovery-v1/native-label-authority-v1/independent-source-stop.json)、[AUPRO固定摘要缺项](io-recovery-v1/native-sharing-v1/aupro-capability-static.json)。
+- 复核：在既有固定公共小表仓可离线运行原历史回归，合成兼容测试见外置代码及命令；真实一次性操作器和来源准备不得为复核重启。保留所有私有证据，不上传标签/身份/模型/预测。原 [共同口径历史档案](archive/common_support.csv) 原样保留，正式标签准备及评分均未发生，保留 P。

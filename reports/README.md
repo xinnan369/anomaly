@@ -76,3 +76,7 @@
 ## TASK-023 已见隔离阻塞补记（2026-12-23）
 
 [TASK-023 分项报告](TASK-023-BACKBONES-BASELINES.md)：正常门通过；真实已见定位未运行，隔离前置阻塞。历史原版 INP-Former 10/10、Dinomaly 9/10；PatchCore/AnomalyDINO 均为未测。
+
+## TASK-023 终态报告补记（2026-12-25）
+
+[TASK-023 · 互补采样跨骨干终态](TASK-023-BACKBONES-BASELINES.md)：ViT-S 正常四阶段及十类真实预测独立审计通过，独立原生标注源首件格式门禁阻塞，0/5,080 文件物化。正式 labelprep/score 皆未运行；AP、非劣、交互及新增基线结果仍 NA，非模型负结果，保留 P。独立完整状态与失败证据均在原 PR #73，等待独立最终验收。
