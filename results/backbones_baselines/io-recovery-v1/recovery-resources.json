@@ -1,0 +1,32 @@
+{
+  "admission": {
+    "free_MiB": 15630,
+    "index": 0,
+    "total_MiB": 24576,
+    "utilization_percent": 15
+  },
+  "min_disk_free_bytes": 104844247040,
+  "old_stage_wall_s_included": 24970,
+  "online_speed_claim": false,
+  "original_runtime_sha256": "47ab7747c368a43245624c0d8a9f00cda2dc0d1a7727d9889f257afb309477c4",
+  "peak_cuda_allocated_bytes": 494158848,
+  "peak_observed_rss_bytes": 1970106368,
+  "physical_query_or_bank_encodings": 167520,
+  "rgb_decodes": 41880,
+  "scientific_producer_commit_sha": "37173f5525f5bb9803bf1966cf1b1c9630539337",
+  "shared_gpu": {
+    "exclusive_timing_claim": false,
+    "max_utilization_percent": 98,
+    "min_free_MiB": 15630,
+    "missing_samples": 1,
+    "policy": "task023-shared-gpu-v1",
+    "samples": 59,
+    "start": {
+      "free_MiB": 15630,
+      "index": 0,
+      "total_MiB": 24576,
+      "utilization_percent": 15
+    }
+  },
+  "wall_s": 71723.182660414
+}
