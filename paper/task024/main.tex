@@ -1,0 +1,42 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\bottomfraction}{.83}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.76}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\setlength{\parskip}{2pt}
+\setlength{\textfloatsep}{11pt plus 2pt minus 2pt}
+\newcommand{\M}{M\textsuperscript{2}AD-Synergy}
+\newcommand{\pp}{\,\mathrm{pp}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\diff}{\mathop{}\!\mathrm d}
+\newcommand{\figfile}[4]{\begin{figure}[htbp]\centering\includegraphics[width=#3\linewidth,height=.70\textheight,keepaspectratio]{#1}\caption{#2}\label{#4}\end{figure}}
+\title{\bfseries Complementary patch-grid phases for multi-illumination defect localization under an encoder budget}
+\author{Author names and affiliations pending confirmation}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Inspecting a small defect under several lights can require an encoder pass for every light and spatial offset. We ask which two of four half-patch offsets to sample per light when the target is a four-offset average of anomaly scores. We pair lights whose diagonal-versus-off-diagonal score differences agree on normal reference specimens, then assign opposite offset pairs to the two lights. On 699 previously evaluated industrial specimens, the assignment improved class-macro pixel average precision over an ordinary equal-budget shift average by 0.3295 percentage points (pp) with a frozen ViT-B/14 encoder. The difference from full sampling was +0.0004 pp. With ViT-S/14, the equal-budget gains were 0.3071 and 0.3524 pp under two mask conventions applied to the same predictions. A six-light synthetic snapshot, completed post hoc, gave a gain of 0.3018 pp. All four comparisons with full sampling met the specified $-0.20$ pp noninferiority margin; none establishes equivalence. On 59 separate normal development specimens the ViT-B implementation used 33.25 rather than 58.11 s per specimen on one RTX 3090 (42.78\% less time). Pairing reduced expected score-map error, but did not consistently improve pixel ranking over a random balanced assignment. Sparse score maps can also flag many normal specimens. These results support budgeted sampling for localization, not a new production alarm policy.
+\end{abstract}
+\noindent\textbf{Keywords:} industrial inspection; multi-illumination imaging; anomaly localization; sampling design; frozen vision transformers.
+\input{sections/introduction}
+\input{sections/method}
+\input{sections/protocol}
+\input{sections/results}
+\input{sections/discussion}
+\clearpage
+\appendix
+\input{sections/supplement}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

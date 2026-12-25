@@ -1,5 +1,10 @@
 # 当前任务
 
+## 本分支当前任务：TASK-024（提交作者审阅，等待独立验收）
+
+[固定指令](TASK-024.md) · [#75](https://github.com/xinnan369/anomaly/issues/75) · [执行报告](../reports/TASK-024-PAPER.md)。仅汇编论文证据；不得重开训练、推理、历史计时或原评分，不更换研究参照 P，不合并、不投稿、不启动下一项。下列原记录为固定父线历史。
+
+
 **TASK-020（#66）已按授权交付，只做封存小表事后复算，等待独立验收。** [协议](TASK-020.md) · [报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。不得重跑任何旧阶段、合并或启动 TASK-021。
 
 **历史：TASK-019 E3 已完成唯一一次执行，授权已用。** GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，已获第七次独立验收；#66 仅授权事后分析。 [回执](../results/complementary_phases/e3-v1/receipt.json) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)。不得重跑、合并草稿 PR #63。

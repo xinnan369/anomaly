@@ -1,0 +1,32 @@
+\section{Budgeted complementary phase sampling}\label{sec:method}
+\subsection{Aligned anomaly scores}
+For a fixed object, category and view, let $L$ denote an even number of lamps. At input size $448\times448$ and patch size 14, phase O is the original grid; H, V and D translate it by $(7,0)$, $(0,7)$ and $(7,7)$ input pixels, respectively (horizontal coordinate first). Their valid token arrays contain $32\times32$, $32\times31$, $31\times32$ and $31\times31$ rows by columns. Invalid endpoints are not wrapped around to the opposite edge. The frozen DINOv2 encoder and local normal-reference matcher generate a scalar map for each selected lamp--phase combination. Query and reference use the same category, view, lamp and offset. The fitting scores exclude the specimen being scored from its own normal bank. This is a digital grid perturbation within a view; no image-to-image registration across objects, lamps or views is estimated.
+
+Write $S_{\ell p}$ for the score at lamp $\ell$ and phase $p$ after inverse alignment. For a node $(u,v)$ on the common $63\times63$ grid, the corresponding native row and column are $((u-\delta_y/7)/2,(v-\delta_x/7)/2)$, where $(\delta_x,\delta_y)$ is the phase displacement. Each coordinate is clamped to the valid endpoints before bilinear interpolation. We align scalar maps separately in float64, sum only the selected maps in a fixed order, convert the common mean once to float32, and apply the archived bilinear readout to $224\times224$. No per-specimen normalization, extra original-grid passes or residual concatenation enter the proposed readout.
+
+\subsection{From diagonal contrasts to lamp pairs}
+Suppressing the common node index, define the full mean and interaction for a lamp as
+\begin{equation}
+ \mu_\ell=\tfrac14(S_{\ell O}+S_{\ell H}+S_{\ell V}+S_{\ell D}),\qquad
+ W_\ell=\tfrac14(S_{\ell O}-S_{\ell H}-S_{\ell V}+S_{\ell D}).
+ \label{eq:contrast}
+\end{equation}
+The diagonal mean OD equals $\mu_\ell+W_\ell$, while the off-diagonal mean HV equals $\mu_\ell-W_\ell$. Thus the two offset pairs cancel horizontal and vertical main effects without assuming that the encoder is linear or that the images are stationary. Let $F=L^{-1}\sum_\ell\mu_\ell$ be the four-phase reference. With a perfect matching $M$ and independent fair signs $\epsilon_{ij}$ on the pairs, opposite directions at $i$ and $j$ yield
+\begin{equation}
+ C-F=\tfrac1L\sum_{(i,j)\in M}\epsilon_{ij}(W_i-W_j),\qquad
+ \E_\epsilon[(C-F)^2]=L^{-2}\sum_{(i,j)\in M}(W_i-W_j)^2 .
+ \label{eq:error}
+\end{equation}
+Cross terms vanish because distinct pair signs are independent. The orientation-averaged error is zero in expectation before squaring, conditional on the input maps. This statement concerns common nodes and real arithmetic; the historical full-sampling implementation also has its own rounding path.
+
+For each category and view compute $d_{ij}$, the empirical mean of $(W_i-W_j)^2$ over its normal fit specimens and all common-grid nodes. Choose the perfect matching minimizing $\sum_{(i,j)\in M}d_{ij}$; there is no centering or correlation normalization. The frozen implementation enumerates all 945 matchings for ten lamps (15 for six) with a lexicographic tie rule, then draws the signs \emph{once} and freezes the resulting input list for all later specimens. For comparison, R allocates half of the lamps to OD uniformly without optimizing the pair costs. Its normal expected squared error is $[L^2(L-1)]^{-1}\sum_{i<j}d_{ij}$, obtained by averaging over random matchings in which an edge occurs with probability $1/(L-1)$. The chosen matching cannot exceed this average on the fit sample. If only one lamp has nonzero $W$, all matchings have the same expected error: pairing need not help. A particular sign draw need not approximate $F$ better, and a lower squared error need not improve AP.
+
+\paragraph{Implementation.}
+\begin{enumerate}
+\item \textbf{Offline:} form the four matched scores per lamp using leave-one-normal-specimen-out reference matching. Compute all $d_{ij}$, choose the minimum-cost matching and assign its seeded directions. Store the resulting two keys per lamp, not a test-time routing rule.
+\item \textbf{Once per query view:} for each pair, encode OD at one lamp and HV at its partner, according to the frozen lookup. Match each to its phase-specific reference bank. Inverse-align the $2L$ resulting scores, average them, then read out the pixel map.
+\item \textbf{At evaluation:} keep the maps from all views of one object together. Only the full reference branch accesses the other $2L$ inputs. It provides an approximation target, not ground truth for defects.
+\end{enumerate}
+
+Computing pair costs uses $O(nGL^2)$ arithmetic for $n$ normal fit specimens and $G$ common nodes. The frozen small-$L$ enumeration tests $(L-1)!!$ pairings; this is an offline cost and is not a recommendation to enumerate for arbitrarily many lamps. Online encoding and selected matching use $2L$ inputs per view, compared with $4L$ for full sampling; alignment and averaging require $O(LG)$ work. These counts do not halve acquisition time, guarantee twofold wall-clock speed, or account for building the normal banks. Figure~\ref{fig:geometry} shows the input allocation.
+\figfile{figures/fig01_geometry.pdf}{Four digital patch phases and their complementary assignment across ten or six lamps. The geometry describes valid sampling positions, not measured object motion; the diagram is schematic.}{.98}{fig:geometry}

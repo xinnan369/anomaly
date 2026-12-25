@@ -1,0 +1,222 @@
+[
+  {
+    "id": "p2-history",
+    "ref": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+    "path": "results/real_defect_evaluation/historical.csv",
+    "local": "p2-history.csv",
+    "purpose": "primary baseline per-class AP/AUPRO, original status and per-run receipt hashes",
+    "git_blob_sha1": "490dc74c5788f27bef7fc3bb3cd815afca03abcb",
+    "sha256": "007cc8757974a8439425a1cf3ef2f2b231a14e6e5dd5474fcb662fdd36804a18",
+    "bytes": 12445,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9/results/real_defect_evaluation/historical.csv"
+  },
+  {
+    "id": "vitb19",
+    "ref": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+    "path": "results/complementary_phases/e3-v1/points.csv",
+    "local": "vitb19-points.csv",
+    "purpose": "primary historical ViT-B per-class localization results and gates",
+    "git_blob_sha1": "65527722cbc3f06595ca7cbafce071b02e0de51c",
+    "sha256": "9eb560440159c6d5c81dd789f814f7e9b55669f1ba74d0d7bda2e70eb10d8ae3",
+    "bytes": 22884,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9/results/complementary_phases/e3-v1/points.csv"
+  },
+  {
+    "id": "vits23a",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/task023a_mask_sensitivity/tables/class-method-points.csv",
+    "local": "vits23a-points.csv",
+    "purpose": "post hoc S/H point estimates only for the matched panel; N never compared to historical methods",
+    "git_blob_sha1": "69283de291d9d2a261aa7e308729af085b88e02a",
+    "sha256": "a02fe572a0901c0260ff132866d68d049867456d090dc1e47e3a48be2befdd9e",
+    "bytes": 46471,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/task023a_mask_sensitivity/tables/class-method-points.csv"
+  },
+  {
+    "id": "cohort",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/archive/cohort.csv",
+    "local": "cohort.csv",
+    "purpose": "historical class object/normal/defect/view/mask counts; no specimen identities",
+    "git_blob_sha1": "17b4b1711d17d9bfc598e7e786cf90730dcc2cb7",
+    "sha256": "45dd4d43b9090298c2f0a22c15f571a29039cc35e3dc64ddd3740deabf7d5026",
+    "bytes": 380,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/archive/cohort.csv"
+  },
+  {
+    "id": "pop",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/task023a_mask_sensitivity/tables/populations.csv",
+    "local": "vits23a-populations.csv",
+    "purpose": "aggregate per-class H and N mask supports; alignment cross-check only",
+    "git_blob_sha1": "b0aeb717a226887653233b54b28b32f363e47097",
+    "sha256": "ac47c0f85f7af348650897be34fa0b57129166370fbe715e48f05107abf26d81",
+    "bytes": 915,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/task023a_mask_sensitivity/tables/populations.csv"
+  },
+  {
+    "id": "published",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/archive/common_support.csv",
+    "local": "published-common-support.csv",
+    "purpose": "independent reconciliation target, not input to computed estimates",
+    "git_blob_sha1": "b46c5e068887246054ba0debe4dd01670844f9c2",
+    "sha256": "f51926ba23ddddbf4638bfa20214eec9feb56ad7fe221c1d5dd84a6256ebc504",
+    "bytes": 2283,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/archive/common_support.csv"
+  },
+  {
+    "id": "sklearn",
+    "ref": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+    "path": "results/ap_diagnosis/crosscheck.csv",
+    "local": "inp-crosscheck.csv",
+    "purpose": "independent sklearn cross-check of original INP-Former AP",
+    "git_blob_sha1": "14d0a0c2ed776af0f560cf7e380f848a63d9a12a",
+    "sha256": "a8345a62bbf1b1e5097691ba1d6a445c1eae7442f91ecc8375770c7d2d98d035",
+    "bytes": 14319,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9/results/ap_diagnosis/crosscheck.csv"
+  },
+  {
+    "id": "historiccost",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/archive/historical_cost_separate.csv",
+    "local": "historical-cost.csv",
+    "purpose": "historical training/resource archive only, explicitly different timing protocols",
+    "git_blob_sha1": "2aa5abe1dbac87ee19bef693e3348c774e0f12e1",
+    "sha256": "fdaaf707cb020e37f97f6716ca4e17ba5b32d844324ce7345fa262079144d696",
+    "bytes": 2700,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/archive/historical_cost_separate.csv"
+  },
+  {
+    "id": "asset-status",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/post-freeze-status.json",
+    "local": "",
+    "purpose": "baseline (only) preregistration, bounded asset and dependency inventory with protected identifiers not published here",
+    "git_blob_sha1": "a775b3058d9b56251be8edc0a6bbd89e8839936d",
+    "sha256": "c15f5f0984813cde51037086707e5577ffc40e80947239f002579b4d2aa2d0a8",
+    "bytes": 6926,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/post-freeze-status.json"
+  },
+  {
+    "id": "closure",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/terminal-stage-status.json",
+    "local": "",
+    "purpose": "binding of original 023 attempts and unresolved baseline fields",
+    "git_blob_sha1": "b3be69edda553acaf6a3b99c9d4ef63962e12847",
+    "sha256": "243ddc123bf40e5be8a0bab969fe4d604b66807ce900ec3f5e18cebb86e24522",
+    "bytes": 5418,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/terminal-stage-status.json"
+  },
+  {
+    "id": "baseline-audit",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/baseline-remediation.md",
+    "local": "",
+    "purpose": "author code versions, native bridge fail-closed, scoped search and evidence gaps",
+    "git_blob_sha1": "a799b5f78eff8ead98ba02bd26a93084429fa164",
+    "sha256": "c55458d007a15afc3c588bf6924788e072e384684f77470555f9d83a27074c8d",
+    "bytes": 6641,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/baseline-remediation.md"
+  },
+  {
+    "id": "author-bridge",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "tools/task023/baseline_adapter.py",
+    "local": "",
+    "purpose": "separates callback geometry from native-author bridge NotImplementedError",
+    "git_blob_sha1": "d5bddfcee8ceb0f4bfa99aab8df01b63fb3440e2",
+    "sha256": "e84c46f43ebccd9ea7131411c8d4e2c0acad169103962a9d55eb8e9d43fd56df",
+    "bytes": 12502,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/tools/task023/baseline_adapter.py"
+  },
+  {
+    "id": "weights",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/local-s-weights-preflight.json",
+    "local": "",
+    "purpose": "bounded existing weight presence and identity checks, without downloading or reopening weights",
+    "git_blob_sha1": "35d88e5f760a99772de941d3588aa21e278dba01",
+    "sha256": "d4a66d912a8f865810210890da6b6268b74a11494d4429f9c58e40db6c3a4011",
+    "bytes": 4025,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/local-s-weights-preflight.json"
+  },
+  {
+    "id": "historical-settings",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/sources.md",
+    "local": "",
+    "purpose": "evaluation/illumination/normal fitting/training comparability and paper version notes",
+    "git_blob_sha1": "2f54cd4417281a54c4f77eacd695f609a9015403",
+    "sha256": "74154f291491f39da41c02402029789da1452822451a5611c4ee1b7795d73c97",
+    "bytes": 5883,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/sources.md"
+  },
+  {
+    "id": "author-plan",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/asset-plan.json",
+    "local": "",
+    "purpose": "asset identity and license scope; no downloads",
+    "git_blob_sha1": "8ef123fb7bac2c83726e9c99ae5097360738fb39",
+    "sha256": "c7b8f5520bb21c2bb9f6c0ca00b54d50aaad35f28de6d7c4024eee2ec095fc08",
+    "bytes": 6230,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/asset-plan.json"
+  },
+  {
+    "id": "s-input-identity",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/task023a_mask_sensitivity/audit/independent-historical-vitb.json",
+    "local": "",
+    "purpose": "read-only historical H alignment across B and S",
+    "git_blob_sha1": "627bce0158f3243e4d74d43bb212b111031649da",
+    "sha256": "b3ebe38ae94e4484e81312afdba999c1a4330be5b5f11b9bf7b3f2ac72f05739",
+    "bytes": 2713,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/task023a_mask_sensitivity/audit/independent-historical-vitb.json"
+  },
+  {
+    "id": "s-history",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "reports/TASK-023A-MASK-SENSITIVITY.md",
+    "local": "",
+    "purpose": "post-hoc H/N score and H-only historic-ViT-B compatibility; original task not reopened",
+    "git_blob_sha1": "d41cbbf4639498b0ba37807cf2e6309e1dd0aa54",
+    "sha256": "dc3f7390d54dbfe4bc1b3c874ce6518e17d5256503f5244f2bb79e26d6ba84d5",
+    "bytes": 15149,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/reports/TASK-023A-MASK-SENSITIVITY.md"
+  },
+  {
+    "id": "p2-reproduction",
+    "ref": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+    "path": "reports/TASK-005-REPORT.md",
+    "local": "",
+    "purpose": "strict, original and stabilized reproductions; historical training and common baseline settings",
+    "git_blob_sha1": "5aa71912844383923c2914985854b7fce8081b8e",
+    "sha256": "2da5118ed831d40256745c4ed830d85d3c611856489df34fc0c7ce87d710e42b",
+    "bytes": 11780,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9/reports/TASK-005-REPORT.md"
+  },
+  {
+    "id": "023-protocol",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/protocol.json",
+    "local": "",
+    "purpose": "intentionally different controlled AnomalyDINO/PatchCore protocols",
+    "git_blob_sha1": "db1c3ee092c44dea6e05d7c9379a122f49633d14",
+    "sha256": "1ae9d4e5909b317c97363df478fcc47b2a1e6e81e48c6c9321f357b2a2e21f42",
+    "bytes": 3060,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/protocol.json"
+  },
+  {
+    "id": "source-manifest",
+    "ref": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "path": "results/backbones_baselines/archive/manifest.json",
+    "local": "",
+    "purpose": "independent earlier binding of primary small tables (checksums only)",
+    "git_blob_sha1": "0761fe27e8e8c8d0f0468ddfe50202b6e4c4636a",
+    "sha256": "0791991c08f87ef5e18afb308da8369ece0f027b3fa7f7810545745683ff5376",
+    "bytes": 10499,
+    "source_url": "https://github.com/xinnan369/anomaly/blob/745da52a80cea4a2d1d028ea50618bdfcef188e7/results/backbones_baselines/archive/manifest.json"
+  }
+]

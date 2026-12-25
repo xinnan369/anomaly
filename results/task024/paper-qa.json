@@ -1,0 +1,272 @@
+{
+  "scope": "Local CPU integration and layout review, not new scoring, third-party replication, owner scientific acceptance or journal submission.",
+  "pdf_path": "paper/task024/main.pdf",
+  "pdf_sha256": "fed4c1984e2e1a6d80f2bd9054ac46acf909217ffc0de1da450dac8d9da7e87a",
+  "pdf_bytes": 519135,
+  "engine": "This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.7.2)  25 DEC 2026 00:00",
+  "build_calls": [
+    "pdflatex (no shell escape, installer disabled)",
+    "bibtex",
+    "pdflatex",
+    "pdflatex"
+  ],
+  "pdf_components": {
+    "primary_contrasts": 8,
+    "in_text_table_numeric_checks": 48,
+    "macro_cells": 24,
+    "records_in_separate_efficiency_audit": 1475,
+    "cited_bibliography_keys": 25,
+    "vector_figure_pairs": 6,
+    "main_pdf_pages": 13,
+    "pinned_source_records_E": 23,
+    "file_manifest_checked": false
+  },
+  "bibliography_items": 25,
+  "bibtex_warnings": 0,
+  "unresolved_latex_references": 0,
+  "overfull_hboxes": 0,
+  "overfull_vboxes": 0,
+  "figure_pairs": 6,
+  "literal_tables_in_main_pdf": 5,
+  "source_tex_table_fragments": 8,
+  "source_inputs": "Fixed aggregate tables only; source filenames/SHAs in manuscript-sources.csv and component manifests.",
+  "component_exit_receipts": [
+    {
+      "component": "A",
+      "command": "python -B results/task024/literature/validate_literature.py",
+      "cwd": "repository root",
+      "exit": 0,
+      "stdout_tail": [
+        "{\"cutoff\": \"2026-12-25\", \"formal_dois\": 22, \"formally_published\": 25, \"literal_query_rows\": 53, \"nearest_comparison_rows\": 14, \"peer_review_not_equivalent_across_tracks\": true, \"records_by_publication_year\": {\"1956\": 1, \"2015\": 1, \"2021\": 1, \"2022\": 2, \"2023\": 1, \"2024\": 8, \"2025\": 5, \"2026\": 6}, \"source_to_claim_rows\": 25, \"unresolved_evidence_keys\": 0}"
+      ]
+    },
+    {
+      "component": "B",
+      "command": "python -B -m unittest discover -s tests/task024 -p test_efficiency_recomputation.py -v",
+      "cwd": "repository root",
+      "exit": 0,
+      "stdout_tail": [
+        "",
+        "OK"
+      ]
+    },
+    {
+      "component": "C1",
+      "command": "python -B audit_baselines.py --check",
+      "cwd": "results/task024/baselines",
+      "exit": 0,
+      "stdout_tail": [
+        "PASS: 8 verified input tables; 20 pinned sources; 170 coverage cells; 3 separate panels; 5 artifacts."
+      ]
+    },
+    {
+      "component": "C2",
+      "command": "python -B -m unittest -v test_audit_baselines.py",
+      "cwd": "results/task024/baselines",
+      "exit": 0,
+      "stdout_tail": [
+        "",
+        "OK"
+      ]
+    },
+    {
+      "component": "D",
+      "command": "python -B tools/task024/check_figures.py",
+      "cwd": "repository root",
+      "exit": 0,
+      "stdout_tail": [
+        "PASS: 6 SVG/PDF pairs, 7 tables, 40 class effects, archived ratios & masks."
+      ]
+    }
+  ],
+  "page_review_method": "Poppler rasterized each final page; checked textual bounding boxes in page coordinates plus a visual pass over every raster page. No copies of page images, metadata with local paths, private files or build logs included.",
+  "page_visual_checks": [
+    {
+      "page": 1,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        67.7,
+        106.0,
+        529.2,
+        805.7
+      ],
+      "visible": "Title, abstract, introduction; no bold/regular collisions."
+    },
+    {
+      "page": 2,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        67.3,
+        66.4,
+        529.2,
+        805.7
+      ],
+      "visible": "Related work, first geometry equation; all citations resolve."
+    },
+    {
+      "page": 3,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        67.7,
+        70.0,
+        529.2,
+        805.7
+      ],
+      "visible": "Matching equation, pseudocode, science protocol; native glyphs legible."
+    },
+    {
+      "page": 4,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        68.0,
+        80.0,
+        529.2,
+        805.7
+      ],
+      "visible": "Four-phase geometry and two-domain protocol; axes, phase symbols and caption visible."
+    },
+    {
+      "page": 5,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        66.9,
+        70.0,
+        529.2,
+        805.7
+      ],
+      "visible": "Eight primary contrasts and both interval columns; no clipped minus signs."
+    },
+    {
+      "page": 6,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        68.0,
+        78.0,
+        529.2,
+        805.7
+      ],
+      "visible": "Paired intervals and the three mechanism endpoints; separate legends visible."
+    },
+    {
+      "page": 7,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        67.5,
+        68.4,
+        529.2,
+        805.7
+      ],
+      "visible": "Latency/AP diagram and cost text; measured and theoretical budget distinguished."
+    },
+    {
+      "page": 8,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        68.0,
+        80.2,
+        529.2,
+        805.7
+      ],
+      "visible": "Class effects in two cohorts and failures; interval legend readable."
+    },
+    {
+      "page": 9,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        67.7,
+        80.0,
+        528.6,
+        805.7
+      ],
+      "visible": "H/N and alarm figure, common-support baseline table; missing entries remain dashes."
+    },
+    {
+      "page": 10,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        67.7,
+        70.0,
+        528.6,
+        805.7
+      ],
+      "visible": "Discussion, limitations, conclusion and pending declarations."
+    },
+    {
+      "page": 11,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        67.7,
+        66.4,
+        528.6,
+        805.7
+      ],
+      "visible": "Ablation, mask populations and threshold risk tables; small figures and denominator labels readable."
+    },
+    {
+      "page": 12,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        68.0,
+        70.0,
+        529.2,
+        805.7
+      ],
+      "visible": "Timing chronology, reproducibility, follow-up and first references."
+    },
+    {
+      "page": 13,
+      "size_pt": [
+        595.3,
+        841.9
+      ],
+      "text_bounds_pt": [
+        68.0,
+        70.0,
+        529.2,
+        805.7
+      ],
+      "visible": "Remaining references; page ending and hanging indents within margins."
+    }
+  ],
+  "formatting_fixes_before_freeze": [
+    "Used the locally installed scalable Latin Modern font to resolve a preliminary font-expansion failure.",
+    "Corrected the supplementary mask-population caption and refreshed panel legend to match the exact H/N transformations.",
+    "Final standalone rebuild used a separate render cache; no first-pass draft artifacts were included."
+  ]
+}

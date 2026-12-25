@@ -1,0 +1,3 @@
+method,lamp_view_banks,reference_objects_per_category,reference_source_frames_before_augmentation,source_query_frames,fused_views,fp32_fused_map_bytes_conditional,measured_walltime,measured_peak_GPU_RAM,measured_asset_download_bytes,source_note
+PatchCore,1200,18,21600,83880,8388,1683505152,NA,NA,NA,One future authorized evaluation only; geometry fixture and parity required. No claim about embeddings or coreset intermediate cost.
+AnomalyDINO,1200,1,1200,83880,8388,1683505152,NA,NA,NA,One fixed shot per category and seed 0. Normal reference rotations and PCA add unmeasured work; no parameter sweep.

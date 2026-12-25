@@ -1,0 +1,22 @@
+TASK-024B independent offline verification
+
+Inputs: 87 pinned public Git blobs on 0b91d494c0e6650ba6dbfa3052956c8b243b1ac6.
+CPU-only; no hardware timing replay, raw data, downloaded files or GPU work.
+Command: python -B tools/task024/recompute_efficiency.py --repo V3_CHECKOUT --out results/task024/efficiency
+Status: PASS (two successive independent script invocations, 13 JSON/CSV evidence files byte-identical).
+Raw records=1475, comparison entries=189, largest absolute historical difference=2.1316282072803006e-14.
+
+Command: python -B -m unittest discover -s tests/task024 -p test_efficiency_recomputation.py -v
+test_actual_keys_sha_and_batch_shape (test_efficiency_recomputation.TestEfficiency.test_actual_keys_sha_and_batch_shape) ... ok
+test_bank_fp16_footprint_and_illumination_count (test_efficiency_recomputation.TestEfficiency.test_bank_fp16_footprint_and_illumination_count) ... ok
+test_complete_balanced_latin_order (test_efficiency_recomputation.TestEfficiency.test_complete_balanced_latin_order) ... ok
+test_equal_class_empirical_quantile_not_pooled (test_efficiency_recomputation.TestEfficiency.test_equal_class_empirical_quantile_not_pooled) ... ok
+test_input_count_and_nonfinite_time (test_efficiency_recomputation.TestEfficiency.test_input_count_and_nonfinite_time) ... ok
+test_missing_or_duplicate (test_efficiency_recomputation.TestEfficiency.test_missing_or_duplicate) ... ok
+test_order_matters (test_efficiency_recomputation.TestEfficiency.test_order_matters) ... ok
+test_repeats_medians_bootstrap_and_loco (test_efficiency_recomputation.TestEfficiency.test_repeats_medians_bootstrap_and_loco) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.086s
+
+OK

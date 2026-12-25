@@ -1,0 +1,73 @@
+{
+  "task": "TASK-024 / issue 75",
+  "audit": "Independent read-only manuscript, evidence and typesetting review; reviewer did not author streams A–E",
+  "reviewed_on": "2026-12-25",
+  "verdict": "GO_FOR_DRAFT_PR_AND_AUTHOR_REVIEW",
+  "not_authorized": [
+    "merge",
+    "manuscript submission",
+    "new experiment",
+    "comparison against unsealed data"
+  ],
+  "candidate": {
+    "pdf": "paper/task024/main.pdf",
+    "sha256": "fed4c1984e2e1a6d80f2bd9054ac46acf909217ffc0de1da450dac8d9da7e87a",
+    "bytes": 519135,
+    "pages": 13,
+    "figures": 6,
+    "numbered_tables": 5,
+    "linked_citations": 25
+  },
+  "lookup": {
+    "base": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+    "v3": "0b91d494c0e6650ba6dbfa3052956c8b243b1ac6",
+    "eye": "9042682c27b6e0fce9fdf0e72800c95d8fbc0b48",
+    "vits": "745da52a80cea4a2d1d028ea50618bdfcef188e7",
+    "frozen_source_blob_checks": 23
+  },
+  "independent_recalculation": {
+    "timing": "Read only the de-identified category/ordinal/repeat/position/seconds ledger at V3. Verified 1,475 unique method/repeat rows on 59 normal development specimens; each method occupied every order position for each specimen. Independent per-specimen five-repeat median and equal class means; PCG64(420211), 10,000 within-class paired resamples, linear percentile limits.",
+    "class_equal_mean_seconds_A_B_P_C20_B40": [
+      19.6005766358,
+      33.495634917,
+      33.7459429156,
+      33.2489219925,
+      58.1111539351
+    ],
+    "c20_percent_time_saved_from_b40": 42.7839240128,
+    "b40_over_c20": 1.7477605424,
+    "saving_interval_95_pct": [
+      42.2903305956,
+      43.3048674365
+    ],
+    "scope": "One recorded RTX 3090 ViT-B implementation, normal development only. No live timing or inference.",
+    "primary": "Reconstructed all eight macro differences and signs from ten category point tables; checked the 95% and family-adjusted bounds against their pinned aggregate source (not pixel-level bootstrapping). All 48 printed numeric entries in Table 1 agree at printed precision.",
+    "deltas_pp_in_order_C_minus_ordinary_then_C_minus_full": {
+      "ViT-B/H": [
+        0.32948074,
+        0.0003941
+      ],
+      "ViT-S/H": [
+        0.30706978,
+        -0.03276676
+      ],
+      "ViT-S/N": [
+        0.35235196,
+        -0.02683525
+      ],
+      "Eyecandies": [
+        0.30178649,
+        -0.04133566
+      ]
+    },
+    "mask": "Rechecked both DID values (0.04528218 and 0.00593151 pp); both paired adjusted intervals cross zero. Identical underlying ViT-S predictions, not independent cohorts or proof of equivalence. ViT-S/N C-minus-full upper adjusted endpoint is below zero; above the noninferiority floor is not equality.",
+    "risk": "H/N have 68/0 empty anomalous specimens; the positive pixel counts are 88383/282328; the reference C threshold flags 177/200 normal specimens on ViT-S, not 178/200 (that value belongs to ViT-B/H). ViT-B C20-P net +407223 false positives, +64 true positives, partitioned by background cohort.",
+    "baseline": "Independently recomputed 41 available macro AP entries for all ten categories, nine excluding Doll, and Doll alone; the 17 x 10 coverage grid keeps original Doll failures and a stabilized alternative separate. No compliant PatchCore/AnomalyDINO formal predictions. M2AD is the dataset, not a method."
+  },
+  "method_scope": "Verified O/H/V/D native valid borders, clamped bilinear inverse alignment to 63 x 63, scalar mean, frozen LOO matching/counterbalanced directions, matching cardinalities and empirical MSE formula against the frozen phase implementation. C versus R lacks consistent AP significance. P remains the reference. ViT-B/Vit-S are compared descriptively only under H. Eyecandies 7 original plus 3 post-hoc classes, 260 normal/240 anomalous specimens; eight mirror archives lack independent publisher binding. Original TASK-023 is partial, not retroactively passed by 023A.",
+  "literature": "All 25 unique bibliography keys are cited and present in the verification table, 19 dated 2024–2026. Independently spot-checked closest operator prior (Docherty et al. 10.1002/aisy.202501094, shifting/inverse transform/feature averaging), the Zhang et al. multi-light reverse-distillation precedent (10.1109/CASE59546.2024.10711818), and distinction between M2AD published inventory (999) and study cohort (299+699); no worldwide priority claim.",
+  "typesetting": "Read the final PDF and all thirteen rendered pages; 6 vector figures, 5 captioned tables, 25 citations, all references resolved. On A4 595.28 x 841.89 pt, aggregate text bounds were x [66.87,529.18], y(top-origin) [66.43,805.68]; no empty page, cropped text, overlap, missing chart or unresolved reference seen. No overfull line in the final log. Applicant-independent author/funding/declaration placeholders are explicitly reserved for the authors.",
+  "changes_rechecked": "Introduction now distinguishes paired C and ordinary B at matched budget from full sampling at twice their budget; backbone differences are described only under H, mask sensitivity within fixed ViT-S predictions.",
+  "limits": "This is a distinct technical and document audit of the fixed artifacts, not a new blind test, a new invocation of the historical scoring pipeline, formal independent external acceptance, or a submission-readiness claim. No raw specimen identifiers, labels, predictions, source images or weights opened.",
+  "packaging": "A repository-wide transfer-manifest verification, when recorded, is a separate check on the eventual PR bytes."
+}
