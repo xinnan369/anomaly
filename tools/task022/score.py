@@ -1,25 +1,28 @@
 """Separate post-seal scoring. Never imports or invokes a model and never reads test_private."""
 import argparse, time
+from io import BytesIO
 from pathlib import Path
 import numpy as np
 from PIL import Image
 import yaml
-from . import io,statistics as st
+from . import io,statistics as st,custody
 from .design import CLASSES,METHODS,require,allocations,ALL,PHASES,f24
 from .predict import verify_class
-def mask_image(p,shape):
-    with Image.open(p) as im:
+def mask_image(p,shape,digest=None):
+    raw=BytesIO(io.verified_bytes(p,digest)) if digest is not None else p
+    with Image.open(raw) as im:
         require(im.format=="PNG" and im.mode=="L" and im.size==tuple(shape),"unexpected official mask geometry/format")
         return np.asarray(im)>0
-def label(root,c,sid,shape):
+def label(root,c,sid,shape,expected=None):
     folder=io.rawdir(root,c,"test_public")
     require(sid.isascii() and sid.isdigit(),"identity")
-    p=io.below(folder,sid+"_metadata.yaml"); meta=yaml.safe_load(p.read_text(encoding="utf-8"))
+    def expected_hash(suffix):return None if expected is None else expected[suffix]
+    p=io.below(folder,sid+"_metadata.yaml"); meta=yaml.safe_load(io.verified_bytes(p,expected_hash("metadata.yaml")).decode("utf-8") if expected is not None else p.read_text(encoding="utf-8"))
     y=meta["anomalous"]
     require(type(y) in (bool,int) and y in (0,1),"nonbinary official metadata.anomalous")
-    source=mask_image(io.below(folder,sid+"_mask.png"),shape);union=np.zeros_like(source)
+    source=mask_image(io.below(folder,sid+"_mask.png"),shape,expected_hash("mask.png"));union=np.zeros_like(source)
     for k in ("bumps","dents","colors","normals"):
-        union |=mask_image(io.below(folder,sid+"_"+k+"_mask.png"),shape)
+        union |=mask_image(io.below(folder,sid+"_"+k+"_mask.png"),shape,expected_hash(k+"_mask.png"))
     require(np.array_equal(union,source) and (y!=0 or not source.any()),"official label or mask union mismatch")
     ids,area=st.regions(source)
     small=Image.fromarray(ids.astype(np.int32)).resize((224,224),Image.Resampling.NEAREST)
@@ -38,9 +41,9 @@ def readmaps(folder,rows,name):
         with np.load(io.below(folder,r["file"]),allow_pickle=False) as z: maps.append(z[name])
     a=np.stack(maps);require(a.dtype==np.float32 and a.shape==(50,224,224) and np.isfinite(a).all(),"invalid sealed map")
     return a
-def score_class(root,state,c,normal,seal):
+def score_class(root,state,c,normal,seal,label_manifest=None):
     folder=state/"public-prediction"/c;rows=seal["rows"]; des=normal["categories"][c]["design"]
-    ss=[label(root,c,r["sid"],r["shape"]) for r in rows];y=np.array([i for i,_,_ in ss]); m=np.stack([m for _,m,_ in ss])
+    ss=[label(root,c,r["sid"],r["shape"],None if label_manifest is None else label_manifest[r["sid"]]) for r in rows];y=np.array([i for i,_,_ in ss]); m=np.stack([m for _,m,_ in ss])
     cohort={"normal":int((y==0).sum()),"abnormal":int(y.sum()),"empty_abnormal_masks":int((~m.any((1,2))&(y==1)).sum())}
     cohort["mask_sums"]={k:sum(z[k] for _,_,z in ss) for k in ss[0][2]}
     require(cohort["normal"]==25 and cohort["abnormal"]==25,"official metadata: counts not 25/25: "+str(cohort))
@@ -106,6 +109,7 @@ def main(argv=None):
         d=state/"public-prediction"/c
         require(frozen["seals"][c]==io.sha(d/"seal.json"),"class seal changed")
         sealed[c]=verify_class(d,code,r["normal_sha256"],c)
+    labels=custody.label_guard(root,state,normal,r,code,frozen,sealed)
     d=state/"score";d.mkdir(exist_ok=True); outcomes={}; draws={}; failures={}
     for c in CLASSES:
         try:
@@ -117,14 +121,16 @@ def main(argv=None):
                 with np.load(d/(c+".npz"),allow_pickle=False) as z:draws[c]={k:z[k] for k in z.files}
                 continue
             io.marked(d/(c+"-started.json"),dict(code=code,prediction=frozen["seals"][c]))
-            ans,ww=score_class(root,state,c,normal,sealed[c]);io.write(d/(c+".json"),ans)
+            ans,ww=score_class(root,state,c,normal,sealed[c],labels["classes"][c]);io.write(d/(c+".json"),ans)
             with (d/(c+".npz")).open("xb") as f:np.savez(f,**ww)
             io.write(d/(c+"-sealed.json"),dict(prediction=frozen["seals"][c],out=io.sha(d/(c+".json")),draws=io.sha(d/(c+".npz"))))
             outcomes[c]=ans;draws[c]=ww
+            print(f"SCORED {c} {len(outcomes)}/10",flush=True)
         except (ValueError,TypeError,KeyError,OSError) as exc:
             failures[c]=type(exc).__name__+": "+str(exc)
             p=d/(c+"-failed.json")
             if not p.exists():io.write(p,{"reason":failures[c]})
+            print(f"FAILED {c}: {type(exc).__name__}",flush=True)
     total=st.summary(draws) if len(draws)==10 else None
     status="SCORED" if total and not failures else "PARTIAL"
     if status=="SCORED" and any(v["aupro"]["status"]!="OK" for rr in outcomes.values() for v in rr["methods"].values()):

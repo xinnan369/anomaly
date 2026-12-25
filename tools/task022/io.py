@@ -7,7 +7,10 @@ RESULT=ROOT/"results/eyecandies_transfer"
 BASE="b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9"
 BRANCH="research/task-022-eyecandies"
 PROTECTED=("tools/task022","tools/attribution","tools/comprehensive","vicad_syn",
-           "tests","instructions/TASK-022.md","results/eyecandies_transfer/config.json")
+           "tests","instructions/TASK-022.md","results/eyecandies_transfer/config.json",
+           "instructions/TASK-022-FORMAL-AUTHORIZATION.md")
+REVISION_PARENT="8e4207d47e4d1c858cb97e8d421c8bc91f9b01d0"
+REVISION_FILES={"tools/task022/io.py","tools/task022/statistics.py","tools/task022/predict.py","tools/task022/score.py","tools/task022/custody.py","tools/task022/formal_handoff.py","tools/task022/formal_normal_root.py","tools/task022/stage_public.py","tests/task022/test_formal_revision.py","instructions/TASK-022-FORMAL-AUTHORIZATION.md"}
 def sha(p):
     h=hashlib.sha256()
     with Path(p).open("rb") as f:
@@ -29,8 +32,16 @@ def frozen():
     require(re.fullmatch(r"[a-f0-9]{40}",tag) and git("branch","--show-current")==BRANCH,"branch")
     git("merge-base","--is-ancestor",tag,"HEAD")
     require(git("rev-parse",tag+"^")==BASE and not git("status","--porcelain"),"freeze/dirty worktree")
-    require(not git("diff","--name-only",tag,"HEAD","--",*PROTECTED),"protocol drift")
-    return tag
+    rev=cfg.get("approved_revision_commit")
+    if rev is None:
+        require(not git("diff","--name-only",tag,"HEAD","--",*PROTECTED),"protocol drift")
+        return tag
+    require(re.fullmatch(r"[a-f0-9]{40}",rev) and cfg.get("revision_parent")==REVISION_PARENT
+            and git("rev-parse",rev+"^")==REVISION_PARENT,"invalid approved revision parent")
+    git("merge-base","--is-ancestor",tag,rev);git("merge-base","--is-ancestor",rev,"HEAD")
+    require(set(git("diff","--name-only",tag,rev,"--",*PROTECTED).splitlines())==REVISION_FILES,"unapproved revision scope")
+    require(not git("diff","--name-only",rev,"HEAD","--",*PROTECTED),"revised protected protocol drift")
+    return rev
 def below(root,*pieces):
     root=Path(root).resolve(strict=True)
     p=root

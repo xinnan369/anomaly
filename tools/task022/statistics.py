@@ -79,21 +79,58 @@ def near(x,m):
                             fp=fp if cut is not None else None,denominator=den,
                             fpr=rate(fp,den) if cut is not None else None))
     return ans
+def audited_aupro(x,m):
+    """Approved TASK-022-only mathematical zero correction; raw official NaN is retained.
+    Only the default frozen ADEval CPU path can qualify; all unrelated errors stay blocked.
+    """
+    import math
+    from tools.attribution.phase_revised_metrics import region_histograms_bound,MetricBlocked,independent_integral
+    receipt={}
+    try:
+        p,n,raw=region_histograms_bound(x,m,"cpu",receipt=receipt)
+        return p,n,raw,None
+    except MetricBlocked as exc:
+        if str(exc)!="BLOCKED_IMPLEMENTATION official ADEval curve integral mismatch":
+            raise
+        try:
+            cut=receipt["cut"]
+            p=np.asarray(receipt["positive"],dtype=np.float64);n=np.asarray(receipt["negative"],dtype=np.float64)
+            P,N=float(np.sum(p)),float(np.sum(n))
+            good=(m.any() and not m.all() and p.shape==n.shape==(len(x),52)
+                  and np.isfinite(p).all() and np.isfinite(n).all() and (p>=0).all() and (n>=0).all()
+                  and math.isfinite(P) and math.isfinite(N) and P>0 and N>0
+                  and receipt["stage"]=="official_parity" and receipt["official_30_finite"] is False
+                  and receipt["official_30"]=="nan" and cut["straddles"] is True
+                  and cut["left"][0] <= .30 < cut["right"][0] and cut["width"]>0
+                  and cut["left"][1]==cut["right"][1]==cut["rect_denominator"]==0 and cut["rect_ratio"] is None
+                  and math.isfinite(cut["interpolation"]) and 0<=cut["interpolation"]<=1
+                  and all(receipt[str(k)]["reference"]==receipt[str(k)]["actual"]==0
+                          and independent_integral(p.sum(0),n.sum(0),k)==0
+                          and float(region_integral(p.sum(0),n.sum(0),k))==0 for k in (.30,.05)))
+        except (ValueError,TypeError,KeyError,ArithmeticError):
+            raise exc
+        if not good:raise
+        evidence=dict(status="DEFINED_ZERO_CUT",official_30=receipt["official_30"],official_error=str(exc),
+                      hist_positive_mass=P,hist_background_mass=N,cut=cut,
+                      independent_AUPRO30=0.,independent_AUPRO05=0.,approved_rule="strict zero PRO straddle only; no imputation")
+        return p,n,0.,evidence
+
 def metrics(x,m,y,cut,w,aupro=None):
     """Fixed-threshold and ADEval scores. A missing optional endpoint never erases AP."""
     require(x.dtype==np.float32 and m.dtype==bool and len(y)==len(m) and not m[y==0].any(),"score role/label mismatch")
     draws=ap(x,m,w);ref=direct_ap(x,m)
     require((ref is None and np.isnan(draws[0])) or (ref is not None and abs(draws[0]-ref)<1e-10),"independent AP mismatch")
-    if aupro is None:
-        from tools.attribution.phase_revised_metrics import region_histograms_bound as aupro
     if not m.any() or m.all():
         pro=dict(status="UNDEFINED",reason="no positive regions or no background")
     else:
         try:
-            p,n,raw=aupro(x[:,None],m[:,None],"cpu")
+            evidence=None
+            if aupro is None:p,n,raw,evidence=audited_aupro(x[:,None],m[:,None])
+            else:p,n,raw=aupro(x[:,None],m[:,None],"cpu")
             vals=[float(region_integral(p.sum(0),n.sum(0),cap)) for cap in (.3,.05)]
             require(np.isfinite(vals).all() and abs(vals[0]-raw)<1e-10,"invalid histogram integral")
             pro=dict(status="OK",AUPRO30=vals[0],AUPRO05=vals[1],bins=50,backend="ADEval CPU")
+            if evidence is not None:pro.update(backend="ADEval CPU histogram / verified zero-cut integral",zero_cut_receipt=evidence)
         except (ValueError,RuntimeError,ImportError,ArithmeticError) as e:
             pro=dict(status="BLOCKED_METRIC",reason=type(e).__name__+": "+str(e))
     return dict(ap_fraction=ref,aupro=pro,fixed=background(x,m,y,cut),near=near(x,m)),draws
