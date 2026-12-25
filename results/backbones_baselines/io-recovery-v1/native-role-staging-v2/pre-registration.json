@@ -1,0 +1,87 @@
+{
+  "schema": "task023-original-byte-native-role-staging-v2-preregistered",
+  "status": "SYNTHETIC_PASS_PENDING_INDEPENDENT_GRAY_AND_ROLE_ADMISSION",
+  "review_comment": 8058375155,
+  "accepted_format_commit": "999dcea87253b2a9d64a1ddbbd3a3edf9adca770",
+  "source_authority": {
+    "native_ledger_sha256": "b473a5856a862a8fecb365d7caed5f17f1cfbc3900bccd3d21a86119b3cb4e37",
+    "source_manifest_sha256": "2a04100ac37b2259262253636863e0b231b9bfee3575bb25fd98b82b6347132c",
+    "sharing_manifest_sha256": "595fcad0bb0ace056504b2780cb8687ad920a1221d646712a8cb667e613939d8",
+    "plan_sha256": "d7ea242cc2174b2d037cad80608cd97f883c84da8eadb81d0aeaf71f4da84362",
+    "independent_plan_sha256": "48dc205b70dd69dba13372c1900f9015c927b1feb746d7c25926aa7783cc7f48",
+    "source_files": 5080,
+    "native_bytes": 16969333,
+    "shared_refs": 50800,
+    "explicit_NoMask": 33080,
+    "historical_order_bindings": 120,
+    "seen_objects": 699,
+    "views": 8388
+  },
+  "predecessors": {
+    "old_native_zero_materialization_failure_sha256": "edf06c0cc79412ce636770e8a14cdb428724248bbc14346cd913fba793cf433c",
+    "accepted_format_receipt_sha256": "47dbf16451467bae2d94d3b5b6abea0a5a5e8911b7b8ddafcb7c7ba67a5cb25e",
+    "accepted_format_terminal_sha256": "47002949f4c7f642f5ccdae2df23969b806750af7fc1345af5b3c6d176f204db",
+    "prior_readonly_format_producer_sha256": "9adb4259c69911396e75bd947ea599aef423e5d1ce1fd30c289efc2064ab5305",
+    "gray_derivative_code_sha256": "699463367330d80420b9afe4f64628acadba3ff7a973126cb07365c529715cfc"
+  },
+  "implementation": {
+    "draft_unrun_sha256": "0d176848ddde8e6eea7b628ebe73095ac11463d59e76be3cd336df05204f83b7",
+    "actual_private_code_sha256": "c62cb4297f73afd00d528c396f6362157b4630b57f84bc8a6f165c773511ea8d",
+    "rootless_per_file_readonly_namespace": true,
+    "same_successful_actual_fmt_mechanism": true,
+    "input_mode": "L",
+    "geometry": [
+      1024,
+      1024
+    ],
+    "channel_type": "uint8",
+    "source_reads_limit": 5080,
+    "source_bytes_limit": 16969333,
+    "new_role_regular_file_copy_multiplicity": 1,
+    "require_full_destination_sha256_and_independent_recheck": true,
+    "dest_file_mode": "0400",
+    "dest_directory_mode": "0500",
+    "old_and_new_real_lane_never_reused": true,
+    "failed_partial_not_eligible": true,
+    "scope_before_after_eight_formal_absence_paths": true,
+    "public_redacted_source": "native-role-staging-redacted.py.txt"
+  },
+  "toy": {
+    "toy-pass-terminal.json": {
+      "sha256": "45752b764f6296e5fe6724fd88db521e80b972860f1b699688217dd643a76045",
+      "status": "COMPLETE"
+    },
+    "toy-pass-staging-receipt.json": {
+      "sha256": "c168f5b00a05a2c91b7ef54e499e6a3fa82aca2deb9f5b10aad45cb1648adc7f",
+      "status": "STAGED_PENDING_INDEPENDENT_REVIEW"
+    },
+    "toy-hashfail-terminal.json": {
+      "sha256": "167bd9ec88c24c22afc138c31c53c3ee72af14de086e88aafe86cab2814ae1ec",
+      "status": "STOP_RETAINED_NO_RETRY"
+    },
+    "toy-hashfail-staging-receipt.json": {
+      "sha256": "8b6f499368e63206b466f2547a7e11b17b527d6e102ba6887daf46c7341b1338",
+      "status": "STOP_RETAINED"
+    },
+    "toy-formatfail-terminal.json": {
+      "sha256": "eb0f8116a7d9d1ee0e6dc3203beb65ecd10f2e0dd5682f0ea07c3726a07e5984",
+      "status": "STOP_RETAINED_NO_RETRY"
+    },
+    "toy-formatfail-staging-receipt.json": {
+      "sha256": "23c6aec8742094c0e687df761f9c122ade3726f46c59a74810431b8b10ecf758",
+      "status": "STOP_RETAINED"
+    }
+  },
+  "science_state": {
+    "real_new_role_lane_exists": false,
+    "new_role_original_pixel_reads": 0,
+    "formal_labelprep": 0,
+    "formal_score": 0,
+    "additional_predictions": 0,
+    "no_new_value_domain_audit": true,
+    "no_resize": true,
+    "no_threshold": true,
+    "generated_masks": 0,
+    "source_files_written": 0
+  }
+}
