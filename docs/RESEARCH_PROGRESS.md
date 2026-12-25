@@ -65,3 +65,24 @@ GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B
 ### TASK-020 · #66
 
 完成一次已见数据的事后小表复算、独立审计和三幅矢量图。未访问原始测试资产，不追加 attempt，不启动 TASK-021。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+
+## TASK-022 · Eyecandies 六光照迁移
+
+基于已验收 020 直接冻结，代码、清单、探针、独立预测与评分、合成审计、未测图表齐备；真实参考/校准/开发/评价 0/180、0/500、0/500、0/500。阻塞点为资产、完整性及许可，未占用其他计时设备。 [独立报告](../reports/TASK-022-EYECANDIES.md)。
+
+2026-12-24：[十包运输及目录核对](../reports/TASK-022-CPU-PREPARATION.md)、[真实权重/合成输入 GPU 联调](../reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)通过。正常拟合、校准、开发、公开评分仍是 0/180、0/500、0/500、0/500。
+
+2026-12-25：[180参考、500正常校准、500正常开发](../reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)十类预备执行完成；真实缺陷公测0/500。
+
+2026-12-25：[正式边界和交接静态准备](../reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)完成，73项正常工件与40库复核，无真实样本/公测访问；正式0/500。
+
+2026-12-25：授权后正常-only隔离根66,000文件重新核验samefile，程序修订42项合成测试通过，正式回执待提交。
+
+[正式正常移交独立核验](../reports/TASK-022-FORMAL-NORMAL-FREEZE.md)完成，63正式工件、73原工件、40银行/11000身份复核，无需重训。公测在该回执前0/500。
+
+2026-12-25 [TASK-022 正式结果](../reports/TASK-022-FORMAL-EYECANDIES-RESULTS.md)：500/500正式预测封存、350/500正式评分；全部聚合据真实封存材料，PARTIAL。
+
+
+## TASK-022 · 2026-12-25 同一固定快照事后补评（原冻结结果仍 PARTIAL）
+原 [#70](https://github.com/xinnan369/anomaly/issues/70) 与原 [PR #72](https://github.com/xinnan369/anomaly/pull/72)：已接受原 500 件预测与七类评分/失败留证；经负责人委托的[独立验收及限定补评](https://github.com/xinnan369/anomaly/pull/72#issuecomment-8057987970)，仅 CPU 补评原缺失三类，原预测、七类分数和配对 draws 原字节保留。事后同一已见快照 10/10 类、500 件（260 正常/240 异常）；原数值判据 C12−B12 +0.30179 pp，97.5% 校正区间 [0.05413, 0.57382]、7/10 正向，C12−B24 −0.04134 pp，校正区间 [−0.16076, 0.06752]，两项事后数值门 PASS。原正式预登记实验仍为 PARTIAL，保留 P；非新盲测、非实测加速，也不证明最优配对优于随机平衡。已单独提交 [事后补评报告](../reports/TASK-022-POSTHOC-SNAPSHOT-RESULTS.md)；独立验收已复核数值，原 draft PR 不合并。

@@ -63,3 +63,24 @@
 [TASK-019 E1–E2](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [配对风险](../results/complementary_phases/normal-v1/development/risk.json)。TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。
 
 - [TASK-020 · 配对采样与误报来源机制研究](TASK-020-PAIRING-ATTRIBUTION.md)
+
+
+## TASK-022 · Eyecandies 六光照迁移
+
+六观测处理、逐类缺失项、编码预算与审批清单已归档；两个 AP 主对照未检验，不作非劣或真实工业外推。 [独立报告](TASK-022-EYECANDIES.md)。
+
+续查：[十包 CPU 准备](TASK-022-CPU-PREPARATION.md) · [冻结程序本机 CUDA 联调](TASK-022-LOCAL-CUDA-PREFLIGHT.md)。合成通过不构成六光照定位结果。
+
+[TASK-022：十类正常预备研究、独立复算与正式公测缺项](TASK-022-PREPARATORY-NORMAL-RESULTS.md)。
+
+[TASK-022：正式ADEval边界及正常工件交接静态审计](TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)。
+
+[TASK-022 负责人正式继续授权](../instructions/TASK-022-FORMAL-AUTHORIZATION.md)及[预公开修订证据](../results/eyecandies_transfer/formal-run/pre-public-preparation.json)。
+
+[TASK-022 正式正常冻结公测前回执](TASK-022-FORMAL-NORMAL-FREEZE.md)。
+
+[TASK-022 Eyecandies 正式公开一次评价报告](TASK-022-FORMAL-EYECANDIES-RESULTS.md)。
+
+
+## TASK-022 · 2026-12-25 同一固定快照事后补评（原冻结结果仍 PARTIAL）
+原 [#70](https://github.com/xinnan369/anomaly/issues/70) 与原 [PR #72](https://github.com/xinnan369/anomaly/pull/72)：已接受原 500 件预测与七类评分/失败留证；经负责人委托的[独立验收及限定补评](https://github.com/xinnan369/anomaly/pull/72#issuecomment-8057987970)，仅 CPU 补评原缺失三类，原预测、七类分数和配对 draws 原字节保留。事后同一已见快照 10/10 类、500 件（260 正常/240 异常）；原数值判据 C12−B12 +0.30179 pp，97.5% 校正区间 [0.05413, 0.57382]、7/10 正向，C12−B24 −0.04134 pp，校正区间 [−0.16076, 0.06752]，两项事后数值门 PASS。原正式预登记实验仍为 PARTIAL，保留 P；非新盲测、非实测加速，也不证明最优配对优于随机平衡。已单独提交 [事后补评报告](TASK-022-POSTHOC-SNAPSHOT-RESULTS.md)；独立验收已复核数值，原 draft PR 不合并。

@@ -1,0 +1,2881 @@
+[
+  {
+    "entry": {
+      "category": "CandyCane",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.57
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 4.25
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 5.9
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 7.52
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 9.17
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 2401843200,
+      "archive_sha256": "66ac74c9a3e60648395594d55058c625fb8dc720016983b60cf4e68415476f1c",
+      "category": "CandyCane",
+      "comparison": "independent previous official-acquisition copy; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:53:14.589524+00:00",
+      "normal_RGB_bytes": 1533820329,
+      "normal_file_count": 6600,
+      "seconds": 10.536,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.57
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 4.19
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 5.78
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 7.39
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 9.04
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 2803148800,
+      "archive_sha256": "8070c912a45083be79407fd3f241ebab0f7f933b757a96f837bfd87c5de4d26c",
+      "category": "ChocolateCookie",
+      "comparison": "independent previous official-acquisition copy; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:53:24.747633+00:00",
+      "normal_RGB_bytes": 1616798187,
+      "normal_file_count": 6600,
+      "seconds": 9.939,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.77
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 4.52
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 6.12
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 7.84
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 9.52
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 2748620800,
+      "archive_sha256": "dfda3b6bed41ccbcd7b3593f7cab893c7c3a49a3e81a79a01cde2c148955150f",
+      "category": "ChocolatePraline",
+      "comparison": "pinned mirror LFS object; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:53:35.096163+00:00",
+      "normal_RGB_bytes": 1621654844,
+      "normal_file_count": 6600,
+      "seconds": 10.325,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.37
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 3.88
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 5.47
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 7.07
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 8.64
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 2566348800,
+      "archive_sha256": "f4b30ab23bab5a9cc36df20c38b2b174040469d3ca0341b00fd60bbcb2848392",
+      "category": "Confetto",
+      "comparison": "pinned mirror LFS object; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:53:44.552906+00:00",
+      "normal_RGB_bytes": 1536036190,
+      "normal_file_count": 6600,
+      "seconds": 9.434,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.46
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 4.1
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 5.63
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 7.25
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 8.94
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 2886205440,
+      "archive_sha256": "d0ba4d61c8da2b12bb49a2e6e6cd1ca3d04661b6da0bce41cfcddc80140fe68d",
+      "category": "GummyBear",
+      "comparison": "pinned mirror LFS object; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:53:54.318772+00:00",
+      "normal_RGB_bytes": 1764532236,
+      "normal_file_count": 6600,
+      "seconds": 9.745,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.94
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 4.72
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 6.47
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 8.18
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 10.02
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 3562772480,
+      "archive_sha256": "dac3afb0090fe7b011b3b7fa7b85a5c2d63bcf954c63c427f65a632f671d3550",
+      "category": "HazelnutTruffle",
+      "comparison": "pinned mirror LFS object; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:54:05.231339+00:00",
+      "normal_RGB_bytes": 2087158442,
+      "normal_file_count": 6600,
+      "seconds": 10.892,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.39
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 4.01
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 5.69
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 7.37
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 9.01
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 2821570560,
+      "archive_sha256": "d06c1cb5cbbf28d12276cf75fe306541c4f2e83b5b0ba7484fb01fc7ee025958",
+      "category": "LicoriceSandwich",
+      "comparison": "pinned mirror LFS object; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:54:15.047972+00:00",
+      "normal_RGB_bytes": 1670805984,
+      "normal_file_count": 6600,
+      "seconds": 9.793,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.19
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 3.76
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 5.28
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 6.79
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 8.29
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 2396805120,
+      "archive_sha256": "2596ffb70882406b78e372f0e3dd7f19e7686a83833e833565e8211379bd40a8",
+      "category": "Lollipop",
+      "comparison": "pinned mirror LFS object; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:54:24.122781+00:00",
+      "normal_RGB_bytes": 1498926210,
+      "normal_file_count": 6600,
+      "seconds": 9.055,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.34
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 3.82
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 5.39
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 6.91
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 8.43
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 2518374400,
+      "archive_sha256": "8363bb917e91c399ea79da7e53551197a4b1c93a32a17a5fc520889886969ab9",
+      "category": "Marshmallow",
+      "comparison": "pinned mirror LFS object; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:54:33.352475+00:00",
+      "normal_RGB_bytes": 1471822607,
+      "normal_file_count": 6600,
+      "seconds": 9.206,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "event": "normal_rgb_progress",
+      "files": 1200,
+      "seconds": 2.2
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "event": "normal_rgb_progress",
+      "files": 2400,
+      "seconds": 3.7
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "event": "normal_rgb_progress",
+      "files": 3600,
+      "seconds": 5.24
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "event": "normal_rgb_progress",
+      "files": 4800,
+      "seconds": 6.78
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "event": "normal_rgb_progress",
+      "files": 6000,
+      "seconds": 8.3
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "archive_bytes": 2480097280,
+      "archive_sha256": "499523d5800c5add427a8efe84e94b59462766fa861c7bea00226faf28bde940",
+      "category": "PeppermintCandy",
+      "comparison": "pinned mirror LFS object; not author-published hash",
+      "counts": {
+        "train": 1000,
+        "val": 100
+      },
+      "event": "class_extracted",
+      "finished_utc": "2026-12-25T00:54:42.478258+00:00",
+      "normal_RGB_bytes": 1531229050,
+      "normal_file_count": 6600,
+      "seconds": 9.103,
+      "selection_counts": {
+        "calibration": 50,
+        "development": 50,
+        "reference": 18
+      },
+      "shape_histogram": {
+        "[512, 512]": 1100
+      }
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "audited_normal_specimens": 11000,
+      "confirmation_status": "NOT_FORMAL_DATASET_BINDING",
+      "duplicates": 0,
+      "normal_files": 66000,
+      "normal_rgb_png_crc_verifications": 66000,
+      "normal_role_counts": {
+        "calibration": 500,
+        "development": 500,
+        "reference": 180
+      },
+      "private_members_extracted": 0,
+      "public_mask_or_label_members_extracted": 0,
+      "public_rgb_members_extracted": 0,
+      "raw_whole_archive_hashes_match": 10,
+      "reference_selection_seed": 420220,
+      "seconds": 98.6,
+      "source_snapshot": "pinned prior transport SHA records; no publisher digest asserted",
+      "status": "PASS_NORMAL_ONLY_CUSTODY_PREPARATION",
+      "total_normal_bytes": 16332784079,
+      "utc": "2026-12-25T00:54:42.498578+00:00"
+    },
+    "log": "normal-extract-v3-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "elapsed_s": 30.87,
+      "files": 6600,
+      "total_files": 6600
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "elapsed_s": 77.59,
+      "files": 6600,
+      "total_files": 13200
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "elapsed_s": 124.15,
+      "files": 6600,
+      "total_files": 19800
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "elapsed_s": 169.82,
+      "files": 6600,
+      "total_files": 26400
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "elapsed_s": 216.45,
+      "files": 6600,
+      "total_files": 33000
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "elapsed_s": 264.47,
+      "files": 6600,
+      "total_files": 39600
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "elapsed_s": 309.34,
+      "files": 6600,
+      "total_files": 46200
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "elapsed_s": 353.62,
+      "files": 6600,
+      "total_files": 52800
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "elapsed_s": 397.62,
+      "files": 6600,
+      "total_files": 59400
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "elapsed_s": 442.64,
+      "files": 6600,
+      "total_files": 66000
+    },
+    "log": "native-normal-readback.stdout"
+  },
+  {
+    "entry": {
+      "event": "CUDA_NORMAL_ONLY_READY",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "remaining": 10,
+      "resource_samples": [
+        [
+          22181,
+          1
+        ],
+        [
+          22181,
+          1
+        ],
+        [
+          22181,
+          1
+        ]
+      ],
+      "utc": "2026-12-25T00:55:26.330658+00:00"
+    },
+    "log": "normal-fit-v1-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "seconds": 344.74,
+      "utc": "2026-12-25T01:01:42.523677+00:00"
+    },
+    "log": "normal-fit-v1-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1366.64,
+      "reference": 18,
+      "seconds": 24.26,
+      "utc": "2026-12-25T01:02:09.068959+00:00"
+    },
+    "log": "normal-fit-v1-20261225.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "event": "ORIGINAL_GATHER_NATIVE_READBACK_EQUIVALENCE",
+      "files": 6600,
+      "specimens": 1100,
+      "utc": "2026-12-25T01:05:55.723504+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "event": "ORIGINAL_REFERENCE_BANK_RESTORED",
+      "loo_reference": 18,
+      "seconds": 6.45,
+      "spotchecks": 48,
+      "utc": "2026-12-25T01:06:26.782531+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "ADEval_on_copied_normal_and_constructive_one_pixel_synthetic_mask_seconds": 0.10196508199442178,
+      "AP256_draws_normal_repeat_synthetic_masks_seconds": 0.14511376000882592,
+      "changed_only": "artificial resource mask: deterministic first argmax; no scientific formula changed; original failure retained; true zero official metric remains blocked until resolution",
+      "device_freeMiB_util": [
+        19426,
+        3
+      ],
+      "direction_ap_synthetic_mask_seconds": 0.1647410570003558,
+      "disk_free_bytes": 193000693760,
+      "estimated_normal_fit_and_queries_seconds": 1455.0448840040713,
+      "event": "REAL_NORMAL_RESOURCE_PROBE_RECOVERED",
+      "loo": 17,
+      "normal_queries": 1,
+      "normal_stage_RSS_peak_mib": 1961.0,
+      "original_reference_bank_seconds": 24.26,
+      "packages": {
+        "adeval": "1.1.0",
+        "numpy": "1.26.4",
+        "pillow": "10.4.0",
+        "pyyaml": "6.0.3",
+        "scipy": "1.13.0",
+        "torch": "2.2.2",
+        "torchvision": "0.17.2"
+      },
+      "query_all_directions_seconds": 1.2124448840040714,
+      "recovered_gamma_loo_and_reference_spotcheck_seconds": 6.446455174009316,
+      "reference": 18,
+      "status": "REAL_NORMAL_ONLY_RESOURCE_PROBE_PREPARATORY_WITH_CONSTRUCTIVE_SYNTHETIC_MASK",
+      "torch_peak_allocated_mib": 1688.71,
+      "torch_peak_reserved_mib": 2442.0,
+      "utc": "2026-12-25T01:06:28.461793+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 10,
+      "elapsed_s": 11.31,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19461,
+        59
+      ],
+      "mean_query_s": 1.071,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:06:38.124702+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 20,
+      "elapsed_s": 21.18,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19461,
+        51
+      ],
+      "mean_query_s": 1.022,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:06:48.037028+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 30,
+      "elapsed_s": 31.52,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19461,
+        69
+      ],
+      "mean_query_s": 1.019,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:06:59.810303+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 40,
+      "elapsed_s": 41.7,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19460,
+        69
+      ],
+      "mean_query_s": 1.015,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:07:09.989173+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 50,
+      "elapsed_s": 53.4,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19393,
+        71
+      ],
+      "mean_query_s": 1.043,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:07:21.738986+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 10,
+      "elapsed_s": 64.51,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19301,
+        65
+      ],
+      "mean_query_s": 1.053,
+      "stage": "development",
+      "utc": "2026-12-25T01:07:34.499757+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 20,
+      "elapsed_s": 74.54,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19361,
+        80
+      ],
+      "mean_query_s": 1.045,
+      "stage": "development",
+      "utc": "2026-12-25T01:07:44.531281+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 30,
+      "elapsed_s": 84.4,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19390,
+        63
+      ],
+      "mean_query_s": 1.037,
+      "stage": "development",
+      "utc": "2026-12-25T01:07:54.397032+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 40,
+      "elapsed_s": 95.39,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19301,
+        68
+      ],
+      "mean_query_s": 1.044,
+      "stage": "development",
+      "utc": "2026-12-25T01:08:07.088280+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "count": 50,
+      "elapsed_s": 105.8,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19300,
+        77
+      ],
+      "mean_query_s": 1.043,
+      "stage": "development",
+      "utc": "2026-12-25T01:08:17.502788+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "category": "CandyCane",
+      "complete_classes": 1,
+      "event": "FIRST_CLASS_COMPLETE_PREPARATORY_RECOVERED",
+      "formal_test_access": 0,
+      "utc": "2026-12-25T01:08:21.664621+00:00"
+    },
+    "log": "normal-first-class-recovery-v1.stdout"
+  },
+  {
+    "entry": {
+      "event": "CUDA_NORMAL_ONLY_READY",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "remaining": 9,
+      "resource_samples": [
+        [
+          22061,
+          68
+        ],
+        [
+          22061,
+          5
+        ],
+        [
+          22061,
+          8
+        ],
+        [
+          22061,
+          1
+        ]
+      ],
+      "utc": "2026-12-25T01:09:09.870807+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "io_variant": "independently native all-file readback + current frozen membership and frozen actual load_imgs verification",
+      "native_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+      "seconds": 0.55,
+      "utc": "2026-12-25T01:09:15.015633+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1366.64,
+      "reference": 18,
+      "seconds": 22.05,
+      "utc": "2026-12-25T01:09:37.067499+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 10,
+      "elapsed_s": 10.7,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        43
+      ],
+      "mean_query_s": 1.057,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:09:49.785920+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 20,
+      "elapsed_s": 21.02,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        69
+      ],
+      "mean_query_s": 1.036,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:10:00.081381+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 30,
+      "elapsed_s": 32.14,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        64
+      ],
+      "mean_query_s": 1.056,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:10:11.197036+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 40,
+      "elapsed_s": 43.37,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        79
+      ],
+      "mean_query_s": 1.069,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:10:24.639436+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 50,
+      "elapsed_s": 54.08,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        65
+      ],
+      "mean_query_s": 1.067,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:10:35.354731+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 10,
+      "elapsed_s": 64.65,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        66
+      ],
+      "mean_query_s": 1.064,
+      "stage": "development",
+      "utc": "2026-12-25T01:10:45.918959+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 20,
+      "elapsed_s": 74.99,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        66
+      ],
+      "mean_query_s": 1.06,
+      "stage": "development",
+      "utc": "2026-12-25T01:10:58.132656+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 30,
+      "elapsed_s": 85.59,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        78
+      ],
+      "mean_query_s": 1.059,
+      "stage": "development",
+      "utc": "2026-12-25T01:11:08.729203+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 40,
+      "elapsed_s": 95.72,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        74
+      ],
+      "mean_query_s": 1.054,
+      "stage": "development",
+      "utc": "2026-12-25T01:11:18.844977+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "count": 50,
+      "elapsed_s": 105.5,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19623,
+        65
+      ],
+      "mean_query_s": 1.046,
+      "stage": "development",
+      "utc": "2026-12-25T01:11:30.528405+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolateCookie",
+      "complete_classes": 2,
+      "elapsed_s": 156.01,
+      "event": "NORMAL_CLASS_COMPLETE",
+      "utc": "2026-12-25T01:11:30.580225+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "io_variant": "independently native all-file readback + current frozen membership and frozen actual load_imgs verification",
+      "native_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+      "seconds": 0.45,
+      "utc": "2026-12-25T01:11:37.241065+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1384.64,
+      "reference": 18,
+      "seconds": 21.53,
+      "utc": "2026-12-25T01:12:00.702819+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 10,
+      "elapsed_s": 10.1,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        82
+      ],
+      "mean_query_s": 0.998,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:12:10.835923+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 20,
+      "elapsed_s": 20.83,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        71
+      ],
+      "mean_query_s": 1.028,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:12:21.556965+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 30,
+      "elapsed_s": 31.93,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        79
+      ],
+      "mean_query_s": 1.05,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:12:34.540509+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 40,
+      "elapsed_s": 42.68,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        85
+      ],
+      "mean_query_s": 1.053,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:12:45.287333+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 50,
+      "elapsed_s": 53.38,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        85
+      ],
+      "mean_query_s": 1.053,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:12:55.989805+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 10,
+      "elapsed_s": 64.23,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        75
+      ],
+      "mean_query_s": 1.058,
+      "stage": "development",
+      "utc": "2026-12-25T01:13:08.733993+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 20,
+      "elapsed_s": 75.23,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        72
+      ],
+      "mean_query_s": 1.063,
+      "stage": "development",
+      "utc": "2026-12-25T01:13:19.733803+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 30,
+      "elapsed_s": 85.98,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        76
+      ],
+      "mean_query_s": 1.064,
+      "stage": "development",
+      "utc": "2026-12-25T01:13:30.480994+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 40,
+      "elapsed_s": 96.65,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        80
+      ],
+      "mean_query_s": 1.064,
+      "stage": "development",
+      "utc": "2026-12-25T01:13:43.062616+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "count": 50,
+      "elapsed_s": 107.05,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        86
+      ],
+      "mean_query_s": 1.062,
+      "stage": "development",
+      "utc": "2026-12-25T01:13:53.454625+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "ChocolatePraline",
+      "complete_classes": 3,
+      "elapsed_s": 291.33,
+      "event": "NORMAL_CLASS_COMPLETE",
+      "utc": "2026-12-25T01:13:53.502675+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "io_variant": "independently native all-file readback + current frozen membership and frozen actual load_imgs verification",
+      "native_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+      "seconds": 0.36,
+      "utc": "2026-12-25T01:13:58.013004+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1384.86,
+      "reference": 18,
+      "seconds": 22.94,
+      "utc": "2026-12-25T01:14:22.855295+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 10,
+      "elapsed_s": 11.48,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        60
+      ],
+      "mean_query_s": 1.136,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:14:34.359478+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 20,
+      "elapsed_s": 21.1,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        81
+      ],
+      "mean_query_s": 1.042,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:14:43.983171+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 30,
+      "elapsed_s": 31.8,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        78
+      ],
+      "mean_query_s": 1.046,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:14:56.758878+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 40,
+      "elapsed_s": 43.39,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19609,
+        71
+      ],
+      "mean_query_s": 1.071,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:15:08.351187+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 50,
+      "elapsed_s": 55.37,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        71
+      ],
+      "mean_query_s": 1.093,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:15:20.326879+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 10,
+      "elapsed_s": 66.72,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        66
+      ],
+      "mean_query_s": 1.1,
+      "stage": "development",
+      "utc": "2026-12-25T01:15:33.716175+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 20,
+      "elapsed_s": 77.47,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        80
+      ],
+      "mean_query_s": 1.096,
+      "stage": "development",
+      "utc": "2026-12-25T01:15:44.466309+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 30,
+      "elapsed_s": 88.06,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        78
+      ],
+      "mean_query_s": 1.091,
+      "stage": "development",
+      "utc": "2026-12-25T01:15:55.078566+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 40,
+      "elapsed_s": 98.21,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        80
+      ],
+      "mean_query_s": 1.082,
+      "stage": "development",
+      "utc": "2026-12-25T01:16:07.196285+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "count": 50,
+      "elapsed_s": 109.58,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        77
+      ],
+      "mean_query_s": 1.087,
+      "stage": "development",
+      "utc": "2026-12-25T01:16:18.563538+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Confetto",
+      "complete_classes": 4,
+      "elapsed_s": 428.46,
+      "event": "NORMAL_CLASS_COMPLETE",
+      "utc": "2026-12-25T01:16:18.633402+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "io_variant": "independently native all-file readback + current frozen membership and frozen actual load_imgs verification",
+      "native_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+      "seconds": 0.57,
+      "utc": "2026-12-25T01:16:25.370759+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1384.86,
+      "reference": 18,
+      "seconds": 24.28,
+      "utc": "2026-12-25T01:16:52.383320+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 10,
+      "elapsed_s": 10.98,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        76
+      ],
+      "mean_query_s": 1.087,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:17:03.390493+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 20,
+      "elapsed_s": 22.57,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        76
+      ],
+      "mean_query_s": 1.115,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:17:14.971910+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 30,
+      "elapsed_s": 32.56,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        62
+      ],
+      "mean_query_s": 1.072,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:17:26.961687+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 40,
+      "elapsed_s": 43.02,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        71
+      ],
+      "mean_query_s": 1.062,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:17:37.418275+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 50,
+      "elapsed_s": 54.91,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        74
+      ],
+      "mean_query_s": 1.084,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:17:49.305598+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 10,
+      "elapsed_s": 65.22,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        75
+      ],
+      "mean_query_s": 1.075,
+      "stage": "development",
+      "utc": "2026-12-25T01:18:01.571452+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 20,
+      "elapsed_s": 76.78,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19608,
+        69
+      ],
+      "mean_query_s": 1.086,
+      "stage": "development",
+      "utc": "2026-12-25T01:18:13.128827+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 30,
+      "elapsed_s": 87.29,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19541,
+        70
+      ],
+      "mean_query_s": 1.081,
+      "stage": "development",
+      "utc": "2026-12-25T01:18:23.641879+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 40,
+      "elapsed_s": 98.99,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19523,
+        70
+      ],
+      "mean_query_s": 1.091,
+      "stage": "development",
+      "utc": "2026-12-25T01:18:37.229246+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "count": 50,
+      "elapsed_s": 110.08,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19615,
+        76
+      ],
+      "mean_query_s": 1.092,
+      "stage": "development",
+      "utc": "2026-12-25T01:18:48.305778+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "GummyBear",
+      "complete_classes": 5,
+      "elapsed_s": 569.65,
+      "event": "NORMAL_CLASS_COMPLETE",
+      "utc": "2026-12-25T01:18:48.381169+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "io_variant": "independently native all-file readback + current frozen membership and frozen actual load_imgs verification",
+      "native_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+      "seconds": 0.34,
+      "utc": "2026-12-25T01:18:52.931122+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1384.86,
+      "reference": 18,
+      "seconds": 21.98,
+      "utc": "2026-12-25T01:19:16.806120+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 10,
+      "elapsed_s": 11.96,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        66
+      ],
+      "mean_query_s": 1.184,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:19:28.786555+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 20,
+      "elapsed_s": 24.44,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        68
+      ],
+      "mean_query_s": 1.209,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:19:43.320926+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 30,
+      "elapsed_s": 35.72,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        79
+      ],
+      "mean_query_s": 1.177,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:19:54.591589+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 40,
+      "elapsed_s": 48.18,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        77
+      ],
+      "mean_query_s": 1.191,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:20:07.057273+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 50,
+      "elapsed_s": 58.16,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        78
+      ],
+      "mean_query_s": 1.149,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:20:19.166101+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 10,
+      "elapsed_s": 69.7,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        80
+      ],
+      "mean_query_s": 1.15,
+      "stage": "development",
+      "utc": "2026-12-25T01:20:30.715087+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 20,
+      "elapsed_s": 80.98,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        78
+      ],
+      "mean_query_s": 1.146,
+      "stage": "development",
+      "utc": "2026-12-25T01:20:41.990306+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 30,
+      "elapsed_s": 91.74,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        71
+      ],
+      "mean_query_s": 1.137,
+      "stage": "development",
+      "utc": "2026-12-25T01:20:54.855429+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 40,
+      "elapsed_s": 104.07,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        81
+      ],
+      "mean_query_s": 1.147,
+      "stage": "development",
+      "utc": "2026-12-25T01:21:07.154667+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "count": 50,
+      "elapsed_s": 115.39,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19616,
+        81
+      ],
+      "mean_query_s": 1.145,
+      "stage": "development",
+      "utc": "2026-12-25T01:21:18.464855+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "HazelnutTruffle",
+      "complete_classes": 6,
+      "elapsed_s": 712.13,
+      "event": "NORMAL_CLASS_COMPLETE",
+      "utc": "2026-12-25T01:21:18.995125+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "io_variant": "independently native all-file readback + current frozen membership and frozen actual load_imgs verification",
+      "native_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+      "seconds": 0.46,
+      "utc": "2026-12-25T01:21:25.733923+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1384.86,
+      "reference": 18,
+      "seconds": 24.12,
+      "utc": "2026-12-25T01:21:49.854399+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 10,
+      "elapsed_s": 11.19,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19572,
+        81
+      ],
+      "mean_query_s": 1.107,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:22:03.252025+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 20,
+      "elapsed_s": 24.33,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19579,
+        81
+      ],
+      "mean_query_s": 1.203,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:22:16.394358+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 30,
+      "elapsed_s": 34.96,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19538,
+        81
+      ],
+      "mean_query_s": 1.152,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:22:27.023096+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 40,
+      "elapsed_s": 46.5,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19587,
+        78
+      ],
+      "mean_query_s": 1.149,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:22:40.879578+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 50,
+      "elapsed_s": 56.68,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19587,
+        78
+      ],
+      "mean_query_s": 1.12,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:22:51.060234+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 10,
+      "elapsed_s": 68.95,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19587,
+        74
+      ],
+      "mean_query_s": 1.137,
+      "stage": "development",
+      "utc": "2026-12-25T01:23:03.331558+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 20,
+      "elapsed_s": 80.02,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19587,
+        67
+      ],
+      "mean_query_s": 1.133,
+      "stage": "development",
+      "utc": "2026-12-25T01:23:16.768186+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 30,
+      "elapsed_s": 90.69,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19587,
+        76
+      ],
+      "mean_query_s": 1.124,
+      "stage": "development",
+      "utc": "2026-12-25T01:23:27.446079+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 40,
+      "elapsed_s": 102.55,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19537,
+        81
+      ],
+      "mean_query_s": 1.131,
+      "stage": "development",
+      "utc": "2026-12-25T01:23:39.323544+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "count": 50,
+      "elapsed_s": 114.41,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19562,
+        79
+      ],
+      "mean_query_s": 1.136,
+      "stage": "development",
+      "utc": "2026-12-25T01:23:53.541874+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "LicoriceSandwich",
+      "complete_classes": 7,
+      "elapsed_s": 855.37,
+      "event": "NORMAL_CLASS_COMPLETE",
+      "utc": "2026-12-25T01:23:53.585914+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "io_variant": "independently native all-file readback + current frozen membership and frozen actual load_imgs verification",
+      "native_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+      "seconds": 0.71,
+      "utc": "2026-12-25T01:24:00.481703+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1384.86,
+      "reference": 18,
+      "seconds": 27.01,
+      "utc": "2026-12-25T01:24:29.672350+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 10,
+      "elapsed_s": 14.65,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        79
+      ],
+      "mean_query_s": 1.453,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:24:44.361115+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 20,
+      "elapsed_s": 26.94,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        64
+      ],
+      "mean_query_s": 1.333,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:24:56.632913+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 30,
+      "elapsed_s": 38.65,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        77
+      ],
+      "mean_query_s": 1.274,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:25:08.352135+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 40,
+      "elapsed_s": 49.14,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        74
+      ],
+      "mean_query_s": 1.214,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:25:18.827401+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 50,
+      "elapsed_s": 61.27,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        81
+      ],
+      "mean_query_s": 1.211,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:25:30.965664+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 10,
+      "elapsed_s": 74.04,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        68
+      ],
+      "mean_query_s": 1.222,
+      "stage": "development",
+      "utc": "2026-12-25T01:25:45.385537+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 20,
+      "elapsed_s": 86.35,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        70
+      ],
+      "mean_query_s": 1.222,
+      "stage": "development",
+      "utc": "2026-12-25T01:25:57.672641+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 30,
+      "elapsed_s": 99.92,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        75
+      ],
+      "mean_query_s": 1.239,
+      "stage": "development",
+      "utc": "2026-12-25T01:26:12.986380+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 40,
+      "elapsed_s": 111.21,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        74
+      ],
+      "mean_query_s": 1.226,
+      "stage": "development",
+      "utc": "2026-12-25T01:26:24.272255+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "count": 50,
+      "elapsed_s": 123.97,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19631,
+        73
+      ],
+      "mean_query_s": 1.231,
+      "stage": "development",
+      "utc": "2026-12-25T01:26:37.031422+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Lollipop",
+      "complete_classes": 8,
+      "elapsed_s": 1013.36,
+      "event": "NORMAL_CLASS_COMPLETE",
+      "utc": "2026-12-25T01:26:37.125171+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "io_variant": "independently native all-file readback + current frozen membership and frozen actual load_imgs verification",
+      "native_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+      "seconds": 0.95,
+      "utc": "2026-12-25T01:26:44.375863+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1384.86,
+      "reference": 18,
+      "seconds": 28.46,
+      "utc": "2026-12-25T01:27:14.889575+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 10,
+      "elapsed_s": 12.5,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19653,
+        67
+      ],
+      "mean_query_s": 1.237,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:27:29.082930+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 20,
+      "elapsed_s": 25.72,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19653,
+        77
+      ],
+      "mean_query_s": 1.271,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:27:42.284324+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 30,
+      "elapsed_s": 37.9,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19653,
+        78
+      ],
+      "mean_query_s": 1.248,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:27:54.446739+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 40,
+      "elapsed_s": 53.93,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19653,
+        66
+      ],
+      "mean_query_s": 1.333,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:28:12.388581+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 50,
+      "elapsed_s": 65.91,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19653,
+        71
+      ],
+      "mean_query_s": 1.303,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:28:24.360000+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 10,
+      "elapsed_s": 76.99,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19653,
+        78
+      ],
+      "mean_query_s": 1.27,
+      "stage": "development",
+      "utc": "2026-12-25T01:28:35.446311+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 20,
+      "elapsed_s": 88.61,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19653,
+        77
+      ],
+      "mean_query_s": 1.254,
+      "stage": "development",
+      "utc": "2026-12-25T01:28:49.004941+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 30,
+      "elapsed_s": 100.92,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19615,
+        77
+      ],
+      "mean_query_s": 1.251,
+      "stage": "development",
+      "utc": "2026-12-25T01:29:01.295520+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 40,
+      "elapsed_s": 111.65,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19619,
+        81
+      ],
+      "mean_query_s": 1.231,
+      "stage": "development",
+      "utc": "2026-12-25T01:29:12.022776+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "count": 50,
+      "elapsed_s": 123.8,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19586,
+        76
+      ],
+      "mean_query_s": 1.229,
+      "stage": "development",
+      "utc": "2026-12-25T01:29:25.753693+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "Marshmallow",
+      "complete_classes": 9,
+      "elapsed_s": 1172.94,
+      "event": "NORMAL_CLASS_COMPLETE",
+      "utc": "2026-12-25T01:29:25.795717+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "event": "NORMAL_CLASS_IDENTITIES_VERIFIED",
+      "files": 6600,
+      "io_variant": "independently native all-file readback + current frozen membership and frozen actual load_imgs verification",
+      "native_readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+      "seconds": 0.41,
+      "utc": "2026-12-25T01:29:32.411223+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "event": "NORMAL_CLASS_REFERENCE_FIT",
+      "loo": 17,
+      "peak_MiB": 1384.86,
+      "reference": 18,
+      "seconds": 26.23,
+      "utc": "2026-12-25T01:30:00.667975+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 10,
+      "elapsed_s": 11.47,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19548,
+        80
+      ],
+      "mean_query_s": 1.135,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:30:12.169549+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 20,
+      "elapsed_s": 23.24,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19548,
+        68
+      ],
+      "mean_query_s": 1.149,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:30:23.933288+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 30,
+      "elapsed_s": 35.61,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19548,
+        74
+      ],
+      "mean_query_s": 1.173,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:30:38.109276+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 40,
+      "elapsed_s": 45.85,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19548,
+        78
+      ],
+      "mean_query_s": 1.132,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:30:48.357622+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 50,
+      "elapsed_s": 58.35,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19548,
+        80
+      ],
+      "mean_query_s": 1.153,
+      "stage": "calibration",
+      "utc": "2026-12-25T01:31:03.060611+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 10,
+      "elapsed_s": 68.34,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19548,
+        68
+      ],
+      "mean_query_s": 1.127,
+      "stage": "development",
+      "utc": "2026-12-25T01:31:13.048934+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 20,
+      "elapsed_s": 79.79,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19548,
+        78
+      ],
+      "mean_query_s": 1.129,
+      "stage": "development",
+      "utc": "2026-12-25T01:31:24.507567+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 30,
+      "elapsed_s": 91.7,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19548,
+        72
+      ],
+      "mean_query_s": 1.136,
+      "stage": "development",
+      "utc": "2026-12-25T01:31:38.748958+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 40,
+      "elapsed_s": 104.44,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19548,
+        80
+      ],
+      "mean_query_s": 1.151,
+      "stage": "development",
+      "utc": "2026-12-25T01:31:51.489312+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "count": 50,
+      "elapsed_s": 115.68,
+      "event": "NORMAL_PROGRESS",
+      "gpu": [
+        19562,
+        66
+      ],
+      "mean_query_s": 1.148,
+      "stage": "development",
+      "utc": "2026-12-25T01:32:02.723804+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "category": "PeppermintCandy",
+      "complete_classes": 10,
+      "elapsed_s": 1321.53,
+      "event": "NORMAL_CLASS_COMPLETE",
+      "utc": "2026-12-25T01:32:02.766236+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  },
+  {
+    "entry": {
+      "classes": 10,
+      "event": "COMPLETE_PREPARATORY_NORMAL_ONLY",
+      "formal_public_test_authorized": false,
+      "utc": "2026-12-25T01:32:02.780943+00:00"
+    },
+    "log": "normal-fit-v2-native-io.stdout"
+  }
+]

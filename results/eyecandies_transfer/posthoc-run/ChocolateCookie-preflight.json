@@ -1,0 +1,14 @@
+{
+  "abnormal_objects": 25,
+  "combined_empty_abnormal_objects": 0,
+  "combined_only_foreground_pixels": 1354,
+  "component_union_only_foreground_pixels": 0,
+  "disagreed_abnormal_objects": 2,
+  "disagreed_normal_objects": 0,
+  "inspected_objects": 50,
+  "normal_nonempty_combined_objects": 0,
+  "normal_nonempty_union_objects": 0,
+  "normal_objects": 25,
+  "original_frozen_failure": "OFFICIAL_LABEL_OR_MASK_UNION_MISMATCH",
+  "union_mismatch_objects": 2
+}

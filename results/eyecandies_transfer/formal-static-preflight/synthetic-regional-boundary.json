@@ -1,0 +1,107 @@
+{
+  "actual_dataset_or_test_reads": 0,
+  "cuda_allowed": false,
+  "formal_freeze_created": false,
+  "formal_scoring_changes": false,
+  "good_fixture": {
+    "independent_integrals": {
+      "0.05": 0.9998006995445985,
+      "0.3": 0.9999667832574332
+    },
+    "official_30": 0.9999667832574332,
+    "pixel_AP": 0.5,
+    "region_status": "OK"
+  },
+  "injected_invalid_histogram": {
+    "pixel_AP": 0.5,
+    "regional_status": "BLOCKED_METRIC",
+    "same_AP_draws": true,
+    "undefined_draws": 1
+  },
+  "injected_optional_nonfinite": {
+    "pixel_AP": 0.5,
+    "regional_status": "BLOCKED_METRIC",
+    "same_AP_draws": true,
+    "undefined_draws": 1
+  },
+  "known_defined_zero_area": {
+    "background_above_all_positive_fraction": 0.9866847392760325,
+    "background_pixels": 100336,
+    "cut": {
+      "interpolation": 0.9974103585657373,
+      "left": [
+        0.2800390687290703,
+        0.0
+      ],
+      "rect_denominator": 0.0,
+      "rect_ratio": null,
+      "right": [
+        0.30005182586509327,
+        0.0
+      ],
+      "straddles": true,
+      "width": 0.020012757136022963
+    },
+    "independent_AP": 8.50518780198943e-05,
+    "independent_histogram_integrals": {
+      "0.05": 0.0,
+      "0.3": 0.0
+    },
+    "observed_AP_draw_finite": true,
+    "official_error": "BLOCKED_IMPLEMENTATION official ADEval curve integral mismatch",
+    "official_finite": false,
+    "pixel_AP": 8.50518780198943e-05,
+    "positive_pixels": 16,
+    "wrapper_regional_status": "BLOCKED_METRIC"
+  },
+  "no_background": {
+    "backend_calls": 0,
+    "pixel_AP": 1.0,
+    "region_status": "UNDEFINED"
+  },
+  "no_positive": {
+    "backend_calls": 0,
+    "pixel_AP": null,
+    "region_status": "UNDEFINED"
+  },
+  "proposed_only": "Defined zero-cut special case requires verified positive AND negative histogram mass, actual nonnegative 52-bin histograms, straddling crossing with y0=y1=0, independent integrals agree and exact zero; nonfinite outside that narrow case remains blocked. Undefined mask mass remains UNDEFINED. No code change proposed as already executed.",
+  "status": "PASS_SYNTHETIC_BOUNDARY_CHARACTERIZATION_WITH_KNOWN_OFFICIAL_ZERO_AREA_BUG",
+  "synthetic_only": true,
+  "synthetic_ten_class_macro_example": {
+    "AP": {
+      "defined_classes": 10,
+      "equal_class_mean": 0.5,
+      "required": 10
+    },
+    "AUPRO05": {
+      "defined_classes": 9,
+      "equal_class_mean": null,
+      "required": 10
+    },
+    "AUPRO30": {
+      "defined_classes": 9,
+      "equal_class_mean": null,
+      "required": 10
+    },
+    "abnormal_background_FPR": {
+      "defined_classes": 10,
+      "equal_class_mean": 0.9999800697558546,
+      "required": 10
+    },
+    "fixed_recall": {
+      "defined_classes": 10,
+      "equal_class_mean": 1.0,
+      "required": 10
+    },
+    "normal_background_FPR": {
+      "defined_classes": 10,
+      "equal_class_mean": 0.9999800701530612,
+      "required": 10
+    },
+    "tiny_overlap": {
+      "defined_classes": 10,
+      "equal_class_mean": 1.0,
+      "required": 10
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "dataset_root": "existing approved canonical external Eyecandies root; immutable; not above or below checkout/state",
+  "class_list": "config.json; ten canonical directories",
+  "normal_roles": [
+    "train",
+    "val"
+  ],
+  "post_freeze_role": "test_public",
+  "sample_directory": "<class>/<role>/data",
+  "prediction_whitelist": "^[0-9]+_image_[0-5]\\.png$; each source member must be a PNG/RGB, size consistent across its six observations; explicit lamp index=i+1",
+  "scoring_only_members": [
+    "<id>_metadata.yaml: anomalous must be official bool or integer 0/1",
+    "<id>_mask.png",
+    "<id>_{bumps,dents,colors,normals}_mask.png, all grayscale PNG; independently check binary OR native"
+  ],
+  "forbidden": [
+    "test_private (no discovery, traversal, member opening or external submission)",
+    "depth / normals / pose / obj_params / materials / anomalous labels or masks for fitting/prediction",
+    "network, refilling missing classes/lighting by replacement, synthetic inputs passing for real"
+  ],
+  "ids": "numeric order per class/split, preserve original zero padding only externally. Reject aliases 01 vs 1. Six RGB SHA-256 digests per object; detect copied complete sets including reordering across classes and all examined train/val/public roles. Exact copies only; not proof against rerendered near-duplicates.",
+  "source_integrity": "Previously verified immutable upstream archives, sizes, cryptographic trust record, CRC if ZIP, extraction manifest, dataset rights and known prior public-test exposure. Metadata gate is not proof of authenticity of a self-asserted JSON file.",
+  "statistical_unit": "one synthetic specimen, one RGB stack, one 224² prediction per method, not six independent examples",
+  "private_state": "same release, root binding, machine workspace and commit. Sample IDs, per-item hashes, raw masks, features, scores and detailed predictions stay outside git.",
+  "release_receipt": {
+    "dataset": "Eyecandies",
+    "version": "<verified artifact release; not just paper year>",
+    "rights_record": "<trusted authorization or terms for use>",
+    "integrity_record": "<independent source/size/hash/extraction verification record>",
+    "public_test_exposure": "none_known | known | unknown",
+    "archives": "object keyed by exactly ten names; each has source, size_bytes>0, 64-char sha256, extraction_verified=true"
+  },
+  "scientific_scope": {
+    "same_budget": "C12 minus B12",
+    "half_vs_full": "C12 minus B24",
+    "other": [
+      "C12 minus R12",
+      "P12 minus A6"
+    ],
+    "two_primaries": "Each separately. Ordinary 95% and multiplicity-adjusted two-sided 97.5% interval of paired class-equal AP differences, in percentage points.",
+    "domains": "Synthetic transfer with target normal fitting, not zero shot or independent real industrial validation. If prior exposure known or unknown, disclose separately."
+  }
+}

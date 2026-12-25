@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "custody_sha256": "7b9f77192f1da97ae940082600f91518b37a31d3034f764b2759cfadbce38830",
+  "started_utc": "2026-12-25T05:02:45.9838162Z",
+  "finished_utc": "2026-12-25T05:03:10.6028829Z",
+  "wall_seconds": 24.6190667,
+  "archive_audit_sha256": "be3f475cbdb116a298145c3740f748ccd81f9a58c42b9aa038965f1523e6412d"
+}

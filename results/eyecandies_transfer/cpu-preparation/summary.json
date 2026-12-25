@@ -1,0 +1,172 @@
+{
+  "task": "TASK-022",
+  "as_of_utc": "2026-12-24T06:46:29.358196+00:00",
+  "scope": "CPU_NORMAL_HEADERS_ONLY_NOT_SCIENTIFIC_FREEZE",
+  "pr": 72,
+  "pre_addendum_head": "36376fab24c851fbf1656a65c755177c6491c716",
+  "protocol_commit": "7bb7b45beeed80689a6a74751a0d9d2b4564d903",
+  "design_blob": "f078fe85451a50067c395930ed0dca46ad97dc4d",
+  "io_blob": "8e7356124160dc621f22e7820a4db93afab53983",
+  "archive_bytes": 27185786880,
+  "archives": [
+    {
+      "category": "CandyCane",
+      "bytes": 2401843200,
+      "sha256": "66ac74c9a3e60648395594d55058c625fb8dc720016983b60cf4e68415476f1c",
+      "comparison": "prior_independent_copy_of_official_source_not_publisher_hash"
+    },
+    {
+      "category": "ChocolateCookie",
+      "bytes": 2803148800,
+      "sha256": "8070c912a45083be79407fd3f241ebab0f7f933b757a96f837bfd87c5de4d26c",
+      "comparison": "prior_independent_copy_of_official_source_not_publisher_hash"
+    },
+    {
+      "category": "ChocolatePraline",
+      "bytes": 2748620800,
+      "sha256": "dfda3b6bed41ccbcd7b3593f7cab893c7c3a49a3e81a79a01cde2c148955150f",
+      "comparison": "mirror_LFS_oid_at_pinned_revision_not_publisher_hash"
+    },
+    {
+      "category": "Confetto",
+      "bytes": 2566348800,
+      "sha256": "f4b30ab23bab5a9cc36df20c38b2b174040469d3ca0341b00fd60bbcb2848392",
+      "comparison": "mirror_LFS_oid_at_pinned_revision_not_publisher_hash"
+    },
+    {
+      "category": "GummyBear",
+      "bytes": 2886205440,
+      "sha256": "d0ba4d61c8da2b12bb49a2e6e6cd1ca3d04661b6da0bce41cfcddc80140fe68d",
+      "comparison": "mirror_LFS_oid_at_pinned_revision_not_publisher_hash"
+    },
+    {
+      "category": "HazelnutTruffle",
+      "bytes": 3562772480,
+      "sha256": "dac3afb0090fe7b011b3b7fa7b85a5c2d63bcf954c63c427f65a632f671d3550",
+      "comparison": "mirror_LFS_oid_at_pinned_revision_not_publisher_hash"
+    },
+    {
+      "category": "LicoriceSandwich",
+      "bytes": 2821570560,
+      "sha256": "d06c1cb5cbbf28d12276cf75fe306541c4f2e83b5b0ba7484fb01fc7ee025958",
+      "comparison": "mirror_LFS_oid_at_pinned_revision_not_publisher_hash"
+    },
+    {
+      "category": "Lollipop",
+      "bytes": 2396805120,
+      "sha256": "2596ffb70882406b78e372f0e3dd7f19e7686a83833e833565e8211379bd40a8",
+      "comparison": "mirror_LFS_oid_at_pinned_revision_not_publisher_hash"
+    },
+    {
+      "category": "Marshmallow",
+      "bytes": 2518374400,
+      "sha256": "8363bb917e91c399ea79da7e53551197a4b1c93a32a17a5fc520889886969ab9",
+      "comparison": "mirror_LFS_oid_at_pinned_revision_not_publisher_hash"
+    },
+    {
+      "category": "PeppermintCandy",
+      "bytes": 2480097280,
+      "sha256": "499523d5800c5add427a8efe84e94b59462766fa861c7bea00226faf28bde940",
+      "comparison": "mirror_LFS_oid_at_pinned_revision_not_publisher_hash"
+    }
+  ],
+  "mirror_revision": "c0195f89b43f3e1ddb73633619920606f5d63759",
+  "all_archive_pins_match": true,
+  "normal_header_inventory": {
+    "classes": 10,
+    "train_specimens": 10000,
+    "validation_specimens": 1000,
+    "lamp_headers_per_specimen": 6,
+    "total_normal_rgb_headers": 66000,
+    "total_normal_rgb_bytes": 16332784079,
+    "per_class": {
+      "train": 1000,
+      "validation": 100
+    },
+    "normalized_header_inventory_sha256": "dec73d12c3be3f58b3d7a780190da7d3da632e05f2f91658932374c4edba4c47"
+  },
+  "provisional_roles": {
+    "seed": 420220,
+    "rng": "PCG64(SeedSequence(seed, spawn_key=(sorted_class_index, 0=train / 1=val)))",
+    "reference": 180,
+    "calibration": 500,
+    "development": 500,
+    "per_class": [
+      18,
+      50,
+      50
+    ],
+    "rgb_headers": 7080,
+    "rgb_bytes": 1749551787,
+    "independent_rng_agreement_classes": 10,
+    "calibration_development_id_intersection_per_class": 0,
+    "membership_sha256": "c3ef39faae457112195b4a13400f5499a4c6230d70bfede0b88f04afd9c69382"
+  },
+  "environment": {
+    "host_python": "3.12.7",
+    "host_numpy": "1.26.4",
+    "cuda_environment_packages_from_metadata_only": {
+      "adeval": "1.1.0",
+      "numpy": "1.26.4",
+      "pillow": "10.4.0",
+      "pyyaml": "6.0.3",
+      "scipy": "1.13.0",
+      "torch": "2.2.2",
+      "torchvision": "0.17.2"
+    },
+    "weight_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+    "weight_bytes": 346393545,
+    "model_source_commit": "a606aa0e1614f23dad70da26430dd66095192141",
+    "model_source_clean": true
+  },
+  "capacity": {
+    "source_volume_free_bytes_snapshot": 112510480384,
+    "normal_rgb_payload_bytes": 16332784079,
+    "fp16_bank_per_class_bytes": 658409472,
+    "ten_banks_bytes": 6584094720,
+    "forecast_all_public_output_payload_bytes": 3477520000,
+    "formal_state_free_floor_bytes_excluding_source": 14724502048,
+    "largest_single_phase_fp32_bank_payload_bytes": 339738624,
+    "task022_measured_gpu_peak_mib": null
+  },
+  "gpu_observations": {
+    "device": "RTX 3090",
+    "total_mib": 24576,
+    "timezone": "UTC+08:00",
+    "count": 18,
+    "free_mib_max": 14918,
+    "free_mib_min": 14917,
+    "from_local": "2026/12/24 14:43:25.388",
+    "samples_at_or_above_95": 6,
+    "task022_measured_peak_mib": null,
+    "to_local": "2026/12/24 14:44:34.640",
+    "util_max": 100,
+    "util_median": 3,
+    "util_min": 2,
+    "task022_initialized_cuda": false,
+    "admission": "NO_THIRD_GPU_JOB"
+  },
+  "blockers": {
+    "publisher_archive_hashes_verified": false,
+    "explicit_data_rights_verified": false,
+    "formal_release_binding_verified": false,
+    "retrospective_download_signature_created": false,
+    "dataset_root_or_class_level_license_readme_candidate_files_found": 0,
+    "prior_public_label_exposure": "unknown"
+  },
+  "scientific_status": {
+    "fit_cal_dev_done": [
+      0,
+      0,
+      0
+    ],
+    "public_scored": 0,
+    "public_total": 500,
+    "formal_public_evaluations_consumed": 0,
+    "rgb_members_opened_or_extracted_in_preparation": 0,
+    "test_labels_or_masks_opened": 0,
+    "private_member_payloads_opened": 0,
+    "normal_freeze_submitted": false,
+    "AP_claim": "NOT_TESTED"
+  }
+}

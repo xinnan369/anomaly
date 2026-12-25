@@ -1,0 +1,13 @@
+{
+  "actual_selected_input_bytes_rehashed_in_frozen_load_imgs": true,
+  "files": 6600,
+  "first_class": "CandyCane",
+  "identities": 1100,
+  "readback_sha256": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+  "selection_counts": {
+    "calibration": 50,
+    "development": 50,
+    "reference": 18
+  },
+  "status": "PASS_NATIVE_READBACK_EQUIVALENCE"
+}

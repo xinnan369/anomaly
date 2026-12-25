@@ -1,0 +1,17 @@
+{
+  "task": "TASK-022",
+  "protocol_commit": "7bb7b45beeed80689a6a74751a0d9d2b4564d903",
+  "parent": "b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9",
+  "issue": "https://github.com/xinnan369/anomaly/issues/70",
+  "normal_freeze_status": "FORMAL_OWNER_AUTHORIZED_HANDOFF_INDEPENDENTLY_VERIFIED_BEFORE_PUBLIC_RGB",
+  "public_test_images_opened": 0,
+  "public_test_labels_opened": 0,
+  "private_test_images_opened": 0,
+  "approved_revision_commit": "c3fc7402dfb075713cfcab077b57a4611e453253",
+  "revision_parent": "8e4207d47e4d1c858cb97e8d421c8bc91f9b01d0",
+  "owner_authorization": "instructions/TASK-022-FORMAL-AUTHORIZATION.md",
+  "approved_revision_pre_public_synthetic_tests": 42,
+  "formal_public_payloads_opened_at_revision": 0,
+  "normal_receipt_sha256": "2841a7c5fc3d789e644d578b69bacf313ecc6d9497a3ec9f1f418d82141397b6",
+  "normal_state_sha256": "7507c90c3a0d3daa4d922ae8ae9947c90bf93b38dcf1908df1b01434eb504344"
+}

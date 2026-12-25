@@ -1,0 +1,39 @@
+{
+  "status": "PASS_PRE_PUBLIC_REVISION_AND_NORMAL_ROOT_PREPARATION",
+  "approved_revision_commit": "c3fc7402dfb075713cfcab077b57a4611e453253",
+  "revision_parent": "8e4207d47e4d1c858cb97e8d421c8bc91f9b01d0",
+  "synthetic_tests_passed": 42,
+  "original_synthetic_tests": 36,
+  "added_synthetic_tests": 6,
+  "formal_public_samples_opened": 0,
+  "formal_private_samples_opened": 0,
+  "actual_formal_receipt_created": false,
+  "normal_root": {
+    "elapsed_seconds": 174.97,
+    "formal_receipt_created": false,
+    "native_readback_sha": "d727a5465907262a0ae1638010247b59c84c3afc8c29f731458e6a5cd4a9342e",
+    "normal_bytes": 16332784079,
+    "normal_images": 66000,
+    "normal_specimens": 11000,
+    "per_class": {
+      "CandyCane": 6600,
+      "ChocolateCookie": 6600,
+      "ChocolatePraline": 6600,
+      "Confetto": 6600,
+      "GummyBear": 6600,
+      "HazelnutTruffle": 6600,
+      "LicoriceSandwich": 6600,
+      "Lollipop": 6600,
+      "Marshmallow": 6600,
+      "PeppermintCandy": 6600
+    },
+    "private_manifests_digest": "86d9ebb8fea792bf321f843df145fb612f398deaa0dcf46ffc4514df1e895e7a",
+    "private_payload_reads": 0,
+    "public_payload_reads": 0,
+    "samefile_hardlinks_verified": 66000,
+    "source_extraction_sha": "13317969cf03369978d6c3d607c06f3da66a8bd2428a41d46cc3b0f5318c8730",
+    "status": "PASS_FRESH_FORMAL_ROOT_NORMAL_ONLY_NOT_FROZEN",
+    "utc": "2026-12-25T12:32:54.793457+08:00"
+  },
+  "owner_approval": "2026-12-25 12:27:13 Asia/Shanghai direct owner authorization as recorded; not a GitHub independent APPROVE"
+}

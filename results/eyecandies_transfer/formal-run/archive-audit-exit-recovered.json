@@ -1,0 +1,9 @@
+{
+  "status": "PASS_EXISTING_AUDIT_EXIT_AND_OUTPUT_VERIFIED_NO_RERUN",
+  "prior_controller_checked_exit_code_zero": true,
+  "stdout_sha256": "be3f475cbdb116a298145c3740f748ccd81f9a58c42b9aa038965f1523e6412d",
+  "previous_failure_sha256": "304383b0e8bf9312884d93e78fc754f1a0bac8a17f4f151280a300b39c20eabf",
+  "audit_output_lastwrite_utc": "2026-12-25T05:01:44.8339125Z",
+  "audit_completed_before_label_stage": true,
+  "utc": "2026-12-25T05:02:45.9761105Z"
+}

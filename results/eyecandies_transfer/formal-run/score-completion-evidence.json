@@ -1,0 +1,19 @@
+{
+  "CPU_threads": 4,
+  "controller_reached_post_WaitForExit_path": true,
+  "exit_code": null,
+  "first_recovery_record_sha256": "b417f0784d18df2d89005b487714f358bd916ee7cab0d8e8a0377f8e782d8355",
+  "note": "Auxiliary controller failed after WaitForExit while hashing already-written summary; actual process no longer exists, exact OS exit code unrecorded. No repeated scoring.",
+  "observed_summary_wall_seconds": 419.419523,
+  "original_controller_failure_sha256": "f712990a5ba0d580c034d62e1414907e25df620ef1dc39a6abfe33b20df4de14",
+  "post_wait_failure_utc": "2026-12-25T05:10:10.6647772Z",
+  "post_wait_wall_seconds_upper": 420.020666,
+  "score_process_exited": true,
+  "score_status_line": "PARTIAL 7 / 10",
+  "score_stdout_sha256": "5cfd897113536770cfdf9ba9b1d326707925bb947f5d7bbd2a5065587e80c816",
+  "started_utc": "2026-12-25T05:03:10.644111Z",
+  "status": "SCORE_MAIN_COMPLETION_OUTPUT_AND_PROCESS_EXIT_OBSERVED_OS_CODE_NOT_CAPTURED",
+  "summary_sha256": "1f4685fed1a92c259c7b2c678c0468fdbb4379fb497cbb48fd7ee34ecb06d04d",
+  "summary_written_utc": "2026-12-25T05:10:10.0636342Z",
+  "time_note": "Explicit independent ISO-UTC parse corrected original auxiliary PowerShell local-kind arithmetic. Original timestamps and score summary SHA unchanged."
+}

@@ -1,0 +1,26 @@
+{
+  "exit_code": 0,
+  "prediction_process_exited": true,
+  "started_utc": "2026-12-25T04:43:23.2492681Z",
+  "finished_utc": "2026-12-25T04:59:06.7259315Z",
+  "wall_seconds": 943.4766634,
+  "complete_sha256": "d6230e6a4b82a715fb2dd91cf25626483995062447d88d3fa45d65dd86defcc9",
+  "head": "b231fa49ba001c58089ff95236e6783d7fd2be46",
+  "gpu_samples_prelaunch": [
+    {
+      "free_MiB": 23007,
+      "util_pct": 1,
+      "utc": "2026-12-25T04:43:17.0965276Z"
+    },
+    {
+      "free_MiB": 23007,
+      "util_pct": 1,
+      "utc": "2026-12-25T04:43:19.1698598Z"
+    },
+    {
+      "free_MiB": 23007,
+      "util_pct": 1,
+      "utc": "2026-12-25T04:43:21.2248761Z"
+    }
+  ]
+}

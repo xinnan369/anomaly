@@ -271,3 +271,22 @@ TASK-019 第二轮 E0 仅修改审计。以逐格观测、资源和退出状态�
 ### TASK-020 · 拆开设计误差、定位和固定阈值误报
 
 有限方向设计只论 fit 设计期望；真实逼近从封存小表计算，AP 区间沿用旧归档。固定阈值 FP 差不作因果归因；固定召回近邻风险另列。保留 P，不追加真实实验。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+
+## TASK-022 · Eyecandies 六光照迁移
+
+保留 P；无合法合规资产回执时停止真实运行。区分预计 Q、实测 MSE、真实 AP/风险与时延；不以合成算例、抽样预算或缺失值替代任一科学结果。 [独立报告](../reports/TASK-022-EYECANDIES.md)。
+
+2026-12-24：本机合成联调不替代正常资源探针，不为真实数据许可、版本、定位收益或时延背书；保持原科学冻结。[证据与限制](../reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)。
+
+2026-12-25：保留P，来源受限正常阶段允许本地研究；冻结科学算法和正式测试门均未改变。[实测、独立I/O和ADEval限制](../reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)。
+
+2026-12-25：正式ADEval定义零与未定义端点分开；不改变保护指标或用缺失区域端点抹除AP。正常银行可审查正规复用，正式资产与回执门不变。[最小修订建议](../reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)。
+
+2026-12-25：负责人批准固定来源受限科学例外、严格有定义零截段的数学边界处理及既有正常银行正规映射；科学方法和正式唯一公开闸门不变。[授权范围](../instructions/TASK-022-FORMAL-AUTHORIZATION.md)。
+
+2026-12-25 保留P，按[正式唯一公开评价](../reports/TASK-022-FORMAL-EYECANDIES-RESULTS.md)分别报同预算与非劣冻结裁决，来源受限、无重复测试、不合并。
+
+
+## TASK-022 · 2026-12-25 同一固定快照事后补评（原冻结结果仍 PARTIAL）
+原 [#70](https://github.com/xinnan369/anomaly/issues/70) 与原 [PR #72](https://github.com/xinnan369/anomaly/pull/72)：已接受原 500 件预测与七类评分/失败留证；经负责人委托的[独立验收及限定补评](https://github.com/xinnan369/anomaly/pull/72#issuecomment-8057987970)，仅 CPU 补评原缺失三类，原预测、七类分数和配对 draws 原字节保留。事后同一已见快照 10/10 类、500 件（260 正常/240 异常）；原数值判据 C12−B12 +0.30179 pp，97.5% 校正区间 [0.05413, 0.57382]、7/10 正向，C12−B24 −0.04134 pp，校正区间 [−0.16076, 0.06752]，两项事后数值门 PASS。原正式预登记实验仍为 PARTIAL，保留 P；非新盲测、非实测加速，也不证明最优配对优于随机平衡。已单独提交 [事后补评报告](../reports/TASK-022-POSTHOC-SNAPSHOT-RESULTS.md)；独立验收已复核数值，原 draft PR 不合并。

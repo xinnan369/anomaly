@@ -1,0 +1,39 @@
+{
+  "categories_with_design_gammas_cuts": 10,
+  "existing_guard": "DENIED_MISSING_FORMAL_RECEIPT",
+  "formal_receipt_created": false,
+  "handoff_proposal": "If provenance/score review and project-owner authorization later clear, explicitly review a normal-only adapter that independently verifies these exact artifacts and reconstructs formal field mapping in a fresh authorized state. Separate public RGB then labels per frozen gates; do not rename or fabricate present manifests. No new experiment run authorized here.",
+  "no_new_cuda_or_prediction_or_scoring": true,
+  "normal_image_payload_reads_this_audit": 0,
+  "normal_root_role_names": "train,val only, names inspected, no sample files enumerated",
+  "private_actual_reads": 0,
+  "protocol_code": "7bb7b45beeed80689a6a74751a0d9d2b4564d903",
+  "public_actual_reads": 0,
+  "required_formal_fields": {
+    "categories_design_gammas_cuts": "all ten verified against exact existing per-class normal stats",
+    "identity_fingerprints": "11000 unique normal six-digest sets recomputed in memory; do not publish list",
+    "max_seconds_remaining_seconds": "needs reviewed prospective formal capacity budget; never copy stale preparatory timing",
+    "normal_artifacts_and_bank_hashes": "73 actual current exact fingerprints checked; preserve original failure and source provenance; reviewed mapping/export required",
+    "normal_sha256_and_committed_receipt": "absent, not constructed by this audit",
+    "protocol_commit": "existing immutable code pin checked",
+    "release_digest_and_public_test_exposure": "not established for formal evaluation; eight mirror hashes pinned, two independent official-source retrieval copies, no publisher equality proof for eight; unknown label exposure remains disclosure",
+    "state_id_and_dataset_path_digest": "bind real isolated formal state and exact canonical root at reviewed handoff; do not substitute this audit for receipt"
+  },
+  "scoring_blocker": "official ADEval zero-cut nonfinite remains; separate synthetic boundary characterization, no production patch",
+  "source_status": {
+    "google_drive_metadata_session": "no existing authenticated API connector discovered; not attempted",
+    "independent_official_source_copies": 2,
+    "pinned_mirror_archives": 8,
+    "prior_published_author_sha_equality_proven": false
+  },
+  "status": "PASS_EXISTING_PREPARATORY_ARTIFACT_COMPATIBILITY_AUDIT_FORMAL_GATES_BLOCKED",
+  "verified_artifact_hashes": 73,
+  "verified_bank_headers": 40,
+  "verified_normal_identity_groups": 11000,
+  "verified_normal_reference_calibration_development": [
+    180,
+    500,
+    500
+  ],
+  "verified_p12_A6_same_area_items": 1000
+}

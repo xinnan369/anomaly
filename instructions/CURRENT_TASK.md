@@ -67,3 +67,24 @@ TASK-011A。 RISK_GATE_AUDITED / THRESHOLD_SENSITIVE。三组历史风险区间�
 **TASK-017。** STOP_CONNECTED_AP。首次 BLOCKED_IMPLEMENTATION，获补充授权后第 2 次完成十类 699 件。R 的 Pixel AP 为 16.07755%，相对 P 增加 0.31187 个百分点，低于 +0.50 门槛，保留 P。 [恢复登记](TASK-017-RECOVERY.md) · [协议](TASK-017.md) · [报告](../reports/TASK-017-CONNECTED-RECONSTRUCTION-REPORT.md)。ACCEPTED · [验收 #59](https://github.com/xinnan369/anomaly/pull/59#pullrequestreview-6423043807)，不合并，不启动后续。
 
 **TASK-018 历史结论。** 首次 BLOCKED_BASELINE_REGRESSION，唯一恢复授权已用尽。恢复后 fit 和校准通过，开发集 STOP_DEV_FRAGMENTATION（X 1,478 域，P 1,269 域，增加 16.47%）。E3 NOT_RUN，保留 P。[#61 最终验收](https://github.com/xinnan369/anomaly/pull/61#pullrequestreview-6427546371)为 ACCEPTED_WITH_CLARIFICATIONS，含[核心算法验证](../reports/TASK-018-CORE-VALIDATION.md)。[协议](TASK-018.md) · [报告](../reports/TASK-018-CONTEXT-MATCHING-REPORT.md) · [恢复记录](TASK-018-RECOVERY.md)。不重开 TASK-018。
+
+
+## TASK-022 · Eyecandies 六光照迁移
+
+本段仅登记 #70 独立分支。协议和实现已冻结，实际正常资产与回执缺失；不得从本分支访问公开测试、重开其他任务或挤占在测设备。 [独立报告](../reports/TASK-022-EYECANDIES.md)。
+
+2026-12-24 进展：十包运输核验及[本机合成 CUDA 联调](../reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)已完成。正式资产绑定仍未完成；先完成正常冻结，再开启唯一一次公开评价。
+
+2026-12-25：[十类正常预备阶段180/500/500](../reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)完成；不签发正式正常冻结，不开启公开500件评价，等待来源核验及正式评分边界审查。
+
+2026-12-25 续查：[合成正式评分边界与正常工件只读交接](../reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)通过。正式正常冻结尚缺，保持公测封闭；只提交最小修订建议供独立审查。
+
+2026-12-25 [负责人正式继续授权](TASK-022-FORMAL-AUTHORIZATION.md)与42项合成测试通过。修订冻结后先验证并提交正规正常回执，唯一公开500件RGB保管/预测和评分按原门分开。
+
+[真实已核正式正常冻结](../reports/TASK-022-FORMAL-NORMAL-FREEZE.md)已完成，下一步只按冻结授权 RGB 预测；标签仅在十类prediction封存、进程退出后开放。
+
+2026-12-25 [TASK-022 正式公开一次评价](../reports/TASK-022-FORMAL-EYECANDIES-RESULTS.md) 已消耗，500/500预测，350/500评分；PARTIAL。不得重跑或合并。
+
+
+## TASK-022 · 2026-12-25 同一固定快照事后补评（原冻结结果仍 PARTIAL）
+原 [#70](https://github.com/xinnan369/anomaly/issues/70) 与原 [PR #72](https://github.com/xinnan369/anomaly/pull/72)：已接受原 500 件预测与七类评分/失败留证；经负责人委托的[独立验收及限定补评](https://github.com/xinnan369/anomaly/pull/72#issuecomment-8057987970)，仅 CPU 补评原缺失三类，原预测、七类分数和配对 draws 原字节保留。事后同一已见快照 10/10 类、500 件（260 正常/240 异常）；原数值判据 C12−B12 +0.30179 pp，97.5% 校正区间 [0.05413, 0.57382]、7/10 正向，C12−B24 −0.04134 pp，校正区间 [−0.16076, 0.06752]，两项事后数值门 PASS。原正式预登记实验仍为 PARTIAL，保留 P；非新盲测、非实测加速，也不证明最优配对优于随机平衡。已单独提交 [事后补评报告](../reports/TASK-022-POSTHOC-SNAPSHOT-RESULTS.md)；独立验收已复核数值，原 draft PR 不合并。

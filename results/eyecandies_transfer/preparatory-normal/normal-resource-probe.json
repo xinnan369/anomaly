@@ -1,0 +1,31 @@
+{
+  "ADEval_on_copied_normal_and_constructive_one_pixel_synthetic_mask_seconds": 0.10196508199442178,
+  "AP256_draws_normal_repeat_synthetic_masks_seconds": 0.14511376000882592,
+  "changed_only": "artificial resource mask: deterministic first argmax; no scientific formula changed; original failure retained; true zero official metric remains blocked until resolution",
+  "device_freeMiB_util": [
+    19426,
+    3
+  ],
+  "direction_ap_synthetic_mask_seconds": 0.1647410570003558,
+  "disk_free_bytes": 193000693760,
+  "estimated_normal_fit_and_queries_seconds": 1455.0448840040713,
+  "loo": 17,
+  "normal_queries": 1,
+  "normal_stage_RSS_peak_mib": 1961.0,
+  "original_reference_bank_seconds": 24.26,
+  "packages": {
+    "adeval": "1.1.0",
+    "numpy": "1.26.4",
+    "pillow": "10.4.0",
+    "pyyaml": "6.0.3",
+    "scipy": "1.13.0",
+    "torch": "2.2.2",
+    "torchvision": "0.17.2"
+  },
+  "query_all_directions_seconds": 1.2124448840040714,
+  "recovered_gamma_loo_and_reference_spotcheck_seconds": 6.446455174009316,
+  "reference": 18,
+  "status": "REAL_NORMAL_ONLY_RESOURCE_PROBE_PREPARATORY_WITH_CONSTRUCTIVE_SYNTHETIC_MASK",
+  "torch_peak_allocated_mib": 1688.71,
+  "torch_peak_reserved_mib": 2442.0
+}

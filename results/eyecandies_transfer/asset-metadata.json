@@ -1,0 +1,293 @@
+{
+  "task": "TASK-022",
+  "updated_utc": "2026-12-23T01:45:09Z",
+  "status": "BLOCKED_VERIFIED_ASSET",
+  "authorization": "Owner has authorized the task's necessary actions and the official foreign source. This distinguishes substantive owner consent from the repository's non-delegable signed Windows execution plan. No additional confirmation requested by this note.",
+  "transmission": {
+    "archive_payload_bytes_read": 0,
+    "weights_or_dependency_bytes_read": 0,
+    "metadata_only": true,
+    "public_html_pages_checked": 10,
+    "sanitized_public_file_metadata_only": true,
+    "public_test_objects_read": 0,
+    "private_test_objects_read": 0
+  },
+  "evidence": {
+    "official_doc": "https://eyecan-ai.github.io/eyecandies/download",
+    "official_downloader_source": "https://github.com/eyecan-ai/eyecandies/blob/main/eyecandies/commands/download.py",
+    "verified": "10 official IDs, viewer titles and MIME application/x-tar. Each view supplied a decimal string at viewer.itemJson[25][2], consistent across the ten files and a multiple of the tar record size. This is Drive-reported metadata, not our byte count or independent integrity checksum on the payload.",
+    "head_probes": "Anonymous HTTPS HEAD only; redirects manually bounded by Google hosts. Eight responded 303 /uc → 200 text/html Google download confirmation page at /download. Two timed out during HEAD. No confirmation form, archive stream, raw test file or private member opened. No artifact Content-Length was inferred from HTML.",
+    "hashes": "No named md5Checksum/sha256Checksum in the ten official public viewer pages. An unauthenticated Drive Files API metadata HEAD on the first ID returned 403. The authors' ec-get source lists URLs, not hashes; its 2^32 fallback is a streaming progress assumption, not a byte count and not a budget.",
+    "license": "Authors invite researchers to use and cite their benchmark; the linked project's GPLv3-or-later code license is explicitly for the software. Separate artifact license/rights record not verified; no claim that research is prohibited.",
+    "source_equivalence": "No third-party repack used to derive an original size or digest."
+  },
+  "files": [
+    {
+      "archive": "CandyCane.tar",
+      "viewer": "https://drive.google.com/file/d/1OI0Jh5tUj98j3ihFXCXf7EW2qSpeaTSY/view?usp=sharing",
+      "viewer_size_bytes": 2401843200,
+      "proposed_payload_ceiling_bytes": 2401843200,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": [
+        {
+          "host": "drive.google.com",
+          "path": "/uc",
+          "status": 303,
+          "type": "application/binary"
+        },
+        {
+          "host": "drive.usercontent.google.com",
+          "path": "/download",
+          "status": 200,
+          "type": "text/html"
+        }
+      ],
+      "head_result": "HTML confirmation only",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/CandyCane.tar"
+    },
+    {
+      "archive": "ChocolateCookie.tar",
+      "viewer": "https://drive.google.com/file/d/1PEvIXZOcxuDMBo4iuCsUVDN63jisg0QN/view?usp=sharing",
+      "viewer_size_bytes": 2803148800,
+      "proposed_payload_ceiling_bytes": 2803148800,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": [
+        {
+          "host": "drive.google.com",
+          "path": "/uc",
+          "status": 303,
+          "type": "application/binary"
+        },
+        {
+          "host": "drive.usercontent.google.com",
+          "path": "/download",
+          "status": 200,
+          "type": "text/html"
+        }
+      ],
+      "head_result": "HTML confirmation only",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/ChocolateCookie.tar"
+    },
+    {
+      "archive": "ChocolatePraline.tar",
+      "viewer": "https://drive.google.com/file/d/1dRlDAS31QJSwROgA6yFcXo85mL0EBh25/view?usp=sharing",
+      "viewer_size_bytes": 2748620800,
+      "proposed_payload_ceiling_bytes": 2748620800,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": [
+        {
+          "host": "drive.google.com",
+          "path": "/uc",
+          "status": 303,
+          "type": "application/binary"
+        },
+        {
+          "host": "drive.usercontent.google.com",
+          "path": "/download",
+          "status": 200,
+          "type": "text/html"
+        }
+      ],
+      "head_result": "HTML confirmation only",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/ChocolatePraline.tar"
+    },
+    {
+      "archive": "Confetto.tar",
+      "viewer": "https://drive.google.com/file/d/10GNPUIQTUheT-qd6EzO76fsUgAwsHfaq/view?usp=sharing",
+      "viewer_size_bytes": 2566348800,
+      "proposed_payload_ceiling_bytes": 2566348800,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": [
+        {
+          "host": "drive.google.com",
+          "path": "/uc",
+          "status": 303,
+          "type": "application/binary"
+        },
+        {
+          "host": "drive.usercontent.google.com",
+          "path": "/download",
+          "status": 200,
+          "type": "text/html"
+        }
+      ],
+      "head_result": "HTML confirmation only",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/Confetto.tar"
+    },
+    {
+      "archive": "GummyBear.tar",
+      "viewer": "https://drive.google.com/file/d/1OCAKXPmpNrD9s3oUcQ--mhRZTt4HGJ-W/view?usp=sharing",
+      "viewer_size_bytes": 2886205440,
+      "proposed_payload_ceiling_bytes": 2886205440,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": [
+        {
+          "host": "drive.google.com",
+          "path": "/uc",
+          "status": 303,
+          "type": "application/binary"
+        },
+        {
+          "host": "drive.usercontent.google.com",
+          "path": "/download",
+          "status": 200,
+          "type": "text/html"
+        }
+      ],
+      "head_result": "HTML confirmation only",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/GummyBear.tar"
+    },
+    {
+      "archive": "HazelnutTruffle.tar",
+      "viewer": "https://drive.google.com/file/d/1PsKc4hXxsuIjqwyHh7ciPAeS-IxsPikm/view?usp=sharing",
+      "viewer_size_bytes": 3562772480,
+      "proposed_payload_ceiling_bytes": 3562772480,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": [
+        {
+          "host": "drive.google.com",
+          "path": "/uc",
+          "status": 303,
+          "type": "application/binary"
+        },
+        {
+          "host": "drive.usercontent.google.com",
+          "path": "/download",
+          "status": 200,
+          "type": "text/html"
+        }
+      ],
+      "head_result": "HTML confirmation only",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/HazelnutTruffle.tar"
+    },
+    {
+      "archive": "LicoriceSandwich.tar",
+      "viewer": "https://drive.google.com/file/d/1dtU_l9gD1zoCN7fIYRksd_9KeyZklaHC/view?usp=sharing",
+      "viewer_size_bytes": 2821570560,
+      "proposed_payload_ceiling_bytes": 2821570560,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": [
+        {
+          "host": "drive.google.com",
+          "path": "/uc",
+          "status": 303,
+          "type": "application/binary"
+        },
+        {
+          "host": "drive.usercontent.google.com",
+          "path": "/download",
+          "status": 200,
+          "type": "text/html"
+        }
+      ],
+      "head_result": "HTML confirmation only",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/LicoriceSandwich.tar"
+    },
+    {
+      "archive": "Lollipop.tar",
+      "viewer": "https://drive.google.com/file/d/1DbL91Zjm2I9-AfJewU3M354pW4vnuaNz/view?usp=sharing",
+      "viewer_size_bytes": 2396805120,
+      "proposed_payload_ceiling_bytes": 2396805120,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": [
+        {
+          "host": "drive.google.com",
+          "path": "/uc",
+          "status": 303,
+          "type": "application/binary"
+        },
+        {
+          "host": "drive.usercontent.google.com",
+          "path": "/download",
+          "status": 200,
+          "type": "text/html"
+        }
+      ],
+      "head_result": "HTML confirmation only",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/Lollipop.tar"
+    },
+    {
+      "archive": "Marshmallow.tar",
+      "viewer": "https://drive.google.com/file/d/1pebIU3AegEFilqqoROaVzOZqkSgX-JTo/view?usp=sharing",
+      "viewer_size_bytes": 2518374400,
+      "proposed_payload_ceiling_bytes": 2518374400,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": null,
+      "head_result": "metadata viewer succeeded; separate HEAD probe timed out",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/Marshmallow.tar"
+    },
+    {
+      "archive": "PeppermintCandy.tar",
+      "viewer": "https://drive.google.com/file/d/1tF_1fPJYaUVaf1AwjlEi-fsGWzgCx6UF/view?usp=sharing",
+      "viewer_size_bytes": 2480097280,
+      "proposed_payload_ceiling_bytes": 2480097280,
+      "expected_trusted_sha256": null,
+      "artifact_revision_verified": false,
+      "download_route_to_binary_verified": false,
+      "head_path": null,
+      "head_result": "metadata viewer succeeded; separate HEAD probe timed out",
+      "dataset_license_reference": null,
+      "cache": "<owner-approved external TASK022_CACHE>/archives/PeppermintCandy.tar"
+    }
+  ],
+  "proposed_bounded_plan": {
+    "scope": "One copy of ten official TAR files ONLY; no retries, dependency downloads, multipart double-count forgiveness or uncapped increases.",
+    "archive_ceiling_bytes": 27185786880,
+    "estimated_archive_GiB": 25.318737030029297,
+    "experiment_payload_bytes": 10061614720,
+    "experiment_preflight_floor_bytes": 14724502048,
+    "minimum_archive_plus_experiment_payload_GiB": 34.689345955848694,
+    "proposed_staging_disk_GiB": 100,
+    "staging_assumption": "Default controlled downloader retains 25.32 GiB ranged parts after assembly. Budget parts + archives + extraction cap (each 27,185,786,880 B) + 14,724,502,048 B experiment floor = 96,281,862,688 B / 89.67 GiB; target 100 GiB free before launch. The alternative 64.35 GiB/70 GiB estimate applies only when complete verified archives are already available as a single copy without retained transport parts. Stop if member sizes exceed the cap. No cleanup authorization or actual free-space claim.",
+    "actual_enforced_transfer_budget_bytes": 0,
+    "required_before_transfer": [
+      "Bind each file to trusted independently obtained SHA-256, revision and research-use rights; official file metadata via an authorized service can supply a digest when available. Computing a digest only after receipt is not independent verification.",
+      "Verify all transfer hops to the final binary, physical Windows interface and local bytes free; HTML and third-party caches do not verify final binary route or license.",
+      "Owner-controlled Windows allowed_signers and signature over exact per-file+total byte-limited plan in vicad-download-v1 namespace; retain distinct approval and foreign-source records. No signing material may be generated for the owner or published. A verbal source approval is not this signature.",
+      "Existing verified upstream/weight/wheelhouse may be reused; do not download another package outside the bounded plan. No large I/O during any shared timing run."
+    ],
+    "retained_parts_with_archive_extraction_experiment_bound_bytes": 96281862688,
+    "single_verified_copy_extraction_experiment_bound_bytes": 69096075808
+  },
+  "workload": {
+    "fit_references": 180,
+    "leave_one_refs_per_fit_query": 17,
+    "calibration": 500,
+    "development": 500,
+    "public_objects": 500,
+    "actual_encodings_per_item_if_full": 24,
+    "total_RGB_phase_encodings": 40320,
+    "public_RGB_phase_encodings": 12000,
+    "wall_time_ETA": null,
+    "reason": "No trusted data and no normal measured GPU/CPU probe; direction scores reuse sealed phase outputs, 10,000 resamples do not re-encode."
+  },
+  "acquisition_worksheet": "download-plan.draft.json",
+  "acquisition_handoff": "ACQUISITION.md"
+}

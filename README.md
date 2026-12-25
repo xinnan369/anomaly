@@ -64,3 +64,24 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 - [研究决策](docs/RESEARCH_DECISIONS.md)
 - [验收记录](docs/ACCEPTANCE_LOG.md)
 - [执行报告目录](reports/README.md)
+
+
+## TASK-022 · Eyecandies 六光照迁移
+
+六照明合成迁移已提交独立代码冻结与 CPU 合成核验。尚无已核实的 Eyecandies 十类缓存/下载审批，公开队列 0/500，未评定位性能。 [独立报告](reports/TASK-022-EYECANDIES.md)。
+
+2026-12-24 补充：[十包运输核验](reports/TASK-022-CPU-PREPARATION.md)及[本机合成 CUDA 联调](reports/TASK-022-LOCAL-CUDA-PREFLIGHT.md)已完成。真实队列仍为 0/500，未改变 P。
+
+2026-12-25：[十类180/500/500正常预备研究实测及独立核对](reports/TASK-022-PREPARATORY-NORMAL-RESULTS.md)完成；来源受限，正式公开测试仍0/500。
+
+2026-12-25 续查：[正式区域评分边界/正常工件交接静态审计](reports/TASK-022-FORMAL-BOUNDARY-HANDOFF-AUDIT.md)完成。正式零积分边界需独立审查，正式公测仍0/500。
+
+2026-12-25 12:27负责人授权固定来源例外、最窄区域零截段及正常工件正规复用；[正式继续授权](instructions/TASK-022-FORMAL-AUTHORIZATION.md)与[正式冻结修订](results/eyecandies_transfer/freeze.json)。公开评价在正式正常回执之前仍封闭。
+
+[正式正常回执及独立复核](reports/TASK-022-FORMAL-NORMAL-FREEZE.md)真实完成，180/500/500复用：公测唯一预测准备就绪但尚0/500。
+
+2026-12-25 [TASK-022 正式公开唯一评价](reports/TASK-022-FORMAL-EYECANDIES-RESULTS.md) 已交付：500/500预测、350/500评分，状态 PARTIAL；来源受限，原PR草稿待独立验收。
+
+
+## TASK-022 · 2026-12-25 同一固定快照事后补评（原冻结结果仍 PARTIAL）
+原 [#70](https://github.com/xinnan369/anomaly/issues/70) 与原 [PR #72](https://github.com/xinnan369/anomaly/pull/72)：已接受原 500 件预测与七类评分/失败留证；经负责人委托的[独立验收及限定补评](https://github.com/xinnan369/anomaly/pull/72#issuecomment-8057987970)，仅 CPU 补评原缺失三类，原预测、七类分数和配对 draws 原字节保留。事后同一已见快照 10/10 类、500 件（260 正常/240 异常）；原数值判据 C12−B12 +0.30179 pp，97.5% 校正区间 [0.05413, 0.57382]、7/10 正向，C12−B24 −0.04134 pp，校正区间 [−0.16076, 0.06752]，两项事后数值门 PASS。原正式预登记实验仍为 PARTIAL，保留 P；非新盲测、非实测加速，也不证明最优配对优于随机平衡。已单独提交 [事后补评报告](reports/TASK-022-POSTHOC-SNAPSHOT-RESULTS.md)；独立验收已复核数值，原 draft PR 不合并。
