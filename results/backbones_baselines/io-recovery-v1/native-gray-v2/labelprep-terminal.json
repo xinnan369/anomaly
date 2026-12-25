@@ -1,0 +1,16 @@
+{
+  "auc_official_gpu_activated": false,
+  "claim_sha256": "41113e4bcf5047cfaa2820d1f4ac976cda76cdf812e970c0280d1c32c9368c33",
+  "configuration_sha256": "8bdce4bf0673b366df011a9e35e7a2e5667a6fc8e89df79670738fa29657f339",
+  "end": "2026-12-25T07:01:23.856660+00:00",
+  "labelprep_derivative_sha256": "699463367330d80420b9afe4f64628acadba3ff7a973126cb07365c529715cfc",
+  "new_prediction_attempts": 0,
+  "only_role_project_output_files": true,
+  "returncode": 1,
+  "role": "labelprep",
+  "schema": "task023-score-role-terminal-v1",
+  "source_format_audit_sha256": "47dbf16451467bae2d94d3b5b6abea0a5a5e8911b7b8ddafcb7c7ba67a5cb25e",
+  "status": "STOP_RETAIN_EVIDENCE_NO_RETRY",
+  "stderr_sha256": "811cc518e273035b631022e8200423a09f3f02a4ff53c89829147ed96f23bee8",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
