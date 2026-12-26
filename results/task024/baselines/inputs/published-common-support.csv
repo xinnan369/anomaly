@@ -1,0 +1,18 @@
+scope,method,classes,categories,pixel_AP_pct,AUPRO_030_pct,AUPRO_005_pct
+all10_original,A,10,Bird;Car;Cube;Dice;Doll;Holder;Motor;Ring;Teapot;Tube,13.573901167926515,97.48714816949962,90.4372112907721
+all10_original,B,10,Bird;Car;Cube;Dice;Doll;Holder;Motor;Ring;Teapot;Tube,15.597864983095677,97.7607881039579,91.29657718538469
+all10_original,P,10,Bird;Car;Cube;Dice;Doll;Holder;Motor;Ring;Teapot;Tube,15.76568550944089,97.80764650906627,91.42969371372749
+all10_original,C20,10,Bird;Car;Cube;Dice;Doll;Holder;Motor;Ring;Teapot;Tube,15.927345725404043,97.79726144327864,91.41249168558568
+all10_original,R20,10,Bird;Car;Cube;Dice;Doll;Holder;Motor;Ring;Teapot;Tube,15.918335727095705,97.79118553675454,91.38854576302353
+all10_original,B40,10,Bird;Car;Cube;Dice;Doll;Holder;Motor;Ring;Teapot;Tube,15.926951625824328,97.80605042287743,91.4012950136939
+all10_original,INP-Former,10,Bird;Car;Cube;Dice;Doll;Holder;Motor;Ring;Teapot;Tube,8.926535947962176,91.88083496882398,69.0578748439914
+common9_original,A,9,Bird;Car;Cube;Dice;Holder;Motor;Ring;Teapot;Tube,12.874269126256946,97.93691867936772,92.47655967886804
+common9_original,B,9,Bird;Car;Cube;Dice;Holder;Motor;Ring;Teapot;Tube,15.00478267189723,98.21241969510454,93.31199507926684
+common9_original,P,9,Bird;Car;Cube;Dice;Holder;Motor;Ring;Teapot;Tube,15.181282648250848,98.26140027031933,93.45379936601566
+common9_original,C20,9,Bird;Car;Cube;Dice;Holder;Motor;Ring;Teapot;Tube,15.357218816654681,98.24899338997928,93.42841738334637
+common9_original,R20,9,Bird;Car;Cube;Dice;Holder;Motor;Ring;Teapot;Tube,15.340578207494197,98.24140489512429,93.41056382096004
+common9_original,B40,9,Bird;Car;Cube;Dice;Holder;Motor;Ring;Teapot;Tube,15.350317927839146,98.25759070067161,93.41541595576751
+common9_original,INP-Former,9,Bird;Car;Cube;Dice;Holder;Motor;Ring;Teapot;Tube,6.752826930836319,92.50489079722205,70.00376603845076
+common9_original,Dinomaly,9,Bird;Car;Cube;Dice;Holder;Motor;Ring;Teapot;Tube,5.4932106277739,90.9460282117712,74.7307002077913
+Doll_stabilized_only,Dinomaly-stabilized,1,Doll,23.52040462042993,92.17712333992768,67.67222583323348
+all10_mixed_stabilized_alternative,Dinomaly mixed original+stabilized,10,Bird;Car;Cube;Dice;Doll;Holder;Motor;Ring;Teapot;Tube,7.295930027039503,91.06913772458685,74.02485277033553

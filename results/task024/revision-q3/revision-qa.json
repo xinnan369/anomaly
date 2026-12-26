@@ -1,0 +1,124 @@
+{
+  "scope": "Revision-specific CPU analysis and pagewise visual QA by the integrating agent, not an external independent review, new experiment, scoring, submission or journal acceptance.",
+  "parent_commit": "76693c121bf010f82ce4e3e5eb8e2a1e21bae8ec",
+  "original_independent_review_sha256": "3c31ead0ecb516c63b4d55d3c42d582fb8c9e9baf89ef52a1f871f31d121a4f3",
+  "original_independent_review_scope": "Only immutable prior PDF; preserved verbatim.",
+  "pdf_sha256": "4764bb786f71105ea9a26f612be61c9d917e80092fea0f3e052131f2782e622d",
+  "pdf_bytes": 546957,
+  "verification": {
+    "primary_contrasts": 8,
+    "in_text_table_numeric_checks": 48,
+    "macro_cells": 24,
+    "records_in_separate_efficiency_audit": 1475,
+    "cited_bibliography_keys": 25,
+    "vector_figure_pairs": 7,
+    "main_pdf_pages": 14,
+    "pinned_source_records_E": 23,
+    "file_manifest_checked": false
+  },
+  "figure_pairs": 7,
+  "numbered_tables": 5,
+  "bibliography_entries": 25,
+  "new_aggregate_checks": {
+    "mean_absolute_s": 24.862231942583335,
+    "mean_samebudget_relative_saving_pct": 0.7365524645160715,
+    "P95_reduction_pct": 44.94926844768782,
+    "class_range": [
+      41.165451631215724,
+      44.56001736692193
+    ],
+    "leave_one_class_range": [
+      42.583129139472966,
+      42.959035577584416
+    ],
+    "B40_divided_by_C20_serialized_storage": 1.9999990668429712
+  },
+  "stage_checks": 16,
+  "per_class_timing_recomputations": 10,
+  "leave_one_class_recomputations": 10,
+  "original_evidence_preserved": true,
+  "pagewise_visual_review": [
+    {
+      "page": 1,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 4365
+    },
+    {
+      "page": 2,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 4499
+    },
+    {
+      "page": 3,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 4065
+    },
+    {
+      "page": 4,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 3390
+    },
+    {
+      "page": 5,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 4009
+    },
+    {
+      "page": 6,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 3614
+    },
+    {
+      "page": 7,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 1681
+    },
+    {
+      "page": 8,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 3649
+    },
+    {
+      "page": 9,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 2719
+    },
+    {
+      "page": 10,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 2783
+    },
+    {
+      "page": 11,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 3468
+    },
+    {
+      "page": 12,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 3237
+    },
+    {
+      "page": 13,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 4087
+    },
+    {
+      "page": 14,
+      "status": "PASS: all visible content inside page; no clipping or collisions",
+      "text_chars": 4162
+    }
+  ],
+  "final_rerender_changed_pages": [
+    1,
+    8,
+    10,
+    11
+  ],
+  "new_cost_figure_review": "Page 8 shows both panels and their complete axes, category labels and legends. Class dots are not CIs; stage diagnostic units and scope differ from primary timing.",
+  "latex_overfull_boxes": 0,
+  "undefined_cites_refs": 0,
+  "bibtex_warnings": 0,
+  "private_assets_uploaded": false,
+  "actual_qualitative_panel": "NOT_GENERATED; lack extracted corresponding GT/RGB; local fixed selection plan only; no raw TAR access, download, GPU or prediction rerun."
+}

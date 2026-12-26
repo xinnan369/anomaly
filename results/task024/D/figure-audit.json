@@ -1,0 +1,71 @@
+{
+  "scope": "public pinned source validation, no inference or scoring",
+  "status": "PASS",
+  "cohorts": 4,
+  "class_effects": 40,
+  "display_quality_checks": {
+    "fig01_geometry": {
+      "svg_editable_text_items": 44,
+      "pdf_single_page": true,
+      "embedded_truetype": true,
+      "pdf_width_pt": 529.2,
+      "pdf_height_pt": 392.4,
+      "pdf_sha256": "1121d12f43f739097b3653b71306f2b20f0b17e926522e3dd57332af64df5b2c",
+      "svg_sha256": "d2ec37fb35d79c70b2d2c1440fcd71a169afb637ebc455bdec158eabec8c981c"
+    },
+    "fig02_efficiency": {
+      "svg_editable_text_items": 32,
+      "pdf_single_page": true,
+      "embedded_truetype": true,
+      "pdf_width_pt": 529.2,
+      "pdf_height_pt": 306.0,
+      "pdf_sha256": "8c523960beab0eb7f5658419159642838b7554e545f7bf3fe4b159dcb1ad8340",
+      "svg_sha256": "9f9a7cafbbb8f8d385b68816845b6ab6b3e12b55681d85757ed7003f45253a40"
+    },
+    "fig03_effects": {
+      "svg_editable_text_items": 21,
+      "pdf_single_page": true,
+      "embedded_truetype": true,
+      "pdf_width_pt": 529.2,
+      "pdf_height_pt": 328.32,
+      "pdf_sha256": "3989d22c40b16f808585afd9c2197c2368152d0b9460efd44e20c9ef57bb1de3",
+      "svg_sha256": "ad37b7f108baba52e5cd1aea2f883e8f8bc88481f6646c4041ee0e601ed151e9"
+    },
+    "fig04_classes": {
+      "svg_editable_text_items": 39,
+      "pdf_single_page": true,
+      "embedded_truetype": true,
+      "pdf_width_pt": 529.2,
+      "pdf_height_pt": 399.6,
+      "pdf_sha256": "80e5a83565379405d13df378a0b258193793e6ee301a7936cc06c791270e8555",
+      "svg_sha256": "a8a71c00a271644a834abc03c2539630c3efe43d8bc84fad37ddc5fac812b516"
+    },
+    "fig05_masks_risk": {
+      "svg_editable_text_items": 34,
+      "pdf_single_page": true,
+      "embedded_truetype": true,
+      "pdf_width_pt": 529.2,
+      "pdf_height_pt": 393.84,
+      "pdf_sha256": "c88754bac8dd8c79a52aa288b744037c916b10e061904a6f8e88c286af8b19fe",
+      "svg_sha256": "768bfcd3e1374395df5116e94ec146b7ecf5cd1d32313ad2f397baf1d763408b"
+    },
+    "fig06_mechanism": {
+      "svg_editable_text_items": 28,
+      "pdf_single_page": true,
+      "embedded_truetype": true,
+      "pdf_width_pt": 529.2,
+      "pdf_height_pt": 320.4,
+      "pdf_sha256": "c212b02875b2d2ee27e869fa8cf95d6110465bd3047e561747fcc2eac2ca4f6f",
+      "svg_sha256": "7a4a36c34bc4de60559784664eaa1542f036e454d0bb74afb11ec5ca1777e03a"
+    }
+  },
+  "numeric_checks": [
+    "AP from six method rows, both main effects in each cohort against archive",
+    "adjusted vs ordinary intervals and positivity count source",
+    "candidate macro from ten class AP values and risk table duplicate",
+    "paired H/N difference-in-differences from point contrasts only (CI retained from paired source)",
+    "H empty=68/N empty=0; H positives=88383/N positives=282328; ViT-S C20 177/200 normal alarms both masks",
+    "paired V3 time saving from independently authenticated means",
+    "two selected phase slices per light and full-set alignment metadata"
+  ]
+}

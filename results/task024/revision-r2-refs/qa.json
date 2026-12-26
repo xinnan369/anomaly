@@ -1,0 +1,148 @@
+{
+  "parent_commit": "c4aa3368fa756b19ad87ec2d5a7ca87dac1218b1",
+  "release": "public R2, bibliography revision only",
+  "pdf_sha256": "404e3280232b7730b444cf175023102227516de9bf0142eae29ca4b72074fc9d",
+  "pdf_bytes": 560438,
+  "pdf_pages": 16,
+  "bibliography_entries": 40,
+  "in_text_cited_unique_keys": 40,
+  "printed_reference_numbers": "1..40 without gaps or duplicates",
+  "total_references_by_formal_year": {
+    "1956": 1,
+    "2015": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 12,
+    "2025": 8,
+    "2026": 14
+  },
+  "retained_references": 25,
+  "new_by_year": {
+    "2024": 4,
+    "2025": 3,
+    "2026": 8
+  },
+  "new_journal_papers": 7,
+  "new_conference_papers": 8,
+  "new_with_publisher_registered_doi": 12,
+  "new_with_official_conference_record_no_doi_entered": 3,
+  "recent_2024_2026": 34,
+  "r1_bibliography_entries_unchanged": true,
+  "figure_pairs": 7,
+  "displayed_tables": 5,
+  "unchanged_public_source_files_checked_against_r1": [
+    "paper/task024/sections/method.tex",
+    "paper/task024/sections/results.tex",
+    "paper/task024/sections/supplement.tex",
+    "paper/task024/figures/fig01_geometry.pdf",
+    "paper/task024/figures/fig01_geometry.svg",
+    "paper/task024/figures/fig02_efficiency.pdf",
+    "paper/task024/figures/fig02_efficiency.svg",
+    "paper/task024/figures/fig03_effects.pdf",
+    "paper/task024/figures/fig03_effects.svg",
+    "paper/task024/figures/fig04_classes.pdf",
+    "paper/task024/figures/fig04_classes.svg",
+    "paper/task024/figures/fig05_masks_risk.pdf",
+    "paper/task024/figures/fig05_masks_risk.svg",
+    "paper/task024/figures/fig06_mechanism.pdf",
+    "paper/task024/figures/fig06_mechanism.svg",
+    "paper/task024/figures/fig07_cost_detail.pdf",
+    "paper/task024/figures/fig07_cost_detail.svg",
+    "paper/task024/tables/baseline-comparison.tex",
+    "paper/task024/tables/tab_d_ablation.tex",
+    "paper/task024/tables/tab_d_classes_1.tex",
+    "paper/task024/tables/tab_d_classes_2.tex",
+    "paper/task024/tables/tab_d_classes_3.tex",
+    "paper/task024/tables/tab_d_classes_4.tex",
+    "paper/task024/tables/tab_d_risk.tex",
+    "paper/task024/tables/tab_d_sensitivity.tex"
+  ],
+  "only_main_tex_change": "Removed forced break before appendix to avoid a nearly empty page; title, abstract, declarations and document order unchanged.",
+  "defined_citations_and_cross_references": true,
+  "overfull_boxes": 0,
+  "all_pages_rasterized": true,
+  "public_pdf_contains_no_private_addendum": true,
+  "page_bounds": [
+    {
+      "page": 1,
+      "words": 604,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 2,
+      "words": 588,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 3,
+      "words": 676,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 4,
+      "words": 505,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 5,
+      "words": 692,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 6,
+      "words": 402,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 7,
+      "words": 535,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 8,
+      "words": 296,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 9,
+      "words": 412,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 10,
+      "words": 397,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 11,
+      "words": 675,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 12,
+      "words": 455,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 13,
+      "words": 499,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 14,
+      "words": 435,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 15,
+      "words": 527,
+      "out_of_bounds_words": 0
+    },
+    {
+      "page": 16,
+      "words": 110,
+      "out_of_bounds_words": 0
+    }
+  ]
+}

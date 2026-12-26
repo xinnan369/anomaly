@@ -1,0 +1,38 @@
+{
+  "bibtex_QA": {
+    "bibliography_style": "plain",
+    "bibtex_warnings": 0,
+    "engines": {
+      "bibtex": "MiKTeX-BibTeX 4.2 (MiKTeX 25.12)",
+      "pdflatex": "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)"
+    },
+    "pages": 3,
+    "rendered_bibitems": 25,
+    "scope": "all 25 references compiled in isolation, not the main manuscript",
+    "sequence": [
+      "pdflatex",
+      "bibtex",
+      "pdflatex",
+      "pdflatex"
+    ],
+    "unresolved_citations": 0
+  },
+  "cutoff": "2026-12-25",
+  "formal_dois": 22,
+  "formally_published": 25,
+  "literal_query_rows": 53,
+  "nearest_comparison_rows": 14,
+  "peer_review_not_equivalent_across_tracks": true,
+  "records_by_publication_year": {
+    "1956": 1,
+    "2015": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 8,
+    "2025": 5,
+    "2026": 6
+  },
+  "source_to_claim_rows": 25,
+  "unresolved_evidence_keys": 0
+}

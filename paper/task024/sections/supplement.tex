@@ -1,0 +1,27 @@
+\section{Supplementary protocol and results}
+\subsection{Ablations and interpretation}
+Table~\ref{tab:all} separates the native-only A readout, ordinary shifted B, area-preserving P, random balanced R, matched C and full sampling. Bcal differs from B only at the working threshold and therefore has the same AP. With ten lights, further ViT-B controls included identical OD offsets at every lamp, horizontal and vertical pair families, and reversal of all fitted signs. Against uniform OD, C20 gained 0.19355 pp (95\% interval [+0.08357,+0.32451]); against the horizontal family, +0.01919 pp [$-$0.02461,+0.07895]; against the vertical family, +0.05902 pp [$-$0.00210,+0.13915]; against reversed directions, +0.03254 pp [$-$0.03643,+0.11171]. The reversed directions are a sensitivity check, not averaged with C20 (which would use all forty inputs). These comparisons do not authorize searching for a more favorable orientation.
+\begin{table}[htbp]\centering\small
+\caption{Ablation on the fixed cohorts. Within each evidence column, the score is averaged over ten categories; values refer to complete methods, not incremental additions.}\label{tab:all}
+\input{tables/tab_d_ablation}
+\end{table}
+
+\subsection{Masks, thresholds and statistical scope}
+Source masks were independently checked for geometry and specimen membership. The industrial H/N construction starts from identical underlying annotations and predictions. For ViT-S the bootstraps therefore share the same weights across H, N and methods; a difference of differences must be formed inside each draw rather than by subtracting interval endpoints. All 699 specimens and their complete sets of views were retained. The correct interpretation of the paired differences is sensitivity to the label conversion, not an improvement in the model or the addition of independent images. AUPRO and tiny-component statistics weight regions rather than pixels and can move in the direction opposite to AP.
+
+\begin{table}[htbp]\centering\small
+\caption{Mask populations at fixed specimen labels and predictions. Positives are counted in pixels; connected components use eight-connectivity; tiny indicates fewer than 196 foreground pixels.}\label{tab:did}
+\input{tables/tab_d_sensitivity}
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Operating points for C20 or C12. N-FPR and A-FPR are normal- and anomalous-background pixel rates (\%); Any/N counts normal specimens triggering at least once (not available for the six-light aggregate shown). Recall and tiny-region overlap are percentages.}\label{tab:risk}
+\input{tables/tab_d_risk}
+\end{table}
+
+\subsection{Reproducibility and evidence boundaries}
+For ten lamps, seeds were 420190 for the historical orientation design and 420123 for the ViT-B test bootstrap. The within-class object bootstrap for the five-repeat ViT-B latency used 420211; this archive comprised normal development specimens and has no defect scores of its own. Its initial implementation failed the first development parity check; a second stopped at a fitting-layout check. Neither produced a formal latency estimate. Only the third implementation met the frozen same-layout fitting and development parity gates and supplied timing rows. The public reconstruction verifies recorded traces, not independent physical execution.
+
+On Eyecandies the corresponding seeds were 420220 for normal specimen sampling, 420221 for the main phase lists and 420222 for the test bootstrap. The six-light scoring conformance analysis used actual label counts rather than assuming equal strata. For the separate ViT-S sensitivity analysis, seed 420232 fixed identical bootstrap draws across both mask conventions. Prediction sealing, scoring and independent numeric reconstruction are distinct activities on the same machine, not an external laboratory replication. Only de-identified aggregate files are needed to rebuild the public paper and its figures. The added efficiency-sensitivity panel reads the same fixed class timing and separate stage-diagnostic tables; no fresh timing, scoring or model execution is involved. The accompanying evidence index identifies each immutable source, unit, aggregation and exclusion. Exact raw-data AP and full pixel inference cannot be reconstructed from these public aggregates; source-specific checks and limits are documented instead.
+
+\paragraph{Prospective follow-up, not performed.}
+A useful independent confirmation would freeze the light assignments and a specimen-level alarm rule before observing new real-product outcomes, and would measure both on the deployment hardware. Comparable evaluations for the two missing external methods would additionally require verified implementations, normal-reference and resolution budgets, sealed predictions and a prespecified evaluation protocol. These are requirements for future evidence, not results of this study.
