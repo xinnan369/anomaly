@@ -43,7 +43,7 @@ def validate(root,check_manifest=False):
     eq(tim["ci_low_pct"],42.290331,.000001);eq(tim["ci_high_pct"],43.304867,.000001)
     eq(tim["bootstrap_seed"],420211);eq(tim["bootstrap_draws"],10000);assert tim["objects"]==59
     bib=(paper/"references.bib").read_text("utf-8");keys=set(re.findall(r'@\w+\{\s*([^,\s]+),',bib));tex='\n'.join(x.read_text('utf-8') for x in [paper/'main.tex',*sorted((paper/'sections').glob('*.tex'))]);cited={k.strip() for group in re.findall(r'\\cite\{([^}]+)\}',tex) for k in group.split(',')}
-    assert keys==cited and len(keys)==25,(keys-cited,cited-keys)
+    assert keys==cited and len(keys)==40,(keys-cited,cited-keys)
     files=re.findall(r"\\figfile\{(figures/[^}]+)\}",tex);assert len(set(files))==7
     for name in files:
         assert (paper/name).is_file() and (paper/name).with_suffix('.svg').is_file()

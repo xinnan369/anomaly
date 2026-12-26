@@ -1,0 +1,9 @@
+# R2 independent read-only check
+
+**PASS, 2026-12-26.** A separate reviewer inspected the public working tree, bibliography, mapping and finished PDF without modifying them. This is a manuscript check, not a new independent experiment, a GitHub reviewer endorsement, or a substitute for the author's final sign-off.
+
+- The PDF independently parsed as 16 pages. Figures 1–7 and Tables 1–5 are present in order; all 40 printed reference labels can be found in the text. No unresolved question marks or citations were found.
+- Compared with the R1 Git objects, all 25 old bibliographic entries remain intact, and all 15 additions have exactly one distinct citation key and one source-map row. Six retained titles (TRAC-AD, LIPIDS, Real-IAD, M²AD, the multi-light segmentation paper and FeatUp) were spot-checked against the formal publication records.
+- The additions concern actual optical acquisition, cross-view and cross-modal evidence, frozen-feature scoring, high-resolution features, or operating-point evaluation. No outside result is used as a new experimental comparator. Two publisher metadata queries that temporarily rate-limited the independent pass (Nan et al. and Real-IAD Variety) were separately resolved against the publisher-deposited Crossref records; their official abstracts were also checked.
+- No numerical result, experimental protocol, method derivation, figure asset, table source or scientific conclusion was changed. The protocol changes only explain how a cited metric differs from the one actually used. The sole change to main.tex removes a forced page break before the appendix; its abstract and section sequence are unchanged.
+- The final public PDF SHA-256 is **404e3280232b7730b444cf175023102227516de9bf0142eae29ca4b72074fc9d**. Page 12 now contains appendix text and tables rather than an almost-empty interior page. The last page naturally ends the bibliography.

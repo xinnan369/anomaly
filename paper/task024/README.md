@@ -26,3 +26,7 @@ python -B tools/task024/verify_paper.py .
 ## R1 efficiency-focused revision
 
 [Revision notes and evidence boundaries](../../results/task024/revision-q3/README.md). The previous PDF and its independent verification remain anchored to the immutable parent. The current PDF adds a seventh vector figure built from archived aggregate timing diagnostics; all original figures, tables, references and methods are retained. Regenerate it with python -B tools/task024/generate_cost_detail.py before the offline manuscript build. Actual matched score-map/GT panels are not yet available for release.
+
+## R2: 40 cited works
+
+The current [manuscript](main.pdf) retains all 25 R1 references and cites 15 additional formally published works from 2024–2026. [Publication verification and scope](../../results/task024/revision-r2-refs/README.md); [15 claim-to-source mappings](../../results/task024/revision-r2-refs/new-sources.csv). Numerical results, seven figure assets, five displayed tables and the public release boundary are unchanged. Historical R1 files remain at commit c4aa3368fa756b19ad87ec2d5a7ca87dac1218b1.
