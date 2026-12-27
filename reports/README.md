@@ -63,3 +63,5 @@
 [TASK-019 E1–E2](TASK-019-COMPLEMENTARY-PHASES-REPORT.md) · [配对风险](../results/complementary_phases/normal-v1/development/risk.json)。TASK-019 正常开发护栏 PASS，等待独立验收。P 精确回归，C20 仅通过正常风险检查。保留 P，E3 未授权且 NOT_RUN。
 
 - [TASK-020 · 配对采样与误报来源机制研究](TASK-020-PAIRING-ATTRIBUTION.md)
+
+- [TASK-025 · 联合工件报警和真实外部多光照调研](TASK-025-SUMMARY.md) · [025A 报警验证](TASK-025A-OBJECT-ALARM.md) · [025B 数据与方案](TASK-025B-REAL-MULTILIGHT.md)：A1/A2完成、A3 UNAVAILABLE，主比较阴性；B 调研完成、025C入场条件不足；[草稿 PR #78](https://github.com/xinnan369/anomaly/pull/78)待独立验收。
