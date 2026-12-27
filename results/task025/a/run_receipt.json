@@ -1,0 +1,33 @@
+{
+  "calibration_receipt_sha256": "35944faf71ced3fb77f59b8afa602fc434297f0d1dccfaca5afa4721b97e8bd0",
+  "code_sha256": {
+    "core.py": "0fb61c9e55248cc2b86d0f0e954097d925a9acb0727c60ef22a8eccf34cee2a5",
+    "expected_headers.json": "8419a32b8726ce350d206f394bad9ac2019c12d36528c1a9376a4e8d00a1e519",
+    "protocol.json": "fae8cc92bb53096d025a6cc2e7a04cc761b1ae41c73bc1a90e8b60d5a07dc8ca",
+    "run.py": "c972d605fb1f0999ccf40e2e413d9295a8885b700b813b1bd91dd044966b57d5",
+    "summary.py": "2e55aab65b7505a7d7ab4af0d1e5c4f261c313dab2642b3ddef70bd7146782da"
+  },
+  "data_file_bytes": 10101038592,
+  "finished_utc": "2026-12-27T07:30:43.483789+00:00",
+  "historical_entrypoint_calls": 0,
+  "interpretation": "Seen-cohort post-hoc. No independent domain or production claim.",
+  "new_model_calls": 0,
+  "numpy": "2.3.5",
+  "processor": "CPU",
+  "python": "3.13.2",
+  "replicates": 10000,
+  "rows": {
+    "availability": 60,
+    "baseline": 60,
+    "class_deltas": 300,
+    "fixed_ci": 36,
+    "macro": 78,
+    "operating_points": 780,
+    "paired_ci": 30,
+    "tiny": 600,
+    "tiny_macro": 60
+  },
+  "schema": "025a-aggregate-v1",
+  "scipy": "1.17.1",
+  "seed": 420250
+}
