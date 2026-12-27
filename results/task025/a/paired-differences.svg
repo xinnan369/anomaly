@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 300"><title>ViT-S C20, D3 minus D0: paired percentage-point differences at 95% recall</title><rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#17283a">
+<text x="14" y="24" font-size="17">C20: D3 minus D0 on the seen cohort</text><text x="14" y="45">Equal-class differences (percentage points), paired 95% percentile intervals</text>
+<path d="M430.0 56 V268" stroke="#999" stroke-dasharray="4 3"/>
+<text x="14" y="77">Normal-object FPR (primary)</text><path d="M491.34 72H591.02 M491.34 68v8 M591.02 68v8" stroke="#29688a" stroke-width="2"/><circle cx="529.68" cy="72" r="4" fill="#d15b32"/><text x="633" y="77">+13.00 [+8.00, +21.00]</text>
+<text x="14" y="113">Tiny-only object recall / H</text><path d="M428.22 108H439.96 M428.22 104v8 M439.96 104v8" stroke="#29688a" stroke-width="2"/><circle cx="436.78" cy="108" r="4" fill="#d15b32"/><text x="633" y="113">+0.88 [-0.23, +1.30]</text>
+<text x="14" y="149">Joint tiny-region hit / H</text><path d="M428.90 144H434.44 M428.90 140v8 M434.44 140v8" stroke="#29688a" stroke-width="2"/><circle cx="432.10" cy="144" r="4" fill="#d15b32"/><text x="633" y="149">+0.27 [-0.14, +0.58]</text>
+<text x="14" y="185">Tiny-only object recall / N</text><path d="M423.18 180H437.98 M423.18 176v8 M437.98 176v8" stroke="#29688a" stroke-width="2"/><circle cx="431.21" cy="180" r="4" fill="#d15b32"/><text x="633" y="185">+0.16 [-0.89, +1.04]</text>
+<text x="14" y="221">Joint tiny-region hit / N</text><path d="M425.85 216H438.50 M425.85 212v8 M438.50 212v8" stroke="#29688a" stroke-width="2"/><circle cx="433.11" cy="216" r="4" fill="#d15b32"/><text x="633" y="221">+0.41 [-0.54, +1.11]</text>
+<text x="427" y="285">0</text></g></svg>
