@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-27T07:20:52.901081+00:00",
+  "methods": {
+    "A": {
+      "reason": "No sealed 60-object calibration maps or equivalent D0-D3 object scores found; pixel cuts and strict pixel counts are insufficient.",
+      "status": "UNAVAILABLE"
+    },
+    "B": {
+      "reason": "No sealed 60-object calibration maps or equivalent D0-D3 object scores found; pixel cuts and strict pixel counts are insufficient.",
+      "status": "UNAVAILABLE"
+    },
+    "B40": {
+      "reason": "No sealed 60-object calibration maps or equivalent D0-D3 object scores found; pixel cuts and strict pixel counts are insufficient.",
+      "status": "UNAVAILABLE"
+    },
+    "C20": {
+      "reason": "No sealed 60-object calibration maps or equivalent D0-D3 object scores found; pixel cuts and strict pixel counts are insufficient.",
+      "status": "UNAVAILABLE"
+    },
+    "P": {
+      "reason": "No sealed 60-object calibration maps or equivalent D0-D3 object scores found; pixel cuts and strict pixel counts are insufficient.",
+      "status": "UNAVAILABLE"
+    },
+    "R20": {
+      "reason": "No sealed 60-object calibration maps or equivalent D0-D3 object scores found; pixel cuts and strict pixel counts are insufficient.",
+      "status": "UNAVAILABLE"
+    }
+  },
+  "n_target": 60,
+  "observed_new_test_scores": false,
+  "protocol_sha256": "fae8cc92bb53096d025a6cc2e7a04cc761b1ae41c73bc1a90e8b60d5a07dc8ca",
+  "rank": 58,
+  "receipts": {
+    "original": {
+      "retains": "per-class pixel cuts/native P99/strict counts, not candidate object scores",
+      "sha256": "914b5ede32b37cdee92480c33f5d7b04f512ea3ffbc007a5c83733063948387d"
+    },
+    "projection": {
+      "retains": "per-class pixel cuts/native P99/strict counts, not candidate object scores",
+      "sha256": "914b5ede32b37cdee92480c33f5d7b04f512ea3ffbc007a5c83733063948387d"
+    },
+    "recovered": {
+      "bytes": 0,
+      "status": "EMPTY_PLACEHOLDER_NOT_USED"
+    }
+  },
+  "schema": "025a-calibration-freeze-v1",
+  "strict": ">",
+  "study_freeze": "7b721be6f516985ad17125b9bac970b5ef8be6bcee125533749aae7399df50ee"
+}
