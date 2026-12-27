@@ -65,3 +65,7 @@ GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B
 ### TASK-020 · #66
 
 完成一次已见数据的事后小表复算、独立审计和三幅矢量图。未访问原始测试资产，不追加 attempt，不启动 TASK-021。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+### 2026-12-27 · TASK-025 · #77
+
+A1/A2 完整只读复算（10 类、699 件、60 文件，H/N；12/12 合成测试及独立复核通过），A3 UNAVAILABLE（缺封存正常校准逐件分数）。C20 D3−D0 FPR@R95 +13 pp [+8,+21]，微小缺陷差区间均跨零。B 完成11候选/22出处公开调研（0直接/5条件/6排除）及025C草案；未下载或启动新实验。联合 [报告](../reports/TASK-025-SUMMARY.md) · [草稿 PR #78](https://github.com/xinnan369/anomaly/pull/78) 待独立验收。
