@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "roc_ap_r95_cells": 240,
+  "fpr_cap_cells": 480,
+  "c20_bootstrap_intervals": 5,
+  "draws_per_interval": 10000,
+  "scope": "independent implementation on derived private inputs; not independent acquisition or unseen cohort",
+  "synthetic_tests_before_test_access": "12/12",
+  "extract_exit_code": 0,
+  "summarize_exit_code": 0,
+  "independent_check_exit_code": 0
+}
