@@ -1,5 +1,9 @@
 # 当前任务
 
+**TASK-025（#77）执行中：** [冻结协议](TASK-025.md)。A：已封存 ViT-S 工件级报警及微小缺陷保持探索性事后分析；B：公开独立真实多光照数据调研与 025C 方案；并行、独立记录、联合草稿 PR。固定 #67 b8913c5bb90ddf9ed7316e0b21284f7ec98eebe9；父线无漂移。新下载 0、无训练/推理/旧入口重跑、不启动 025C/025D，不合并、不投稿。
+
+以下为固定基点历史记录：
+
 **TASK-020（#66）已按授权交付，只做封存小表事后复算，等待独立验收。** [协议](TASK-020.md) · [报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。不得重跑任何旧阶段、合并或启动 TASK-021。
 
 **历史：TASK-019 E3 已完成唯一一次执行，授权已用。** GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，已获第七次独立验收；#66 仅授权事后分析。 [回执](../results/complementary_phases/e3-v1/receipt.json) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)。不得重跑、合并草稿 PR #63。
