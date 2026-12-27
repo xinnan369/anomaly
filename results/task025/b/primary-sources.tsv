@@ -1,0 +1,23 @@
+source_id	candidate	publication_or_release	stable_url	evidence_location_and_claim	verification_level	checked_beijing
+S01	CSEM-MISD	作者版本化数据记录，v0.2.0	https://zenodo.org/records/7410513	Description，Files，Rights；核对齿轮/螺钉/垫圈、照明编号、light_vectors/强度、三个归档、数据许可。	public_metadata_indexed	2026-12-27
+S02	CSEM-MISD	Honzátko 等，Machine Vision and Applications 2021	https://doi.org/10.1007/s00138-021-01244-z	§3、Fig. 3 固定顶置相机一次一灯；§4.1、Figs. 6–9 三类标注、normal/defect 及原划分，指出缩小时细划痕可消失。	publisher_indexed_sections	2026-12-27
+S03	MV-AD2025 / InduDefect	发布团队 XMVLab，v1.0 README 固定版本	https://github.com/XMVLab/MV-AD2025/blob/4f7c285e601b632e078c7d65cfb87df76b5fc0b0/README.md	特色亮点、数据集结构、数据集组成及使用许可。表内数是作者称的样本量，未定义独立实物计数；README 提供百度网盘入口。	author_git_metadata	2026-12-27
+S04	MSDD	Wu 等，Scientific Data 12:276 (2025)；作者全文公开存档	https://pmc.ncbi.nlm.nih.gov/articles/PMC11830798/	Optical imaging/Fig. 2、Data preprocessing、Data Records/Fig. 6、Technical Validation；单灯原帧、相机、分块、VOC 框。	primary_full_text	2026-12-27
+S05	MSDD	作者在 Data Records 列出的 Science Data Bank 数据 DOI	https://doi.org/10.57760/sciencedb.10794	数据版本入口见 S04；本次未从登记页独立取得许可证或包清单。不把期刊开放许可或代码许可移植到数据。	doi_in_author_paper_record_not_verified	2026-12-27
+S06	Real-IAD D³	Zhu 等，CVPR 2025，项目页	https://realiad4ad.github.io/Real-IAD_D3/	Dataset Highlights、Data Acquisition、Download；四方向拍摄、对齐的三种成品模态与样本规模。	author_project	2026-12-27
+S07	Real-IAD D³	作者 HF 发行卡	https://huggingface.co/datasets/Real-IAD/Real-IAD_D3	License、gated access 说明、Total file size；指向研究申请而非四幅逐灯原片目录。	author_release_metadata	2026-12-27
+S08	Real-IAD D³	Zhu 等，CVPR 2025 定稿	https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_Real-IAD_D3_A_Real-World_2DPseudo-3D3D_Dataset_for_Industrial_Anomaly_Detection_CVPR_2025_paper.pdf	Fig. 2 单相机四区光源与独立结构光部件；数据概况给出正常/异常件，区分采集与供评测的模态。	primary_proceedings	2026-12-27
+S09	Fu 多灯 USB 连接器	Fu 等，Mechanical Systems and Signal Processing 175:109109 (2022)，机构托管定稿	https://ris.utwente.nl/ws/files/278719723/10.1016_j.ymssp.2022.109109.pdf	§2、Figs. 4–5、Table 1：左右上下四帧及均匀光，位置不变，批次及 200×200 裁块；正文实物总数与分项不一致。	author_institution_paper	2026-12-27
+S10	Fu 多灯 USB 连接器	作者数据入口	https://github.com/Xavierman/Fusion-of-multi-light-source-illuminated-images-for-defect-inspection	Multi-light source illumination Dataset：Google Drive、百度网盘；这里只读 README，未验证压缩包内容或具体协议。	author_project	2026-12-27
+S11	MSC-AD	作者项目页	https://msc-ad.github.io/MSC-AD2023/	Overview、Abstract、Download conditions：3 档照明×4 分辨率、样本/像素标注；学术许可及学校身份申请。	author_project	2026-12-27
+S12	MVTec AD 2	Heckler-Kram 等，IJCV 134 (2026)	https://doi.org/10.1007/s11263-026-02743-0	§3.2–3.5、Tables 5–6：TEST_pub 按多条件拍同场景，位置固定；其余含常规光、随机条件、灯组组合和曝光变化。	publisher_indexed_sections	2026-12-27
+S13	MVTec AD 2	MVTec 数据集官网	https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2	Abstract、Evaluation、License：正常训练/验证、公有/私有测试、数据许可。	owner_project	2026-12-27
+S14	Real-IAD（非 D³）	Wang 等，CVPR 2024，作者项目	https://realiad4ad.github.io/Real-IAD/	Dataset Organization、压缩分辨率/原始版本、样本标识与 splits；五视角不是五灯。	author_project	2026-12-27
+S15	Real-IAD（非 D³）	CVPR 2024 定稿	https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_Real-IAD_A_Real-World_Multi-View_Dataset_for_Benchmarking_Versatile_Industrial_Anomaly_CVPR_2024_paper.pdf	采集示意及 dataset comparison，五个摄影视角/样本、缺陷掩膜与规模。	primary_proceedings	2026-12-27
+S16	Real-IAD（非 D³）	作者发布卡	https://huggingface.co/datasets/Real-IAD/Real-IAD/blob/main/README.md	发布元数据及研究用途、申请限制。	author_release_metadata	2026-12-27
+S17	RobustAD	Pemula 等，CVPRW 2025	https://openaccess.thecvf.com/content/CVPR2025W/VAND/papers/Pemula_Robust_AD_A_Real_World_Benchmark_Dataset_For_Robustness_in_CVPRW_2025_paper.pdf	§3、Table 1、Figs. 1–3：实物亮度、色温、阴影等改变；姿态和背景亦变化。	primary_proceedings	2026-12-27
+S18	RobustAD	Amazon Science 作者发布卡	https://huggingface.co/datasets/AmazonScience/RobustAD	About、License、Total file size；三场景，PCB/金属件支持定位，堆叠包装是计数异常；评估是 source/target 域。	author_release_metadata	2026-12-27
+S19	M²AD	Cao 等，Pattern Recognition 179 (2026) 113666	https://doi.org/10.1016/j.patcog.2026.113666	摘要/引言：同一物件 12 视角×10 灯、999 件；就是本项目既有来源。	publisher_indexed_sections	2026-12-27
+S20	M²AD	作者/发布方项目与数据卡	https://huggingface.co/datasets/whcfang/M2AD	Dataset card、License、Total file size；标题、队列及配置与既有数据一致。	release_metadata	2026-12-27
+S21	Eyecandies	Bonfiglioli 等，ACCV 2022，作者项目	https://eyecan-ai.github.io/eyecandies/	Abstract、Multi-Light：程序化模型生成及渲染异常，非实物采集。	author_project	2026-12-27
+S22	Eyecandies	官方格式与下载说明	https://eyecan-ai.github.io/eyecandies/download	Dataset Organization / sample items：train、val、public/private test，image_0–5 对应聚光组合、四方向、全局光；非六个独立实体。	author_project	2026-12-27

@@ -1,0 +1,150 @@
+{
+  "kind": "DESIGN_ARITHMETIC_ONLY_NO_OBSERVED_FPR",
+  "budgets": [
+    {
+      "L": 4,
+      "query_per_item_view": {
+        "A": 4,
+        "B": 8,
+        "R": 8,
+        "C": 8,
+        "Full": 16
+      },
+      "pilot_frames_400_items_one_view": 1600,
+      "pilot_raw_GiB_gray8": 6.25,
+      "pilot_raw_GiB_rgb8": 18.75
+    },
+    {
+      "L": 6,
+      "query_per_item_view": {
+        "A": 6,
+        "B": 12,
+        "R": 12,
+        "C": 12,
+        "Full": 24
+      },
+      "pilot_frames_400_items_one_view": 2400,
+      "pilot_raw_GiB_gray8": 9.375,
+      "pilot_raw_GiB_rgb8": 28.125
+    },
+    {
+      "L": 8,
+      "query_per_item_view": {
+        "A": 8,
+        "B": 16,
+        "R": 16,
+        "C": 16,
+        "Full": 32
+      },
+      "pilot_frames_400_items_one_view": 3200,
+      "pilot_raw_GiB_gray8": 12.5,
+      "pilot_raw_GiB_rgb8": 37.5
+    }
+  ],
+  "min_zero_fp_95": [
+    {
+      "tested_categories_k": 1,
+      "fpr_ceiling": 0.05,
+      "independent_test_normals_per_claim": 59
+    },
+    {
+      "tested_categories_k": 1,
+      "fpr_ceiling": 0.01,
+      "independent_test_normals_per_claim": 299
+    },
+    {
+      "tested_categories_k": 2,
+      "fpr_ceiling": 0.05,
+      "independent_test_normals_per_claim": 72
+    },
+    {
+      "tested_categories_k": 2,
+      "fpr_ceiling": 0.01,
+      "independent_test_normals_per_claim": 368
+    },
+    {
+      "tested_categories_k": 3,
+      "fpr_ceiling": 0.05,
+      "independent_test_normals_per_claim": 80
+    },
+    {
+      "tested_categories_k": 3,
+      "fpr_ceiling": 0.01,
+      "independent_test_normals_per_claim": 408
+    },
+    {
+      "tested_categories_k": 4,
+      "fpr_ceiling": 0.05,
+      "independent_test_normals_per_claim": 86
+    },
+    {
+      "tested_categories_k": 4,
+      "fpr_ceiling": 0.01,
+      "independent_test_normals_per_claim": 437
+    },
+    {
+      "tested_categories_k": 5,
+      "fpr_ceiling": 0.05,
+      "independent_test_normals_per_claim": 90
+    },
+    {
+      "tested_categories_k": 5,
+      "fpr_ceiling": 0.01,
+      "independent_test_normals_per_claim": 459
+    }
+  ],
+  "min_nonzero_fp_95": [
+    {
+      "fpr_ceiling": 0.05,
+      "observed_fp": 0,
+      "n_min_single_claim": 59
+    },
+    {
+      "fpr_ceiling": 0.05,
+      "observed_fp": 1,
+      "n_min_single_claim": 93
+    },
+    {
+      "fpr_ceiling": 0.05,
+      "observed_fp": 2,
+      "n_min_single_claim": 124
+    },
+    {
+      "fpr_ceiling": 0.01,
+      "observed_fp": 0,
+      "n_min_single_claim": 299
+    },
+    {
+      "fpr_ceiling": 0.01,
+      "observed_fp": 1,
+      "n_min_single_claim": 473
+    },
+    {
+      "fpr_ceiling": 0.01,
+      "observed_fp": 2,
+      "n_min_single_claim": 628
+    }
+  ],
+  "small_n": [
+    {
+      "n": 19,
+      "one_sided_95_upper_after_zero_fp": 0.14586850331224344,
+      "fpr_grid_step": 0.05263157894736842
+    },
+    {
+      "n": 25,
+      "one_sided_95_upper_after_zero_fp": 0.11292814500684323,
+      "fpr_grid_step": 0.04
+    },
+    {
+      "n": 38,
+      "one_sided_95_upper_after_zero_fp": 0.07580765168296455,
+      "fpr_grid_step": 0.02631578947368421
+    },
+    {
+      "n": 100,
+      "one_sided_95_upper_after_zero_fp": 0.029513049607039932,
+      "fpr_grid_step": 0.01
+    }
+  ]
+}

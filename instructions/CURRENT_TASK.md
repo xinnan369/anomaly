@@ -1,5 +1,9 @@
 # 当前任务
 
+**TASK-025（#77）已完成联合交付自检，等待独立验收。** [冻结协议](TASK-025.md) · [联合报告](../reports/TASK-025-SUMMARY.md) · [草稿 PR #78](https://github.com/xinnan369/anomaly/pull/78)。A1/A2 10类60份预测、双掩膜核验通过；C20 D3−D0 工件 FPR@R95 +13.0 pp [ +8.0,+21.0 ]，微小缺陷差区间跨零，A3 独立校准不可用。B 11候选中0可直接支持完整确认性验证、5条件、6排除；025C仅方案。保留 P 与原定位指标，固定父线 b8913c5；不启动025C/025D、不重跑历史阶段、不合并、不投稿。
+
+以下为固定基点历史记录：
+
 **TASK-020（#66）已按授权交付，只做封存小表事后复算，等待独立验收。** [协议](TASK-020.md) · [报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。不得重跑任何旧阶段、合并或启动 TASK-021。
 
 **历史：TASK-019 E3 已完成唯一一次执行，授权已用。** GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，已获第七次独立验收；#66 仅授权事后分析。 [回执](../results/complementary_phases/e3-v1/receipt.json) · [报告](../reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)。不得重跑、合并草稿 PR #63。

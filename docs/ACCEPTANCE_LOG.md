@@ -117,3 +117,7 @@
 ### TASK-020 · #66 · 待独立验收
 
 [第七次验收](https://github.com/xinnan369/anomaly/pull/63#pullrequestreview-6451362801)确认 TASK-019 单次 E3、保留 GO_PHASE_EFFICIENCY_EXPLORATORY 和 P；[ENV 有限例外](https://github.com/xinnan369/anomaly/pull/65#pullrequestreview-6430756118)止于环境工具。#66 独立授权封存小表复算，未消耗新 E3 授权，不是独立确认。[报告](../reports/TASK-020-PAIRING-ATTRIBUTION.md)。
+
+### 2026-12-27 · TASK-025 · #77 · READY_FOR_INDEPENDENT_REVIEW
+
+A：12/12 冻结合成测试、60/60 封存文件及双掩膜、240 个 AUROC/AP/R95、480 FPR 上限点、5个配对区间独立复算通过；A3 UNAVAILABLE，不借测试替代。B：11 候选、22 一手出处、关键分母与原始数据说明协调复核通过，0 直接支持完整确认性。联合科研结论保留 P、D3不晋级，025C/025D NOT_RUN。A 独立分支 66be40f、B ebe97fa，父线 b8913c5；[联合报告](../reports/TASK-025-SUMMARY.md) · [草稿 PR #78](https://github.com/xinnan369/anomaly/pull/78)。这是交付自检与协调数值复核，不是负责人最终独立验收；无合并、无投稿。

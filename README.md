@@ -8,6 +8,8 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 
 ## 当前状态
 
+- **TASK-025（#77）已交付自检，等待独立验收。** A：已见 ViT-S C20 工件 FPR@R95 34%→47%，D3−D0 +13 pp（95% CI [+8,+21]），微小缺陷收益未证，A3 不可用；B：11 个外部候选、0 可直接作完整确认性验证，CSEM-MISD 仅探索候选。保留 P，不启动 025C/025D。[联合报告](reports/TASK-025-SUMMARY.md) · [草稿 PR #78](https://github.com/xinnan369/anomaly/pull/78)
+
 - **TASK-020（#66）配对机制与固定点误报拆分，等待独立验收。** 仅复算 TASK-019 封存小表，不重跑 E3；P 保留。[报告](reports/TASK-020-PAIRING-ATTRIBUTION.md)
 
 - **TASK-019** 正常阶段已验收。[单次 E3 评价](results/complementary_phases/README.md)已完成，未达到相对 P 的晋级条件。
