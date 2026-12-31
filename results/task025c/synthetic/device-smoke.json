@@ -1,0 +1,48 @@
+{
+  "scope": "SYNTHETIC_DEVICE_COMPATIBILITY_ONLY",
+  "code_commit": "9c074a7ecf487cb214c3f68e73faaff43c14840d",
+  "input": "one locally generated grayscale frame; no study item",
+  "runtime": {
+    "platform": "WSL2 Linux",
+    "python": "3.11.11",
+    "torch": "2.8.0+cu128",
+    "torch_cuda": "12.8",
+    "device": "NVIDIA GeForce RTX 5070 Ti",
+    "dinov2_git": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "dinov2_weight_sha256": "f433177089a681826f849f194ece3bb48f4d63fb38d32fc837e3dc7a4e5641fb"
+  },
+  "phase_tensor_shapes": {
+    "O": [
+      1,
+      32,
+      32,
+      384
+    ],
+    "H": [
+      1,
+      32,
+      31,
+      384
+    ],
+    "V": [
+      1,
+      31,
+      32,
+      384
+    ],
+    "D": [
+      1,
+      31,
+      31,
+      384
+    ]
+  },
+  "observed_torch_peak_memory_allocated_bytes": 118279680,
+  "assertions": {
+    "cuda_forward_all_four_phases": "PASS",
+    "raw_scores_from_study_items": 0,
+    "frozen_checkout_tests_passed": 24,
+    "frozen_checkout_tests_total": 24
+  },
+  "notes": "Allocation is the observed PyTorch allocator peak on the one-input smoke, not a training peak, full-study VRAM requirement, throughput benchmark, or published study result."
+}
