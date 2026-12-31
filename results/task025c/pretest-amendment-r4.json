@@ -1,0 +1,68 @@
+{
+  "study": "TASK-025C",
+  "event": "PRE_UNBLINDING_R4_AUTHOR_SINGLE_CHANNEL_PNG_ADAPTER",
+  "prior_r3_freeze": "1fed0066692e5d8cc47016c36cd378eced451193",
+  "prior_r3_halt_commit": "da4c68919302dd78b0de4b7ef647f7f4c67b5862",
+  "prior_exposure": "The R3 fit/calibration completed and 2 of 76 anonymous predictions received individual integrity receipts. No cohort seal, release of test truth to analysts, scoring, comparisons or result-driven choice occurred. Old fit and partial predictions remain archived evidence, not candidates for reuse.",
+  "source_basis": {
+    "official_record": "https://zenodo.org/records/7410513",
+    "author_source_single_channel": "https://github.com/DawyD/illumination-preserving-rotations/blob/4fb69dc2526579a7677c27e75eae3a0b0000b5de/data/dataloader.py#L308-L317",
+    "author_test_loader": "https://github.com/DawyD/illumination-preserving-rotations/blob/4fb69dc2526579a7677c27e75eae3a0b0000b5de/train.py#L77-L83",
+    "framework_reference": "https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image.convert"
+  },
+  "source_format_metadata_only": {
+    "source_headers": 1296,
+    "luminance_8bit": 984,
+    "truecolor_8bit": 312,
+    "old_fit_cal_frames": 384,
+    "old_fit_cal_all_luminance": true,
+    "old_two_prediction_frames": 24,
+    "old_two_prediction_frames_all_luminance": true,
+    "inspected_bytes_per_PNG": 33,
+    "analyst_inspected_test_pixels": false
+  },
+  "frame_decoder": "Keep 512x512 8-bit L frames as-is. For the same-source 8-bit RGB PNGs use the authors' unambiguous Pillow image.convert(\"L\"), not a selected channel or tuned weighting. Replicate the resulting luminance into three identical channels and retain the fixed bilinear resize to 448x448. Precision and model-side normalization remain fixed. The actual package admits L and RGB only; RGBA conversion is fixture-tested for fidelity to the publisher but is NOT accepted in this study. Original IHDR size, bit depth, color type and CRC are required.",
+  "replay": "The R4 custody process starts in a new workspace, revalidates source packages, the exact prescribed label/split counts and source frames, and reuses only the private R3 blinding namespace. Before fitting, the three complete ordered anonymous manifests must reproduce the R3 frozen hashes, binding exact roles and 1,296 original frame hashes. The whole-cohort keyed truth commitment must also match. This preserves physical order, the 10/6 normal split, 38 test items per category, and all RNG substream mapping including paired bootstrap. Never reuse prior trained/calibrated quantities or predictions. The replay receipt is hash-bound at fit, prediction seal and unblinding verification.",
+  "full_rerun": true,
+  "scope": "This is author-defined source-format compatibility and evidence-preserving continuation, not a method change. No model, weights, alignment, lamp selection, budgets, cohort, bootstrap or numerical criterion is changed. Retain native R3 mask support; any new admission mismatch is a blocker.",
+  "code_manifest_worktree_sha256": {
+    "instructions/TASK-025C.md": "a3333feec35138c703add79612dc268d7acb6d30a94952baa79c8199f651bf3d",
+    "results/task025c/protocol.json": "a13a9f438cecfde9f3b4cb07adf330df217c0ec0e8b6dcf5c67e7f0d8df4fbdf",
+    "tools/task025c/custody.py": "710a928665a6e4152b06d3f375005366d53ddc88bd9217dcb64b70b8a9458a91",
+    "tools/task025c/extract.py": "4a3db85e93cbd2f9d641feb4d5c3f5ed61a7a405a3adb35fd6fcce3f7adfcccd",
+    "tools/task025c/isolated.py": "24c69f3dca42e7d1a57de691cd47040cb6855075139e57643bd7d1e18478b46f",
+    "tools/task025c/method.py": "69755b0c9cf4c646052306dced928ebd33a6c22c46c0dbb41b396b5c6c9f73e4",
+    "tools/task025c/run.py": "f90dca2d77a60a0c59ae7bb2a57806d48e76c9b855a989506a8b3ed15763db89",
+    "tools/task025c/score.py": "df16edb7092c55ac070626ea2d281cd9d6944ab985254e61fef9070d5db51310",
+    "tools/task025c/verify_score.py": "4bacfcab142f62f7dbae1d9f64aff44f7417dbc9c21b21af671b5303caeca9e9",
+    "tools/attribution/phase_math.py": "489727db507dfa27514638188e88fc8c3d370ed7202d5f24af0ff1a2ebb6ad95"
+  },
+  "changed_code_entries": [
+    "tools/task025c/custody.py",
+    "tools/task025c/extract.py",
+    "tools/task025c/run.py"
+  ],
+  "test_worktree_sha256": {
+    "tests/test_task025c_custody.py": "b74b7072dcdf5222e51fbec3d07496cc81a8b04f9dcfd2f2ec4297ae9d2cdc43",
+    "tests/test_task025c_pipeline.py": "ef6631c1157042a2be98ee828297e5c4bc4d910f8220d44b99d83ceea21c39a7"
+  },
+  "independent_code_review": "PASS before real R4 execution; review suggestion to bind replay receipt through fit/check_fit/seal was implemented and tested with a real-shape synthetic tampering denial.",
+  "synthetic_tests": {
+    "windows": 43,
+    "wsl_method": 8,
+    "total": 51,
+    "isolated_cuda_and_sibling_canary": "PASS",
+    "cross_platform_decoding": {
+      "synthetic_sha256": "c4eeb2b252c600cc76a1636e3aeef4c037aaa183dd7b62aacb457c7534c7f116",
+      "wsl_pillow": "11.3.0",
+      "status": "PASS",
+      "windows_pillow": "10.4.0"
+    },
+    "receipt_sha256": {
+      "final_windows": "5ea26aefb6a116755ea910ee89e3b7f39f4f71042265bd5ecc5d834361f4001c",
+      "wsl_method": "6a4a72c5db48c63cfc9b0a0b18d5733cda8ce69c64cacfda72a002bdbec42c32",
+      "offline_cuda": "d165771bbaef1110c925c5a976a54a8b68fdbd51983a69f4c8f8849e1bbe0db3",
+      "cross_pillow": "54f148062add60fefcf453d443be9231dd44f31979d494b98acb65dfc0132fac"
+    }
+  }
+}

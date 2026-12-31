@@ -1,0 +1,119 @@
+{
+  "study": "TASK-025C",
+  "design": "Issue 79, independent exploratory study on real industrial multi-illumination images",
+  "seed": {
+    "split": 420251,
+    "design": 420252,
+    "bootstrap": 420253
+  },
+  "classes": [
+    "gear",
+    "screw"
+  ],
+  "split_per_class": {
+    "fit_normal": 10,
+    "cal_normal": 6,
+    "test_normal": 19,
+    "test_defect": 19
+  },
+  "image": {
+    "input_hw": [
+      448,
+      448
+    ],
+    "gray": "uint8 to three identical channels",
+    "height_index": 5,
+    "grid_native": 32,
+    "grid_aligned": 63,
+    "score_hw": [
+      224,
+      224
+    ],
+    "mask": "human defect segmentation, nearest-neighbor; not object foreground"
+  },
+  "backbone": {
+    "name": "DINOv2 ViT-S/14-reg4",
+    "block": 8,
+    "weights_sha256": "f433177089a681826f849f194ece3bb48f4d63fb38d32fc837e3dc7a4e5641fb",
+    "source_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+  },
+  "groups": {
+    "4": {
+      "source_azimuths": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "rotations": 3
+    },
+    "6": {
+      "source_azimuths": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "rotations": 2
+    },
+    "8": {
+      "source_azimuths": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "rotations": 3
+    },
+    "12": {
+      "source_azimuths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "rotations": 1
+    }
+  },
+  "methods": [
+    "A",
+    "B",
+    "R",
+    "C",
+    "Full",
+    "P"
+  ],
+  "primary": {
+    "L": 6,
+    "rotation": 0,
+    "metric": "equal product macro of per-class pooled pixel AP; tied, non-interpolated",
+    "draws": 10000,
+    "intervals": [
+      0.95,
+      0.975
+    ],
+    "gate_efficiency": "C-B >=0.20 pp; 2/2 classes positive; 97.5% lower >0",
+    "gate_noninferiority": "97.5% lower of C-Full >-0.20 pp"
+  },
+  "do_not_use": [
+    "washer",
+    "unannotated",
+    "train anomalous",
+    "primary test for any tuning"
+  ],
+  "public_output": "aggregate only. Separate synthetic and real output namespaces. No individual IDs/images/predictions."
+}

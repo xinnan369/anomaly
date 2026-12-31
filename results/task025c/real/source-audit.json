@@ -1,0 +1,90 @@
+{
+  "admitted_train_normals_per_category": {
+    "calibration": 6,
+    "fit": 10
+  },
+  "archive_integrity": "publisher MD5, local SHA-256, full gzip stream verified",
+  "archives": {
+    "gear": {
+      "bytes": 6793027000,
+      "filename": "gear.tar.gz",
+      "publisher_md5": "9a896591ff69fc0d64ee93458e6ad924",
+      "verified_sha256": "1fc4cef536f1859004a4e154a269b1217f21d1198ee7f33102f375e5e4d2cf88"
+    },
+    "screw": {
+      "bytes": 6561524755,
+      "filename": "screw.tar.gz",
+      "publisher_md5": "3c2c97d986be8475877ecff1b43ddc0d",
+      "verified_sha256": "c772993e522c5c049881ca8989fd54464b831c7a7991e67d3cadfcec48cce663"
+    }
+  },
+  "author_source_commit": "4fb69dc2526579a7677c27e75eae3a0b0000b5de",
+  "backbone_repository_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "batch": "unknown",
+  "blinded_replay": {
+    "file_hashes_in_manifests": true,
+    "input_frames": 1296,
+    "manifest_roles": 3,
+    "prior_maps_or_fits_reused": false,
+    "source_modes": {
+      "L": 984,
+      "RGB": 312
+    },
+    "status": "EXACT_BLIND_INPUT_REPLAY",
+    "whole_cohort_commitment_matches": true
+  },
+  "counts_by_official_native_split": {
+    "gear": {
+      "Test": {
+        "defective": 19,
+        "normal": 19
+      },
+      "Train": {
+        "defective": 16,
+        "normal": 16
+      }
+    },
+    "screw": {
+      "Test": {
+        "defective": 19,
+        "normal": 19
+      },
+      "Train": {
+        "defective": 16,
+        "normal": 16
+      }
+    }
+  },
+  "evaluation_area": [
+    224,
+    224
+  ],
+  "fixed_view": true,
+  "license": "CC BY-NC-ND 4.0",
+  "method_paper": "https://doi.org/10.1007/s00138-021-01244-z",
+  "native_review_area": [
+    512,
+    512
+  ],
+  "no_dataset_images_masks_weights_or_per_item_outputs_in_public_bundle": true,
+  "official_lights_per_item": 108,
+  "pretrained_backbone_sha256": "f433177089a681826f849f194ece3bb48f4d63fb38d32fc837e3dc7a4e5641fb",
+  "repeats": "duplicate frame path or identical bytes across selected lamps/items rejected; unrecorded manufacturing/batch relationships cannot be ruled out",
+  "selected_lights": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512
+  ],
+  "source": "https://zenodo.org/records/7410513",
+  "test_items_per_class": 38,
+  "version": "0.2.0"
+}

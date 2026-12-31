@@ -65,3 +65,5 @@
 - [TASK-020 · 配对采样与误报来源机制研究](TASK-020-PAIRING-ATTRIBUTION.md)
 
 - [TASK-025 · 联合工件报警和真实外部多光照调研](TASK-025-SUMMARY.md) · [025A 报警验证](TASK-025A-OBJECT-ALARM.md) · [025B 数据与方案](TASK-025B-REAL-MULTILIGHT.md)：A1/A2完成、A3 UNAVAILABLE，主比较阴性；B 调研完成、025C入场条件不足；[草稿 PR #78](https://github.com/xinnan369/anomaly/pull/78)待独立验收。
+
+- [TASK-025C：CSEM-MISD 6 灯主分析及采样预算](TASK-025C-CSEM-TRANSFER.md)（[#79](https://github.com/xinnan369/anomaly/issues/79) / [草稿 PR #80](https://github.com/xinnan369/anomaly/pull/80)；真实 76/76 件和 108 行方法/灯组/类别结果已完成；两项主目标未成立，详见报告）。

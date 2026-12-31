@@ -66,3 +66,6 @@ VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项�
 - [研究决策](docs/RESEARCH_DECISIONS.md)
 - [验收记录](docs/ACCEPTANCE_LOG.md)
 - [执行报告目录](reports/README.md)
+
+### TASK-025C · CSEM-MISD 补充外部验证
+[#79](https://github.com/xinnan369/anomaly/issues/79) / [草稿 PR #80](https://github.com/xinnan369/anomaly/pull/80)：[预注册](instructions/TASK-025C.md) · [实际执行状态](reports/TASK-025C-CSEM-TRANSFER.md)。真实 76/76 件已统一评分、主表独立复算通过。6 灯 C−B 为 −0.08936 pp，C−Full 为 −0.14915 pp；优效与非劣均未建立。[聚合与证据](results/task025c/real/README.md)。保持草稿，待负责人验收。

@@ -69,3 +69,10 @@ GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B
 ### 2026-12-27 · TASK-025 · #77
 
 A1/A2 完整只读复算（10 类、699 件、60 文件，H/N；12/12 合成测试及独立复核通过），A3 UNAVAILABLE（缺封存正常校准逐件分数）。C20 D3−D0 FPR@R95 +13 pp [+8,+21]，微小缺陷差区间均跨零。B 完成11候选/22出处公开调研（0直接/5条件/6排除）及025C草案；未下载或启动新实验。联合 [报告](../reports/TASK-025-SUMMARY.md) · [草稿 PR #78](https://github.com/xinnan369/anomaly/pull/78) 待独立验收。
+
+### TASK-025C · 协议、合成与数据准入
+[#79](https://github.com/xinnan369/anomaly/issues/79) / [草稿 PR #80](https://github.com/xinnan369/anomaly/pull/80)。固定父线 dbbbf2a 与协议首提交 b11aafe，已实现两类九组全流程；8个模拟盲件 / 108条模拟聚合，10,000次整件重抽独立复算通过。官方两包约13.35GB，未完成整包本地校验，不报告真实指标。详见[状态](../reports/TASK-025C-CSEM-TRANSFER.md)。
+
+### 2027-01-01 · TASK-025C 完成真实 CSEM-MISD 两类外部探索
+
+R4 冻结 31ad028；两份官方包完整校验、20 fit / 12 cal / 76 blind-test、共 108 条分组聚合。6 灯首组 B/C/Full 两类等权 AP 分别为 6.41422%/6.32486%/6.47401%。主差和区间独立复算通过，保留先前真实准入及解析失败，不混用 R3 部分结果。[报告](../reports/TASK-025C-CSEM-TRANSFER.md) · [验证](../results/task025c/real/verification.json) · [原 PR #80](https://github.com/xinnan369/anomaly/pull/80)。

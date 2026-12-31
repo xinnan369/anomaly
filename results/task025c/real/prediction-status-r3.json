@@ -1,0 +1,49 @@
+{
+  "study": "TASK-025C",
+  "scope": "EXPLORATORY_ONLY",
+  "as_of_utc": "2026-12-31T21:18:31Z",
+  "code_commit": "1fed0066692e5d8cc47016c36cd378eced451193",
+  "status": "BLOCKED_BLIND_INPUT_SOURCE_COLOR_ADAPTER",
+  "acquisition": "Both package sizes and publisher MD5, local SHA-256 and full gzip integrity passed again.",
+  "native_custody_aggregate": {
+    "gear": {
+      "Test": {
+        "defective": 19,
+        "normal": 19
+      },
+      "Train": {
+        "defective": 16,
+        "normal": 16
+      }
+    },
+    "screw": {
+      "Test": {
+        "defective": 19,
+        "normal": 19
+      },
+      "Train": {
+        "defective": 16,
+        "normal": 16
+      }
+    }
+  },
+  "partition": {
+    "fit_normal": 20,
+    "cal_normal": 12,
+    "test": 76
+  },
+  "fit_exit_code": 0,
+  "predict_exit_code": 1,
+  "predictions_sealed_individually": 2,
+  "cohort_prediction_seal_complete": false,
+  "labels_released_to_analyst": false,
+  "score_available": false,
+  "public_real_scores": null,
+  "evidence": "The existing input reader accepted 8-bit grayscale or identical RGB planes; blind inference refused a non-gray channel encoding. Existing receipts and the frozen normal-only fit were preserved and never compared for performance. The custodian accepted the exact original R3 population. No test pixel values, individual IDs, model outputs or truth were inspected by analysts.",
+  "safe_format_audit": "Only the fixed 33-byte PNG signature/IHDR of the 1,296 selected frames was read in an aggregate metadata check. All had the declared 512x512 8-bit geometry: 984 grayscale and 312 truecolor containers. All 384 fit/cal frames and all 24 frames belonging to the two already receipted predictions were grayscale containers. File-level provenance and results remain private.",
+  "next_condition": "Freeze an independently reviewed source-compatible grayscale decoding amendment before restarting the whole prespecified population in a fresh workspace. Do not mix old/new prediction outputs, choose a grayscale formula from data, or score an incomplete cohort.",
+  "evidence_fingerprints_sha256": {
+    "private_supervisor_event_log": "e7931c39d1f2258435afc9ec64f31f126e61a3a19ee6b6f0bd63bf7960314992",
+    "private_prediction_stage_log": "accdb9d4eec4256860dcc4de3283a840e4c67f00a66ec00b04792829600a0e70"
+  }
+}

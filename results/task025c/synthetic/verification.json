@@ -1,0 +1,21 @@
+{
+  "mode": "SYNTHETIC_ONLY",
+  "real_CSEM_evidence": false,
+  "classes": 2,
+  "fit_normal_per_mock_class": 10,
+  "cal_normal_per_mock_class": 6,
+  "test_per_mock_class": 4,
+  "test_pixels": [
+    23,
+    23
+  ],
+  "total_sealed_objects": 8,
+  "light_groups": 9,
+  "methods": 6,
+  "aggregate_rows": 108,
+  "bootstrap_draws": 10000,
+  "independent_check_count": 4,
+  "absolute_tolerance": 1e-9,
+  "status": "PASS",
+  "note": "No publication of mock per-item data; these indicators test only the workflow."
+}

@@ -1,0 +1,63 @@
+{
+  "event": "R2_PROSPECTIVE_CUSTODY_AMENDMENT_PRE_REAL_ADMISSION",
+  "study": "TASK-025C #79",
+  "original_scientific_freeze": "9c074a7ecf487cb214c3f68e73faaff43c14840d",
+  "previous_metadata_reader_freeze": "6ed2f140615f8f29238b44bee2dafae51d406b13",
+  "r1_blocker_doc": "180ba58487acecd85e07c8a641348b3ac438ca12",
+  "scientific_design_change": false,
+  "source_basis": {
+    "record": "https://zenodo.org/records/7410513",
+    "paper_section_4_1": "https://doi.org/10.1007/s00138-021-01244-z",
+    "dedicated_mask_loader": "https://github.com/DawyD/illumination-preserving-rotations/blob/main/data/dataloader.py",
+    "original_official_splits_consumed": "https://github.com/DawyD/illumination-preserving-rotations/blob/main/train.py",
+    "protocol": "https://github.com/xinnan369/anomaly/issues/79"
+  },
+  "rationale": "A source object identifier or a file-presence indicator does not identify a defective physical object. The publisher annotations localize defects; the operational class bit is whether that object has any positive pixel in its dedicated native human defect mask. Its automatic foreground segmentation is never its defect truth. The 224x224 resampling is not used for admission.",
+  "strict_gate_per_source_category": {
+    "Train": {
+      "normal": 16,
+      "defective": 16
+    },
+    "Test": {
+      "normal": 19,
+      "defective": 19
+    }
+  },
+  "privacy_and_scope": [
+    "Custodian alone, before model access, processes the two publisher-verified packages. Accept only the reviewed native 512x512 binary mask encodings, author luminance convention. No test frame used to classify an object. Only four count cells per class may be disclosed; no raw mask, image, name, row-level bit or loss may inform any scientific choice.",
+    "A new predictor workspace contains only anonymous files/manifests plus the aggregate gate receipt. The separate inaccessible sibling vault stores source-private provenance and a single keyed whole-cohort label commitment. No plaintext per-test bit table is saved.",
+    "Real fit/predict require the ephemeral isolated offline launcher (masked private parent, previous sibling canary invisible, zero permitted/effective/bounding capabilities, no additional privilege, loopback-only network). This is role isolation for verified code, not a security claim about a malicious administrator.",
+    "Include every official test object, reject any nonconforming split or ambiguous annotation; retain only official training normals and split 10/6 with the same fixed ID sorting, seed and classes. Protocol, devices policy, L/phase selection, thresholds, formulae, CI and score code unchanged.",
+    "Release actual test truth to scoring only after all registered per-item/group/method predictions, code, fits, manifests and custody receipt are bound. At the single release event independently rederive the native bits and verify the preregistered whole-cohort commitment. Stop on mismatch."
+  ],
+  "prior_exposure_at_freeze": "No real mask content, real test image, row-level label, model prediction or real score seen during R2 development or review. Directory and annotation-file presence censuses only. Separate old receipts preserved. External scientific outcome is still not available.",
+  "synthetic_tests": {
+    "custody_pipeline_score_pytest": 26,
+    "method_unittest": 8,
+    "total": 34,
+    "real_mask_reads_in_tests": 0,
+    "independent_source_review": "PASS, with canary + actual CUDA and source-manifest checks",
+    "additional_isolation_cuda_smoke": "PASS: hidden sibling canary inaccessible, permitted/effective/bounding capabilities empty, no added privileges, private-root tmpfs read-only, only loopback interface, existing offline GPU computed a synthetic two-number kernel on RTX 5070 Ti. Initial synthetic mount-remount check failed; explicit tmpfs remount flags fixed before the successful fixture. No real run was attempted with the failed variant."
+  },
+  "code_manifest_worktree_sha256": {
+    "instructions/TASK-025C.md": "a3333feec35138c703add79612dc268d7acb6d30a94952baa79c8199f651bf3d",
+    "results/task025c/protocol.json": "a13a9f438cecfde9f3b4cb07adf330df217c0ec0e8b6dcf5c67e7f0d8df4fbdf",
+    "tools/task025c/custody.py": "9ae0cf36101df04d8c19d162daa882dbde0cbaf1f7f0692d771e3e5cb637748e",
+    "tools/task025c/extract.py": "ea1b88693f12e00ca4bb9302bcac9a8f39102a887750f6b1a26363a7da3d1a50",
+    "tools/task025c/isolated.py": "24c69f3dca42e7d1a57de691cd47040cb6855075139e57643bd7d1e18478b46f",
+    "tools/task025c/method.py": "69755b0c9cf4c646052306dced928ebd33a6c22c46c0dbb41b396b5c6c9f73e4",
+    "tools/task025c/run.py": "fa7045032b73e4270d0ec2c14df4934c4cf242ebf965df1bd557c482493e755e",
+    "tools/task025c/score.py": "df16edb7092c55ac070626ea2d281cd9d6944ab985254e61fef9070d5db51310",
+    "tools/task025c/verify_score.py": "4bacfcab142f62f7dbae1d9f64aff44f7417dbc9c21b21af671b5303caeca9e9",
+    "tools/attribution/phase_math.py": "489727db507dfa27514638188e88fc8c3d370ed7202d5f24af0ff1a2ebb6ad95"
+  },
+  "test_worktree_sha256": {
+    "tests/test_task025c_custody.py": "e53aa0d51f28ce43f9c8db7392ebe2381c68df658a65b7b8c3ea90c8c503cf06",
+    "tests/test_task025c_method.py": "a6fac9a2e60f16071f0e38ab3164b1e11d3bc15797dca5bdf5c4018e513ff925",
+    "tests/test_task025c_pipeline.py": "546b5674ab96269678299be6238c21d2ea9b1cf10bf4e23e6b9620112ad52628",
+    "tests/test_task025c_score.py": "7270ba9c9ea4af4fab5679b2771f84f8c8633cdc269f2982fee98bca62ba378a"
+  },
+  "next_gate": "Commit this amendment on original draft PR before opening real masks in custody. If aggregate composition, validated binary semantics or actual isolation fails, stop without changing the design.",
+  "local_reviewed_tree": "2a4b07915e509f5b6d9befc7c5191798e68392cc",
+  "publication_equivalence": "GitHub integration used for the same audited source bytes after physical direct Git transport reset. Publication metadata fields only differ from the locally reviewed tree; scientific and executable source hashes remain exactly as listed."
+}

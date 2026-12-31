@@ -1,0 +1,19 @@
+{
+  "format": "sha256",
+  "representation": "preregistration local source bytes; Git may LF/CRLF-convert on checkout. run.py checks source against named commit, accepting only line-ending equivalence.",
+  "files": {
+    "tools/task025c/extract.py": "ea1b88693f12e00ca4bb9302bcac9a8f39102a887750f6b1a26363a7da3d1a50",
+    "tools/task025c/run.py": "f6fb2b850bd7bc6c4538b6940d4f2e04620f7289a83cc4ca950b471bd04e724a",
+    "instructions/TASK-025C.md": "b6b6a0ba2ac1cbc81bb1af6be8a91e9a0e1449ed35396e28ee1b4215480735df",
+    "tools/task025c/score.py": "5f1f5e46e6cc0be244006f357b4eb2d129a039f20ce6ffeb79e52950b525640a",
+    "tests/test_task025c_method.py": "0aa21975b3cd6c43f6031e810be1900d1d264d65362cf96dbe71fda856d1ad4f",
+    "tools/task025c/verify_score.py": "6dd156c6a56eb3e22e9a763a9d76b3f4286d9779c555b287c6ca5fa32b24fe2f",
+    "tools/attribution/phase_math.py": "489727db507dfa27514638188e88fc8c3d370ed7202d5f24af0ff1a2ebb6ad95",
+    "tests/test_task025c_pipeline.py": "546b5674ab96269678299be6238c21d2ea9b1cf10bf4e23e6b9620112ad52628",
+    "tests/test_task025c_score.py": "2d81b14fe5755541b11c1b4b6f792e7c65ff5560a49e6546e8c66d6fb7e9501f",
+    "tools/task025c/method.py": "3887e3438e3f8ac7ef6ee14cc787a239dab978f67d63c7cdf48159b82ef5696a",
+    "results/task025c/protocol.json": "6ca4713c9df0a09e1c1f32c65a0ffc792202d84e6ce7550e34257ccc2968b47a",
+    "tools/task025c/custody.py": "6b98f961b5f63d0a3ac872f353bcb9bf7d327ab16f9d891effb625296dd7461c",
+    "tests/test_task025c_custody.py": "0f3dcbf1b980311a520de0bbb3d1f0f7bea57db1d0ad8ce8e1aeeef5d4dd4f2b"
+  }
+}

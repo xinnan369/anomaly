@@ -1,0 +1,26 @@
+{
+  "study": "TASK-025C",
+  "scope": "EXPLORATORY_ONLY",
+  "as_of_utc": "2026-12-31T21:06:36Z",
+  "code_commit": "5cb7808edbd2fc0933d3fcfce40860721a42fb3d",
+  "code_tree": "11895de9c2bee017ed6ea65f6326a4a4ee021a9f",
+  "status": "BLOCKED_NATIVE_DEFECT_MASK_NOT_VERIFIED_BINARY",
+  "intake_exit_code": 1,
+  "acquisition": "Both original archives (13,354,551,755 bytes total) passed the publisher MD5, local SHA-256 and full gzip integrity checks once again prior to intake. No further transfer is required.",
+  "binding": "Independent peer review, 34 synthetic regressions, and an isolated CUDA-kernel smoke passed before real admission. R2 froze exact mask handling and native-label custody before the run.",
+  "blocking_check": "A dedicated native defect annotation did not conform to either binary luminance encoding allowed by R2. The pre-specified custodian refused the input. This does not establish that the annotation is corrupt, the publisher split is wrong, or which images would be abnormal. No source-derived threshold was selected, no positive/negative counts were released, and no individual image, label, mask or intensity values were exported.",
+  "counts_admitted": false,
+  "anonymous_manifest_created": false,
+  "model_fitted": false,
+  "test_prediction_performed": false,
+  "prediction_seal_created": false,
+  "test_truth_released_to_predictor_or_analyst": false,
+  "real_scores": null,
+  "official_archives_retained": true,
+  "archive_to_F_after_completed_experiment": false,
+  "next_condition": "Paused. Obtain authoritative publisher documentation or maintained evaluation code that unambiguously defines these source annotations in their original encoding, and an independent prospective protocol review before any change or fresh admission. Do not alter thresholds, infer labels from image names, silently resample the cohort, or report synthetic scores in place of real results.",
+  "retained_private_receipt_sha256": {
+    "supervisor_event_log": "394563f8cca5a2ba2a4a9bdce62530f059b3f6fd7c7f5bd8925c6819399a0d67",
+    "intake_trace": "45660ae92b9b7f4b4ba530a8f0790c0e1fd7c1ec1c421771103ab0db56780347"
+  }
+}

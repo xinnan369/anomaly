@@ -1,0 +1,150 @@
+{
+  "batch": "unknown",
+  "registration": "fixed-view as published; no test alignment fitting",
+  "rows": {
+    "gear_501": {
+      "pixels": 4194304,
+      "saturated": 7796,
+      "total_frames": 16,
+      "zeros": 2424
+    },
+    "gear_502": {
+      "pixels": 4194304,
+      "saturated": 1068,
+      "total_frames": 16,
+      "zeros": 3457
+    },
+    "gear_503": {
+      "pixels": 4194304,
+      "saturated": 2459,
+      "total_frames": 16,
+      "zeros": 2161
+    },
+    "gear_504": {
+      "pixels": 4194304,
+      "saturated": 1016,
+      "total_frames": 16,
+      "zeros": 2856
+    },
+    "gear_505": {
+      "pixels": 4194304,
+      "saturated": 2269,
+      "total_frames": 16,
+      "zeros": 3604
+    },
+    "gear_506": {
+      "pixels": 4194304,
+      "saturated": 1035,
+      "total_frames": 16,
+      "zeros": 4513
+    },
+    "gear_507": {
+      "pixels": 4194304,
+      "saturated": 1282,
+      "total_frames": 16,
+      "zeros": 3276
+    },
+    "gear_508": {
+      "pixels": 4194304,
+      "saturated": 1850,
+      "total_frames": 16,
+      "zeros": 3061
+    },
+    "gear_509": {
+      "pixels": 4194304,
+      "saturated": 1672,
+      "total_frames": 16,
+      "zeros": 2318
+    },
+    "gear_510": {
+      "pixels": 4194304,
+      "saturated": 6499,
+      "total_frames": 16,
+      "zeros": 1633
+    },
+    "gear_511": {
+      "pixels": 4194304,
+      "saturated": 2491,
+      "total_frames": 16,
+      "zeros": 2627
+    },
+    "gear_512": {
+      "pixels": 4194304,
+      "saturated": 6833,
+      "total_frames": 16,
+      "zeros": 2225
+    },
+    "screw_501": {
+      "pixels": 4194304,
+      "saturated": 45,
+      "total_frames": 16,
+      "zeros": 47991
+    },
+    "screw_502": {
+      "pixels": 4194304,
+      "saturated": 1194,
+      "total_frames": 16,
+      "zeros": 64008
+    },
+    "screw_503": {
+      "pixels": 4194304,
+      "saturated": 1512,
+      "total_frames": 16,
+      "zeros": 56099
+    },
+    "screw_504": {
+      "pixels": 4194304,
+      "saturated": 1057,
+      "total_frames": 16,
+      "zeros": 55979
+    },
+    "screw_505": {
+      "pixels": 4194304,
+      "saturated": 1123,
+      "total_frames": 16,
+      "zeros": 47555
+    },
+    "screw_506": {
+      "pixels": 4194304,
+      "saturated": 206,
+      "total_frames": 16,
+      "zeros": 46697
+    },
+    "screw_507": {
+      "pixels": 4194304,
+      "saturated": 16,
+      "total_frames": 16,
+      "zeros": 50636
+    },
+    "screw_508": {
+      "pixels": 4194304,
+      "saturated": 5,
+      "total_frames": 16,
+      "zeros": 50809
+    },
+    "screw_509": {
+      "pixels": 4194304,
+      "saturated": 3,
+      "total_frames": 16,
+      "zeros": 48764
+    },
+    "screw_510": {
+      "pixels": 4194304,
+      "saturated": 1460,
+      "total_frames": 16,
+      "zeros": 38662
+    },
+    "screw_511": {
+      "pixels": 4194304,
+      "saturated": 315,
+      "total_frames": 16,
+      "zeros": 32786
+    },
+    "screw_512": {
+      "pixels": 4194304,
+      "saturated": 537,
+      "total_frames": 16,
+      "zeros": 31140
+    }
+  }
+}

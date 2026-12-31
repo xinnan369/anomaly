@@ -1,0 +1,71 @@
+{
+  "study": "TASK-025C",
+  "event": "PRE_ADMISSION_AMENDMENT_R3_AUTHOR_METRIC_MASK_SUPPORT",
+  "original_scientific_freeze": "9c074a7ecf487cb214c3f68e73faaff43c14840d",
+  "previous_r2_freeze": "5cb7808edbd2fc0933d3fcfce40860721a42fb3d",
+  "r2_halt_receipt_commit": "6f2e9f5fb8ef4d1a0f7dda1b72e657ebb8c702e0",
+  "prior_exposure": "The R2 custodian stopped on the first unsupported native annotation encoding. No per-item truth, images or intensities were released to analysts; no alternative thresholds tried. No anonymous manifest, fit, test inference or real score resulted. R3 was chosen from the public source chain, not from trialling thresholds or measuring outcomes.",
+  "operational_mask": "A dedicated native 512x512 PNG must be 1, L or LA. Use only the luminance plane. For uint8 or bool, casting (luminance / 255) to bool equals luminance != 0. The same native support function is used in the custodian and after the full prediction seal. The fixed 224x224 nearest-neighbor mask selects original pixels and commutes with this pointwise conversion. Independently verified on all 256 unsigned byte levels.",
+  "interpretation_limit": "This is an inference from the public author evaluation implementation and its TensorFlow dependency (consistent for the contemporary 2.3-2.6 AUC code paths), not a separate statement by the authors about antialiasing or contour policy. The 0.5 decision threshold applies to predictions, not manually annotated ground truth. This reproduces mask support only; it does not assert our AP definition, population, model or numerical scores equal their AuPRC.",
+  "source_basis": {
+    "publisher": "https://zenodo.org/records/7410513",
+    "paper_section_4_1_and_auc": "https://doi.org/10.1007/s00138-021-01244-z",
+    "official_test_unaugmented": "https://github.com/DawyD/illumination-preserving-rotations/blob/4fb69dc2526579a7677c27e75eae3a0b0000b5de/train.py#L77-L83",
+    "official_mask_channel": "https://github.com/DawyD/illumination-preserving-rotations/blob/4fb69dc2526579a7677c27e75eae3a0b0000b5de/data/dataloader.py#L289-L306",
+    "official_normalization": "https://github.com/DawyD/illumination-preserving-rotations/blob/4fb69dc2526579a7677c27e75eae3a0b0000b5de/data/dataloader.py#L195-L210",
+    "official_mask_into_auc": "https://github.com/DawyD/illumination-preserving-rotations/blob/4fb69dc2526579a7677c27e75eae3a0b0000b5de/custom_trainer.py#L24-L57",
+    "official_0_5_for_prediction_only": "https://github.com/DawyD/illumination-preserving-rotations/blob/4fb69dc2526579a7677c27e75eae3a0b0000b5de/custom_trainer.py#L269-L274",
+    "tf_2_4_1_auc_dispatch": "https://github.com/tensorflow/tensorflow/blob/v2.4.1/tensorflow/python/keras/metrics.py#L1908-L1924",
+    "tf_2_4_1_boolean_labels": "https://github.com/tensorflow/tensorflow/blob/v2.4.1/tensorflow/python/keras/utils/metrics_utils.py#L341-L351",
+    "tf_2_6_optimized_boolean_labels": "https://github.com/tensorflow/tensorflow/blob/v2.6.0/tensorflow/python/keras/utils/metrics_utils.py#L369-L375"
+  },
+  "changes": [
+    "mask decoding on supported formats",
+    "receipt identifier R3_AUTHOR_AUC_BOOLEAN_SUPPORT and required fit check",
+    "synthetic regression tests"
+  ],
+  "scientific_design_change": false,
+  "enforced_prior_gates": {
+    "native_train": {
+      "normal": 16,
+      "defective": 16
+    },
+    "native_test": {
+      "normal": 19,
+      "defective": 19
+    },
+    "action_if_mismatch": "STOP. No alternative threshold, resplit, omission or replacement permitted."
+  },
+  "scope_and_privacy": "Fresh isolated custody workspace; test identities, images, masks and predictions remain private. Fit and predict stay in the audited unprivileged offline namespace with archives and custody siblings masked. No score or test mask is released to the analyst prior to a complete prediction seal.",
+  "code_manifest_worktree_sha256": {
+    "instructions/TASK-025C.md": "a3333feec35138c703add79612dc268d7acb6d30a94952baa79c8199f651bf3d",
+    "results/task025c/protocol.json": "a13a9f438cecfde9f3b4cb07adf330df217c0ec0e8b6dcf5c67e7f0d8df4fbdf",
+    "tools/task025c/custody.py": "3919e84ca183f47d994b6745a55f91ec9d106cc09e25655449b72253626b19e5",
+    "tools/task025c/extract.py": "ea1b88693f12e00ca4bb9302bcac9a8f39102a887750f6b1a26363a7da3d1a50",
+    "tools/task025c/isolated.py": "24c69f3dca42e7d1a57de691cd47040cb6855075139e57643bd7d1e18478b46f",
+    "tools/task025c/method.py": "69755b0c9cf4c646052306dced928ebd33a6c22c46c0dbb41b396b5c6c9f73e4",
+    "tools/task025c/run.py": "6bebef5be044f0c83fff9afa75b7d27310fea6f17eca38355835bb858f668a38",
+    "tools/task025c/score.py": "df16edb7092c55ac070626ea2d281cd9d6944ab985254e61fef9070d5db51310",
+    "tools/task025c/verify_score.py": "4bacfcab142f62f7dbae1d9f64aff44f7417dbc9c21b21af671b5303caeca9e9",
+    "tools/attribution/phase_math.py": "489727db507dfa27514638188e88fc8c3d370ed7202d5f24af0ff1a2ebb6ad95"
+  },
+  "changed_code_manifest_entries": [
+    "tools/task025c/custody.py",
+    "tools/task025c/run.py"
+  ],
+  "test_worktree_sha256": {
+    "tests/test_task025c_custody.py": "f5c714b59f4f4b3e3474b70982ce66b6189de8147e1ecee13d51aad2fe30e4dd"
+  },
+  "independent_code_review": "PASS: read-only diff reviewed before real R3 admission.",
+  "synthetic_tests": {
+    "windows_custody_pipeline_scoring": 33,
+    "wsl_method": 8,
+    "total": 41,
+    "isolated_cuda_kernel_and_sibling_canary": "PASS",
+    "test_and_smoke_receipt_sha256": {
+      "windows": "7273317cfa063aa8c1fab4a34ebe3fa6cfc5dde873506c2603cafff7e9bc5810",
+      "wsl": "6ce9eaab6a7bd7e304396ee4b7bfc4f9ea1a19628a7df8641c3cb2889ddde04a",
+      "isolated_cuda": "d165771bbaef1110c925c5a976a54a8b68fdbd51983a69f4c8f8849e1bbe0db3"
+    }
+  }
+}

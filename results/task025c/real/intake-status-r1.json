@@ -1,0 +1,16 @@
+{
+  "study": "TASK-025C",
+  "scope": "EXPLORATORY_ONLY",
+  "as_of_utc": "2026-12-31T20:48:01Z",
+  "code_commit": "6ed2f140615f8f29238b44bee2dafae51d406b13",
+  "status": "BLOCKED_NATIVE_SPLIT_METADATA_MAPPING_UNVERIFIED",
+  "intake_exit_code": 1,
+  "verified": "The R1 parser passed the official gear archive calibration CSV header, dimensions and illuminations checks and advanced to the custody-side hard check of the published split metadata interpretation. Both complete package sizes, publisher MD5, local SHA-256 and gzip checks passed before the run.",
+  "blocking_check": "The native identifier-name parsing at intake did not reproduce the frozen prescribed count table (per class Train normal/anomalous 16/16; Test normal/anomalous 19/19). No discrepancy cause or actual count is inferred here. This exception can signal an indexing/identity convention mismatch; it alone is not evidence of an incorrect publisher split.",
+  "next_condition": "Obtain an authoritative inventory/data-dictionary explanation of the metadata convention, with independent custody-only reconciliation against the registered inclusion and split. Do not relabel, select a subset, infer ground truth from masks/images, or relax the gate. An unresolved split conflict blocks a two-class study. Do not start another real intake without a documented resolution.",
+  "anonymous_manifest_created": false,
+  "model_fitted": false,
+  "test_prediction_performed": false,
+  "test_masks_unblinded": false,
+  "public_real_scores": null
+}

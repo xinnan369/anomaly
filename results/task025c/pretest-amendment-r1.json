@@ -1,0 +1,67 @@
+{
+  "study": "TASK-025C / #79 (exploratory only)",
+  "event": "R1_METADATA_READER_AMENDMENT_BEFORE_REAL_FIT_AND_PREDICTION",
+  "original_execution_code_commit": "9c074a7ecf487cb214c3f68e73faaff43c14840d",
+  "last_doc_commit_before_amendment": "c607459e0b54be212d111156003d86bfa23dcbf4",
+  "old_attempt": {
+    "intake_exit_code": 1,
+    "error": "NumPy attempted float conversion of 'x' in the publisher calibration table header.",
+    "stage": "archive and native metadata checks before anonymous manifest construction",
+    "fit_performed": false,
+    "test_predictions_created": false,
+    "test_mask_pixels_read": false,
+    "test_statistics_accessed": false,
+    "artifacts_preserved": "original failed-intake log and original code receipt; new run uses a disjoint workspace"
+  },
+  "calibration_tables": {
+    "metadata_only_inspection": "Read only the first line of the two named physical calibration CSVs in each already verified official archive; no image pixels, mask pixels or object-level labels inspected during repair.",
+    "gear": {
+      "light_vectors.csv": "x,y,z",
+      "light_intensities.csv": "intensity"
+    },
+    "screw": {
+      "light_vectors.csv": "x,y,z",
+      "light_intensities.csv": "intensity"
+    }
+  },
+  "archive_identity": {
+    "gear.tar.gz": {
+      "size": 6793027000,
+      "official_md5": "9a896591ff69fc0d64ee93458e6ad924",
+      "sha256": "1fc4cef536f1859004a4e154a269b1217f21d1198ee7f33102f375e5e4d2cf88",
+      "gzip_crc": "PASS"
+    },
+    "screw.tar.gz": {
+      "size": 6561524755,
+      "official_md5": "3c2c97d986be8475877ecff1b43ddc0d",
+      "sha256": "c772993e522c5c049881ca8989fd54464b831c7a7991e67d3cadfcec48cce663",
+      "gzip_crc": "PASS"
+    }
+  },
+  "change": "Validate the exact publisher header; then read rows in the original order as float64. Require a (108,3) vector table and (108,1) intensity table. No discarded numeric row, inferred labels, reordering, new data, exclusions or threshold changes. Unrecognized headers, malformed bodies, row count and numeric/range failures remain fail-closed.",
+  "unchanged": "fixed numeric protocol, dependency on exact DINO source/weights, normal split, lamp selection/order, offsets, feature/readout, thresholds, calibration, scoring, 10,000 paired draws, fresh anonymous predictions and prior-to-unblind seal; no other scientific code changed.",
+  "synthetic_regression": {
+    "windows_cpu": {
+      "interpreter": "Python 3.12.7",
+      "command": "python -B -m pytest -q -p no:cacheprovider tests/test_task025c_custody.py tests/test_task025c_score.py tests/test_task025c_pipeline.py",
+      "passed": 22
+    },
+    "wsl_existing_blackwell_env_cpu_tests": {
+      "command": "python -B -m unittest discover -s tests -p test_task025c_method.py",
+      "passed": 8
+    },
+    "total_passed": 30,
+    "failures": 0,
+    "tests_added": "headered full two-class synthetic source fixtures; equality with numeric-only reference on synthetic bodies at all indices; LF/CRLF, swapped/missing header, missing rows, wrong column count and nonnumeric data."
+  },
+  "independent_pretest_diff_review": "PASS: independent read-only review of the two source/test changes; no review of real test items, outcomes or labels.",
+  "amended_local_bytes_sha256": {
+    "tools/task025c/custody.py": "bfee70f4405a01824c5dbe71b0d3892ae2c428c01d5a357009407d8eeccfcb6f",
+    "tests/test_task025c_custody.py": "0d44aadd75ab72451d5b1a6c285174e4a5242d4fd662be5b593c7c9d6cd874e8"
+  },
+  "amended_normalized_lf_sha256": {
+    "tools/task025c/custody.py": "d19c7ecd48856c352cea713af1e1d83f60f76248d6b04bbd45e6ae2c22de92f0",
+    "tests/test_task025c_custody.py": "9422cbcfd8449673ed4412c998487de699d2179cc6f6c07594b450a1de5a66fd"
+  },
+  "next_gate": "Freeze on the same draft branch before restarting intake. Existing code_sha256.json remains the historical freeze, not the R1 source digest. No real experimental result is claimed here."
+}
