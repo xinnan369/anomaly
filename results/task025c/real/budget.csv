@@ -1,1 +1,109 @@
 category,lights,rotation,method,encodings_per_view,pixel_AP_percent,objects,phase,readout,status
+gear,4,0,A,4,2.2426907690074476,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,0,B,8,2.3074136640706344,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,0,R,8,2.3820691877723617,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,0,C,8,2.3374852554107446,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,0,Full,16,2.3827132295645232,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,0,P,NA,2.3162036890471103,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+gear,4,1,A,4,1.4325763173825268,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,1,B,8,1.5700349089836487,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,1,R,8,1.5896832721178706,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,1,C,8,1.63946100494487,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,1,Full,16,1.6272903515753536,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,1,P,NA,1.5515674328002307,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+gear,4,2,A,4,1.8729847136193098,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,2,B,8,1.9506006544658652,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,2,R,8,2.024221284327139,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,2,C,8,2.024221284327139,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,2,Full,16,2.027519226225414,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,4,2,P,NA,1.937690364599857,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+gear,6,0,A,6,1.9074858271909516,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,0,B,12,2.0556744506429436,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,0,R,12,2.0686366046226032,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,0,C,12,2.047713453055869,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,0,Full,24,2.0743349201627814,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,0,P,NA,2.051514583173507,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+gear,6,1,A,6,2.003791775316919,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,1,B,12,2.140393138372026,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,1,R,12,2.1832596071510206,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,1,C,12,2.158408398508013,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,1,Full,24,2.1901584595543278,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,6,1,P,NA,2.1123313220977136,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+gear,8,0,A,8,1.9736182427988598,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,0,B,16,2.10910506082846,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,0,R,16,2.1641554002055585,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,0,C,16,2.153301565241424,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,0,Full,32,2.1632802602033716,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,0,P,NA,2.0901750209331342,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+gear,8,1,A,8,1.8272729002974668,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,1,B,16,1.9352088085890704,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,1,R,16,1.9592521468574517,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,1,C,16,1.9839018584706918,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,1,Full,32,1.9794492251683424,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,1,P,NA,1.9205002495285877,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+gear,8,2,A,8,2.1063824615949853,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,2,B,16,2.245967401009938,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,2,R,16,2.274614523016704,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,2,C,16,2.28387016767727,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,2,Full,32,2.277766162118825,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,8,2,P,NA,2.240100436840868,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+gear,12,0,A,12,2.035424089134296,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,12,0,B,24,2.150411357137665,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,12,0,R,24,2.194251445549908,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,12,0,C,24,2.1789968630273897,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,12,0,Full,48,2.198120575713733,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+gear,12,0,P,NA,2.1429528515527143,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+screw,4,0,A,4,12.175239871730835,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,0,B,8,12.465936675130237,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,0,R,8,13.051241280268169,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,0,C,8,13.051241280268169,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,0,Full,16,12.941831037151289,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,0,P,NA,12.15931051730287,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+screw,4,1,A,4,12.529002894164556,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,1,B,8,12.480272303355202,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,1,R,8,12.541863148272839,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,1,C,8,12.166824311645737,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,1,Full,16,12.612767743795535,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,1,P,NA,12.574416788872616,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+screw,4,2,A,4,9.825304244700552,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,2,B,8,9.997403896050265,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,2,R,8,9.77875263926979,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,2,C,8,9.497604169436492,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,2,Full,16,9.823478251056843,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,4,2,P,NA,9.927528684457663,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+screw,6,0,A,6,10.586647460053896,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,0,B,12,10.772762597202892,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,0,R,12,10.602006513537855,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,0,C,12,10.602006513537855,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,0,Full,24,10.873686042046383,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,0,P,NA,10.659466061640108,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+screw,6,1,A,6,13.587443140130798,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,1,B,12,13.586994511330305,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,1,R,12,13.551320921413376,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,1,C,12,13.77921328691983,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,1,Full,24,13.694491868063574,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,6,1,P,NA,13.585817078197927,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+screw,8,0,A,8,12.94550560007139,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,0,B,16,13.081859233991885,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,0,R,16,13.017829573193795,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,0,C,16,13.050493296518853,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,0,Full,32,13.267853608418012,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,0,P,NA,12.990861936513667,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+screw,8,1,A,8,11.586311568362419,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,1,B,16,11.562952168868383,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,1,R,16,11.182608238841835,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,1,C,16,11.286850326724343,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,1,Full,32,11.45745693270618,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,1,P,NA,11.591559754542217,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+screw,8,2,A,8,11.28873244768237,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,2,B,16,11.50497793672258,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,2,R,16,11.396254275352234,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,2,C,16,11.480900484196253,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,2,Full,32,11.618862418660521,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,8,2,P,NA,11.36615956836748,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL
+screw,12,0,A,12,12.170326820600497,38,O,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,12,0,B,24,12.343247482636173,38,O plus balanced H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,12,0,R,24,12.191283938063801,38,balanced OD/HV random,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,12,0,C,24,12.677402896217597,38,balanced OD/HV normal-fitted,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,12,0,Full,48,12.386979917630784,38,O/H/V/D,frozen 224x224 pixel score,EXPLORATORY_EXTERNAL
+screw,12,0,P,NA,12.303144329023652,38,reuse A scores and B ranks,rank transfer; no additional encodes,EXPLORATORY_EXTERNAL

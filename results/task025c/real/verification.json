@@ -1,0 +1,103 @@
+{
+  "acceptance": "independent project-owner/GPT acceptance pending; not a merge or submission",
+  "admitted_by_role": {
+    "blind_test": 76,
+    "calibration": 12,
+    "fit": 20
+  },
+  "aggregate_file_sha256": "ef7bdcf0260b6ec7056f7c138da99f1b1f8c3a5fe6a95abf592c429daff0591d",
+  "archive_verified_both": true,
+  "blind_role_isolation": "offline namespace + inaccessible custodian canary; not a security boundary against a hostile machine administrator",
+  "fixed_orientations": 9,
+  "independent_recomputation": {
+    "absolute_tolerance": 1e-09,
+    "checks": 4,
+    "draws": 10000,
+    "seed": 420253,
+    "status": "PASS"
+  },
+  "labels_released_once_after_full_predict_seal": true,
+  "no_r3_fits_or_predictions_reused": true,
+  "operator_independent_aggregate_crosscheck": "PASS; cohort, checks, contrasts, corrected intervals and whole-file digest confirmed",
+  "parent_025ab": "dbbbf2ada8b6b706f3e0129a3acf259b1fff350e",
+  "private_evidence_sha256": {
+    "complete_prediction_seal": "162f37a2ef779822e4845759fb545261d518a83c98dbd5f7cf205d66818e7aaa",
+    "custody_receipt": "ecce6009e43d640f23b304585a04402c64d2fd994ef1e6e0a49f888c712eb0c3",
+    "model_and_method_freeze": "b8defb2c963127a7625ab63f2cc848cb2686cca6f56f30fce117bd49846b5ab8",
+    "one_time_truth_release": "412525d33c0762f33c8f3106e6b0537a0d429ae3ab1aaa3026bba10fe681b135",
+    "role_replay": "b52437b98832ef00239058486aaa1d103c582d7896071a6f0df19a275e6fe748"
+  },
+  "readout": "Pixel AP contrasts in percentage points; no change to P, D0 or deployment thresholds",
+  "regression": {
+    "cpu_custody_score_runner": 43,
+    "offline_cuda_smoke": true,
+    "pillow_cross_platform_synthetic_luminance_consistency": true,
+    "total": 51,
+    "wsl_method": 8
+  },
+  "scientific_scope": "EXPLORATORY_ONLY",
+  "scientific_verdicts": {
+    "C-B": "NOT_ESTABLISHED",
+    "C-Full": "NOT_ESTABLISHED"
+  },
+  "scored_combinations": 108,
+  "source_freeze_r4": "31ad028f77ecf16e2fe86f92f728f5ba762ef415",
+  "stages": [
+    {
+      "event": "start",
+      "stage": "intake",
+      "ts": "2027-01-01T05:25:43+08:00"
+    },
+    {
+      "event": "exit",
+      "rc": 0,
+      "stage": "intake",
+      "ts": "2027-01-01T05:29:10+08:00"
+    },
+    {
+      "event": "start",
+      "stage": "fit",
+      "ts": "2027-01-01T05:29:10+08:00"
+    },
+    {
+      "event": "exit",
+      "rc": 0,
+      "stage": "fit",
+      "ts": "2027-01-01T05:30:24+08:00"
+    },
+    {
+      "event": "start",
+      "stage": "predict",
+      "ts": "2027-01-01T05:30:24+08:00"
+    },
+    {
+      "event": "exit",
+      "rc": 0,
+      "stage": "predict",
+      "ts": "2027-01-01T05:34:22+08:00"
+    },
+    {
+      "event": "start",
+      "stage": "unblind",
+      "ts": "2027-01-01T05:34:22+08:00"
+    },
+    {
+      "event": "exit",
+      "rc": 0,
+      "stage": "unblind",
+      "ts": "2027-01-01T05:36:39+08:00"
+    },
+    {
+      "event": "start",
+      "stage": "score",
+      "ts": "2027-01-01T05:36:39+08:00"
+    },
+    {
+      "event": "exit",
+      "rc": 0,
+      "stage": "score",
+      "ts": "2027-01-01T05:37:54+08:00"
+    }
+  ],
+  "status": "REAL_SCORED_READY_FOR_INDEPENDENT_REVIEW"
+}

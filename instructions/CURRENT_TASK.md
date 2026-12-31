@@ -1,6 +1,6 @@
 # 当前任务
 
-**TASK-025C（#79）已启动。** 父线 #78 经 #79 确认已验收，固定 dbbbf2a。只做两类 CSEM-MISD 外部探索；先冻结协议和代码，未取得可信真实输入时只报告模拟。 [协议](TASK-025C.md) · [状态](../reports/TASK-025C-CSEM-TRANSFER.md) · [草稿 PR #80](https://github.com/xinnan369/anomaly/pull/80)。不合并，不启动025D。
+**TASK-025C（#79）已执行并交付真实结果，等待负责人独立验收。** 父线 #78 经 #79 确认已验收，固定 dbbbf2a。只做两类 CSEM-MISD 外部探索；R4 按冻结清单重建，全部 76 件先封存预测后统一评分，4/4 独立数值复核通过，C−B 优效和 C−Full 非劣均未成立。公开仅合规聚合，保留 P、D0。 [协议](TASK-025C.md) · [状态](../reports/TASK-025C-CSEM-TRANSFER.md) · [草稿 PR #80](https://github.com/xinnan369/anomaly/pull/80)。不合并，不启动025D。
 
 以下为父线历史状态：
 

@@ -1,0 +1,9 @@
+# Preserve the exact sealed aggregate byte stream; all human-readable derivatives use LF.
+aggregate.json -text whitespace=cr-at-eol
+*.csv text eol=lf
+*.svg text eol=lf
+normal-intensity-audit.json text eol=lf
+verification.json text eol=lf
+source-audit.json text eol=lf
+README.md text eol=lf
+SHA256SUMS text eol=lf
