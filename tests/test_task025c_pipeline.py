@@ -34,6 +34,19 @@ class PipelineTests(unittest.TestCase):
     def test_seal_replay(self):
         s=run.seal(self.w,self.rows,True)
         self.assertEqual(s,run.verify_seal(self.w))
+    def test_r4_replay_receipt_tampering_blocks_full_seal_verification(self):
+        # Artificial full-shape arrays; uses the real-path receipt checks but no real inputs or outputs.
+        run.dump(self.w/"custody_receipt.json",{"synthetic-fixture":"custody"})
+        run.dump(self.w/"replay_receipt.json",{"synthetic-fixture":"replay"})
+        run.dump(self.w/"fit_cache"/"frozen.json",dict(custody_sha256=run.sha(self.w/"custody_receipt.json"),
+                                                       replay_sha256=run.sha(self.w/"replay_receipt.json")))
+        self.fixture={k:(v if k.endswith("-diag") else np.zeros((224,224),dtype=np.float32))
+                      for k,v in self.fixture.items()}
+        self.write_prediction();run.seal(self.w,self.rows,False)
+        self.assertEqual(run.verify_seal(self.w)["replay_sha256"],run.sha(self.w/"replay_receipt.json"))
+        run.dump(self.w/"replay_receipt.json",{"synthetic-fixture":"changed"})
+        with self.assertRaisesRegex(ValueError,"cohort replay seal mismatch"):run.verify_seal(self.w)
+
     def test_changed_manifest(self):
         run.seal(self.w,self.rows,True)
         run.dump(self.w/"manifest_cal.json",[dict(unexpected=True)])

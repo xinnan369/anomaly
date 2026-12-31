@@ -291,7 +291,34 @@ def _unpack(archive, requests, expected, root):
     need(set(got)==set(requests),'not all selected members present')
     return got
 
-def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
+def _prior_blind_namespace(previous,dst,official):
+    """Custody-only fixed retry. No previous map values or scores are opened."""
+    prior=Path(previous)
+    need(not prior.is_symlink() and prior.resolve().parent==dst.parent and prior.resolve()!=dst and prior.is_dir(),
+         'different sibling prior blind intake required')
+    prior=prior.resolve()
+    need(not any((prior/k).exists() for k in ('seal.json','mask_seal.json','private_truth/unblinded','aggregate/aggregate.json')),
+         'previous custody is not eligible for a pre-unblinding retry')
+    receipt=load(prior/'custody_receipt.json')
+    ix=_vault(prior)/'index.json'
+    need(not _vault(prior).is_symlink() and not ix.is_symlink() and sha(ix)==receipt['index_sha256'] and
+         receipt.get('mask_decoding')=='R3_AUTHOR_AUC_BOOLEAN_SUPPORT','previous custody binding invalid')
+    old={k:sha(prior/('manifest_'+k+'.json')) for k in ('fit','cal','test')}
+    if official:
+        pinned='1fed0066692e5d8cc47016c36cd378eced451193'
+        need(receipt['role']=='R2_NATIVE_BLIND_CUSTODY' and load(prior/'code.json')['commit']==pinned,'unverified old freeze')
+        prev_fit=load(prior/'fit_cache'/'frozen.json')  # input digests only; no test predictions
+        need(prev_fit['state']=='FROZEN_PRETEST' and prev_fit['manifests']==old and
+             prev_fit['custody_sha256']==sha(prior/'custody_receipt.json'),'old blind manifests changed')
+    else:
+        need(receipt['role']=='SYNTHETIC_CUSTODY','real prior not permitted for synthetic fixture')
+    key=load(ix)
+    need(bool(re.fullmatch('[0-9a-f]{64}',key['private_id_namespace'])) and
+         bool(re.fullmatch('[0-9a-f]{64}',key['truth_commitment'])),'invalid prior namespace')
+    return bytes.fromhex(key['private_id_namespace']),old,key['truth_commitment']
+
+
+def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True,previous_blind_intake=None):
     """Build three input roles and a sibling custody vault. Custodian checks native defect-mask support; predictor never sees it.
     Must run only after source mapping reviewed and protocol/source freeze.
     Private destination must not be in repository or shared sync location.
@@ -301,6 +328,8 @@ def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
     vault=_vault(dst)
     need(not dst.exists() and not vault.exists() and not vault.is_symlink(),'new intake and separate custody vault only')
     need(not official or (mapping_csv is None and lights_csv is None),'R2 real admission requires publisher native masks')
+    need(not official or previous_blind_intake is not None,'R4 requires the closed R3 blind input anchor')
+    prior=_prior_blind_namespace(previous_blind_intake,dst,official) if previous_blind_intake is not None else None
     audits={c:audit_tar(archive_paths[c],c,official) for c in CLASSES}
     inventories={c:audits[c]['members'] for c in CLASSES}
     if mapping_csv is None and lights_csv is None:
@@ -324,7 +353,7 @@ def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
     images=dst/'anonymous_inputs'; images.mkdir()
     custody=vault; custody.mkdir()
     inputs={k:[] for k in ('fit','cal','test')}
-    private={}; test_bits={}; requests={c:{} for c in CLASSES}; ids={}; salt=os.urandom(32)
+    private={}; test_bits={}; requests={c:{} for c in CLASSES}; ids={}; salt=prior[0] if prior else os.urandom(32)
     for ci,c in enumerate(CLASSES):
         train=sorted(oid for (cat,oid),g in groups.items() if cat==c and g[0]['official_split']=='train')
         test=sorted(oid for (cat,oid),g in groups.items() if cat==c and g[0]['official_split']=='test')
@@ -372,25 +401,26 @@ def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
     dump(dst/'custody_receipt.json',dict(role='R2_NATIVE_BLIND_CUSTODY' if official else 'SYNTHETIC_CUSTODY',
         counts=counts,index_sha256=sha(custody/'index.json'),mask_decoding='R3_AUTHOR_AUC_BOOLEAN_SUPPORT',
         label_source='nonzero native luminance of dedicated defect mask; no test image, score or prediction input'))
-    # Check grayscale/range/saturation on normals only. Do not read predictions/test images.
-    from PIL import Image
+    # Only header metadata for test inputs; normal statistics use the inference decoder.
+    from .extract import png_frame_header,source_gray
+    files=[dst/rel for rs in inputs.values() for row in rs for rel in row['frames'].values()]
+    modes=Counter(png_frame_header(f) for f in files)
+    need(len(files)==1296 and set(modes)<= {'L','RGB'},'incomplete R4 source-frame header audit')
+    if prior:
+        current={k:sha(dst/('manifest_'+k+'.json')) for k in inputs}
+        need(current==prior[1] and _truth_commitment(salt,test_bits)==prior[2],
+             'R4 and previous custody manifests or whole-cohort commitments differ')
+        dump(dst/'replay_receipt.json',dict(status='EXACT_BLIND_INPUT_REPLAY',manifest_roles=3,
+             input_frames=len(files),file_hashes_in_manifests=True,whole_cohort_commitment_matches=True,
+             source_modes=dict(sorted(modes.items())),prior_maps_or_fits_reused=False))
     summary=defaultdict(lambda:dict(total_frames=0,pixels=0,zeros=0,saturated=0))
     for role in ('fit','cal'):
         for obj in inputs[role]:
             for l,rel in obj['frames'].items():
-                with Image.open(dst/rel) as im:
-                    need(im.format=='PNG' and im.size==(512,512),'normal geometry/codec')
-                    a=np.asarray(im)
-                    if im.mode=='LA':
-                        need((a[...,1]==255).all(),'unverified alpha in source frame')
-                        a=a[...,0]
-                    if a.ndim==3:
-                        need(a.shape[2]==3 and np.array_equal(a[...,0],a[...,1]) and np.array_equal(a[...,1],a[...,2]),'normal RGB not gray')
-                        a=a[...,0]
-                    need(a.dtype==np.uint8 and a.shape==(512,512),'normal grayscale scale')
-                    d=summary[obj['category']+'_'+l]
-                    d['total_frames']+=1; d['pixels']+=int(a.size)
-                    d['zeros']+=int((a==0).sum());d['saturated']+=int((a==255).sum())
+                a=source_gray(dst/rel)
+                d=summary[obj['category']+'_'+l]
+                d['total_frames']+=1; d['pixels']+=int(a.size)
+                d['zeros']+=int((a==0).sum());d['saturated']+=int((a==255).sum())
     dump(dst/'normal_intensity_audit.json',dict(rows=summary,registration='fixed-view as published; no test alignment fitting',batch='unknown'))
     return {r:len(xs) for r,xs in inputs.items()}
 
@@ -463,6 +493,7 @@ def main():
     ap.add_argument('--gear',required=True,type=Path); ap.add_argument('--screw',required=True,type=Path)
     ap.add_argument('--mapping',type=Path); ap.add_argument('--lights',type=Path)
     ap.add_argument('--destination',type=Path,required=True); ap.add_argument('--prediction-receipt',type=Path)
+    ap.add_argument('--previous-blind-intake',type=Path)
     ap.add_argument('--predictions-dir',type=Path)
     a=ap.parse_args(); paths={'gear':a.gear,'screw':a.screw}
     if a.stage=='inventory':
@@ -470,7 +501,7 @@ def main():
         dump(a.destination,results)
     elif a.stage=='intake':
         need(bool(a.mapping)==bool(a.lights),'reviewed normalized mapping/light tables required together')
-        print(build(paths,a.mapping,a.lights,a.destination))
+        print(build(paths,a.mapping,a.lights,a.destination,previous_blind_intake=a.previous_blind_intake))
     else:
         need(a.prediction_receipt and a.predictions_dir,'sealed predictions required')
         print(unblind(a.destination,paths,load(a.prediction_receipt),a.predictions_dir))

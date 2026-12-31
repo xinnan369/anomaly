@@ -161,7 +161,10 @@ def fit(w,code,weights):
     started=time.perf_counter()
     torch.cuda.reset_peak_memory_stats()
     check_code(w);rows=manifests(w);need(not (w/"seal.json").exists(),"already sealed")
-    custody_sha=sha(w/"custody_receipt.json")
+    replay=load(w/'replay_receipt.json')
+    need(replay.get('status')=='EXACT_BLIND_INPUT_REPLAY' and replay['manifest_roles']==3 and replay['input_frames']==1296 and
+         replay['whole_cohort_commitment_matches'] and not replay['prior_maps_or_fits_reused'],'R4 blind input replay receipt missing')
+    replay_sha=sha(w/"replay_receipt.json");custody_sha=sha(w/"custody_receipt.json")
     custody_receipt=load(w/"custody_receipt.json")
     need(custody_receipt["role"]=="R2_NATIVE_BLIND_CUSTODY" and
          custody_receipt.get("mask_decoding")=="R3_AUTHOR_AUC_BOOLEAN_SUPPORT","real custody gate or R3 encoding receipt missing")
@@ -198,7 +201,7 @@ def fit(w,code,weights):
         frozen[c]=dict(bank_sha256=sha(cache),fit_ids=ids(rr),groups=designs,
                        physical_fit_and_cal_encodings=(10+6)*12*4,
                        duplicate_normal_cache_replay_encodings=10*6*4, bank_bytes=cache.stat().st_size)
-    dump(fitdir/"frozen.json",dict(code=check_code(w),manifests=frame_hashes(w),custody_sha256=custody_sha,
+    dump(fitdir/"frozen.json",dict(code=check_code(w),manifests=frame_hashes(w),custody_sha256=custody_sha,replay_sha256=replay_sha,
          model_weight_sha256=sha(weights),classes=frozen,state="FROZEN_PRETEST",
          actual_fit_wall_seconds=time.perf_counter()-started,
          peak_device_bytes=torch.cuda.max_memory_allocated(),
@@ -210,6 +213,7 @@ def check_fit(w):
     f=load(w/"fit_cache"/"frozen.json")
     need(f["state"]=="FROZEN_PRETEST" and f["code"]==check_code(w) and f["manifests"]==frame_hashes(w),"fit freeze changed")
     need(f["custody_sha256"]==sha(w/"custody_receipt.json"),"custody receipt changed after admission")
+    need(f.get("replay_sha256")==sha(w/"replay_receipt.json"),"cohort replay receipt changed after admission")
     for c in CLASSES:need(sha(w/"fit_cache"/f"{c}.npz")==f["classes"][c]["bank_sha256"],"normal bank changed")
     return f
 
@@ -263,7 +267,9 @@ def seal(w,testrows,synthetic=False):
              manifests=frame_hashes(w),code=check_code(w),synthetic=synthetic)
     if not synthetic:
         obj["custody_sha256"]=sha(w/"custody_receipt.json")
-        need(obj["custody_sha256"]==load(w/"fit_cache"/"frozen.json")["custody_sha256"],"custody seal mismatch")
+        frozen=load(w/"fit_cache"/"frozen.json");obj["replay_sha256"]=sha(w/"replay_receipt.json")
+        need(obj["custody_sha256"]==frozen["custody_sha256"],"custody seal mismatch")
+        need(obj["replay_sha256"]==frozen.get("replay_sha256"),"cohort replay seal mismatch")
     old=w/"seal.json"
     if old.exists():need(load(old)==obj,"seal changed")
     else:dump(old,obj)
@@ -426,7 +432,7 @@ def main():
     p.add_argument("stage",choices=("intake","fit","predict","unblind","score","synthetic","synthetic-score"))
     p.add_argument("--workspace",type=Path,required=True)
     p.add_argument("--out",type=Path)
-    p.add_argument("--commit")
+    p.add_argument("--commit");p.add_argument("--previous-blind-intake",type=Path)
     p.add_argument("--gear",type=Path);p.add_argument("--screw",type=Path)
     p.add_argument("--model-code",type=Path);p.add_argument("--weights",type=Path)
     p.add_argument("--synthetic-no-score",action="store_true")
@@ -443,7 +449,8 @@ def main():
         # Validate code BEFORE custody reads metadata or frames. Keep receipt separate until intake creates w.
         marker=w.parent/(w.name+".code-pending")
         marker.mkdir(exist_ok=True);freeze_code(marker,a.commit)
-        build({"gear":a.gear,"screw":a.screw},None,None,w)
+        need(a.previous_blind_intake,"R4 requires previous pre-unblinding custody")
+        build({"gear":a.gear,"screw":a.screw},None,None,w,previous_blind_intake=a.previous_blind_intake)
         dump(w/"code.json",load(marker/"code.json"));manifests(w);log("intake_complete")
     elif a.stage=="fit":
         need(a.model_code and a.weights,"offline model code and weights required");fit(w,a.model_code,a.weights)

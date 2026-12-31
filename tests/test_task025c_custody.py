@@ -98,7 +98,61 @@ def test_bad_mask_and_frame(tmp_path):
     p=tmp_path/'bad.png'; a=np.zeros((512,512),np.uint8);a[0,0]=7; p.write_bytes(png(a))
     _,native=c.mask_array(p); assert int(native.sum())==1 and native[0,0]
     rgb=np.stack([a,a,a],-1);rgb[0,0,1]=8;p.write_bytes(png(rgb))
-    with pytest.raises(ValueError,match='non-gray'):frame_gray(p)
+    assert frame_gray(p).shape==(3,448,448)  # author prescribes Pillow L for RGB
+
+
+def test_author_color_decode_matches_pillow_and_legacy_gray(tmp_path):
+    from tools.task025c.extract import source_gray
+    i,j=np.indices((512,512)); g=((17*i+19*j)%256).astype('uint8')
+    rgb=np.stack((g,255-g,(g//3)),axis=-1);p=tmp_path/'test.png'
+    def expected(v):
+        a=np.asarray(Image.fromarray(v).convert('L'))
+        b=np.array(Image.fromarray(np.repeat(a[...,None],3,axis=2),'RGB').resize((448,448),Image.Resampling.BILINEAR))
+        return a,b.transpose(2,0,1)
+    for v in (g,np.repeat(g[...,None],3,axis=2),rgb):
+        p.write_bytes(png(v));a,b=expected(v)
+        np.testing.assert_array_equal(source_gray(p),a);np.testing.assert_array_equal(frame_gray(p),b)
+    # Source has no RGBA. Even though the author defines it, real inputs may not silently gain a new format.
+    for alpha in (np.zeros_like(g),np.full_like(g,255),g):
+        v=np.dstack((rgb,alpha));p.write_bytes(png(v))
+        np.testing.assert_array_equal(source_gray(p,allow_rgba_fixture=True),expected(rgb)[0])
+        with pytest.raises(ValueError,match='unsupported source PNG'):frame_gray(p)
+
+
+@pytest.mark.parametrize('bad',('palette','LA','16bit-gray','16bit-RGB-header','size','crc','non-PNG'))
+def test_source_frame_rejects_unverified_original_encoding(bad,tmp_path):
+    import struct,zlib
+    p=tmp_path/'fixture'; img=Image.new({'palette':'P','LA':'LA','16bit-gray':'I;16'}.get(bad,'L'),
+                                      (512,511) if bad=='size' else (512,512))
+    img.save(p,format='TIFF' if bad=='non-PNG' else 'PNG')
+    if bad in ('16bit-RGB-header','crc'):
+        d=bytearray(p.read_bytes())
+        if bad=='16bit-RGB-header':
+            d[24:26]=bytes((16,2));d[29:33]=struct.pack('>I',zlib.crc32(d[12:29]))
+        else:d[29]^=1
+        p.write_bytes(d)
+    with pytest.raises(ValueError,match='wrong CSEM frame header|unsupported source PNG'):frame_gray(p)
+
+
+def test_exact_sibling_custody_replay_and_refusal_after_unblind(tmp_path):
+    paths={cat:tmp_path/(cat+'.tar.gz') for cat in c.CLASSES}
+    for cat,p in paths.items():native_fixture(p,cat)
+    old=tmp_path/'prior';new=tmp_path/'fresh'
+    c.build(paths,None,None,old,official=False)
+    (old/'predictions').mkdir()
+    (old/'predictions'/'must-not-be-read.npz').write_bytes(b'not a prediction file; never opened')
+    assert c.build(paths,None,None,new,official=False,previous_blind_intake=old)=={'fit':20,'cal':12,'test':76}
+    for role in ('fit','cal','test'):
+        fn='manifest_'+role+'.json';assert (old/fn).read_bytes()==(new/fn).read_bytes()
+    a=c.load(new/'replay_receipt.json')
+    assert a['input_frames']==1296 and a['whole_cohort_commitment_matches'] and a['file_hashes_in_manifests']
+    assert a['source_modes']=={'L':1296} and not a['prior_maps_or_fits_reused']
+    assert not (new/'predictions').exists() and not (new/'fit_cache').exists()
+    assert c.load(c._vault(new)/'index.json')['truth_commitment']==c.load(c._vault(old)/'index.json')['truth_commitment']
+    (old/'mask_seal.json').write_text('{}')
+    with pytest.raises(ValueError,match='not eligible'):c._prior_blind_namespace(old,tmp_path/'another',False)
+    (old/'mask_seal.json').unlink();idx=c._vault(old)/'index.json';idx.write_bytes(idx.read_bytes()+b' ')
+    with pytest.raises(ValueError,match='binding invalid'):c._prior_blind_namespace(old,tmp_path/'another',False)
 
 
 def test_exhaustive_native_luminance_and_nearest_commutation(tmp_path):

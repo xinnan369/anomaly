@@ -14,23 +14,36 @@ def _need(ok, msg):
 
 
 
-def frame_gray(path):
-    """Strict eight-bit gray input, grayscale copy before historical resize."""
+def png_frame_header(path, *, allow_rgba_fixture=False):
+    """Verify original PNG header, not the lossy dtype selected internally by Pillow."""
+    import struct,zlib
+    with Path(path).open('rb') as f: h=f.read(33)
+    _need(len(h)==33 and h[:8]==bytes.fromhex('89504e470d0a1a0a') and
+          int.from_bytes(h[8:12],'big')==13 and h[12:16]==b'IHDR' and
+          zlib.crc32(h[12:29])==int.from_bytes(h[29:33],'big'),'wrong CSEM frame header or CRC')
+    x,y,d,c,comp,flt,interlace=struct.unpack('>IIBBBBB',h[16:29])
+    modes={0:'L',2:'RGB'}
+    if allow_rgba_fixture: modes[6]='RGBA'  # author's documented RGBA conversion; not admitted for real inputs
+    _need((x,y)==(512,512) and d==8 and c in modes and comp==flt==0 and interlace in (0,1),
+          'unsupported source PNG dimensions, bit depth or color type')
+    return modes[c]
+
+
+def source_gray(path, *, allow_rgba_fixture=False):
+    """Author's one-channel input conversion on admitted 8-bit source containers."""
+    mode=png_frame_header(path,allow_rgba_fixture=allow_rgba_fixture)
     with Image.open(Path(path)) as im:
-        _need(im.format=='PNG' and im.size==(512,512),'wrong CSEM frame codec/size')
-        a = np.asarray(im)
-        if im.mode=='LA':
-            _need((a[...,1]==255).all(),'unverified alpha in source frame')
-            a=a[...,0]
-        _need(a.dtype == np.uint8 and a.ndim in (2,3), 'unverified gray intensity scale')
-        if a.ndim == 3:
-            _need(a.shape[2] == 3 and np.array_equal(a[:,:,0],a[:,:,1])
-                  and np.array_equal(a[:,:,1],a[:,:,2]), 'non-gray channels')
-            a = a[:,:,0]
-        _need(a.ndim == 2 and min(a.shape) > 1, 'invalid native gray shape')
-        # identical bilinear 8-bit RGB resize; no intensity fitting, no clipping
-        y = Image.fromarray(np.repeat(a[:,:,None],3,axis=2),'RGB')
-        return np.ascontiguousarray(np.asarray(y.resize((448,448),Image.Resampling.BILINEAR)).transpose(2,0,1))
+        _need(im.format=='PNG' and im.size==(512,512) and im.mode==mode,'source PNG decoding mismatch')
+        a=np.asarray(im if mode=='L' else im.convert('L'))  # exactly the author's Pillow operation
+        _need(a.dtype==np.uint8 and a.shape==(512,512),'unsupported native intensity scale')
+        return a
+
+
+def frame_gray(path):
+    """Copy official native grayscale into three channels before the unchanged bilinear resize."""
+    a=source_gray(path)
+    y=Image.fromarray(np.repeat(a[:,:,None],3,axis=2),'RGB')
+    return np.ascontiguousarray(np.asarray(y.resize((448,448),Image.Resampling.BILINEAR)).transpose(2,0,1))
 
 
 def encode_phase(net, frames, phase, chunk=8, device='cuda'):
