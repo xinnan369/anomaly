@@ -1,0 +1,23 @@
+{
+  "record": "10.5281/zenodo.7410513",
+  "version": "0.2.0",
+  "license": "CC-BY-NC-ND-4.0",
+  "purpose": "noncommercial local research; no raw or derived image redistribution",
+  "files": [
+    {
+      "filename": "gear.tar.gz",
+      "size_bytes": 6793027000,
+      "official_md5": "9a896591ff69fc0d64ee93458e6ad924"
+    },
+    {
+      "filename": "screw.tar.gz",
+      "size_bytes": 6561524755,
+      "official_md5": "3c2c97d986be8475877ecff1b43ddc0d"
+    }
+  ],
+  "total_expected_bytes": 13354551755,
+  "local_md5": null,
+  "local_sha256": null,
+  "endpoint_check": "Pinned physical direct connection to official metadata succeeded; command-line file requests 403, no files verified",
+  "dataset_acquired": false
+}
