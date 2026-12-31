@@ -121,3 +121,6 @@
 ### 2026-12-27 · TASK-025 · #77 · READY_FOR_INDEPENDENT_REVIEW
 
 A：12/12 冻结合成测试、60/60 封存文件及双掩膜、240 个 AUROC/AP/R95、480 FPR 上限点、5个配对区间独立复算通过；A3 UNAVAILABLE，不借测试替代。B：11 候选、22 一手出处、关键分母与原始数据说明协调复核通过，0 直接支持完整确认性。联合科研结论保留 P、D3不晋级，025C/025D NOT_RUN。A 独立分支 66be40f、B ebe97fa，父线 b8913c5；[联合报告](../reports/TASK-025-SUMMARY.md) · [草稿 PR #78](https://github.com/xinnan369/anomaly/pull/78)。这是交付自检与协调数值复核，不是负责人最终独立验收；无合并、无投稿。
+
+### TASK-025C · 工程自检；真实交付仍待完成
+据负责人正式 [#79](https://github.com/xinnan369/anomaly/issues/79) / [草稿 PR #80](https://github.com/xinnan369/anomaly/pull/80)，#78 已验收、固定 dbbbf2a。新的冻结协议和合成工检不构成025C真实验证或独立验收；24个合成用例及8盲件完整模拟通过，原始数据尚未完整核验。维持草稿、不合并、不启动025D。

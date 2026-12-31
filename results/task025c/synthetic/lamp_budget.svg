@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="500" viewBox="0 0 850 500">
+<rect width="850" height="500" fill="white"/>
+<text x="40" y="26" font-size="17">SYNTHETIC ONLY: first-group macro AP vs logical encodings</text>
+<polyline fill="none" stroke="#4268ac" stroke-width="2" points="126.00,427.14 154.00,431.71 182.00,429.81 238.00,430.73"/>
+<text x="70" y="480" fill="#4268ac">A</text>
+<polyline fill="none" stroke="#5d9664" stroke-width="2" points="182.00,430.13 238.00,431.86 294.00,426.79 406.00,430.32"/>
+<text x="170" y="480" fill="#5d9664">B</text>
+<polyline fill="none" stroke="#767676" stroke-width="2" points="182.00,430.57 238.00,431.30 294.00,429.64 406.00,427.10"/>
+<text x="270" y="480" fill="#767676">R</text>
+<polyline fill="none" stroke="#c44732" stroke-width="2" points="182.00,429.54 238.00,431.30 294.00,429.53 406.00,431.06"/>
+<text x="370" y="480" fill="#c44732">C</text>
+<polyline fill="none" stroke="#8a5899" stroke-width="2" points="294.00,428.01 406.00,431.38 518.00,429.58 742.00,430.40"/>
+<text x="470" y="480" fill="#8a5899">Full</text>
+<path d="M70 48 V440 H780" stroke="black" fill="none"/>
+<text x="74" y="46">AP 100%</text>
+<text x="72" y="458">0</text>
+<text x="740" y="458">48</text>
+</svg>
