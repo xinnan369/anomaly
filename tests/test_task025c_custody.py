@@ -21,8 +21,8 @@ def native_fixture(p,cat,broken=False):
         def addb(name,b):add(t,root+name,b)
         ang=np.arange(108)*np.pi/6
         v=np.c_[np.cos(ang),np.sin(ang),np.repeat(np.linspace(.9,.1,9),12)]
-        addb('light_vectors.csv','\n'.join(','.join(str(x) for x in z) for z in v).encode())
-        addb('light_intensities.csv',('\n'.join(['127']*108)).encode())
+        addb('light_vectors.csv',b'x,y,z\n'+'\n'.join(','.join(str(x) for x in z) for z in v).encode())
+        addb('light_intensities.csv',b'intensity\n'+('\n'.join(['127']*108)).encode())
         idx=1
         zero=np.zeros((512,512),np.uint8);defect=zero.copy();defect[100:120,100:120]=255
         zp=png(zero);dp=png(defect)
@@ -82,3 +82,26 @@ def test_bad_mask_and_frame(tmp_path):
     rgb=np.stack([a,a,a],-1);rgb[0,0,1]=8;p.write_bytes(png(rgb))
     with pytest.raises(ValueError,match='non-gray'):frame_gray(p)
 
+
+def test_official_calibration_table_preserves_order_and_values():
+    directions=np.arange(108*3,dtype=np.float64).reshape(108,3)/17.0
+    powers=np.arange(108,dtype=np.float64)[:,None]
+    for head,x in ((b'x,y,z',directions),(b'intensity',powers)):
+        raw=io.BytesIO()
+        np.savetxt(raw,x,delimiter=',',fmt='%.17g')
+        expected=np.loadtxt(io.BytesIO(raw.getvalue()),delimiter=',',ndmin=2)
+        for eol in (b'\n',b'\r\n'):
+            actual=c._light_table(head+eol+raw.getvalue(),head)
+            np.testing.assert_array_equal(actual,expected)
+            np.testing.assert_array_equal(actual,x)
+
+@pytest.mark.parametrize('data,header',[
+    (b'z,y,x\n'+b'1,2,3\n'*108,b'x,y,z'),
+    (b'1,2,3\n'*108,b'x,y,z'),
+    (b'x,y,z\n'+b'1,2,3\n'*107,b'x,y,z'),
+    (b'intensity\n'+b'1,2\n'*108,b'intensity'),
+    (b'intensity\n'+b'1\n'*107+b'oops\n',b'intensity'),
+])
+def test_official_calibration_table_rejects_unknown_schema_or_bad_body(data,header):
+    with pytest.raises(ValueError):
+        c._light_table(data,header)

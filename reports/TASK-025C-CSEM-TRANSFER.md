@@ -29,3 +29,7 @@
 **最新状态：获取暂停，未开始真实实验。** 本机合法直连已证明可用但实测速率低，保留断点；按最新安排暂停源站传输。独立云端的正式下载链接普通 GET 经单次核验返回 HTTP 403，没有收到归档内容，未换出口、未启动云端中转。现有少量本机字节不能解盲、不能替代任何一个完整包。恢复所需材料仍仅为本页所列两个可核准的原始归档，或另行批准恢复已留存的本机直接下载。提交冻结协议仍是 `9c074a7`，草稿报告不作结果判定。
 
 **2027-01-01 恢复记录（UTC+8）：** 项目负责人已明确授权恢复上述本机官方物理直连，并接受缓慢传输。重新核对两份原断点 SHA-256，两包的真实 1 KiB Range/gzip 和物理网络验证均通过。已从原断点正常续传，实测文件字节增加；不停用 VPN 服务、不用其传输归档，不重试被限制的云端。正式离线守候持续等待完整文件。真实结果仍缺测；不得使用合成回执或部分文件作研究结论。
+
+## Pre-test amendment R1: official calibration CSV schema
+
+Both approved archives passed the publisher MD5, gzip integrity and local SHA-256 checks. The original frozen intake stopped on the official column header before fitting, test prediction or unblinding. It produced **no real result**. Both official archives contain `x,y,z` and `intensity` calibration headers. R1 verifies those exact columns and the original table dimensions, then reads the numeric values in the same order. No evaluation choices or thresholds changed. A new, separately sealed workspace is required. Independent code review and all 30 synthetic regressions passed. See the [pre-test amendment, archive identities and source fingerprints](../results/task025c/pretest-amendment-r1.json). The old failure, freeze and acquisition receipts remain part of the record.

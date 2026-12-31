@@ -105,6 +105,14 @@ def calibrated_lamps(path):
     need(len(n)==len(LAMPS),'duplicate direction')
     return out
 
+def _light_table(data, header):
+    """Read the exact publisher header; retain original numeric row/column order."""
+    f=io.BytesIO(data)
+    need(f.readline().rstrip(b'\r\n')==header,'unverified official light table header')
+    values=np.loadtxt(f,delimiter=',',comments=None,ndmin=2)
+    need(values.shape==(108,len(header.split(b','))),'official light table dimensions')
+    return values
+
 def _native_metadata(archive, inventory, category):
     """Parse exact publisher layout. Do not read test image or mask bytes here."""
     ALL=tuple(e*100+a for e in range(1,10) for a in range(1,13))
@@ -133,8 +141,8 @@ def _native_metadata(archive, inventory, category):
                 need(m.isfile() and m.size<=1024*1024,'unexpected light table size')
                 metadata[k]=tf.extractfile(m).read()
     need(set(metadata)==set(names.values()),'missing physical lights table')
-    v=np.loadtxt(io.BytesIO(metadata[names['light_vectors.csv']]),delimiter=',')
-    intensity=np.loadtxt(io.BytesIO(metadata[names['light_intensities.csv']]),delimiter=',').reshape(-1)
+    v=_light_table(metadata[names['light_vectors.csv']],b'x,y,z')
+    intensity=_light_table(metadata[names['light_intensities.csv']],b'intensity')[:,0]
     need(v.shape==(108,3) and intensity.shape==(108,) and np.isfinite(v).all() and
          np.isfinite(intensity).all() and (intensity>=0).all() and (intensity<=127).all(),
          'official table dimensions/range')
