@@ -55,6 +55,7 @@ def test_native_full(tmp_path):
     vault=c._vault(out);assert vault.parent==out.parent and vault!=out
     receipt=c.load(out/'custody_receipt.json');index=c.load(vault/'index.json')
     assert receipt['index_sha256']==c.sha(vault/'index.json') and len(index['truth_commitment'])==64
+    assert receipt['mask_decoding']=='R3_AUTHOR_AUC_BOOLEAN_SUPPORT'
     assert all(set(r)=={'category','mask_member'} for r in index['items'].values())
     assert receipt['counts']=={cat:{'Train':{'normal':16,'defective':16},'Test':{'normal':19,'defective':19}} for cat in c.CLASSES}
     assert all(set(c.load(out/('manifest_'+r+'.json'))[0])=={'category','object_id','view','frames','frame_sha256'} for r in ('fit','cal','test'))
@@ -95,9 +96,36 @@ def test_bad_native_and_traversal(tmp_path):
 
 def test_bad_mask_and_frame(tmp_path):
     p=tmp_path/'bad.png'; a=np.zeros((512,512),np.uint8);a[0,0]=7; p.write_bytes(png(a))
-    with pytest.raises(ValueError,match='nonbinary'): c.mask_array(p)
+    _,native=c.mask_array(p); assert int(native.sum())==1 and native[0,0]
     rgb=np.stack([a,a,a],-1);rgb[0,0,1]=8;p.write_bytes(png(rgb))
     with pytest.raises(ValueError,match='non-gray'):frame_gray(p)
+
+
+def test_exhaustive_native_luminance_and_nearest_commutation(tmp_path):
+    # A 512-square synthetic mask contains every byte value, with each sampled in many locations.
+    i,j=np.indices((512,512)); v=((17*i+31*j)%256).astype(np.uint8)
+    assert np.array_equal(np.unique(v),np.arange(256)); p=tmp_path/'synthetic.png'
+    reference=(v.astype(np.float32)/255.).astype(bool)
+    expected_nn=np.asarray(Image.fromarray(v).resize((224,224),Image.Resampling.NEAREST)).astype(np.float32)
+    expected_nn=(expected_nn/255.).astype(bool)
+    for alpha in (None,np.zeros_like(v),np.full_like(v,255),255-v):
+        p.write_bytes(png(v if alpha is None else np.stack((v,alpha),axis=-1)))
+        resized,native=c.mask_array(p)
+        np.testing.assert_array_equal(native,reference)
+        np.testing.assert_array_equal(resized,expected_nn)
+    for old in (reference,reference.astype(np.uint8),reference.astype(np.uint8)*255):
+        p.write_bytes(png(old)); resized,native=c.mask_array(p)
+        np.testing.assert_array_equal(native,reference)
+        np.testing.assert_array_equal(resized,expected_nn)
+
+
+@pytest.mark.parametrize('bad',('RGB','RGBA','P','I;16','wrong-size','not-png'))
+def test_native_defect_mask_rejects_out_of_contract_encodings(bad,tmp_path):
+    mode=bad if bad not in ('wrong-size','not-png') else 'L'
+    img=Image.new(mode,(512,511) if bad=='wrong-size' else (512,512))
+    p=tmp_path/'fixture';img.save(p,format='TIFF' if bad=='not-png' else 'PNG')
+    with pytest.raises(ValueError,match='wrong native mask format/shape|unverified mask encoding'):
+        c.mask_array(p)
 
 
 def test_official_calibration_table_preserves_order_and_values():
@@ -125,7 +153,7 @@ def test_official_calibration_table_rejects_unknown_schema_or_bad_body(data,head
 
 def test_native_mask_census_not_foreground_and_not_resized(tmp_path):
     # A single native-positive pixel at the border, and a black luminance/opaque-alpha normal.
-    z=np.zeros((512,512),dtype=np.uint8);pos=z.copy();pos[0,0]=255
+    z=np.zeros((512,512),dtype=np.uint8);pos=z.copy();pos[0,0]=7
     alpha=np.full_like(z,255)
     p=tmp_path/'custody-fixture.tar.gz';targets={'positive_mask.png','zero_mask.png'}
     with tarfile.open(p,'w:gz') as t:

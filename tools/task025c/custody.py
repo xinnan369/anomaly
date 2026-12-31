@@ -115,16 +115,15 @@ def _light_table(data, header):
 
 def _native_mask(im):
     """The author's dedicated defect mask: native luminance plane, not product foreground.
-    Only known binary encodings accepted, identical before and after the prediction seal.
+    R3: author's AUC(PR) casts normalized nonnegative luminance to bool,
+    i.e. zero vs. nonzero. Same support before and after the prediction seal.
     """
     need(im.format=='PNG' and im.size==(512,512),'wrong native mask format/shape')
     need(im.mode in ('1','L','LA'),'unverified mask encoding')
     v=np.asarray(im)
     if im.mode=='LA': v=v[...,0]  # publisher uses the luminance channel, not alpha
     need(v.ndim==2 and v.dtype in (np.dtype('uint8'),np.dtype('bool')),'unverified mask encoding')
-    unique=set(np.unique(v))
-    need(unique.issubset({0,255}) or unique.issubset({0,1}),'nonbinary mask, interpretation requires official evidence')
-    return v>0
+    return v.astype(np.bool_,copy=False)  # equivalent to bool(v / 255.) for validated uint8/bool
 
 def _custody_labels(archive, paths):
     """Custody role only; return one bit per named source mask in this process's memory.
@@ -293,7 +292,7 @@ def _unpack(archive, requests, expected, root):
     return got
 
 def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
-    """Build three input roles and a sibling custody vault. Custodian admits native binary masks; predictor never sees them.
+    """Build three input roles and a sibling custody vault. Custodian checks native defect-mask support; predictor never sees it.
     Must run only after source mapping reviewed and protocol/source freeze.
     Private destination must not be in repository or shared sync location.
     """
@@ -371,7 +370,8 @@ def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
           archives={c:{k:v for k,v in audits[c].items() if k!='members'} for c in CLASSES},
           provenance=provenance,official=official,truth_commitment=_truth_commitment(salt,test_bits)))
     dump(dst/'custody_receipt.json',dict(role='R2_NATIVE_BLIND_CUSTODY' if official else 'SYNTHETIC_CUSTODY',
-        counts=counts,index_sha256=sha(custody/'index.json'),label_source='native dedicated binary defect mask; no test image, score or prediction input'))
+        counts=counts,index_sha256=sha(custody/'index.json'),mask_decoding='R3_AUTHOR_AUC_BOOLEAN_SUPPORT',
+        label_source='nonzero native luminance of dedicated defect mask; no test image, score or prediction input'))
     # Check grayscale/range/saturation on normals only. Do not read predictions/test images.
     from PIL import Image
     summary=defaultdict(lambda:dict(total_frames=0,pixels=0,zeros=0,saturated=0))
@@ -446,7 +446,7 @@ def unblind(destination, archive_paths, prediction_receipt, predictions_dir):
     return out/'truth.json'
 
 def mask_array(path):
-    """Return (224x224 bool, native 512x512 bool), nearest neighbor, binary only."""
+    """Return (224x224 bool, native 512x512 bool), nearest neighbor of the original author's Boolean support."""
     from PIL import Image
     if path is None:
         native=np.zeros((512,512),dtype=bool)

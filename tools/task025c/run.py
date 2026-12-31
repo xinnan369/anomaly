@@ -162,7 +162,9 @@ def fit(w,code,weights):
     torch.cuda.reset_peak_memory_stats()
     check_code(w);rows=manifests(w);need(not (w/"seal.json").exists(),"already sealed")
     custody_sha=sha(w/"custody_receipt.json")
-    need(load(w/"custody_receipt.json")["role"]=="R2_NATIVE_BLIND_CUSTODY","real custody gate missing")
+    custody_receipt=load(w/"custody_receipt.json")
+    need(custody_receipt["role"]=="R2_NATIVE_BLIND_CUSTODY" and
+         custody_receipt.get("mask_decoding")=="R3_AUTHOR_AUC_BOOLEAN_SUPPORT","real custody gate or R3 encoding receipt missing")
     fitdir=w/"fit_cache";fitdir.mkdir(exist_ok=True)
     if (fitdir/"frozen.json").exists():
         check_fit(w);log("fit_already_frozen");return
