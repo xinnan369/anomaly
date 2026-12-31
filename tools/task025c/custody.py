@@ -113,8 +113,52 @@ def _light_table(data, header):
     need(values.shape==(108,len(header.split(b','))),'official light table dimensions')
     return values
 
+def _native_mask(im):
+    """The author's dedicated defect mask: native luminance plane, not product foreground.
+    Only known binary encodings accepted, identical before and after the prediction seal.
+    """
+    need(im.format=='PNG' and im.size==(512,512),'wrong native mask format/shape')
+    need(im.mode in ('1','L','LA'),'unverified mask encoding')
+    v=np.asarray(im)
+    if im.mode=='LA': v=v[...,0]  # publisher uses the luminance channel, not alpha
+    need(v.ndim==2 and v.dtype in (np.dtype('uint8'),np.dtype('bool')),'unverified mask encoding')
+    unique=set(np.unique(v))
+    need(unique.issubset({0,255}) or unique.issubset({0,1}),'nonbinary mask, interpretation requires official evidence')
+    return v>0
+
+def _custody_labels(archive, paths):
+    """Custody role only; return one bit per named source mask in this process's memory.
+    Do not log IDs, paths, pixels or per-object bits; never use frame/foreground pixels.
+    """
+    from PIL import Image
+    out={}
+    with tarfile.open(archive,'r|gz') as tf:
+        for m in tf:
+            if not m.isfile(): continue
+            k=name_ok(m.name)
+            if k not in paths: continue
+            need(k not in out and k.endswith('_mask.png') and 0<m.size<=2*1024*1024,
+                 'missing, duplicated or unexpected dedicated mask')
+            with tf.extractfile(m) as f: data=f.read()
+            need(len(data)==m.size,'short dedicated mask')
+            with Image.open(io.BytesIO(data)) as im: out[k]=bool(_native_mask(im).any())
+    need(set(out)==set(paths),'not every requested dedicated mask was checked')
+    return out
+
+def _counts(count):
+    return {k:{name:int(count[k,d]) for name,d in [('normal',False),('defective',True)]} for k in ('Train','Test')}
+
+def _vault(dst):
+    """Custody-only sibling; never an input to the fit or prediction role."""
+    return dst.parent/(dst.name+'.custody')
+
+def _truth_commitment(salt,bits):
+    # Entire blinded collection, not guessable standalone per-item hashes. No clear test bits persisted.
+    payload=json.dumps(sorted((k,int(v)) for k,v in bits.items()),separators=(',',':')).encode('ascii')
+    return hmac.new(salt,b'task025c-r2-labels\0'+payload,hashlib.sha256).hexdigest()
+
 def _native_metadata(archive, inventory, category):
-    """Parse exact publisher layout. Do not read test image or mask bytes here."""
+    """Custody-only native intake. Do not open any RGB/grayscale test frame."""
     ALL=tuple(e*100+a for e in range(1,10) for a in range(1,13))
     allowed=set(ALL)
     buckets=defaultdict(list)
@@ -149,17 +193,14 @@ def _native_metadata(archive, inventory, category):
     lights={code:np.r_[v[i],intensity[i]] for i,code in enumerate(ALL) if code in LAMPS}
     need(all(np.linalg.norm(a[:3])>0 and a[3]>0 for a in lights.values()),'inactive selected light')
     need(len({tuple(np.round(a[:3]/np.linalg.norm(a[:3]),9)) for a in lights.values()})==12,'repeated directions')
-    normalized=[]
+    normalized=[]; structural={}; mask_paths=set()
     seen=set()
     count=Counter()
     for (split,sample),files in sorted(buckets.items()):
         need(sample not in seen,'official split duplicate physical sample ID')
         seen.add(sample)
-        # Author loader documents defect_001 versus intact numeric IDs such as 026.
-        # Unknown variants require corroborating metadata, not heuristic labels.
-        need(re.fullmatch(r'(?:defect_)?[0-9]+',sample) is not None,'unverified sample label naming')
-        defect=sample.startswith('defect_')
-        count[(split,defect)]+=1
+        # Sample naming identifies source objects only, never their defect labels.
+        need(re.fullmatch(r'(?:defect_)?[0-9]+',sample) is not None,'unverified sample identifier naming')
         segs=[p for p in files if p.name.endswith('_segmentation.png')]
         need(len(segs)==1,'foreground segmentation identity ambiguous')
         seg=segs[0]
@@ -167,7 +208,9 @@ def _native_metadata(archive, inventory, category):
         stem=prefix+'_'+sample
         need(seg.name==stem+'_segmentation.png','foreground naming mismatch')
         mask=str(seg.parent/(stem+'_mask.png'))
-        need(not defect or mask in inventory,'missing defect mask')
+        need(mask in inventory and {str(x) for x in files if x.name.endswith('_mask.png')}=={mask}
+             and mask not in mask_paths,'missing, shared or ambiguous dedicated defect mask')
+        mask_paths.add(mask)
         frames={}
         for p in files:
             if not p.name.startswith(stem+'_'): continue
@@ -176,15 +219,17 @@ def _native_metadata(archive, inventory, category):
                 lamp=int(x[:3]); need(lamp not in frames and lamp in allowed,'duplicate/unexpected light')
                 frames[lamp]=str(p)
         need(set(frames)==allowed,'publisher 108 unique images not verified')
+        structural[split,sample]=(mask,frames)
+    labels=_custody_labels(archive,mask_paths)
+    for (split,sample),(mask,frames) in sorted(structural.items()):
+        defect=labels[mask]; count[split,defect]+=1
         if split=='Train' and defect: continue
         for l in LAMPS:
             normalized.append(dict(category=category,object_id=sample,official_split=split.lower(),
                 defect=str(int(defect)),light_id=str(l),frame_member=frames[l],
                 mask_member=mask if split=='Test' and mask in inventory else '',
                 view='0',exposure='single',batch='unknown'))
-    need(count==Counter({('Train',False):16,('Train',True):16,('Test',False):19,('Test',True):19}),
-         'official split/label count mismatch')
-    return normalized,lights,{k:hashlib.sha256(b).hexdigest() for k,b in metadata.items()}
+    return normalized,lights,{k:hashlib.sha256(b).hexdigest() for k,b in metadata.items()},_counts(count)
 
 def validate_mapping(mapping, lights, inventories, *, official=True):
     groups=defaultdict(list)
@@ -248,23 +293,29 @@ def _unpack(archive, requests, expected, root):
     return got
 
 def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
-    """Build three input roles + separate private truth index. Never decode test masks.
+    """Build three input roles and a sibling custody vault. Custodian admits native binary masks; predictor never sees them.
     Must run only after source mapping reviewed and protocol/source freeze.
     Private destination must not be in repository or shared sync location.
     """
     need(set(archive_paths)==set(CLASSES),'exact approved two archives required')
     dst=Path(destination).resolve()
-    need(not dst.exists(),'new intake only')
+    vault=_vault(dst)
+    need(not dst.exists() and not vault.exists() and not vault.is_symlink(),'new intake and separate custody vault only')
+    need(not official or (mapping_csv is None and lights_csv is None),'R2 real admission requires publisher native masks')
     audits={c:audit_tar(archive_paths[c],c,official) for c in CLASSES}
     inventories={c:audits[c]['members'] for c in CLASSES}
     if mapping_csv is None and lights_csv is None:
         parsed={c:_native_metadata(archive_paths[c],inventories[c],c) for c in CLASSES}
+        counts={c:parsed[c][3] for c in CLASSES}
+        expected={'Train':{'normal':16,'defective':16},'Test':{'normal':19,'defective':19}}
+        need(all(n==expected for n in counts.values()),'official custody-only split count mismatch: '+json.dumps(counts,sort_keys=True))
         mapped=[row for c in CLASSES for row in parsed[c][0]]
         lights={c:parsed[c][1] for c in CLASSES}
         provenance=dict(native_light_sha256={c:parsed[c][2] for c in CLASSES},
              mapping_schema='publisher-native', batch='unknown', azimuth='nominal; uncalibrated')
     else:
         need(mapping_csv is not None and lights_csv is not None,'mapping and calibration must accompany each other')
+        counts=None  # optional reviewed synthetic mapping, never admitted for a real R2 run
         mapped=rows(mapping_csv,FIELDS)
         lights={c:calibrated_lamps(lights_csv) for c in CLASSES}
         provenance=dict(mapping_sha256=sha(mapping_csv),lights_sha256=sha(lights_csv),
@@ -272,9 +323,9 @@ def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
     groups=validate_mapping(mapped,lights,inventories,official=official)
     dst.mkdir(parents=True)
     images=dst/'anonymous_inputs'; images.mkdir()
-    custody=dst/'private_truth'; custody.mkdir()
+    custody=vault; custody.mkdir()
     inputs={k:[] for k in ('fit','cal','test')}
-    private={}; requests={c:{} for c in CLASSES}; ids={}; salt=os.urandom(32)
+    private={}; test_bits={}; requests={c:{} for c in CLASSES}; ids={}; salt=os.urandom(32)
     for ci,c in enumerate(CLASSES):
         train=sorted(oid for (cat,oid),g in groups.items() if cat==c and g[0]['official_split']=='train')
         test=sorted(oid for (cat,oid),g in groups.items() if cat==c and g[0]['official_split']=='test')
@@ -296,7 +347,8 @@ def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
                 f[l]=str(path.relative_to(dst)).replace(os.sep,'/')
             inputs[role].append(dict(category=c,object_id=ident,view=0,frames=f))
             if role=='test':
-                private[ident]=dict(category=c,defect=int(g[0]['defect']),mask_member=g[0]['mask_member'])
+                private[ident]=dict(category=c,mask_member=g[0]['mask_member'])
+                test_bits[ident]=int(g[0]['defect'])
     hashes={}; same_item_lamps=set(); frame_digest={}
     for c in CLASSES:
         got=_unpack(archive_paths[c],requests[c],inventories[c],images)
@@ -314,10 +366,12 @@ def build(archive_paths,mapping_csv,lights_csv,destination,*,official=True):
     for role,rs in inputs.items():
         for row in rs: row['frame_sha256']={l:frame_digest[p] for l,p in row['frames'].items()}
         dump(dst/('manifest_'+role+'.json'),sorted(rs,key=lambda r:r['object_id']))
-    # Private receipt binds label mapping, source archives and mask names but not mask pixels.
+    # Only the whole-cohort keyed commitment persists, never individual test bits.
     dump(custody/'index.json',dict(items=private,identity=ids,private_id_namespace=salt.hex(),
           archives={c:{k:v for k,v in audits[c].items() if k!='members'} for c in CLASSES},
-          provenance=provenance,official=official))
+          provenance=provenance,official=official,truth_commitment=_truth_commitment(salt,test_bits)))
+    dump(dst/'custody_receipt.json',dict(role='R2_NATIVE_BLIND_CUSTODY' if official else 'SYNTHETIC_CUSTODY',
+        counts=counts,index_sha256=sha(custody/'index.json'),label_source='native dedicated binary defect mask; no test image, score or prediction input'))
     # Check grayscale/range/saturation on normals only. Do not read predictions/test images.
     from PIL import Image
     summary=defaultdict(lambda:dict(total_frames=0,pixels=0,zeros=0,saturated=0))
@@ -347,7 +401,14 @@ def unblind(destination, archive_paths, prediction_receipt, predictions_dir):
     prediction_receipt: {object_id: {relative prediction path: SHA256}}.
     """
     dst=Path(destination).resolve(); predroot=Path(predictions_dir).resolve()
-    p=load(dst/'private_truth'/'index.json')
+    index=_vault(dst)/'index.json'
+    need(sha(index)==load(dst/'custody_receipt.json')['index_sha256'],'custody commitment changed')
+    p=load(index)
+    if p['official']:
+        from .run import verify_seal
+        trusted=verify_seal(dst)
+        need(not trusted['synthetic'] and trusted['items']==prediction_receipt and predroot==dst/'predictions',
+             'full frozen real prediction seal required for custody release')
     test=load(dst/'manifest_test.json')
     ids={x['object_id'] for x in test}
     need(ids==set(p['items'])==set(prediction_receipt),'test seal incomplete')
@@ -358,7 +419,7 @@ def unblind(destination, archive_paths, prediction_receipt, predictions_dir):
             need(q.resolve().is_relative_to(predroot) and q.is_file() and not q.is_symlink()
                  and re.fullmatch('[a-f0-9]{64}',h) and sha(q)==h,'prediction seal failure')
     out=dst/'private_truth'/'unblinded'; need(not out.exists(),'unblind already exists')
-    out.mkdir()
+    out.mkdir(parents=True)
     truth={}
     for c in CLASSES:
         audit=audit_tar(archive_paths[c],c,p['official'])
@@ -366,7 +427,7 @@ def unblind(destination, archive_paths, prediction_receipt, predictions_dir):
         req={}
         for ident,meta in p['items'].items():
             if meta['category']!=c: continue
-            record={'category':c,'defect':meta['defect'],'mask':None}
+            record={'category':c,'mask':None}
             if meta['mask_member']:
                 q=out/(ident+Path(meta['mask_member']).suffix)
                 req[meta['mask_member']]=q
@@ -376,9 +437,11 @@ def unblind(destination, archive_paths, prediction_receipt, predictions_dir):
     # Verify the source hand-label rather than silently thresholding an unknown mask.
     for ident,record in truth.items():
         a,native=mask_array(None if record['mask'] is None else out/record['mask'])
-        need(bool(native.any())==bool(record['defect']),'physical defect label/mask disagrees')
+        record['defect']=int(native.any())
         record.update(native_positive=int(native.sum()),eval_positive=int(a.sum()),
                       disappeared=bool(native.any() and not a.any()))
+    need(hmac.compare_digest(_truth_commitment(bytes.fromhex(p['private_id_namespace']),{k:r['defect'] for k,r in truth.items()}),
+             p['truth_commitment']),'pretest custody versus post-seal truth disagreement')
     dump(out/'truth.json',truth)
     return out/'truth.json'
 
@@ -389,13 +452,7 @@ def mask_array(path):
         native=np.zeros((512,512),dtype=bool)
     else:
         with Image.open(path) as im:
-            need(im.format=='PNG' and im.size==(512,512),'wrong native mask format/shape')
-            v=np.array(im)
-            if im.mode=='LA': v=v[...,0]
-            need(v.ndim==2 and v.dtype in (np.dtype('uint8'),np.dtype('bool')),'unverified mask encoding')
-            need(set(np.unique(v)).issubset({0,255}) or set(np.unique(v)).issubset({0,1}),
-                 'nonbinary mask, interpretation requires official evidence')
-            native=v>0
+            native=_native_mask(im)
     a=np.asarray(Image.fromarray(native.astype(np.uint8)*255).resize((224,224),Image.Resampling.NEAREST))>0
     return a,native
 

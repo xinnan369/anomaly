@@ -154,11 +154,15 @@ def accumulate(native,design,*,small=False):
     return {k:np.stack(v) for k,v in out.items()},diag
 
 def fit(w,code,weights):
+    from .isolated import assert_role
+    assert_role(w)
     from .method import model, gamma_samples, group_gamma, align_fit, fit_design, calibration_cuts, distances
     import torch
     started=time.perf_counter()
     torch.cuda.reset_peak_memory_stats()
     check_code(w);rows=manifests(w);need(not (w/"seal.json").exists(),"already sealed")
+    custody_sha=sha(w/"custody_receipt.json")
+    need(load(w/"custody_receipt.json")["role"]=="R2_NATIVE_BLIND_CUSTODY","real custody gate missing")
     fitdir=w/"fit_cache";fitdir.mkdir(exist_ok=True)
     if (fitdir/"frozen.json").exists():
         check_fit(w);log("fit_already_frozen");return
@@ -192,7 +196,7 @@ def fit(w,code,weights):
         frozen[c]=dict(bank_sha256=sha(cache),fit_ids=ids(rr),groups=designs,
                        physical_fit_and_cal_encodings=(10+6)*12*4,
                        duplicate_normal_cache_replay_encodings=10*6*4, bank_bytes=cache.stat().st_size)
-    dump(fitdir/"frozen.json",dict(code=check_code(w),manifests=frame_hashes(w),
+    dump(fitdir/"frozen.json",dict(code=check_code(w),manifests=frame_hashes(w),custody_sha256=custody_sha,
          model_weight_sha256=sha(weights),classes=frozen,state="FROZEN_PRETEST",
          actual_fit_wall_seconds=time.perf_counter()-started,
          peak_device_bytes=torch.cuda.max_memory_allocated(),
@@ -203,10 +207,13 @@ def fit(w,code,weights):
 def check_fit(w):
     f=load(w/"fit_cache"/"frozen.json")
     need(f["state"]=="FROZEN_PRETEST" and f["code"]==check_code(w) and f["manifests"]==frame_hashes(w),"fit freeze changed")
+    need(f["custody_sha256"]==sha(w/"custody_receipt.json"),"custody receipt changed after admission")
     for c in CLASSES:need(sha(w/"fit_cache"/f"{c}.npz")==f["classes"][c]["bank_sha256"],"normal bank changed")
     return f
 
 def each_prediction(w,code,weights):
+    from .isolated import assert_role
+    assert_role(w)
     from .method import model
     f=check_fit(w);need(sha(weights)==f["model_weight_sha256"],"weight drift")
     rows=manifests(w);pd=w/"predictions";pd.mkdir(exist_ok=True)
@@ -252,6 +259,9 @@ def seal(w,testrows,synthetic=False):
         members[ident]={p.name:d}
     obj=dict(items=members,fit=sha(w/"fit_cache"/"frozen.json"),
              manifests=frame_hashes(w),code=check_code(w),synthetic=synthetic)
+    if not synthetic:
+        obj["custody_sha256"]=sha(w/"custody_receipt.json")
+        need(obj["custody_sha256"]==load(w/"fit_cache"/"frozen.json")["custody_sha256"],"custody seal mismatch")
     old=w/"seal.json"
     if old.exists():need(load(old)==obj,"seal changed")
     else:dump(old,obj)

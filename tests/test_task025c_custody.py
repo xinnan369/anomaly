@@ -15,7 +15,7 @@ def png(x):
 def add(t,name,b):
     i=tarfile.TarInfo(name);i.size=len(b);t.addfile(i,io.BytesIO(b))
 
-def native_fixture(p,cat,broken=False):
+def native_fixture(p,cat,broken=False,imbalanced=False):
     with tarfile.open(p,'w:gz') as t:
         root=cat+'/'
         def addb(name,b):add(t,root+name,b)
@@ -29,12 +29,12 @@ def native_fixture(p,cat,broken=False):
         for split,n in [('Train',16),('Test',19)]:
             for d in (False,True):
                 for j in range(n):
-                    sample=('defect_' if d else '')+('%03d'%idx);idx+=1
+                    sample=('defect_' if idx%3==0 else '')+('%03d'%idx);idx+=1  # spelling intentionally independent of mask truth
                     stem=cat+'_'+sample
                     folder=split+'/'+sample+'/'
                     f=zero.copy();f[0,0]=idx;f[1,0]=1 if cat=='gear' else 2
                     addb(folder+stem+'_segmentation.png',b'foreground')
-                    if d: addb(folder+stem+'_mask.png',dp)
+                    if d or (imbalanced and split=='Train' and j==0): addb(folder+stem+'_mask.png',dp)
                     else: addb(folder+stem+'_mask.png',zp)
                     for e in range(1,10):
                         for a in range(1,13):
@@ -51,6 +51,23 @@ def test_native_full(tmp_path):
     out=tmp_path/'private'
     assert c.build(paths,None,None,out,official=False)=={'fit':20,'cal':12,'test':76}
     test=c.load(out/'manifest_test.json'); assert len(test)==76
+    assert not (out/'private_truth').exists()
+    vault=c._vault(out);assert vault.parent==out.parent and vault!=out
+    receipt=c.load(out/'custody_receipt.json');index=c.load(vault/'index.json')
+    assert receipt['index_sha256']==c.sha(vault/'index.json') and len(index['truth_commitment'])==64
+    assert all(set(r)=={'category','mask_member'} for r in index['items'].values())
+    assert receipt['counts']=={cat:{'Train':{'normal':16,'defective':16},'Test':{'normal':19,'defective':19}} for cat in c.CLASSES}
+    assert all(set(c.load(out/('manifest_'+r+'.json'))[0])=={'category','object_id','view','frames','frame_sha256'} for r in ('fit','cal','test'))
+    train=c.load(out/'manifest_fit.json')+c.load(out/'manifest_cal.json')
+    # In this fixture physical IDs 1..16 are normal training and 17..32 anomalous;
+    # the split must not use the independently mixed spelling or any test masks to choose fit.
+    assert all(int(index['identity'][r['object_id']][1].split('_')[-1]) in range(1,17) for r in train)
+    assert all(sum(r['category']==cat for r in c.load(out/'manifest_fit.json'))==10 for cat in c.CLASSES)
+    clean=(vault/'index.json').read_bytes()
+    (vault/'index.json').write_bytes(clean+b' ')
+    with pytest.raises(ValueError,match='custody commitment changed'):
+        c.unblind(out,paths,{},tmp_path)
+    (vault/'index.json').write_bytes(clean)
     assert all(set(x)=={'category','object_id','view','frames','frame_sha256'} and set(map(int,x['frames']))==set(c.LAMPS) for x in test)
     assert all(all(c.sha(out/p)==x['frame_sha256'][l] for l,p in x['frames'].items()) for x in test)
     assert not (out/'private_truth'/'unblinded').exists()
@@ -105,3 +122,41 @@ def test_official_calibration_table_preserves_order_and_values():
 def test_official_calibration_table_rejects_unknown_schema_or_bad_body(data,header):
     with pytest.raises(ValueError):
         c._light_table(data,header)
+
+def test_native_mask_census_not_foreground_and_not_resized(tmp_path):
+    # A single native-positive pixel at the border, and a black luminance/opaque-alpha normal.
+    z=np.zeros((512,512),dtype=np.uint8);pos=z.copy();pos[0,0]=255
+    alpha=np.full_like(z,255)
+    p=tmp_path/'custody-fixture.tar.gz';targets={'positive_mask.png','zero_mask.png'}
+    with tarfile.open(p,'w:gz') as t:
+        add(t,'positive_mask.png',png(pos));add(t,'zero_mask.png',png(np.stack([z,alpha],axis=-1)))
+        add(t,'zero_segmentation.png',png(alpha))
+        add(t,'unrelated_501.png',b'not a PNG -- cannot be opened')
+    assert c._custody_labels(p,targets)=={'positive_mask.png':True,'zero_mask.png':False}
+    with pytest.raises(ValueError,match='not every requested'):
+        c._custody_labels(p,targets|{'missing_mask.png'})
+
+def test_whole_cohort_binding_detects_changed_label():
+    a={'toy-one':0,'toy-two':1};b={'toy-two':1,'toy-one':0};s=b'example only'
+    assert c._truth_commitment(s,a)==c._truth_commitment(s,b)
+    assert c._truth_commitment(s,a)!=c._truth_commitment(s,{'toy-one':1,'toy-two':0})
+    assert c._truth_commitment(b'different namespace',a)!=c._truth_commitment(s,a)
+
+def test_real_predictor_refuses_ordinary_process(tmp_path,monkeypatch):
+    from tools.task025c.isolated import assert_role
+    monkeypatch.delenv('TASK025C_BLIND_NAMESPACE',raising=False)
+    with pytest.raises(RuntimeError,match='blind launcher'):
+        assert_role(tmp_path)
+
+def test_wrong_native_cohort_stops_before_publishing_inputs(tmp_path):
+    import json
+    paths={cat:tmp_path/(cat+'.tar.gz') for cat in c.CLASSES}
+    for cat,p in paths.items():native_fixture(p,cat,imbalanced=(cat=='gear'))
+    w=tmp_path/'blind-work'
+    with pytest.raises(ValueError,match='official custody-only split count mismatch') as err:
+        c.build(paths,None,None,w,official=False)
+    counts=json.loads(str(err.value).split(': ',1)[1])
+    assert set(counts)==set(c.CLASSES)
+    assert counts['gear']=={'Train':{'normal':15,'defective':17},'Test':{'normal':19,'defective':19}}
+    assert counts['screw']=={'Train':{'normal':16,'defective':16},'Test':{'normal':19,'defective':19}}
+    assert not w.exists() and not c._vault(w).exists()
