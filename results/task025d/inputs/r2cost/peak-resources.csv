@@ -1,0 +1,7 @@
+method,record,allocated_B,reserved_B,host_process_high_water_B
+A,main_timed_query_trace,2974168064,5146411008,4189769728
+B,main_timed_query_trace,3291874304,5146411008,4189769728
+P,main_timed_query_trace,3291874304,5146411008,4189769728
+C20,main_timed_query_trace,3341662208,5146411008,4189769728
+B40,main_timed_query_trace,3901009920,5146411008,4189769728
+ALL,published_bench_execution_receipt,3901009920,5146411008,4189769728

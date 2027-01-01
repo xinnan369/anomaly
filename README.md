@@ -1,5 +1,8 @@
 # VICAD-Syn
 
+**2027-01-01 · TASK-025D | REVIEW PACK** · [英文整稿 PDF](paper/task025d/main.pdf) · [中文技术报告](reports/TASK-025D-PAPER.md) · [复算与逐页核验](results/task025d/README.md)。
+四组历史队列的同预算结果为正；真实 CSEM-MISD 六灯首组同预算优效、相对 Full 非劣均未成立。保留 P 和 D0。当前为待独立验收的作者审阅稿，未投稿。
+
 **2026-12-21 · [TASK-019 E3 单次评价](reports/TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
 
 VICAD-Syn 研究多视角、多光照条件下的工业视觉异常检测。项目拟使用 M²AD 数据集，重点审计并研究 M²AD-Synergy 协议。Car、Cube、Doll、Ring 是第一阶段候选类别，类别名称、可用样本与数据设置以官方发布为准。

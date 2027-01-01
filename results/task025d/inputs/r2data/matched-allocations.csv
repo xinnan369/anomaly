@@ -1,0 +1,3 @@
+scope,n_lights,n_pairs,phase_O,phase_H,phase_V,phase_D,candidate_encodes,full_encodes,number_of_possible_matchings,note
+VICAD-Syn,10,5,5,5,5,5,20,40,945,frozen per category and view; pair member identities are not shown
+Eyecandies,6,3,3,3,3,3,12,24,15,"frozen by category; six observations within an object, not independent specimens"

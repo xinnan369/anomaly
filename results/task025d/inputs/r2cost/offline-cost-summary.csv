@@ -1,0 +1,6 @@
+method,storage_bytes_per_class,mean_bank_build_s,mean_bank_verification_s,mean_design_s,independent_gamma_s,conditional_frozen_break_even_C20_vs_B40,full_from_scratch_break_even_C20_vs_B40
+A,3397387776,318.4436135168995,13.611227229898759,not_applicable,NA,not_applicable,not_applicable
+B,6647470080,230.44451225629982,27.398626552300264,not_applicable,NA,not_applicable,not_applicable
+P,6647470080,230.44451225629982,27.398626552300264,not_applicable,NA,not_applicable,not_applicable
+C20,6584100864,230.9943315172004,27.285737395699833,249.0741069407004,included_in_design,1 item in all ten classes,NA
+B40,13168195584,348.2402464979001,51.03796526199985,not_applicable,NA,not_applicable,not_applicable

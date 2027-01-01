@@ -1,5 +1,7 @@
 # 执行报告
 
+**2027-01-01 · TASK-025D | REVIEW PACK** · [整稿复核报告](TASK-025D-PAPER.md) · [18 页 PDF](../paper/task025d/main.pdf) · [核验入口](../results/task025d/README.md)。无新增训练、评分和计时；暂不推进后续实验。
+
 **2026-12-21 · [TASK-019 E3 单次评价](TASK-019-COMPLEMENTARY-PHASES-REPORT.md)**　GO_PHASE_EFFICIENCY_EXPLORATORY。C20 宏 Pixel AP 15.92735%，同预算相对 B +0.32948 个百分点，8/10 类提高。仅已见数据探索，保留 P，等待独立验收。
 
 任务报告按 `TASK-<编号>-REPORT.md` 命名。报告记录任务范围、结果、证据与阻塞，并注明实际使用的命令、环境、参数和随机种子。不适用的字段注明原因。

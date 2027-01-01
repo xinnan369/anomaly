@@ -1,0 +1,527 @@
+{
+  "pdf_sha256": "db417cd6f9c90de0220cab29d1581885f5e9f1bbe0a24b971958139541405475",
+  "bytes": 675631,
+  "page_count": 18,
+  "citation_keys": 41,
+  "bibliography_bibitems": 41,
+  "referenced_labels": [
+    "eq:error",
+    "fig:classes",
+    "fig:costdetail",
+    "fig:effects",
+    "fig:efficiency",
+    "fig:geometry",
+    "fig:lamps",
+    "fig:mechanism",
+    "fig:risk",
+    "tab:all",
+    "tab:baseline",
+    "tab:contrasts"
+  ],
+  "figure_labels": {
+    "fig:geometry": [
+      "1",
+      "4"
+    ],
+    "fig:effects": [
+      "2",
+      "7"
+    ],
+    "fig:lamps": [
+      "3",
+      "8"
+    ],
+    "fig:mechanism": [
+      "4",
+      "9"
+    ],
+    "fig:efficiency": [
+      "5",
+      "9"
+    ],
+    "fig:costdetail": [
+      "6",
+      "10"
+    ],
+    "fig:classes": [
+      "7",
+      "11"
+    ],
+    "fig:risk": [
+      "8",
+      "12"
+    ]
+  },
+  "table_labels": {
+    "tab:contrasts": [
+      "1",
+      "7"
+    ],
+    "tab:baseline": [
+      "2",
+      "13"
+    ],
+    "tab:all": [
+      "3",
+      "14"
+    ],
+    "tab:did": [
+      "4",
+      "15"
+    ],
+    "tab:risk": [
+      "5",
+      "15"
+    ]
+  },
+  "pages": [
+    {
+      "page": 1,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        164,
+        807,
+        1227
+      ],
+      "text_chars": 4171,
+      "first_text": "Complementary patch phases for budgeted",
+      "labels": [],
+      "page_raster_sha256": "79d594dd6526de1c0f5a1989a5285d7379af9b26388baa4b98b9ad74beae79e0"
+    },
+    {
+      "page": 2,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        108,
+        807,
+        1227
+      ],
+      "text_chars": 4524,
+      "first_text": "We also examine the cost of crossing an alarm threshold on a whole part, not just the order of its pixels",
+      "labels": [],
+      "page_raster_sha256": "61d3cd79033295a611d52da7b067c54641f5917bba533421eda7fc4c1b3cdc7a"
+    },
+    {
+      "page": 3,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        103,
+        807,
+        1228
+      ],
+      "text_chars": 4355,
+      "first_text": "3 Budgeted complementary phase sampling",
+      "labels": [
+        "sec:method",
+        "eq:contrast",
+        "eq:error"
+      ],
+      "page_raster_sha256": "96f328fbe9f94b2e694122828049d3acf0ebac6094ff104bbc3c10acac4d3d4a"
+    },
+    {
+      "page": 4,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        108,
+        807,
+        1227
+      ],
+      "text_chars": 2978,
+      "first_text": "3. At evaluation:keep the maps from all views of one object together. The isolated C readout looks",
+      "labels": [
+        "fig:geometry"
+      ],
+      "page_raster_sha256": "387eea2bebe9c25252f1fa6e2d3469bb3011a14d2ef7a8d690a51a340339a5f1"
+    },
+    {
+      "page": 5,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        108,
+        807,
+        1228
+      ],
+      "text_chars": 5252,
+      "first_text": "combined by a within-view logical OR. The sensitivity definition N uses nearest-neighbor resizing and",
+      "labels": [],
+      "page_raster_sha256": "3d74c67f17c058b6c37cb92b23c88fa2a97c6aa00ee7db0abd6e8a1538e078fb"
+    },
+    {
+      "page": 6,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        107,
+        807,
+        1228
+      ],
+      "text_chars": 4610,
+      "first_text": "each ViT-S mask and Eyecandies used 97.5% two-sided intervals alongside ordinary 95% intervals. The two",
+      "labels": [
+        "sec:results"
+      ],
+      "page_raster_sha256": "8856ffd2d3579b9484f7a95540f23c9effa77aa8fbde182f16b3d6b7f5e2ca91"
+    },
+    {
+      "page": 7,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        151,
+        807,
+        1228
+      ],
+      "text_chars": 2338,
+      "first_text": "Table 1: Class-macro pixel AP and the two prespecified comparisons. Top: cohort sizes and raw AP (%)",
+      "labels": [
+        "tab:contrasts",
+        "fig:effects"
+      ],
+      "page_raster_sha256": "86aa3aa9dcc5efe9222e74104e9e7ff4f83ab237fc20387b9ba6fef266bce1ec"
+    },
+    {
+      "page": 8,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        107,
+        808,
+        1228
+      ],
+      "text_chars": 3377,
+      "first_text": "Changing which lights were included changed the sign of the observed AP differences (Fig. 3). For",
+      "labels": [
+        "fig:lamps"
+      ],
+      "page_raster_sha256": "9f3c035c915a3c91ff920d1cae6c27f766e851147f786548e790a812f789f58c"
+    },
+    {
+      "page": 9,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        118,
+        807,
+        1228
+      ],
+      "text_chars": 2247,
+      "first_text": "0.75 0.90 1.00",
+      "labels": [
+        "fig:mechanism",
+        "fig:efficiency"
+      ],
+      "page_raster_sha256": "b8d662f7c2d0636b8b5089073de69cb0ec3e8df32b68f36e898f8192572f216f"
+    },
+    {
+      "page": 10,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        107,
+        807,
+        1228
+      ],
+      "text_chars": 3650,
+      "first_text": "The equal-class weighted empirical P95 decreases from 63.78 to 35.11 s (44.95%); the corresponding median",
+      "labels": [
+        "fig:costdetail"
+      ],
+      "page_raster_sha256": "5518b22b759064ebba08ef042ac85966e4a02bb497b9e8b4a75d34fe7db7e1fa"
+    },
+    {
+      "page": 11,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        107,
+        807,
+        1227
+      ],
+      "text_chars": 3016,
+      "first_text": "leaving it out still gave +0.22837 pp. Overall AP can be low despite a positive difference: ViT-B/H",
+      "labels": [
+        "fig:classes"
+      ],
+      "page_raster_sha256": "c2a4e04f77c3159c2d433751a31273e3e5ff29543a50ff6f1e59c8d4f198ca6c"
+    },
+    {
+      "page": 12,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        121,
+        807,
+        1227
+      ],
+      "text_chars": 3191,
+      "first_text": "0 25 50 75 100",
+      "labels": [
+        "fig:risk"
+      ],
+      "page_raster_sha256": "91d569c36a1b9a36d18696bf345e91f5aeb9083d2c33e2c34a442f1bac34f46c"
+    },
+    {
+      "page": 13,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        108,
+        807,
+        1228
+      ],
+      "text_chars": 4453,
+      "first_text": "implementations; it does not match training, reference banks or encoder passes. Results for a stabilized",
+      "labels": [
+        "tab:baseline"
+      ],
+      "page_raster_sha256": "6e0acd18d3605efc31f5603544cc09f6ba6299a52d994f2df6602d21b361254f"
+    },
+    {
+      "page": 14,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        108,
+        807,
+        1227
+      ],
+      "text_chars": 4087,
+      "first_text": "Limitations.The ten-light cohort was previously seen; changing its encoder or evaluating its masks twice",
+      "labels": [
+        "tab:all"
+      ],
+      "page_raster_sha256": "3c18141bb580b6a1dfa694dfa45220afff92f0b8985fc16b29ef9a5501212c73"
+    },
+    {
+      "page": 15,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        103,
+        106,
+        807,
+        1228
+      ],
+      "text_chars": 4044,
+      "first_text": "A.2 Masks, thresholds and statistical scope",
+      "labels": [
+        "tab:did",
+        "tab:risk"
+      ],
+      "page_raster_sha256": "83c3fea01eaa7aab3e381ab0ea5aacc91e07465e872c7fa1d4beca0af41fb8b7"
+    },
+    {
+      "page": 16,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        104,
+        107,
+        807,
+        1228
+      ],
+      "text_chars": 4066,
+      "first_text": "real transfer inherited these rules and used seeds 420251/420252/420253 for normal split, frozen phase",
+      "labels": [],
+      "page_raster_sha256": "194dc37397feb5c57c86a3170c69eed29d4e064b0e6410829f37b98a0348ce32"
+    },
+    {
+      "page": 17,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        105,
+        107,
+        808,
+        1228
+      ],
+      "text_chars": 3846,
+      "first_text": "[13] Stephanie Fu, Mark Hamilton, Laura E. Brandt, Axel Feldmann, Zhoutong Zhang, and William",
+      "labels": [],
+      "page_raster_sha256": "91a6846f751846be163c034867f620cd022ce49aa8d0457d88cc5d9a18638185"
+    },
+    {
+      "page": 18,
+      "media_box_pt": [
+        0.0,
+        0.0,
+        595.28,
+        841.89
+      ],
+      "raster_px": [
+        910,
+        1287
+      ],
+      "ink_box_px": [
+        105,
+        107,
+        808,
+        1228
+      ],
+      "text_chars": 3941,
+      "first_text": "[28] Karsten Roth, Latha Pemula, Joaquin Zepeda, Bernhard Schölkopf, Thomas Brox, and Peter Gehler.",
+      "labels": [],
+      "page_raster_sha256": "222c924ff8ee570b781c6029dea0ded680420d298ddca59269d9064c9cdb3ef0"
+    }
+  ],
+  "rendered_with": "pdftoppm version 26.11.0",
+  "build_log_advisories": [
+    "Package epstopdf Warning: Shell escape feature is not enabled."
+  ],
+  "qa_scope": "page render/nonblank/ink within page and citations; separate visual review in page-review.md"
+}
