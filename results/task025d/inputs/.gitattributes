@@ -1,0 +1,4 @@
+# Preserve the literal source bytes of immutable aggregate inputs on CRLF and LF systems.
+*.csv -text
+*.tsv -text
+*.json -text

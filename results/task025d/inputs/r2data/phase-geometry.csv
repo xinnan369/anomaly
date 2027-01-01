@@ -1,0 +1,5 @@
+phase,dx_px,dy_px,valid_h,valid_w,patch_px,common_grid,score_readout_px
+O,0,0,32,32,14,63,224
+H,7,0,32,31,14,63,224
+V,0,7,31,32,14,63,224
+D,7,7,31,31,14,63,224

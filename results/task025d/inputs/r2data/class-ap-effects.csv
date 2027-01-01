@@ -1,0 +1,41 @@
+cohort,category,candidate_ap_pct,delta_vs_samebudget_pp,lo95,hi95,interval_scope
+VICAD-B-H,Bird,8.750362957824155,0.25937825557036664,,,class CI not in frozen public table
+VICAD-B-H,Car,13.92337680845667,0.27226996207424525,,,class CI not in frozen public table
+VICAD-B-H,Cube,14.4891733927825,-0.02677719887711205,,,class CI not in frozen public table
+VICAD-B-H,Dice,27.568366880392976,0.3478230681422445,,,class CI not in frozen public table
+VICAD-B-H,Doll,21.05848790414831,0.12288212026659862,,,class CI not in frozen public table
+VICAD-B-H,Holder,5.437812618408794,-0.02068077286897993,,,class CI not in frozen public table
+VICAD-B-H,Motor,27.58184059542423,0.9005362638419501,,,class CI not in frozen public table
+VICAD-B-H,Ring,3.094442497992361,0.16898665111876182,,,class CI not in frozen public table
+VICAD-B-H,Teapot,32.99845563530653,1.2394721010696663,,,class CI not in frozen public table
+VICAD-B-H,Tube,4.371137963303916,0.0309169727459202,,,class CI not in frozen public table
+VICAD-S-H,Bird,12.774929608945163,0.5208436420607434,,,class CI not in frozen public table
+VICAD-S-H,Car,12.558589871062262,0.2764468782340504,,,class CI not in frozen public table
+VICAD-S-H,Cube,8.927446368222204,0.11576758591012315,,,class CI not in frozen public table
+VICAD-S-H,Dice,29.836542075039564,0.25791403567724247,,,class CI not in frozen public table
+VICAD-S-H,Doll,16.9549423555554,0.12416837077709186,,,class CI not in frozen public table
+VICAD-S-H,Holder,4.819208266162834,-0.005998647381830896,,,class CI not in frozen public table
+VICAD-S-H,Motor,24.387556584947166,0.7177356920513717,,,class CI not in frozen public table
+VICAD-S-H,Ring,2.982118038393402,0.24129557524235276,,,class CI not in frozen public table
+VICAD-S-H,Teapot,29.15096643180307,0.7971530814531447,,,class CI not in frozen public table
+VICAD-S-H,Tube,3.937408892689761,0.02537160817750045,,,class CI not in frozen public table
+VICAD-S-N,Bird,12.318483152129447,0.23407724101535687,,,class CI not in frozen public table
+VICAD-S-N,Car,17.814360121839627,0.27511693776253177,,,class CI not in frozen public table
+VICAD-S-N,Cube,18.663189278677986,0.06046203570639064,,,class CI not in frozen public table
+VICAD-S-N,Dice,38.58051657630895,0.2262804745001734,,,class CI not in frozen public table
+VICAD-S-N,Doll,19.84393191709526,0.14734976577124026,,,class CI not in frozen public table
+VICAD-S-N,Holder,9.137668044099218,-0.04189953126876311,,,class CI not in frozen public table
+VICAD-S-N,Motor,32.78946305454939,0.7547287711644313,,,class CI not in frozen public table
+VICAD-S-N,Ring,27.47501278543122,1.0127721918020638,,,class CI not in frozen public table
+VICAD-S-N,Teapot,46.50407283001311,0.8163222578663976,,,class CI not in frozen public table
+VICAD-S-N,Tube,8.47016322186576,0.0383094744543469,,,class CI not in frozen public table
+Eyecandies,CandyCane,4.277794753004765,-0.0312526121582897,-0.30611724574967936,0.37001841818128867,paired within-class ordinary 95%; not family-adjusted
+Eyecandies,ChocolateCookie,58.73824665362891,-0.40536249523650536,-1.6406237052336374,0.8482986543658463,paired within-class ordinary 95%; not family-adjusted
+Eyecandies,ChocolatePraline,68.93159513136636,-0.012384545137789083,-0.46193687626661983,0.5270582143319377,paired within-class ordinary 95%; not family-adjusted
+Eyecandies,Confetto,67.53471254099996,0.7857832933425679,0.09930756247722218,1.3863541085849092,paired within-class ordinary 95%; not family-adjusted
+Eyecandies,GummyBear,57.5793421466451,0.823256304932285,0.11583436994804269,1.6813994361760995,paired within-class ordinary 95%; not family-adjusted
+Eyecandies,HazelnutTruffle,65.15602617663127,0.37355788716993965,-0.26358199642163876,1.0376810104821244,paired within-class ordinary 95%; not family-adjusted
+Eyecandies,LicoriceSandwich,60.50176526965097,0.2542252677739998,-0.5041805684712247,1.0827112090998021,paired within-class ordinary 95%; not family-adjusted
+Eyecandies,Lollipop,3.2531595406320495,0.043577992950170896,-0.06924334221014133,0.2021563241416077,paired within-class ordinary 95%; not family-adjusted
+Eyecandies,Marshmallow,77.4342359629621,0.44100800254014416,0.022987605702174122,0.88917756578489,paired within-class ordinary 95%; not family-adjusted
+Eyecandies,PeppermintCandy,71.7522556908205,0.7454557797094252,-0.32892827246595785,1.925645896676611,paired within-class ordinary 95%; not family-adjusted

@@ -1,0 +1,7 @@
+cohort,measure,point,lo95,hi95,unit,population
+VICAD-B-H,expected_Q_C_over_R,0.7645097927408145,,,ratio,normal fit: 180 objects; ratio of equal-class means
+VICAD-B-H,pixel_MSE_C_over_R,0.7672257320119167,0.7642613337223807,0.7701662257972162,ratio,seen evaluation: 699 objects; pixel MSE to full sampling
+VICAD-B-H,AP_C_minus_R,0.009009998308338396,-0.04249798310150838,0.057709721530643486,percentage points,seen evaluation: 699 objects
+Eyecandies,expected_Q_C_over_R,0.9702217822303457,,,ratio,normal fit: 180 objects; ratio of equal-class means
+Eyecandies,pixel_MSE_C_over_R,1.000700871762255,0.9921081802875059,1.0095803729158614,ratio,public evaluation: 500 objects; pixel MSE to full sampling
+Eyecandies,AP_C_minus_R,0.10185171076843025,-0.025897913807402525,0.23213662279718383,percentage points,public evaluation: 500 objects

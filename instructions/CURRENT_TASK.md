@@ -1,5 +1,10 @@
 # 当前任务
 
+## 2027-01-01 · TASK-025D | REVIEW PACK
+[Issue #81](https://github.com/xinnan369/anomaly/issues/81) 已确认 #79/#80 的 **025C 交付验收通过（六灯科学目标两项未达）**，取代下文当时的等待状态。025D 自检完成，唯一交付分支 research/task-025d-paper-integration，草稿 PR 面向 research/task-025c-csem-transfer。见[报告](../reports/TASK-025D-PAPER.md)及[公开审阅稿](../paper/task025d/main.pdf)。**现在等待独立验收；不合并、不投稿、不启动其他任务。**
+
+### 历史状态（如下原文保留）
+
 **TASK-025C（#79）已执行并交付真实结果，等待负责人独立验收。** 父线 #78 经 #79 确认已验收，固定 dbbbf2a。只做两类 CSEM-MISD 外部探索；R4 按冻结清单重建，全部 76 件先封存预测后统一评分，4/4 独立数值复核通过，C−B 优效和 C−Full 非劣均未成立。公开仅合规聚合，保留 P、D0。 [协议](TASK-025C.md) · [状态](../reports/TASK-025C-CSEM-TRANSFER.md) · [草稿 PR #80](https://github.com/xinnan369/anomaly/pull/80)。不合并，不启动025D。
 
 以下为父线历史状态：

@@ -1,0 +1,3 @@
+mask,objects,normal,abnormal,empty_abnormal,views,empty_views,positive_pixels,regions,tiny_regions
+H,699,200,499,68,8388,5128,88383,5681,5645
+N,699,200,499,0,8388,3310,282328,10174,10048

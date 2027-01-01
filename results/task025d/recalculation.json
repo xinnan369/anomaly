@@ -1,0 +1,55 @@
+{
+  "D3_minus_D0_M2AD_ordinary95_pp": [
+    8.0,
+    21.000000000000004
+  ],
+  "M2AD_timing_V3": {
+    "B20_mean_s": 33.49563491702666,
+    "B40_mean_s": 58.11115393512333,
+    "C20_mean_s": 33.24892199254,
+    "mean_saving_pct": 42.78392401283257,
+    "p95_s": {
+      "B": 35.868990864,
+      "B40": 63.780727329,
+      "C20": 35.111756984
+    },
+    "p95_saving_pct": 44.94926844768782,
+    "same_budget_difference_s": 0.24671292448666549
+  },
+  "conformance": "PASS",
+  "frozen_normal_alarm": {
+    "alarm_pixels": 286615,
+    "normal_alerts": 177,
+    "normal_objects": 200,
+    "normal_pixels": 120422400,
+    "pixel_fpr_pct": 0.23800804501488096
+  },
+  "historical_ci_replay_this_revision": false,
+  "mechanism": {
+    "gear_normal_Q_ratio": 0.9734155589620302,
+    "node_C_over_B": 0.44331699144332254,
+    "node_C_over_R": 0.9736974975451438,
+    "pixel_C_over_B": 0.4433679122820264,
+    "pixel_C_over_R": 0.9780124347080551,
+    "screw_normal_Q_ratio": 0.9877510983451119
+  },
+  "new_test_scoring": false,
+  "pixel_and_node_ratio_method": "ratio of equal-category mean errors against Full, not mean of within-category ratios",
+  "real_ci_replay_this_revision": false,
+  "real_resource_receipt": {
+    "additional_replay_encodings": 480,
+    "environment": {
+      "cuda_runtime": "12.8",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "python": "3.11.11",
+      "torch": "2.8.0+cu128"
+    },
+    "fit_wall_seconds": 65.773964826,
+    "logical_cost_is_not_measured_latency": true,
+    "normal_bank_bytes": 731567996,
+    "peak_device_bytes_fit": 239593984,
+    "physical_fit_cal_encodings": 1536,
+    "physical_test_encodings": 3648,
+    "prediction_storage_bytes": 824902632
+  }
+}
